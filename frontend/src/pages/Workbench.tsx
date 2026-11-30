@@ -12,6 +12,7 @@ import {
   uploadDocuments,
 } from '../api'
 import { AuditView } from '../components/AuditView'
+import { PrivacyView, ReadinessView, ReadingAlertsPanel } from '../components/ComplianceViews'
 import { EmptyState, Skeleton } from '../components/Badges'
 import { CaseHeader } from '../components/CaseHeader'
 import { CashflowView } from '../components/CashflowView'
@@ -27,15 +28,21 @@ import { useToast } from '../components/Toast'
 import { ViewerContext, type ViewerApi, type ViewerSelection } from '../components/viewerContext'
 import type { Case, CashflowSummary, ChallengeResult, Memo, ResolutionStatus, SourceRef, StageName } from '../types'
 import { STAGE_ORDER } from '../types'
+import { isStaff, useSession } from '../session'
 
-type Tab = 'memo' | 'objections' | 'cashflow' | 'decision' | 'audit'
+type Tab = 'memo' | 'objections' | 'readiness' | 'cashflow' | 'decision' | 'privacy' | 'audit'
 const TABS: Array<{ id: Tab; label: string }> = [
   { id: 'memo', label: 'Memo' },
   { id: 'objections', label: 'Objections' },
+  { id: 'readiness', label: 'Readiness' },
   { id: 'cashflow', label: 'Cashflow' },
   { id: 'decision', label: 'Decision' },
+  { id: 'privacy', label: 'Privacy' },
   { id: 'audit', label: 'Audit' },
 ]
+// The owner portal: what the lender will check, the owner's own cash flow, and what was masked. No memo or objections.
+const OWNER_TABS: Tab[] = ['readiness', 'cashflow', 'privacy']
+const OWNER_STAGES: StageName[] = ['intake', 'extract', 'cashflow']
 
 const POLL_MS = 2000
 
@@ -52,7 +59,10 @@ export default function Workbench() {
   const toast = useToast()
   const bp = useBreakpoint()
   const [params, setParams] = useSearchParams()
-  const tab = (TABS.some((t) => t.id === params.get('tab')) ? params.get('tab') : 'memo') as Tab
+  const sess = useSession()
+  const staff = isStaff(sess)
+  const tabs = staff ? TABS : TABS.filter((t) => OWNER_TABS.includes(t.id))
+  const tab = (tabs.some((t) => t.id === params.get('tab')) ? params.get('tab') : staff ? 'memo' : 'readiness') as Tab
   const setTab = useCallback((t: Tab) => setParams({ tab: t }, { replace: true }), [setParams])
 
   const [kase, setKase] = useState<Case | null>(null)
@@ -137,7 +147,7 @@ export default function Workbench() {
   }, [id, cashflowKey, toast])
 
   useEffect(() => {
-    if (!analyzeKey.startsWith('done:')) {
+    if (!analyzeKey.startsWith('done:') || !staff) {
       setMemo(null)
       return
     }
@@ -150,10 +160,10 @@ export default function Workbench() {
     return () => {
       cancelled = true
     }
-  }, [id, analyzeKey, toast])
+  }, [id, analyzeKey, toast, staff])
 
   useEffect(() => {
-    if (!challengeKey.startsWith('done:')) {
+    if (!challengeKey.startsWith('done:') || !staff) {
       setChallenge(null)
       return
     }
@@ -166,7 +176,7 @@ export default function Workbench() {
     return () => {
       cancelled = true
     }
-  }, [id, challengeKey, toast])
+  }, [id, challengeKey, toast, staff])
 
   // ---- Pipeline control ----
   const runStages = useCallback(
@@ -201,8 +211,9 @@ export default function Workbench() {
   )
 
   const pendingStages = useMemo(
-    () => STAGE_ORDER.filter((s) => kase?.stages.find((x) => x.name === s)?.status !== 'done'),
-    [kase],
+    () =>
+      STAGE_ORDER.filter((s) => kase?.stages.find((x) => x.name === s)?.status !== 'done').filter((s) => staff || OWNER_STAGES.includes(s)),
+    [kase, staff],
   )
 
   const onRunNext = () => {
@@ -215,7 +226,7 @@ export default function Workbench() {
   const onRerun = (stage: StageName) => {
     // Re-running a stage re-runs it and everything after it.
     const idx = STAGE_ORDER.indexOf(stage)
-    void runStages(STAGE_ORDER.slice(idx))
+    void runStages(STAGE_ORDER.slice(idx).filter((s) => staff || OWNER_STAGES.includes(s)))
   }
 
   const onUpload = async (files: File[]) => {
@@ -328,7 +339,12 @@ export default function Workbench() {
 
           <main className="wb-center">
             <nav className="tabs" role="tablist">
-              {TABS.map((t) => {
+              {!staff ? (
+                <span className="portal-tag" title="Owner portal: see what the lender will check before you apply">
+                  <Icon name="user" size={12} /> Owner portal
+                </span>
+              ) : null}
+              {tabs.map((t) => {
                 let count: number | null = null
                 if (t.id === 'objections' && challenge) count = challenge.objections.length
                 return (
@@ -368,7 +384,14 @@ export default function Workbench() {
               {tab === 'cashflow' ? (
                 <CashflowView cashflow={cashflow} cashflowDone={stageDone(kase, 'cashflow')} loading={artifactLoading.cashflow} />
               ) : null}
-              {tab === 'decision' ? <DecisionView kase={kase} memo={memo} challenge={challenge} onCaseUpdate={setKase} /> : null}
+              {tab === 'decision' ? (
+                <>
+                  <ReadingAlertsPanel kase={kase} onCaseUpdate={setKase} />
+                  <DecisionView kase={kase} memo={memo} challenge={challenge} onCaseUpdate={setKase} />
+                </>
+              ) : null}
+              {tab === 'readiness' ? <ReadinessView kase={kase} onCaseUpdate={setKase} /> : null}
+              {tab === 'privacy' ? <PrivacyView kase={kase} /> : null}
               {tab === 'audit' ? <AuditView caseId={id} refreshKey={refreshKey} /> : null}
             </div>
           </main>

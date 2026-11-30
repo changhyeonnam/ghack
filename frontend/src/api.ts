@@ -20,7 +20,15 @@ import type {
   Memo,
   ResolutionRequest,
   StageName,
+  MarketSummary,
+  PrivacyReport,
+  ReadingAlertsResponse,
+  ReadingResolutionRequest,
+  ReadinessReport,
+  RulePack,
+  SecurityReport,
 } from './types'
+import { idToken, session, signOut, type AuthConfig, type Role } from './session'
 
 export class ApiError extends Error {
   status: number
@@ -69,9 +77,34 @@ export function workspaceId(): string {
 // the Cloud Run URL: Hosting rewrites time out after 60 s, and a live extraction stage can take longer.
 const API_BASE = ((import.meta.env.VITE_API_BASE as string | undefined) ?? '').replace(/\/$/, '')
 
+// Short-lived signed tokens that let <img> tags load page renders (they cannot send headers).
+const mediaTokens = new Map<string, string>()
+
+function captureTokens(body: unknown) {
+  const visit = (o: unknown) => {
+    if (o && typeof o === 'object' && 'id' in o && 'media_token' in o) {
+      const c = o as { id: string; media_token?: string | null }
+      if (c.media_token) mediaTokens.set(c.id, c.media_token)
+    }
+  }
+  if (Array.isArray(body)) body.forEach(visit)
+  else visit(body)
+}
+
+export function mediaToken(caseId: string): string {
+  return mediaTokens.get(caseId) ?? ''
+}
+
 async function request<T>(path: string, init?: RequestInit): Promise<T> {
   const headers = new Headers(init?.headers)
   headers.set('X-LedgerLens-Workspace', workspaceId())
+  const s = session()
+  if (s.mode === 'identity_platform') {
+    const tok = await idToken()
+    if (tok) headers.set('Authorization', `Bearer ${tok}`)
+  } else {
+    headers.set('X-LedgerLens-Role', s.role)
+  }
   const res = await fetch(API_BASE + path, { ...init, headers })
   if (!res.ok) {
     let detail = `${res.status} ${res.statusText}`
@@ -84,10 +117,13 @@ async function request<T>(path: string, init?: RequestInit): Promise<T> {
       // Non-JSON error body; keep the status text.
     }
     if (res.status === 402) window.dispatchEvent(new CustomEvent(AI_LIMIT_EVENT))
+    if (res.status === 401 && s.mode === 'identity_platform') signOut()
     throw new ApiError(res.status, detail)
   }
   if (res.status === 204) return undefined as T
-  return (await res.json()) as T
+  const body = (await res.json()) as T
+  captureTokens(body)
+  return body
 }
 
 function json<T>(path: string, method: string, body?: unknown): Promise<T> {
@@ -109,17 +145,20 @@ export const deleteCase = (caseId: string) =>
   json<{ deleted: boolean }>(`/api/cases/${encodeURIComponent(caseId)}`, 'DELETE')
 
 // ---- Documents ----
-export function uploadDocuments(caseId: string, files: File[]): Promise<Case> {
+export function uploadDocuments(caseId: string, files: File[], kinds?: Array<string | null>): Promise<Case> {
   const form = new FormData()
   for (const f of files) form.append('files', f, f.name)
+  if (kinds && kinds.some(Boolean)) form.append('kinds', JSON.stringify(kinds))
   return request<Case>(`/api/cases/${encodeURIComponent(caseId)}/documents`, { method: 'POST', body: form })
 }
 export const deleteDocument = (caseId: string, docId: string) =>
   json<Case>(`/api/cases/${encodeURIComponent(caseId)}/documents/${encodeURIComponent(docId)}`, 'DELETE')
 export const documentFileUrl = (caseId: string, docId: string) =>
-  `${API_BASE}/api/cases/${encodeURIComponent(caseId)}/documents/${encodeURIComponent(docId)}/file`
-export const documentPageUrl = (caseId: string, docId: string, page: number, scale: 1 | 2 = 1) =>
-  `${API_BASE}/api/cases/${encodeURIComponent(caseId)}/documents/${encodeURIComponent(docId)}/pages/${page}?scale=${scale}`
+  `${API_BASE}/api/cases/${encodeURIComponent(caseId)}/documents/${encodeURIComponent(docId)}/file?t=${encodeURIComponent(mediaToken(caseId))}`
+/** Page renders are redacted (personal data blacked out) unless the original is explicitly requested. */
+export const documentPageUrl = (caseId: string, docId: string, page: number, scale: 1 | 2 = 1, view: 'redacted' | 'original' = 'redacted') =>
+  `${API_BASE}/api/cases/${encodeURIComponent(caseId)}/documents/${encodeURIComponent(docId)}/pages/${page}?scale=${scale}` +
+  `${view === 'original' ? '&view=original' : ''}&t=${encodeURIComponent(mediaToken(caseId))}`
 
 // ---- Pipeline ----
 export const runStage = (caseId: string, stage: StageName | 'all') =>
@@ -149,6 +188,38 @@ export const signDecision = (caseId: string, body: DecisionRequest) =>
   json<Case>(`/api/cases/${encodeURIComponent(caseId)}/decision`, 'POST', body)
 export const generateLetter = (caseId: string, body: LetterRequest) =>
   json<CustomerLetter>(`/api/cases/${encodeURIComponent(caseId)}/letter`, 'POST', body)
+
+// ---- Compliance, privacy, second reader ----
+export const getReadiness = (caseId: string) => request<ReadinessReport>(`/api/cases/${encodeURIComponent(caseId)}/readiness`)
+export const getPrivacy = (caseId: string) => request<PrivacyReport>(`/api/cases/${encodeURIComponent(caseId)}/privacy`)
+export const getSecurity = (caseId: string) => request<SecurityReport>(`/api/cases/${encodeURIComponent(caseId)}/security`)
+export const getReadingAlerts = (caseId: string) =>
+  request<ReadingAlertsResponse>(`/api/cases/${encodeURIComponent(caseId)}/reading-alerts`)
+export const resolveReading = (caseId: string, alertId: string, body: ReadingResolutionRequest) =>
+  json<Case>(`/api/cases/${encodeURIComponent(caseId)}/reading-alerts/${encodeURIComponent(alertId)}`, 'POST', body)
+export const attestRequirement = (caseId: string, body: { requirement_id: string; satisfied: boolean; value?: number | null; note?: string }) =>
+  json<Case>(`/api/cases/${encodeURIComponent(caseId)}/attestations`, 'POST', body)
+export const giveConsent = (caseId: string, purposes: string[], language?: string) =>
+  json<Case>(`/api/cases/${encodeURIComponent(caseId)}/consents`, 'POST', { purposes, language })
+export const getMarkets = () => request<MarketSummary[]>('/api/markets')
+export const getRulePack = (market: string, lender?: string | null) =>
+  request<RulePack>(`/api/markets/${encodeURIComponent(market)}/rulepack${lender ? `?lender=${encodeURIComponent(lender)}` : ''}`)
+
+// ---- Identity ----
+export async function getAuthConfig(): Promise<AuthConfig> {
+  const res = await fetch(API_BASE + '/api/auth/config')
+  if (!res.ok) throw new ApiError(res.status, 'auth config unavailable')
+  return (await res.json()) as AuthConfig
+}
+export async function demoLogin(role: Role, lender: string) {
+  const res = await fetch(API_BASE + '/api/auth/demo-login', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ role, lender, seed: workspaceId() }),
+  })
+  if (!res.ok) throw new ApiError(res.status, (await res.text()).slice(0, 300))
+  return (await res.json()) as { id_token: string; refresh_token: string; expires_in: number; role: Role; lender: string | null }
+}
 
 // ---- Feedback loop & misc ----
 export const getFeedbackPriorities = () => request<FeedbackPriorities>('/api/feedback/priorities')

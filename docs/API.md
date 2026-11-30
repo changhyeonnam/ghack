@@ -101,3 +101,17 @@ Q10 End-of-month concentration · Q11 Entity name/address consistency · Q12 Lan
 
 ## Errors
 Standard FastAPI `{detail: string}` with 400/404/409/500.
+
+## Security, privacy and compliance endpoints
+
+- `GET /api/auth/config` → `{mode, project, api_key, demo_login, lenders, roles}`; `POST /api/auth/demo-login {role, lender, seed}` → ID token (identity_platform mode)
+- `GET /api/me` → caller role and lender
+- `GET /api/markets` · `GET /api/markets/{m}/rulepack?lender=` · `PUT /api/markets/{m}/rulepack` (platform admin) · `GET|PUT /api/markets/{m}/lender-policy` (lender admin)
+- `GET /api/cases/{id}/readiness` → `ReadinessReport` (same list in both portals)
+- `GET /api/cases/{id}/privacy` → masked regions per document, page quality, evidence kinds, consents, retention
+- `GET /api/cases/{id}/security` → Model Armor findings (lender staff)
+- `GET /api/cases/{id}/reading-alerts` · `POST /api/cases/{id}/reading-alerts/{aid} {status, value?, note?}` → `use_primary | use_secondary | use_value | dropped | retake_requested`
+- `POST /api/cases/{id}/attestations {requirement_id, satisfied, value?, note?}` (lender staff)
+- `POST /api/cases/{id}/consents {purposes, language}` (applicant)
+- `GET /api/cases/{id}/documents/{doc}/pages/{n}?view=redacted|original&t=<media token>` (original views are audited)
+- `POST /api/admin/retention/purge?dry_run=` (X-Admin-Token; Cloud Scheduler)

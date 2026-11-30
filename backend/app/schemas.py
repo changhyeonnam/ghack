@@ -576,6 +576,111 @@ class DocumentMeta(BaseModel):
     doc_type: Optional[DocType] = None
     language: Optional[str] = None
     quality_flags: list[QualityFlag] = Field(default_factory=list)
+    # --- compliance / privacy / OCR (filled by deterministic steps, never by an LLM) ---
+    declared_kind: Optional[str] = Field(default=None, description="Evidence kind the uploader declared, e.g. business_registration.")
+    evidence_kinds: list[str] = Field(default_factory=list, description="Evidence kinds detected from text in the market's languages.")
+    privacy: Optional["DocumentPrivacy"] = None
+    page_quality: list["PageQuality"] = Field(default_factory=list)
+
+
+class PageQuality(BaseModel):
+    """Deterministic image-quality measures per page (no model call)."""
+
+    page: int
+    score: float = Field(ge=0, le=1, description="1 = clean scan; below the threshold the page is a hard read.")
+    sharpness: float = 0
+    brightness: float = 0
+    contrast: float = 0
+    glare: float = 0
+    skew_deg: float = 0
+    issues: list[str] = Field(default_factory=list)
+
+
+class PiiBox(BaseModel):
+    """One redacted region. Coordinates in the 0-1000 page convention shared with SourceRef.bbox."""
+
+    page: int
+    info_type: str
+    bbox: BBox
+    token: Optional[str] = Field(default=None, description="Stable pseudonym drawn into the box (accounts), e.g. ACCT-7F3A21.")
+    source: Literal["dlp", "local", "textlayer"] = "local"
+    likelihood: Optional[str] = None
+
+
+class DocumentPrivacy(BaseModel):
+    policy_version: str
+    provider: str
+    scanned_at: str = Field(default_factory=utcnow_iso)
+    boxes: list[PiiBox] = Field(default_factory=list)
+    counts: dict[str, int] = Field(default_factory=dict)
+    kept_identifiers: list[str] = Field(default_factory=list, description="Public business identifiers deliberately left visible.")
+    llm_input: Literal["redacted", "original_synthetic", "original"] = "redacted"
+    error: Optional[str] = None
+
+
+class ConsentRecord(BaseModel):
+    purpose: str
+    granted: bool = True
+    notice_version: str
+    notice_sha256: str
+    language: str = "en"
+    at: str = Field(default_factory=utcnow_iso)
+    by: Optional[str] = None
+
+
+class Attestation(BaseModel):
+    """An underwriter's confirmation of a rule-pack requirement only a person can check (e.g. shareholding)."""
+
+    requirement_id: str
+    satisfied: bool
+    value: Optional[float] = None
+    note: Optional[str] = None
+    by: str
+    at: str = Field(default_factory=utcnow_iso)
+
+
+ReadingStatus = Literal["open", "use_primary", "use_secondary", "use_value", "dropped", "retake_requested"]
+
+
+class ReadingAlert(BaseModel):
+    """Two readers disagreed on a value (or the second reader was unsure). Until a person rules on it, a held value
+    stays out of the cash flow."""
+
+    id: str
+    doc_id: str
+    page: int
+    field: str = Field(description="Path of the value, e.g. transactions[T0012].credit or total.")
+    row_id: Optional[str] = None
+    primary_value: float = Field(description="Gemini extractor reading.")
+    secondary_value: Optional[float] = Field(default=None, description="Document AI / text-layer reading near the same box.")
+    secondary_reader: str = "document_ai"
+    secondary_confidence: Optional[float] = None
+    reread_value: Optional[float] = Field(default=None, description="Gemini high-resolution re-read.")
+    kind: Literal["disagree", "low_confidence", "not_found"] = "disagree"
+    hold: bool = Field(default=True, description="Excluded from the cash flow while open.")
+    bbox: Optional[BBox] = None
+    page_quality: Optional[float] = None
+    status: ReadingStatus = "open"
+    resolved_value: Optional[float] = None
+    note: Optional[str] = None
+    by: Optional[str] = None
+    at: Optional[str] = None
+
+
+class SecurityFinding(BaseModel):
+    """Model Armor (or the local screen) verdict on content going into or out of a model."""
+
+    id: str
+    stage: Literal["document", "prompt", "response", "letter"]
+    filter: str = Field(description="pi_and_jailbreak, sdp, malicious_uris, rai, csam or local:<rule>.")
+    match: bool
+    confidence: Optional[str] = None
+    doc_id: Optional[str] = None
+    page: Optional[int] = None
+    excerpt: Optional[str] = Field(default=None, description="Short, already-redacted excerpt for the reviewer.")
+    provider: Literal["model_armor", "local"] = "local"
+    action: Literal["flagged", "blocked", "redacted", "none"] = "flagged"
+    at: str = Field(default_factory=utcnow_iso)
 
 
 class CaseStats(BaseModel):
@@ -602,6 +707,11 @@ class CaseCreate(BaseModel):
     requested_amount: Optional[float] = None
     # Visible (read-only) to other visitors once analysed, so their runs can be browsed without re-running Gemini.
     shared: bool = True
+    market: Optional[str] = None
+    lender: Optional[str] = None
+    programmes: list[str] = Field(default_factory=list)
+    consent_purposes: list[str] = Field(default_factory=list, description="Purposes the applicant consented to at creation.")
+    consent_language: Optional[str] = None
 
 
 class Case(BaseModel):
@@ -627,6 +737,16 @@ class Case(BaseModel):
     # Browser workspace that owns the case (X-LedgerLens-Workspace). None = shared/legacy case.
     workspace: Optional[str] = None
     shared: bool = False  # other visitors may open it (read-only) once analysed
+    # --- identity / compliance ---
+    market: Optional[str] = Field(default=None, description="Rule-pack market (SG, VN, ID, PH, KR); defaults from country.")
+    lender: Optional[str] = Field(default=None, description="Lender tenant the application is addressed to.")
+    owner_uid: Optional[str] = Field(default=None, description="Identity Platform uid of the business owner.")
+    programmes: list[str] = Field(default_factory=list, description="Programme tags, e.g. efs, kur, policy_fund.")
+    consents: list[ConsentRecord] = Field(default_factory=list)
+    attestations: list[Attestation] = Field(default_factory=list)
+    retention_until: Optional[str] = Field(default=None, description="Date after which documents are purged (per market policy).")
+    purged_at: Optional[str] = None
+    media_token: Optional[str] = Field(default=None, description="Short-lived signed token for page images (never stored).")
 
     def stage(self, name: StageName) -> StageStatus:
         for s in self.stages:
@@ -650,3 +770,6 @@ class FeedbackPriorities(BaseModel):
     computed_at: str = Field(default_factory=utcnow_iso)
     n_decisions: int = 0
     priorities: list[ChallengerPriority] = Field(default_factory=list)
+
+
+DocumentMeta.model_rebuild()

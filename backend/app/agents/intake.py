@@ -16,7 +16,7 @@ from .runner import AgentSpec, run_agent
 async def run_intake(case: Case, *, repo: Repository, settings: Settings, mock_context: dict[str, Any]) -> IntakeResult:
     parts: list[types.Part] = [types.Part.from_text(text=case_facts(case)), types.Part.from_text(text=f"There are {len(case.documents)} documents. Classify each one.")]
     for d in case.documents:
-        parts += thumbnail_part(repo, case, d)
+        parts += thumbnail_part(repo, case, d, settings)
     spec = AgentSpec(name="intake", instruction=prompts.INTAKE, prompt_version=prompts.PROMPT_VERSIONS["intake"], model=settings.model_flash,
                      output_schema=IntakeResult, description="Classifies uploaded documents")
     res = await run_agent(spec, parts, settings=settings, repo=repo, case_id=case.id, mock_context=mock_context)

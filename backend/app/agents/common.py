@@ -45,37 +45,92 @@ def _render_key(d: DocumentMeta, settings: Settings, name: str) -> str:
     return f"llm_pages/{d.sha256}/w{settings.llm_page_max_width}/{name}"
 
 
-def page_parts(repo: Repository, case: Case, d: DocumentMeta, settings: Settings) -> list[types.Part]:
-    """Label + JPEG for every page of a document, cached as blobs so re-runs do not re-render."""
-    parts: list[types.Part] = []
+class PrivacyNotReady(RuntimeError):
+    """A real upload must not reach a model before its personal data is masked (fail closed)."""
+
+
+def redaction_for_llm(case: Case, d: DocumentMeta, settings: Settings):
+    """The redaction to apply to what models see, or None for the original page.
+
+    Real uploads: always redacted once privacy scanning is on; a missing or failed scan blocks the document.
+    Demo cases: synthetic people, and the recorded Gemini replay was made on the original pages, so they go to the
+    model unredacted unless LEDGERLENS_REDACT_DEMO_CASES_FOR_LLM=true (the UI still shows them redacted)."""
+    if settings.privacy_provider == "off":
+        return None
+    if case.is_demo and not settings.redact_demo_cases_for_llm:
+        return None
+    pv = d.privacy
+    if pv is None:
+        raise PrivacyNotReady(f"{d.doc_id}: personal-data scan has not run; refusing to send the page to a model")
+    if pv.error and "DLP page" in pv.error:
+        raise PrivacyNotReady(f"{d.doc_id}: personal-data scan failed ({pv.error[:120]}); refusing to send the page to a model")
+    return pv
+
+
+def original_llm_pages(repo: Repository, d: DocumentMeta, settings: Settings) -> list[bytes]:
+    """Unredacted JPEG renders sized for the model, cached by source content."""
     n = max(1, d.pages)
     rendered: list[bytes] = []
-    missing = False
     for p in range(1, n + 1):
         b = repo.get_blob(_render_key(d, settings, f"p{p}.jpg"))
         if b is None:
-            missing = True
+            rendered = []
             break
         rendered.append(b)
-    if missing:
-        rendered = []
+    if not rendered:
         for lp in pages_for_llm(load_doc_bytes(repo, d), d.mime_type, max_width=settings.llm_page_max_width):
             repo.put_blob(_render_key(d, settings, f"p{lp.page}.jpg"), lp.data, "image/jpeg")
             rendered.append(lp.data)
+    return rendered
+
+
+def redacted_llm_pages(repo: Repository, d: DocumentMeta, settings: Settings, pv) -> list[bytes]:
+    from ..security.privacy import boxes_for_page, redact_image
+
+    out: list[bytes] = []
+    originals: Optional[list[bytes]] = None
+    for p in range(1, max(1, d.pages) + 1):
+        key = _render_key(d, settings, f"r_{pv.policy_version}/p{p}.jpg")
+        b = repo.get_blob(key)
+        if b is None:
+            originals = originals or original_llm_pages(repo, d, settings)
+            b = redact_image(originals[p - 1], boxes_for_page(pv, p))
+            repo.put_blob(key, b, "image/jpeg")
+        out.append(b)
+    return out
+
+
+def page_parts(repo: Repository, case: Case, d: DocumentMeta, settings: Settings) -> list[types.Part]:
+    """Label + JPEG for every page of a document, cached as blobs so re-runs do not re-render."""
+    pv = redaction_for_llm(case, d, settings)
+    rendered = redacted_llm_pages(repo, d, settings, pv) if pv is not None else original_llm_pages(repo, d, settings)
+    parts: list[types.Part] = []
     for p, data in enumerate(rendered, 1):
-        image_ids.register(data, f"{d.sha256}:page{p}:w{settings.llm_page_max_width}")
+        ident = f"{d.sha256}:page{p}:w{settings.llm_page_max_width}" + (f":r{pv.policy_version}" if pv is not None else "")
+        image_ids.register(data, ident)
         parts.append(types.Part.from_text(text=f"doc_id={d.doc_id} page={p} of {len(rendered)}"))
         parts.append(types.Part.from_bytes(data=data, mime_type="image/jpeg"))
     return parts
 
 
-def thumbnail_part(repo: Repository, case: Case, d: DocumentMeta) -> list[types.Part]:
+def thumbnail_part(repo: Repository, case: Case, d: DocumentMeta, settings: Optional[Settings] = None) -> list[types.Part]:
+    pv = redaction_for_llm(case, d, settings) if settings is not None else None
     key = f"llm_pages/{d.sha256}/thumb.jpg"  # shared by every case holding the same file
     b = repo.get_blob(key)
     if b is None:
         b = thumbnail(load_doc_bytes(repo, d), d.mime_type)
         repo.put_blob(key, b, "image/jpeg")
-    image_ids.register(b, f"{d.sha256}:thumb")
+    ident = f"{d.sha256}:thumb"
+    if pv is not None:
+        from ..security.privacy import boxes_for_page, redact_image
+
+        rkey = f"llm_pages/{d.sha256}/thumb_r_{pv.policy_version}.jpg"
+        rb = repo.get_blob(rkey)
+        if rb is None:
+            rb = redact_image(b, boxes_for_page(pv, 1))
+            repo.put_blob(rkey, rb, "image/jpeg")
+        b, ident = rb, f"{d.sha256}:thumb:r{pv.policy_version}"
+    image_ids.register(b, ident)
     return [types.Part.from_text(text=f"doc_id={d.doc_id} filename={d.filename} pages={d.pages}"), types.Part.from_bytes(data=b, mime_type="image/jpeg")]
 
 

@@ -38,6 +38,20 @@ More: [objection evidence](docs/media/07_objection_evidence.png) · [audit trail
 | **Decisions become data** | Each accept/dismiss decision and the signed outcome are stored with a full audit log (every agent call includes its model and prompt version). Acceptance rates per question re-weight the Challenger on the next case. |
 | **Benchmark against a single prompt** | 3 synthetic businesses with 20 planted traps (`data/synth/traps.json`). The baseline uses one "read everything and write a memo" prompt on the same documents. See `benchmark/results/REPORT.md`. |
 
+## Security, privacy and market rules
+
+- **Sensitive Data Protection** masks national IDs, bank accounts, cards and phone numbers on every page before any model
+  reads it; each account becomes a stable token so self-transfer detection still works. Public business IDs stay visible.
+- **Document AI** reads every image page a second time; disagreements get a high-resolution Gemini re-read and, if still
+  different, a reading alert that keeps the value out of the cash flow until the underwriter rules on it.
+- **Model Armor** screens document text for prompt injection (a finding becomes a critical objection) and screens the memo
+  and customer letter for personal data.
+- **Identity Platform** custom claims (`role`, `lender`) separate the owner portal from each lender's workbench.
+- **Market rule packs** (SG, VN, ID, PH, KR) drive the readiness checklist both portals see, consent text, number formats,
+  retention periods and the statutory notice in the customer letter.
+
+Details: [docs/SECURITY.md](docs/SECURITY.md).
+
 ## Architecture
 
 ```

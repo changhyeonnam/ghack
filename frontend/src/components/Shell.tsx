@@ -1,6 +1,7 @@
 import { useEffect, useState, type ReactNode } from 'react'
 import { Link, NavLink } from 'react-router-dom'
 import { AI_LIMIT_EVENT, getHealth } from '../api'
+import { authConfig, isStaff, setDemoRole, signOut, useSession } from '../session'
 import { modelDisplayName } from '../format'
 import type { Health } from '../types'
 import { Icon, LensMark } from './Icons'
@@ -55,9 +56,7 @@ export function TopBar() {
           >
             <Icon name={theme === 'dark' ? 'sun' : 'moon'} />
           </button>
-          <div className="avatar tip tip-left" data-tip="Signed in as Underwriter (demo)" aria-label="Underwriter">
-            <span className="avatar-initials">UW</span>
-          </div>
+          <PortalSwitch />
         </div>
       </div>
     </header>
@@ -73,6 +72,38 @@ export function TopBar() {
         </span>
       </div>
     ) : null}
+    </>
+  )
+}
+
+/** Workspace (demo) mode: switch between the lender workbench and the owner portal. Identity Platform mode: the
+ * role comes from the token's custom claims, so this only shows who is signed in and offers sign-out. */
+function PortalSwitch() {
+  const s = useSession()
+  const staff = isStaff(s)
+  const label = s.role === 'owner' ? 'Business owner' : s.role === 'lender_admin' ? 'Lender admin' : 'Underwriter'
+  const initials = s.role === 'owner' ? 'OW' : s.role === 'lender_admin' ? 'LA' : 'UW'
+  if (s.mode === 'workspace') {
+    return (
+      <div className="portal-switch segmented segmented-sm" role="group" aria-label="Portal">
+        <button className={`segment${staff ? ' active' : ''}`} onClick={() => setDemoRole('underwriter')} title="Lender workbench">
+          Lender
+        </button>
+        <button className={`segment${!staff ? ' active' : ''}`} onClick={() => setDemoRole('owner')} title="Owner portal">
+          Owner
+        </button>
+      </div>
+    )
+  }
+  const lender = s.lender ? authConfig()?.lenders[s.lender] ?? s.lender : null
+  return (
+    <>
+      <div className="avatar tip tip-left" data-tip={`Signed in as ${label}${lender ? ` · ${lender}` : ''} (Identity Platform)`} aria-label={label}>
+        <span className="avatar-initials">{initials}</span>
+      </div>
+      <button type="button" className="btn btn-sm btn-ghost" onClick={() => signOut()}>
+        Sign out
+      </button>
     </>
   )
 }

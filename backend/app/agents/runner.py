@@ -58,6 +58,9 @@ class AgentSpec:
     tools: list[Callable[..., Any]] = field(default_factory=list)
     description: str = ""
     max_output_tokens: int = 65536
+    # Per-call overrides for hard pages (re-read at high media resolution with more thinking). None = settings.
+    media_resolution: Optional[str] = None
+    thinking_level: Optional[str] = None
 
 
 @dataclass
@@ -74,7 +77,8 @@ class AgentResult:
     state: dict[str, Any] = field(default_factory=dict)
 
 
-def _gen_config(settings: Settings, model: str, max_output_tokens: int) -> types.GenerateContentConfig:
+def _gen_config(settings: Settings, model: str, max_output_tokens: int, media_resolution: Optional[str] = None,
+                thinking_level: Optional[str] = None) -> types.GenerateContentConfig:
     cfg = types.GenerateContentConfig(temperature=settings.temperature, max_output_tokens=max_output_tokens)
     if model.startswith("mock/"):
         return cfg
@@ -82,9 +86,9 @@ def _gen_config(settings: Settings, model: str, max_output_tokens: int) -> types
         "low": types.MediaResolution.MEDIA_RESOLUTION_LOW,
         "medium": types.MediaResolution.MEDIA_RESOLUTION_MEDIUM,
         "high": types.MediaResolution.MEDIA_RESOLUTION_HIGH,
-    }[settings.media_resolution]
+    }[media_resolution or settings.media_resolution]
     if model.startswith(("gemini-3", "gemini-4")):
-        cfg.thinking_config = types.ThinkingConfig(thinking_level=getattr(types.ThinkingLevel, settings.thinking_level.upper()))
+        cfg.thinking_config = types.ThinkingConfig(thinking_level=getattr(types.ThinkingLevel, (thinking_level or settings.thinking_level).upper()))
     elif "2.5" in model:
         cfg.thinking_config = types.ThinkingConfig(thinking_budget=1024)
     return cfg
@@ -104,7 +108,7 @@ def build_llm_agent(spec: AgentSpec, settings: Settings, mock: bool) -> LlmAgent
         model=model,
         description=spec.description or spec.name,
         instruction=_instruction_provider(spec.instruction),
-        generate_content_config=_gen_config(settings, model, spec.max_output_tokens),
+        generate_content_config=_gen_config(settings, model, spec.max_output_tokens, spec.media_resolution, spec.thinking_level),
         disallow_transfer_to_parent=True,
         disallow_transfer_to_peers=True,
     )
@@ -143,6 +147,8 @@ def cache_key(spec: AgentSpec, parts: list[types.Part], extra: Optional[dict[str
     h.update(spec.model.encode())
     h.update(spec.prompt_version.encode())
     h.update(spec.instruction.encode())
+    if spec.media_resolution or spec.thinking_level:  # only re-reads set these; keys of normal calls are unchanged
+        h.update(f"cfg:{spec.media_resolution}:{spec.thinking_level}".encode())
     if spec.output_schema is not None:
         h.update(json.dumps(spec.output_schema.model_json_schema(), sort_keys=True).encode())
     for p in parts:
