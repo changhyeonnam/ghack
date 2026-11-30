@@ -71,17 +71,20 @@ fi
 echo "== Runtime service account (least privilege)"
 SA="${SA_NAME}@${PROJECT_ID}.iam.gserviceaccount.com"
 gcloud iam service-accounts describe "$SA" >/dev/null 2>&1 || gcloud iam service-accounts create "$SA_NAME" --display-name "LedgerLens Cloud Run"
+bind() { # retries: a new service account takes a few seconds to propagate to IAM
+  for i in 1 2 3 4 5 6; do "$@" >/dev/null 2>&1 && return 0; sleep 10; done; "$@" >/dev/null
+}
 for role in roles/datastore.user roles/logging.logWriter roles/monitoring.metricWriter; do
-  gcloud projects add-iam-policy-binding "$PROJECT_ID" --member "serviceAccount:$SA" --role "$role" --condition=None >/dev/null
+  bind gcloud projects add-iam-policy-binding "$PROJECT_ID" --member "serviceAccount:$SA" --role "$role" --condition=None
 done
 if [ "$SECURITY" = "1" ]; then
   for role in roles/dlp.user roles/documentai.apiUser roles/modelarmor.user; do
-    gcloud projects add-iam-policy-binding "$PROJECT_ID" --member "serviceAccount:$SA" --role "$role" --condition=None >/dev/null
+    bind gcloud projects add-iam-policy-binding "$PROJECT_ID" --member "serviceAccount:$SA" --role "$role" --condition=None
   done
 fi
-gcloud storage buckets add-iam-policy-binding "gs://$BUCKET" --member "serviceAccount:$SA" --role roles/storage.objectAdmin >/dev/null
+bind gcloud storage buckets add-iam-policy-binding "gs://$BUCKET" --member "serviceAccount:$SA" --role roles/storage.objectAdmin
 # signJwt on itself: mints Identity Platform custom tokens for the one-click demo identities
-gcloud iam service-accounts add-iam-policy-binding "$SA" --member "serviceAccount:$SA" --role roles/iam.serviceAccountTokenCreator >/dev/null
+bind gcloud iam service-accounts add-iam-policy-binding "$SA" --member "serviceAccount:$SA" --role roles/iam.serviceAccountTokenCreator
 
 echo "== Secrets"
 # Gemini key as a secret: echo -n "$GOOGLE_API_KEY" | gcloud secrets create gemini-api-key --data-file=-
@@ -92,7 +95,7 @@ for s in ledgerlens-token-secret ledgerlens-admin-token; do
   gcloud secrets describe "$s" >/dev/null 2>&1 || (openssl rand -hex 32 | tr -d '\n' | gcloud secrets create "$s" --data-file=- >/dev/null)
 done
 for s in gemini-api-key ledgerlens-token-secret ledgerlens-admin-token; do
-  gcloud secrets add-iam-policy-binding "$s" --member "serviceAccount:$SA" --role roles/secretmanager.secretAccessor --condition=None >/dev/null
+  bind gcloud secrets add-iam-policy-binding "$s" --member "serviceAccount:$SA" --role roles/secretmanager.secretAccessor --condition=None
 done
 
 SEC_ENV=""
@@ -109,10 +112,10 @@ if [ "$SECURITY" = "1" ]; then
 
   echo "== Model Armor template $ARMOR_TEMPLATE ($ARMOR_LOCATION)"
   ARMOR="https://modelarmor.${ARMOR_LOCATION}.rep.googleapis.com/v1/projects/$PROJECT_ID/locations/$ARMOR_LOCATION/templates"
+  # (the malicious-URI filter is not offered in asia-southeast1; the local screen still flags javascript:/URLs)
   if ! api GET "$ARMOR/$ARMOR_TEMPLATE" >/dev/null 2>&1; then
     api POST "$ARMOR?templateId=$ARMOR_TEMPLATE" '{"filterConfig": {
       "piAndJailbreakFilterSettings": {"filterEnforcement": "ENABLED", "confidenceLevel": "MEDIUM_AND_ABOVE"},
-      "maliciousUriFilterSettings": {"filterEnforcement": "ENABLED"},
       "sdpSettings": {"basicConfig": {"filterEnforcement": "ENABLED"}},
       "raiSettings": {"raiFilters": [
         {"filterType": "DANGEROUS", "confidenceLevel": "MEDIUM_AND_ABOVE"},

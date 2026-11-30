@@ -63,9 +63,9 @@ def _inside(tok: OcrToken, box: BBox, pad: int = PAD) -> bool:
     return not (ymax < box.ymin - pad or ymin > box.ymax + pad or xmax < box.xmin - pad or xmin > box.xmax + pad)
 
 
-def _numbers(tokens: list[OcrToken], locale: Locale) -> list[tuple[float, float]]:
-    """(value, confidence) for single tokens and for adjacent tokens on one line joined ("1" "250" "000")."""
-    out: list[tuple[float, float]] = []
+def _numbers(tokens: list[OcrToken], locale: Locale) -> list[tuple[float, float, tuple[int, int, int, int]]]:
+    """(value, confidence, box) for single tokens and for adjacent tokens on one line joined ("1" "250" "000")."""
+    out: list[tuple[float, float, tuple[int, int, int, int]]] = []
     by_line: dict[int, list[OcrToken]] = {}
     for t in tokens:
         by_line.setdefault(t.line, []).append(t)
@@ -77,7 +77,8 @@ def _numbers(tokens: list[OcrToken], locale: Locale) -> list[tuple[float, float]
                 txt = "".join(t.text for t in group) if j > i else group[0].text
                 v = parse_amount(txt, locale)
                 if v is not None and any(ch.isdigit() for ch in txt):
-                    out.append((abs(v), min(t.confidence for t in group)))
+                    box = (min(t.box[0] for t in group), min(t.box[1] for t in group), max(t.box[2] for t in group), max(t.box[3] for t in group))
+                    out.append((abs(v), min(t.confidence for t in group), box))
     return out
 
 
@@ -88,23 +89,28 @@ class Reading:
     confidence: Optional[float]
 
 
+def _dist(box: tuple[int, int, int, int], b: BBox) -> float:
+    cy, cx = (box[0] + box[2]) / 2, (box[1] + box[3]) / 2
+    return abs(cy - (b.ymin + b.ymax) / 2) * 3 + abs(cx - (b.xmin + b.xmax) / 2)  # rows matter more than columns
+
+
 def compare_value(v: ValueRef, page: OcrPage, locale: Locale, min_conf: float) -> Reading:
+    target = abs(v.value)  # ledgers and statements print expenses unsigned; the extractor may sign them
     region = [t for t in page.tokens if v.bbox is not None and _inside(t, v.bbox)]
     nums = _numbers(region, locale) if region else []
-    match = [c for n, c in nums if _close(n, v.value)]
+    match = [c for n, c, _ in nums if _close(n, target)]
     if match:
         conf = max(match)
         return Reading("agree" if conf >= min_conf else "low_confidence", v.value, conf)
-    page_nums = _numbers(page.tokens, locale)
-    anywhere = [c for n, c in page_nums if _close(n, v.value)]
+    anywhere = [c for n, c, _ in _numbers(page.tokens, locale) if _close(n, target)]
     if anywhere:  # the extractor's box is off, but the value is printed on the page
         conf = max(anywhere)
         return Reading("agree" if conf >= min_conf else "low_confidence", v.value, conf)
-    if nums:
-        # the number in the same region that is closest in magnitude is the second reader's candidate
-        n, c = min(nums, key=lambda nc: abs(nc[0] - v.value) / max(1.0, v.value))
-        if n >= 1:
-            return Reading("disagree", n, c)
+    # a competing reading must be a plausible amount (within 10x; not a day number or a quantity) at the same place
+    plausible = [(n, c, b) for n, c, b in nums if target > 0 and 0.1 <= n / target <= 10]
+    if plausible and v.bbox is not None:
+        n, c, _ = min(plausible, key=lambda x: _dist(x[2], v.bbox))  # type: ignore[arg-type]
+        return Reading("disagree", n, c)
     return Reading("not_found", None, None)
 
 
@@ -145,7 +151,7 @@ def apply_reread(alerts: list[ReadingAlert], reread: DocumentExtraction) -> None
         if best is None:
             continue
         a.reread_value = best.value
-        if _close(best.value, a.primary_value):
+        if _close(abs(best.value), abs(a.primary_value)):
             # Gemini read the same value twice: enough when Document AI was only unsure or could not find it;
             # an outright disagreement with Document AI still needs a person
             a.hold = a.kind == "disagree"

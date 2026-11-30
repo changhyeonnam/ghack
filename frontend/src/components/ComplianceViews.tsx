@@ -347,11 +347,11 @@ export function ReadingAlertsPanel({ kase, onCaseUpdate }: { kase: Case; onCaseU
   if (loading && !data) return null
   if (!data) return null
 
-  const act = async (a: ReadingAlert, status: ReadingStatus) => {
+  const act = async (a: ReadingAlert, status: ReadingStatus, preset?: number) => {
     setBusy(a.id)
     try {
-      let value: number | null = null
-      if (status === 'use_value') {
+      let value: number | null = preset ?? null
+      if (status === 'use_value' && preset === undefined) {
         const v = window.prompt('Value to use:', String(a.reread_value ?? a.primary_value))
         if (v === null) return
         value = Number(v.replace(/[^\d.-]/g, ''))
@@ -420,6 +420,11 @@ export function ReadingAlertsPanel({ kase, onCaseUpdate }: { kase: Case; onCaseU
                   <button className="btn btn-sm" disabled={busy === a.id || a.secondary_value === null} onClick={() => void act(a, 'use_secondary')}>
                     Use Document AI
                   </button>
+                  {a.reread_value !== null && a.reread_value !== a.primary_value ? (
+                    <button className="btn btn-sm" disabled={busy === a.id} onClick={() => void act(a, 'use_value', a.reread_value!)}>
+                      Use re-read
+                    </button>
+                  ) : null}
                   <button className="btn btn-sm" disabled={busy === a.id} onClick={() => void act(a, 'use_value')}>
                     Enter value
                   </button>

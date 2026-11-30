@@ -24,7 +24,8 @@ from .gcp_rest import GcpError, post
 
 log = logging.getLogger("ledgerlens.model_armor")
 
-MAX_CHARS = 20_000  # stay well inside Model Armor's per-request size limits
+MAX_CHARS = 20_000
+INJECTION_FILTERS = {"pi_and_jailbreak", "malicious_uris"}  # stay well inside Model Armor's per-request size limits
 
 # Multilingual injection heuristics (en, vi, id, tl, ko, zh). Deliberately narrow: aimed at instructions to a model.
 _INJECTION = [
@@ -125,7 +126,9 @@ def screen_document_text(settings: Settings, text: str, *, doc_id: str, page: Op
     if settings.model_armor_provider == "gcp" and settings.gcp_project:
         try:
             for name, conf in armor_prompt(settings, text):
-                if name in ("sdp",):  # personal data in an applicant's own document is expected; DLP handles it
+                # Only instructions aimed at the model count for a document. Personal data in an applicant's own
+                # document is expected (DLP masks it), and content-safety (rai) matches on receipts are not injection.
+                if name not in INJECTION_FILTERS:
                     continue
                 out.append(SecurityFinding(id=_fid(), stage="document", filter=name, match=True, confidence=conf or None, doc_id=doc_id, page=page,
                                            provider="model_armor", excerpt=_first_suspicious(text, secret, detectors)))

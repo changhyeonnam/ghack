@@ -281,3 +281,23 @@ def test_injected_instruction_becomes_critical_objection(client):  # noqa: F811
     assert any(f["stage"] == "document" and f["doc_id"] == "D01" for f in sec)
     objs = client.get(f"/api/cases/{cid}/challenge", headers=ws).json()["objections"]
     assert any(o["question_id"] == "SEC" and o["severity"] == "critical" for o in objs)
+
+
+def test_signed_ledger_expense_matches_unsigned_print_and_day_numbers_are_not_readings():
+    src = SourceRef(doc_id="D07", page=1, bbox=BBox(ymin=400, xmin=600, ymax=420, xmax=700))
+    ex = DocumentExtraction(doc_id="D07", doc_type=DocType.handwritten_ledger, handwritten_ledger=LedgerExtraction(entries=[
+        LedgerEntry(row_id="L0010", date="2026-01-13", description="parts", amount=-400, kind="expense", source=src)]))
+    page = OcrPage(page=1, text="13 parts 400", tokens=[OcrToken("13", 0.9, (402, 80, 418, 120), 3), OcrToken("400", 0.95, (402, 610, 418, 690), 3)])
+    assert crosscheck.compare_extraction(ex, {1: page}, bundled_pack("PH").locale, 0.8, {}) == []
+    page2 = OcrPage(page=1, text="13 parts", tokens=[OcrToken("13", 0.9, (402, 610, 418, 690), 3)])
+    al = crosscheck.compare_extraction(ex, {1: page2}, bundled_pack("PH").locale, 0.8, {})
+    assert al and al[0].kind == "not_found" and not al[0].hold
+
+
+def test_competing_reading_is_taken_from_the_same_row():
+    src = SourceRef(doc_id="D06", page=1, bbox=BBox(ymin=500, xmin=600, ymax=520, xmax=900))
+    ex = DocumentExtraction(doc_id="D06", doc_type=DocType.receipt, receipt=ReceiptExtraction(direction="purchase", items=[
+        __import__("app.schemas", fromlist=["ReceiptLineItem"]).ReceiptLineItem(description="Pasta Gigi", amount=57600, source=src)]))
+    page = OcrPage(page=1, text="", tokens=[OcrToken("26.000", 0.97, (478, 700, 496, 880), 4), OcrToken("576.000", 0.97, (502, 700, 518, 880), 5)])
+    al = crosscheck.compare_extraction(ex, {1: page}, bundled_pack("ID").locale, 0.8, {})
+    assert al[0].secondary_value == 576000 and al[0].hold
