@@ -2,7 +2,7 @@
 
 **The first credit memo with a clickable source for every number and a second AI that challenges it before a human signs.**
 
-**Live app:** https://ledgerlens-api-629502893425.asia-southeast1.run.app (no login; the three demo cases load automatically)
+**Live app:** https://ledgerlens-api-629502893425.asia-southeast1.run.app (one-click demo sign-in as a business owner or a Bank A / Bank B underwriter; the three demo cases load automatically)
 · **Demo video:** https://www.youtube.com/watch?v=MBwsG0QQAUM
 
 LedgerLens is a team of loan-underwriting agents for thin-file micro and small businesses in Southeast Asia. It reads

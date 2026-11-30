@@ -4630,3 +4630,7 @@ details[open] > summary .summary-chev {
   flex: none;
   accent-color: var(--accent);
 }
+.btn-primary.signin-btn .muted {
+  color: inherit;
+  opacity: 0.85;
+}
