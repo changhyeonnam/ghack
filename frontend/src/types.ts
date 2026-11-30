@@ -810,3 +810,15 @@ export const QUESTION_TITLES: Record<string, string> = {
 }
 
 export const SEVERITY_ORDER: Record<Severity, number> = { critical: 0, high: 1, medium: 2, low: 3 }
+
+// ---- How money moves in the market ----
+export interface MarketContext {
+  market: string
+  market_name: string
+  total_credits: number
+  channels: Array<{ kind: string; label: string; credits: number; amount: number; share: number }>
+  unrecognised: { credits: number; amount: number; share: number; examples: string[] }
+  lender_debits: { debits: number; amount: number; examples: string[] }
+  seasons: Array<{ name: string; start: string; end: string; months: string[]; ratio_to_other_months: number | null; large_one_offs_in_window: Array<{ row_id: string; date: string; amount: number }> }>
+  notes: string[]
+}

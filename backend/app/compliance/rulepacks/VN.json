@@ -4,68 +4,329 @@
   "version": "2026.11.1",
   "effective_from": "2026-11-01",
   "currency": "VND",
-  "languages": ["vi", "en"],
-  "locale": {"thousands": ".", "decimal": ",", "date_order": "DMY", "minor_units": 0, "currency_symbols": ["₫", "đ", "VND", "VNĐ"]},
+  "languages": [
+    "vi",
+    "en"
+  ],
+  "locale": {
+    "thousands": ".",
+    "decimal": ",",
+    "date_order": "DMY",
+    "minor_units": 0,
+    "currency_symbols": [
+      "₫",
+      "đ",
+      "VND",
+      "VNĐ"
+    ]
+  },
   "sources": [
-    {"party": "government", "title": "Law on Enterprises 2020; Decree 168/2025/ND-CP on enterprise registration (household business registration)", "url": "https://dangkykinhdoanh.gov.vn/"},
-    {"party": "government", "title": "Decree 123/2020/ND-CP and Circular 78/2021/TT-BTC on electronic invoices (hóa đơn điện tử)", "url": "https://hoadondientu.gdt.gov.vn/"},
-    {"party": "regulator", "title": "SBV Circular 39/2016/TT-NHNN on lending by credit institutions", "url": "https://www.sbv.gov.vn/"},
-    {"party": "regulator", "title": "Decree 13/2023/ND-CP on personal data protection; Law on Personal Data Protection No. 91/2025/QH15 (effective 2026-01-01)", "url": "https://vanban.chinhphu.vn/"}
+    {
+      "party": "government",
+      "title": "Law on Enterprises 2020; Decree 168/2025/ND-CP on enterprise registration (household business registration)",
+      "url": "https://dangkykinhdoanh.gov.vn/"
+    },
+    {
+      "party": "government",
+      "title": "Decree 123/2020/ND-CP and Circular 78/2021/TT-BTC on electronic invoices (hóa đơn điện tử)",
+      "url": "https://hoadondientu.gdt.gov.vn/"
+    },
+    {
+      "party": "regulator",
+      "title": "SBV Circular 39/2016/TT-NHNN on lending by credit institutions",
+      "url": "https://www.sbv.gov.vn/"
+    },
+    {
+      "party": "regulator",
+      "title": "Decree 13/2023/ND-CP on personal data protection; Law on Personal Data Protection No. 91/2025/QH15 (effective 2026-01-01)",
+      "url": "https://vanban.chinhphu.vn/"
+    }
   ],
   "requirements": [
-    {"id": "VN-GOV-01", "party": "government", "title": "Business or household-business registration certificate",
-     "detail": "Giấy chứng nhận đăng ký doanh nghiệp, or Giấy chứng nhận đăng ký hộ kinh doanh for household businesses.",
-     "check": "document", "params": {"kinds": ["business_registration"]}, "severity": "blocking",
-     "owner_hint": "Tải lên giấy chứng nhận đăng ký kinh doanh (ảnh chụp rõ hoặc bản PDF)."},
-    {"id": "VN-GOV-02", "party": "government", "title": "Tax code (mã số thuế) and recent tax filings",
-     "detail": "Tax registration showing the MST; VAT or household-business tax declarations for the period.",
-     "check": "document", "params": {"kinds": ["tax_registration", "tax_assessment"]}, "severity": "required",
-     "owner_hint": "Tờ khai thuế gần nhất từ cổng thuế điện tử (thuedientu.gdt.gov.vn)."},
-    {"id": "VN-GOV-03", "party": "government", "title": "E-invoices support declared sales",
-     "detail": "Electronic invoices are mandatory; invoice totals for the period should be consistent with bank inflows.",
-     "check": "document", "params": {"kinds": ["e_invoice"]}, "severity": "advisory",
-     "owner_hint": "Xuất bảng kê hóa đơn điện tử đã lập trong 6 tháng gần nhất."},
-    {"id": "VN-LND-01", "party": "lender", "title": "6 months of bank statements (sao kê tài khoản)",
-     "detail": "Consecutive months, the most recent ending no more than 45 days before the application.",
-     "check": "statement_months", "params": {"min_months": 6, "max_age_days": 45}, "severity": "blocking",
-     "owner_hint": "Tải sao kê 6 tháng gần nhất từ ứng dụng ngân hàng dưới dạng PDF."},
-    {"id": "VN-LND-02", "party": "lender", "title": "Loan purpose and repayment plan",
-     "detail": "Circular 39/2016: lawful purpose, financial capacity and a feasible plan for the use of funds.",
-     "check": "attestation", "params": {}, "severity": "required"},
-    {"id": "VN-LND-03", "party": "lender", "title": "Consent to query the CIC credit report",
-     "detail": "Consent to obtain the National Credit Information Centre (CIC) report.",
-     "check": "consent", "params": {"purpose": "credit_bureau"}, "severity": "required"},
-    {"id": "VN-LND-04", "party": "lender", "title": "Minimum operating history",
-     "detail": "Months of trading evidenced by documents; set by each lender's credit policy.",
-     "check": "operating_history", "params": {"min_months": 6}, "severity": "required"},
-    {"id": "VN-BIZ-01", "party": "business", "title": "Marketplace payouts reconcile to bank credits",
-     "detail": "Shopee, Lazada and TikTok Shop gross sales are paid out net of fees; the payout, not gross sales, should match bank credits.",
-     "check": "reconciliation", "params": {"kind": "payout"}, "severity": "advisory"},
-    {"id": "VN-BIZ-02", "party": "business", "title": "Cash-on-delivery remittances traceable",
-     "detail": "COD collected by GHN, GHTK, J&T or Viettel Post is remitted to the seller's account; logistics receipts should not be counted as extra income.",
-     "check": "reconciliation", "params": {"kind": "cash"}, "severity": "advisory"}
+    {
+      "id": "VN-GOV-01",
+      "party": "government",
+      "title": "Business or household-business registration certificate",
+      "detail": "Giấy chứng nhận đăng ký doanh nghiệp, or Giấy chứng nhận đăng ký hộ kinh doanh for household businesses.",
+      "check": "document",
+      "params": {
+        "kinds": [
+          "business_registration"
+        ]
+      },
+      "severity": "blocking",
+      "owner_hint": "Tải lên giấy chứng nhận đăng ký kinh doanh (ảnh chụp rõ hoặc bản PDF)."
+    },
+    {
+      "id": "VN-GOV-02",
+      "party": "government",
+      "title": "Tax code (mã số thuế) and recent tax filings",
+      "detail": "Tax registration showing the MST; VAT or household-business tax declarations for the period.",
+      "check": "document",
+      "params": {
+        "kinds": [
+          "tax_registration",
+          "tax_assessment"
+        ]
+      },
+      "severity": "required",
+      "owner_hint": "Tờ khai thuế gần nhất từ cổng thuế điện tử (thuedientu.gdt.gov.vn)."
+    },
+    {
+      "id": "VN-GOV-03",
+      "party": "government",
+      "title": "E-invoices support declared sales",
+      "detail": "Electronic invoices are mandatory; invoice totals for the period should be consistent with bank inflows.",
+      "check": "document",
+      "params": {
+        "kinds": [
+          "e_invoice"
+        ]
+      },
+      "severity": "advisory",
+      "owner_hint": "Xuất bảng kê hóa đơn điện tử đã lập trong 6 tháng gần nhất."
+    },
+    {
+      "id": "VN-LND-01",
+      "party": "lender",
+      "title": "6 months of bank statements (sao kê tài khoản)",
+      "detail": "Consecutive months, the most recent ending no more than 45 days before the application.",
+      "check": "statement_months",
+      "params": {
+        "min_months": 6,
+        "max_age_days": 45
+      },
+      "severity": "blocking",
+      "owner_hint": "Tải sao kê 6 tháng gần nhất từ ứng dụng ngân hàng dưới dạng PDF."
+    },
+    {
+      "id": "VN-LND-02",
+      "party": "lender",
+      "title": "Loan purpose and repayment plan",
+      "detail": "Circular 39/2016: lawful purpose, financial capacity and a feasible plan for the use of funds.",
+      "check": "attestation",
+      "params": {},
+      "severity": "required"
+    },
+    {
+      "id": "VN-LND-03",
+      "party": "lender",
+      "title": "Consent to query the CIC credit report",
+      "detail": "Consent to obtain the National Credit Information Centre (CIC) report.",
+      "check": "consent",
+      "params": {
+        "purpose": "credit_bureau"
+      },
+      "severity": "required"
+    },
+    {
+      "id": "VN-LND-04",
+      "party": "lender",
+      "title": "Minimum operating history",
+      "detail": "Months of trading evidenced by documents; set by each lender's credit policy.",
+      "check": "operating_history",
+      "params": {
+        "min_months": 6
+      },
+      "severity": "required"
+    },
+    {
+      "id": "VN-BIZ-01",
+      "party": "business",
+      "title": "Marketplace payouts reconcile to bank credits",
+      "detail": "Shopee, Lazada and TikTok Shop gross sales are paid out net of fees; the payout, not gross sales, should match bank credits.",
+      "check": "reconciliation",
+      "params": {
+        "kind": "payout"
+      },
+      "severity": "advisory"
+    },
+    {
+      "id": "VN-BIZ-02",
+      "party": "business",
+      "title": "Cash-on-delivery remittances traceable",
+      "detail": "COD collected by GHN, GHTK, J&T or Viettel Post is remitted to the seller's account; logistics receipts should not be counted as extra income.",
+      "check": "reconciliation",
+      "params": {
+        "kind": "cash"
+      },
+      "severity": "advisory"
+    }
   ],
-  "reconciliation": {"marketplaces": ["Shopee", "Lazada", "TikTok Shop", "Tiki"], "ewallets": ["MoMo", "ZaloPay", "VNPay", "ShopeePay"], "cash_on_delivery": true, "cod_carriers": ["GHN", "GHTK", "J&T", "Viettel Post", "Ninja Van"]},
+  "reconciliation": {
+    "marketplaces": [
+      "Shopee",
+      "Lazada",
+      "TikTok Shop",
+      "Tiki"
+    ],
+    "ewallets": [
+      "MoMo",
+      "ZaloPay",
+      "VNPay",
+      "ShopeePay"
+    ],
+    "cash_on_delivery": true,
+    "cod_carriers": [
+      "GHN",
+      "GHTK",
+      "J&T",
+      "Viettel Post",
+      "Ninja Van"
+    ]
+  },
   "evidence_kinds": {
-    "business_registration": ["giấy chứng nhận đăng ký", "đăng ký kinh doanh", "đăng ký doanh nghiệp", "hộ kinh doanh", "mã số doanh nghiệp", "business registration certificate"],
-    "tax_registration": ["mã số thuế", "đăng ký thuế", "tax registration"],
-    "tax_assessment": ["tờ khai thuế", "quyết toán thuế", "thông báo nộp thuế", "tax declaration"],
-    "e_invoice": ["hóa đơn điện tử", "hoá đơn giá trị gia tăng", "hóa đơn gtgt", "e-invoice", "mẫu số 01gtkt"],
-    "financial_statement": ["báo cáo tài chính", "bảng cân đối kế toán", "kết quả hoạt động kinh doanh"]
+    "business_registration": [
+      "giấy chứng nhận đăng ký",
+      "đăng ký kinh doanh",
+      "đăng ký doanh nghiệp",
+      "hộ kinh doanh",
+      "mã số doanh nghiệp",
+      "business registration certificate"
+    ],
+    "tax_registration": [
+      "mã số thuế",
+      "đăng ký thuế",
+      "tax registration"
+    ],
+    "tax_assessment": [
+      "tờ khai thuế",
+      "quyết toán thuế",
+      "thông báo nộp thuế",
+      "tax declaration"
+    ],
+    "e_invoice": [
+      "hóa đơn điện tử",
+      "hoá đơn giá trị gia tăng",
+      "hóa đơn gtgt",
+      "e-invoice",
+      "mẫu số 01gtkt"
+    ],
+    "financial_statement": [
+      "báo cáo tài chính",
+      "bảng cân đối kế toán",
+      "kết quả hoạt động kinh doanh"
+    ]
   },
   "privacy": {
     "law": "Decree 13/2023/ND-CP on Personal Data Protection; Law on Personal Data Protection No. 91/2025/QH15",
     "regulator": "Ministry of Public Security - Department of Cybersecurity and High-Tech Crime Prevention (A05)",
-    "sector_rules": ["SBV Circular 09/2020 on information system security in banking"],
+    "sector_rules": [
+      "SBV Circular 09/2020 on information system security in banking"
+    ],
     "consent_text": "Tôi đồng ý cho LedgerLens và tổ chức cho vay xử lý dữ liệu cá nhân trong các tài liệu này, bao gồm thông tin tài khoản ngân hàng (dữ liệu cá nhân nhạy cảm), để thẩm định khoản vay. / I explicitly consent to the processing of personal data in these documents, including bank-account information (sensitive personal data), to assess my loan application.",
-    "consent_purposes": ["assessment", "credit_bureau", "cross_border_processing"],
+    "consent_purposes": [
+      "assessment",
+      "credit_bureau",
+      "cross_border_processing"
+    ],
     "breach_notification": "Notify A05 within 72 hours of detecting a violation.",
     "cross_border": "Cross-border transfer requires an impact-assessment dossier filed with A05 within 60 days of processing.",
     "sensitive_note": "Customer information held by credit institutions (identity, accounts, deposits, transactions) is sensitive personal data; explicit consent and a processing impact assessment are required.",
-    "identifiers_redact": ["VN_CITIZEN_ID", "BANK_ACCOUNT", "PHONE_NUMBER", "EMAIL_ADDRESS", "CREDIT_CARD_NUMBER"],
-    "identifiers_keep": ["VN_TAX_CODE"],
+    "identifiers_redact": [
+      "VN_CITIZEN_ID",
+      "BANK_ACCOUNT",
+      "PHONE_NUMBER",
+      "EMAIL_ADDRESS",
+      "CREDIT_CARD_NUMBER"
+    ],
+    "identifiers_keep": [
+      "VN_TAX_CODE"
+    ],
     "identifier_note": "Citizen ID (CCCD, 12 digits) and bank accounts are masked. The enterprise / tax code is a public business identifier and stays visible.",
-    "retention": {"declined_days": 90, "withdrawn_days": 30, "approved_days": 1825, "basis": "Decree 13 Art. 16-17: delete when the purpose ends; loan files kept for the credit term plus statutory accounting periods."},
-    "letter_notice": {"vi": "Quý khách có quyền yêu cầu tổ chức cho vay giải thích các yếu tố dẫn đến quyết định này, và có quyền truy cập, chỉnh sửa hoặc yêu cầu xóa dữ liệu cá nhân theo quy định về bảo vệ dữ liệu cá nhân.", "en": "You may ask the lender to explain the factors behind this decision, and you may access, correct or request deletion of your personal data under Vietnam's personal data protection rules."}
-  }
+    "retention": {
+      "declined_days": 90,
+      "withdrawn_days": 30,
+      "approved_days": 1825,
+      "basis": "Decree 13 Art. 16-17: delete when the purpose ends; loan files kept for the credit term plus statutory accounting periods."
+    },
+    "letter_notice": {
+      "vi": "Quý khách có quyền yêu cầu tổ chức cho vay giải thích các yếu tố dẫn đến quyết định này, và có quyền truy cập, chỉnh sửa hoặc yêu cầu xóa dữ liệu cá nhân theo quy định về bảo vệ dữ liệu cá nhân.",
+      "en": "You may ask the lender to explain the factors behind this decision, and you may access, correct or request deletion of your personal data under Vietnam's personal data protection rules."
+    }
+  },
+  "statement_patterns": {
+    "platform": [
+      "TIKTOK SHOP",
+      "TIKTOKSHOP"
+    ],
+    "sales_settlement": [
+      "MOMO",
+      "ZALOPAY",
+      "VNPAY",
+      "SHOPEEPAY",
+      "VIETTEL MONEY",
+      "VIETTELPAY",
+      "QR PAY",
+      "POS",
+      "COD",
+      "THU HO",
+      "DOI SOAT COD",
+      "TIEN THU HO",
+      "THANH TOAN DON HANG",
+      "TIEN HANG",
+      "THU TIEN KHACH"
+    ],
+    "cash_deposit": [
+      "GUI TIEN MAT",
+      "NOP TM"
+    ],
+    "transfer": [
+      "CK",
+      "CHUYEN KHOAN",
+      "IBFT",
+      "NAPAS 247",
+      "TRANSFER"
+    ],
+    "lender": [
+      "HD SAISON",
+      "SHINHAN FINANCE",
+      "TPBANK EVO",
+      "EASY CREDIT",
+      "TRA NO",
+      "TAT TOAN",
+      "GOC LAI",
+      "LAI VAY",
+      "VAY TIEU DUNG"
+    ],
+    "non_person": [
+      "EVN",
+      "TIEN DIEN",
+      "TIEN NUOC",
+      "VIETTEL",
+      "VNPT",
+      "FPT TELECOM",
+      "BHXH",
+      "THUE",
+      "LUONG",
+      "TIEN NHA"
+    ]
+  },
+  "seasonal_peaks": [
+    {
+      "name": "Tết Nguyên Đán 2025",
+      "start": "2025-01-05",
+      "end": "2025-02-05"
+    },
+    {
+      "name": "Tết Nguyên Đán 2026",
+      "start": "2026-01-20",
+      "end": "2026-02-24"
+    },
+    {
+      "name": "Mega sales 11.11 / 12.12 (2025)",
+      "start": "2025-11-08",
+      "end": "2025-12-15"
+    },
+    {
+      "name": "Mega sales 11.11 / 12.12 (2026)",
+      "start": "2026-11-08",
+      "end": "2026-12-15"
+    },
+    {
+      "name": "Tết Nguyên Đán 2027",
+      "start": "2027-01-10",
+      "end": "2027-02-12"
+    }
+  ]
 }

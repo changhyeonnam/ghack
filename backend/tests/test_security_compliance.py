@@ -301,3 +301,44 @@ def test_competing_reading_is_taken_from_the_same_row():
     page = OcrPage(page=1, text="", tokens=[OcrToken("26.000", 0.97, (478, 700, 496, 880), 4), OcrToken("576.000", 0.97, (502, 700, 518, 880), 5)])
     al = crosscheck.compare_extraction(ex, {1: page}, bundled_pack("ID").locale, 0.8, {})
     assert al[0].secondary_value == 576000 and al[0].hold
+
+
+# ------------------------------------------------------------------ market financial systems
+def _stmt(rows):
+    from app.schemas import BankStatementExtraction, Transaction
+    src = SourceRef(doc_id="D01", page=1)
+    tx = [Transaction(row_id=f"T{i:04d}", date=d, description=desc, credit=cr, debit=db, source=src) for i, (d, desc, cr, db) in enumerate(rows, 1)]
+    return DocumentExtraction(doc_id="D01", doc_type=DocType.bank_statement,
+                              bank_statement=BankStatementExtraction(currency="KRW", period_start=rows[0][0], period_end=rows[-1][0], transactions=tx))
+
+
+def test_korean_statement_channels_and_self_transfer():
+    from app.tools.cashflow import compute_cashflow
+    ex = _stmt([("2026-01-05", "신한카드 가맹점 매출대금", 3_200_000, 0), ("2026-01-08", "배달의민족 정산", 1_500_000, 0),
+                ("2026-01-10", "홍길동 이체", 2_000_000, 0), ("2026-02-05", "신한카드 가맹점 매출대금", 3_100_000, 0),
+                ("2026-02-10", "OK저축은행 대출 원리금", 0, 450_000), ("2026-03-10", "OK저축은행 대출 원리금", 0, 450_000),
+                ("2026-04-10", "OK저축은행 대출 원리금", 0, 450_000), ("2026-03-05", "현금입금 ATM입금", 800_000, 0)])
+    pack = bundled_pack("KR")
+    cf = compute_cashflow([ex], "KRW", ["홍길동"], patterns=pack.statement_patterns)
+    reasons = {f.row_id: f.reason for f in cf.flagged}
+    assert reasons.get("T0003") == "self_transfer"  # Korean holder name is no longer dropped by the tokenizer
+    assert reasons.get("T0002") == "platform_payout" and reasons.get("T0008") == "cash_deposit"
+    assert any(r.likely_debt_service for r in cf.recurring_transfers)
+    from app.compliance.market_context import market_context
+    ctx = market_context([ex], cf, pack)
+    kinds = {c["kind"] for c in ctx["channels"]}
+    assert {"platform", "sales_settlement", "cash_deposit"} <= kinds and ctx["lender_debits"]["debits"] == 3
+
+
+def test_singapore_paynow_and_seasonal_note():
+    from app.tools.cashflow import compute_cashflow
+    from app.compliance.market_context import market_context
+    rows = [(f"2026-{m:02d}-15", "NETS SETTLEMENT", 10_000.0, 0) for m in (3, 4, 5, 6)] + [("2026-02-05", "NETS SETTLEMENT", 30_000.0, 0),
+                                                                                       ("2026-02-07", "PAYNOW FROM TAN AH KOW", 500.0, 0)]
+    rows.sort()
+    ex = _stmt(rows)
+    pack = bundled_pack("SG")
+    cf = compute_cashflow([ex], "SGD", ["Tan Ah Kow"], patterns=pack.statement_patterns)
+    assert any(f.reason == "self_transfer" for f in cf.flagged)
+    ctx = market_context([ex], cf, pack)
+    assert any("Chinese New Year 2026" in n for n in ctx["notes"])

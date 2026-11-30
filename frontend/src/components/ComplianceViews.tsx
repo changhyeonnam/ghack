@@ -1,8 +1,8 @@
 // Market rule pack readiness, privacy (what was masked and why), and second-reader alerts.
 import { useEffect, useState } from 'react'
-import { attestRequirement, errorMessage, getPrivacy, getReadiness, getReadingAlerts, getSecurity, optional, resolveReading } from '../api'
+import { attestRequirement, errorMessage, getMarketContext, getPrivacy, getReadiness, getReadingAlerts, getSecurity, optional, resolveReading } from '../api'
 import { isStaff, session } from '../session'
-import type { Case, PrivacyReport, ReadinessItem, ReadinessReport, ReadingAlert, ReadingAlertsResponse, ReadingStatus, SecurityFinding } from '../types'
+import type { Case, MarketContext, PrivacyReport, ReadinessItem, ReadinessReport, ReadingAlert, ReadingAlertsResponse, ReadingStatus, SecurityFinding } from '../types'
 import { Chip, EmptyState, Spinner } from './Badges'
 import { Icon } from './Icons'
 import { useToast } from './Toast'
@@ -440,6 +440,61 @@ export function ReadingAlertsPanel({ kase, onCaseUpdate }: { kase: Case; onCaseU
           ))}
         </ul>
       )}
+    </section>
+  )
+}
+
+// ------------------------------------------------------------------ market payment systems & seasons
+export function MarketContextPanel({ kase }: { kase: Case }) {
+  const [ctx] = useCaseArtifact<MarketContext | null>(() => optional(getMarketContext(kase.id)), `${kase.id}|${kase.updated_at}`)
+  if (!ctx || ctx.total_credits === 0) return null
+  return (
+    <section className="panel market-context">
+      <div className="panel-head">
+        <h3 className="panel-title">
+          <Icon name="layers" size={16} /> How money moves in {ctx.market_name}
+        </h3>
+        <span className="muted small">statement credits by channel, from the {ctx.market} rule pack</span>
+      </div>
+      <div className="mc-bars">
+        {ctx.channels.map((c) => (
+          <div key={c.kind} className="mc-bar">
+            <span className="mc-label">{c.label}</span>
+            <span className="mc-track">
+              <span className="mc-fill" style={{ width: `${Math.max(2, c.share * 100)}%` }} />
+            </span>
+            <span className="mono small">{Math.round(c.share * 100)}% · {c.credits}</span>
+          </div>
+        ))}
+        <div className="mc-bar">
+          <span className="mc-label muted">Not recognised</span>
+          <span className="mc-track">
+            <span className="mc-fill mc-other" style={{ width: `${Math.max(2, ctx.unrecognised.share * 100)}%` }} />
+          </span>
+          <span className="mono small">{Math.round(ctx.unrecognised.share * 100)}% · {ctx.unrecognised.credits}</span>
+        </div>
+      </div>
+      {ctx.lender_debits.debits > 0 ? (
+        <div className="small">
+          <Icon name="alert" size={12} /> {ctx.lender_debits.debits} payment{ctx.lender_debits.debits === 1 ? '' : 's'} to local lenders
+          <span className="muted"> · {ctx.lender_debits.examples.slice(0, 3).join(' · ')}</span>
+        </div>
+      ) : null}
+      {ctx.seasons.length > 0 ? (
+        <div className="mc-seasons">
+          {ctx.seasons.map((s) => (
+            <Chip key={s.name} tone={s.ratio_to_other_months && s.ratio_to_other_months >= 1.3 ? 'warn' : undefined} title={`${s.start} → ${s.end}`}>
+              {s.name}
+              {s.ratio_to_other_months ? ` · ${s.ratio_to_other_months}x` : ''}
+            </Chip>
+          ))}
+        </div>
+      ) : null}
+      {ctx.notes.map((n) => (
+        <div key={n} className="mc-note small">
+          <Icon name="info" size={12} /> {n}
+        </div>
+      ))}
     </section>
   )
 }

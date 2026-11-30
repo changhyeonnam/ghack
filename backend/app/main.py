@@ -609,6 +609,14 @@ def get_readiness(case_id: str, p: Pipeline = Depends(pipe), who: Principal = De
     return rep.model_dump(mode="json")
 
 
+@app.get("/api/cases/{case_id}/market-context")
+def get_market_context(case_id: str, p: Pipeline = Depends(pipe), who: Principal = Depends(principal_dep)):
+    from .compliance.market_context import market_context
+    from .schemas import CashflowSummary
+    case = readable_case(p, case_id, who)
+    return market_context(p.extractions(case.id), p.artifact(case.id, "cashflow", CashflowSummary), p.pack(case))
+
+
 @app.get("/api/cases/{case_id}/privacy")
 def get_privacy(case_id: str, p: Pipeline = Depends(pipe), who: Principal = Depends(principal_dep)):
     """What was masked, per document, and the market's privacy rules (shown in both portals)."""

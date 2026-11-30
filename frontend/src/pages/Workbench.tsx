@@ -12,7 +12,7 @@ import {
   uploadDocuments,
 } from '../api'
 import { AuditView } from '../components/AuditView'
-import { PrivacyView, ReadinessView, ReadingAlertsPanel } from '../components/ComplianceViews'
+import { MarketContextPanel, PrivacyView, ReadinessView, ReadingAlertsPanel } from '../components/ComplianceViews'
 import { EmptyState, Skeleton } from '../components/Badges'
 import { CaseHeader } from '../components/CaseHeader'
 import { CashflowView } from '../components/CashflowView'
@@ -381,6 +381,7 @@ export default function Workbench() {
                   onResolve={(oid, status) => void onResolve(oid, status)}
                 />
               ) : null}
+              {tab === 'cashflow' && stageDone(kase, 'cashflow') ? <MarketContextPanel kase={kase} /> : null}
               {tab === 'cashflow' ? (
                 <CashflowView cashflow={cashflow} cashflowDone={stageDone(kase, 'cashflow')} loading={artifactLoading.cashflow} />
               ) : null}

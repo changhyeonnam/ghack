@@ -84,6 +84,10 @@ class RulePack(BaseModel):
     reconciliation: dict[str, Any] = Field(default_factory=dict)
     evidence_kinds: dict[str, list[str]] = Field(default_factory=dict)
     privacy: Privacy
+    # How money moves in this market, as printed on statements: marketplaces, card / QR / e-wallet settlement, cash
+    # deposits, transfer rails, lenders and non-person payees. Extends the cash-flow classifier (tools/cashflow.py).
+    statement_patterns: dict[str, list[str]] = Field(default_factory=dict)
+    seasonal_peaks: list[dict[str, str]] = Field(default_factory=list, description="Festive / sales seasons {name, start, end}.")
     lender: Optional[str] = Field(default=None, description="Set when a lender overlay has been applied.")
     lender_policy_version: Optional[int] = None
     published_at: Optional[str] = None

@@ -314,7 +314,7 @@ class Pipeline:
         if removed:
             self.audit(case.id, "tool:second_reader", "held_values_excluded", alerts=removed)
         holders = [x.bank_statement.account_holder for x in exs if x.bank_statement and x.bank_statement.account_holder] + [case.business_name]
-        cf = compute_cashflow(exs, case.currency, holders, case.requested_amount)
+        cf = compute_cashflow(exs, case.currency, holders, case.requested_amount, patterns=self.pack(case).statement_patterns)
         self.repo.save_artifact(case.id, "cashflow", cf.model_dump(mode="json"))
         case.stats.n_figures = len(cf.figures)
         self.audit(case.id, "tool:compute_cashflow", "cashflow_computed", months=cf.months_covered, figures=len(cf.figures), balance_breaks=len(cf.balance_checks),

@@ -47,5 +47,20 @@ letter (e.g. 신용정보법 제36조의2 설명요구권 in KR).
 | PH | RA 10173 Data Privacy Act (NPC) | DTI/SEC, Mayor's permit, BIR 2303 + ITR, CIC consent, TIN/SSS/PhilSys masked |
 | KR | 개인정보 보호법, 신용정보법, AI 기본법 | 사업자등록증명, 부가세 과세표준증명, 납세증명서, 카드매출·배달앱 정산 대조, 주민등록번호 처리 제한 |
 
+### How money moves in each market
+
+Each pack also carries `statement_patterns` (how money appears on that market's statements) and `seasonal_peaks`.
+The cash-flow classifier (`tools/cashflow.py`) extends its built-in patterns with them, and
+`GET /api/cases/{id}/market-context` shows credits by channel, payments to local lenders and festive-season spikes
+(Cashflow tab). Korean names and keywords are tokenised as Hangul, so self-transfer detection works for KR statements.
+
+| Market | Settlement channels | Transfer rails | Local lenders (debt service) | Seasons |
+|---|---|---|---|---|
+| SG | NETS, SGQR/PayNow QR, Stripe/Adyen/2C2P/HitPay, card settlement | PayNow, FAST, GIRO, IBG, MEPS | bank term loans, Funding Societies, Validus, Atome/hoolah, licensed moneylenders | CNY, Hari Raya, 11.11–Christmas |
+| VN | MoMo, ZaloPay, VNPay, ShopeePay, Viettel Money, COD thu hộ, order payments | CK / chuyển khoản, NAPAS 247, IBFT | FE Credit, HD Saison, Home Credit, Shinhan Finance, TPBank EVO | Tết, 11.11 / 12.12 |
+| ID | QRIS, GoPay, OVO, DANA, ShopeePay, LinkAja, EDC, COD | BI-FAST, RTGS, SKN | KUR, Kredivo, Akulaku, AdaKami, Easycash, Pegadaian, FIF, Adira | Ramadan & Lebaran, Harbolnas |
+| PH | GCash, Maya, QR Ph, GrabPay, POS settlement | InstaPay, PESONet | Home Credit, BillEase, Tala, Cashalo, SB Corp, ASA | Christmas (ber months), back to school |
+| KR | 카드사 가맹점 매출대금, 네이버·카카오·토스·제로페이, PG 정산, 배민·쿠팡이츠·요기요 | 이체, 오픈뱅킹, 타행 | 캐피탈, 저축은행, 카드론, 소진공·신보·기보 | 설, 추석, 연말 |
+
 The packs summarise public sources listed in each file; they are a starting point for a lender's compliance team,
 not legal advice.

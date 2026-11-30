@@ -21,6 +21,7 @@ import type {
   ResolutionRequest,
   StageName,
   MarketSummary,
+  MarketContext,
   PrivacyReport,
   ReadingAlertsResponse,
   ReadingResolutionRequest,
@@ -201,6 +202,7 @@ export const attestRequirement = (caseId: string, body: { requirement_id: string
   json<Case>(`/api/cases/${encodeURIComponent(caseId)}/attestations`, 'POST', body)
 export const giveConsent = (caseId: string, purposes: string[], language?: string) =>
   json<Case>(`/api/cases/${encodeURIComponent(caseId)}/consents`, 'POST', { purposes, language })
+export const getMarketContext = (caseId: string) => request<MarketContext>(`/api/cases/${encodeURIComponent(caseId)}/market-context`)
 export const getMarkets = () => request<MarketSummary[]>('/api/markets')
 export const getRulePack = (market: string, lender?: string | null) =>
   request<RulePack>(`/api/markets/${encodeURIComponent(market)}/rulepack${lender ? `?lender=${encodeURIComponent(lender)}` : ''}`)
