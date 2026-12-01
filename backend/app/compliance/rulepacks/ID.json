@@ -309,5 +309,16 @@
       "start": "2027-02-08",
       "end": "2027-03-17"
     }
-  ]
+  ],
+  "credit_policy": {
+    "product": "Kredit modal kerja mikro",
+    "annual_rate": 0.06,
+    "tenor_months": 24,
+    "min_dscr": 1.25,
+    "max_revenue_share": 0.3,
+    "product_cap": 100000000,
+    "min_amount": 5000000,
+    "round_to": 1000000,
+    "reference": "Illustrative default on the scale of KUR Mikro (subsidised micro credit); each lender sets its own rate, tenor and cap."
+  }
 }

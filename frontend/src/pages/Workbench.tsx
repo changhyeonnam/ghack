@@ -2,6 +2,8 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { useParams, useSearchParams } from 'react-router-dom'
 import {
   errorMessage,
+  getAssessment,
+  getOutlook,
   getCase,
   getCashflow,
   getChallenge,
@@ -9,8 +11,10 @@ import {
   optional,
   resolveObjection,
   runStage,
+  isSharedFromOthers,
   uploadDocuments,
 } from '../api'
+import { AssessmentView } from '../components/AssessmentView'
 import { AuditView } from '../components/AuditView'
 import { MarketContextPanel, PrivacyView, ReadinessView, ReadingAlertsPanel } from '../components/ComplianceViews'
 import { EmptyState, Skeleton } from '../components/Badges'
@@ -20,29 +24,37 @@ import { DecisionView } from '../components/DecisionView'
 import { DocumentViewer } from '../components/DocumentViewer'
 import { Icon } from '../components/Icons'
 import { MemoView } from '../components/MemoView'
+import { OwnerCaseHeader, OwnerDashboard } from '../components/OwnerDashboard'
+import { OWNER_STAGES } from '../assessment'
 import { ObjectionsView } from '../components/ObjectionsView'
 import { Pipeline } from '../components/Pipeline'
 import { Crumbs } from '../components/Shell'
 import { useBreakpoint } from '../components/theme'
 import { useToast } from '../components/Toast'
 import { ViewerContext, type ViewerApi, type ViewerSelection } from '../components/viewerContext'
-import type { Case, CashflowSummary, ChallengeResult, Memo, ResolutionStatus, SourceRef, StageName } from '../types'
+import type { Case, CashflowSummary, ChallengeResult, CreditAssessment, Figure, Outlook, Memo, ResolutionStatus, SourceRef, StageName } from '../types'
 import { STAGE_ORDER } from '../types'
 import { isStaff, useSession } from '../session'
 
-type Tab = 'memo' | 'objections' | 'readiness' | 'cashflow' | 'decision' | 'privacy' | 'audit'
+type Tab = 'overview' | 'memo' | 'objections' | 'readiness' | 'cashflow' | 'assessment' | 'decision' | 'privacy' | 'audit'
 const TABS: Array<{ id: Tab; label: string }> = [
   { id: 'memo', label: 'Memo' },
   { id: 'objections', label: 'Objections' },
   { id: 'readiness', label: 'Readiness' },
   { id: 'cashflow', label: 'Cashflow' },
+  { id: 'assessment', label: 'Assessment' },
   { id: 'decision', label: 'Decision' },
   { id: 'privacy', label: 'Privacy' },
   { id: 'audit', label: 'Audit' },
 ]
-// The owner portal: what the lender will check, the owner's own cash flow, and what was masked. No memo or objections.
-const OWNER_TABS: Tab[] = ['readiness', 'cashflow', 'privacy']
-const OWNER_STAGES: StageName[] = ['intake', 'extract', 'cashflow']
+// The owner portal: an overview (status, indicative grade and limit, gaps, cash flow), then what the lender will
+// check, the owner's own cash-flow detail, and what was masked. No memo, objections or audit.
+const OWNER_TABS: Array<{ id: Tab; label: string }> = [
+  { id: 'overview', label: 'Overview' },
+  { id: 'readiness', label: 'Requirements' },
+  { id: 'cashflow', label: 'Cash flow' },
+  { id: 'privacy', label: 'Privacy' },
+]
 
 const POLL_MS = 2000
 
@@ -61,8 +73,8 @@ export default function Workbench() {
   const [params, setParams] = useSearchParams()
   const sess = useSession()
   const staff = isStaff(sess)
-  const tabs = staff ? TABS : TABS.filter((t) => OWNER_TABS.includes(t.id))
-  const tab = (tabs.some((t) => t.id === params.get('tab')) ? params.get('tab') : staff ? 'memo' : 'readiness') as Tab
+  const tabs = staff ? TABS : OWNER_TABS
+  const tab = (tabs.some((t) => t.id === params.get('tab')) ? params.get('tab') : staff ? 'memo' : 'overview') as Tab
   const setTab = useCallback((t: Tab) => setParams({ tab: t }, { replace: true }), [setParams])
 
   const [kase, setKase] = useState<Case | null>(null)
@@ -78,6 +90,13 @@ export default function Workbench() {
   const [cashflow, setCashflow] = useState<CashflowSummary | null>(null)
   const [challenge, setChallenge] = useState<ChallengeResult | null>(null)
   const [artifactLoading, setArtifactLoading] = useState({ memo: false, cashflow: false, challenge: false })
+  const [assessment, setAssessment] = useState<CreditAssessment | null>(null)
+  const [assessmentLoading, setAssessmentLoading] = useState(false)
+  const [assessmentError, setAssessmentError] = useState<string | null>(null)
+  const [outlook, setOutlook] = useState<Outlook | null>(null)
+  const [outlookLoading, setOutlookLoading] = useState(false)
+  // Owner portal: "Analyse my documents" runs intake → extract → cashflow in one request while the case is polled.
+  const [analysing, setAnalysing] = useState(false)
 
   const [selection, setSelection] = useState<ViewerSelection | null>(null)
   const [drawerOpen, setDrawerOpen] = useState(false)
@@ -102,16 +121,18 @@ export default function Workbench() {
     setMemo(null)
     setCashflow(null)
     setChallenge(null)
+    setAssessment(null)
+    setOutlook(null)
     setSelection(null)
     void refreshCase()
   }, [refreshCase])
 
   const serverRunning = kase?.status === 'processing' || kase?.stages.some((s) => s.status === 'running')
   useEffect(() => {
-    if (!running && !serverRunning) return
+    if (!running && !analysing && !serverRunning) return
     const t = window.setInterval(() => void refreshCase(), POLL_MS)
     return () => window.clearInterval(t)
-  }, [running, serverRunning, refreshCase])
+  }, [running, analysing, serverRunning, refreshCase])
 
   // Default viewer document once the case loads.
   useEffect(() => {
@@ -178,6 +199,52 @@ export default function Workbench() {
     }
   }, [id, challengeKey, toast, staff])
 
+  // The indicative grade is recomputed server-side after the cashflow and challenge stages and after each
+  // underwriter action, so refetch it when any of those change.
+  const resolutionsKey = (kase?.objection_resolutions ?? []).map((r) => `${r.objection_id}:${r.status}`).join(',')
+  const assessmentKey = kase
+    ? [
+        cashflowKey,
+        challengeKey,
+        resolutionsKey,
+        kase.documents.length,
+        kase.decision?.decided_at ?? '',
+        (kase.attestations ?? []).length,
+        (kase.consents ?? []).length,
+        staff ? 'lender' : 'owner',
+      ].join('|')
+    : ''
+  useEffect(() => {
+    if (!assessmentKey) return
+    let cancelled = false
+    setAssessmentLoading(true)
+    optional(getAssessment(id))
+      .then((v) => {
+        if (cancelled) return
+        setAssessment(v)
+        setAssessmentError(null)
+      })
+      .catch((e) => !cancelled && setAssessmentError(errorMessage(e)))
+      .finally(() => !cancelled && setAssessmentLoading(false))
+    return () => {
+      cancelled = true
+    }
+  }, [id, assessmentKey])
+
+  // The outlook (money mix, projection, peers) follows the same inputs as the assessment.
+  useEffect(() => {
+    if (!assessmentKey) return
+    let cancelled = false
+    setOutlookLoading(true)
+    optional(getOutlook(id))
+      .then((v) => !cancelled && setOutlook(v))
+      .catch(() => !cancelled && setOutlook(null))
+      .finally(() => !cancelled && setOutlookLoading(false))
+    return () => {
+      cancelled = true
+    }
+  }, [id, assessmentKey])
+
   // ---- Pipeline control ----
   const runStages = useCallback(
     async (stages: StageName[]) => {
@@ -229,6 +296,46 @@ export default function Workbench() {
     void runStages(STAGE_ORDER.slice(idx).filter((s) => staff || OWNER_STAGES.includes(s)))
   }
 
+  // Owner: read the documents up to the cash-flow model. If it already ran, re-read from intake so newly added
+  // documents are included.
+  const onAnalyse = useCallback(async () => {
+    if (analysing || running) return
+    setRunError(null)
+    setAnalysing(true)
+    setRunStartedAt(Date.now())
+    try {
+      const current = (await getCase(id)) ?? kase
+      const ownerDone = OWNER_STAGES.every((n) => current?.stages.find((s) => s.name === n)?.status === 'done')
+      let c: Case
+      if (ownerDone) {
+        c = await runStage(id, 'intake')
+        setKase(c)
+      }
+      c = await runStage(id, 'all')
+      setKase(c)
+      const failed = c.stages.find((s) => OWNER_STAGES.includes(s.name) && s.status === 'failed')
+      if (failed) setRunError(failed.error ?? `${failed.name} failed`)
+      else toast.success('Your documents are analysed')
+    } catch (e) {
+      const msg = errorMessage(e)
+      setRunError(msg)
+      toast.error(`Analysis failed: ${msg}`)
+    } finally {
+      setAnalysing(false)
+      setRunStartedAt(null)
+      await refreshCase()
+    }
+  }, [analysing, running, id, kase, refreshCase, toast])
+
+  // Arriving from "Analyse my documents" on the new-application page: start once the case has loaded.
+  const autoAnalysed = useRef(false)
+  useEffect(() => {
+    if (staff || autoAnalysed.current || !kase || params.get('analyse') !== '1') return
+    autoAnalysed.current = true
+    setParams({ tab: 'overview' }, { replace: true })
+    if (kase.documents.length > 0) void onAnalyse()
+  }, [staff, kase, params, setParams, onAnalyse])
+
   const onUpload = async (files: File[]) => {
     setUploading(true)
     try {
@@ -251,6 +358,14 @@ export default function Workbench() {
       setBusyObjection(null)
     }
   }
+
+  // Catalog figures for the Assessment tab's evidence chips: cash-flow model first, memo figures on top.
+  const figures = useMemo(() => {
+    const m = new Map<string, Figure>()
+    for (const f of cashflow?.figures ?? []) m.set(f.id, f)
+    for (const f of memo?.figures ?? []) if (!m.has(f.id)) m.set(f.id, f)
+    return m
+  }, [cashflow, memo])
 
   const onExportMemo = () => {
     if (tab !== 'memo') setTab('memo')
@@ -312,6 +427,79 @@ export default function Workbench() {
 
   const refreshKey = `${kase.updated_at}|${kase.status}|${kase.stats.n_llm_calls}`
   const viewer = <DocumentViewer />
+  const viewerAside =
+    bp === 'mid' ? (
+      <>
+        <div className={`drawer-scrim${drawerOpen ? ' open' : ''}`} onClick={() => setDrawerOpen(false)} aria-hidden="true" />
+        <aside className={`wb-right drawer${drawerOpen ? ' open' : ''}`} ref={viewerRef} aria-label="Document viewer" aria-hidden={!drawerOpen}>
+          <button className="drawer-close icon-btn" onClick={() => setDrawerOpen(false)} aria-label="Close viewer">
+            <Icon name="x" />
+          </button>
+          {viewer}
+        </aside>
+      </>
+    ) : (
+      <aside className="wb-right" ref={viewerRef} aria-label="Document viewer">
+        {viewer}
+      </aside>
+    )
+
+  if (!staff) {
+    const overview = tab === 'overview'
+    return (
+      <ViewerContext.Provider value={viewerApi}>
+        <div className={`workbench owner-wb bp-${bp}`}>
+          <OwnerCaseHeader kase={kase} assessment={assessment} onOpenViewer={bp === 'mid' && !overview ? () => setDrawerOpen(true) : undefined} />
+          <nav className="tabs owner-tabs" role="tablist">
+            <span className="portal-tag" title="Owner portal: see your cash flow, what lenders require and what you could borrow">
+              <Icon name="user" size={12} /> Owner portal
+            </span>
+            {tabs.map((t) => (
+              <button key={t.id} role="tab" aria-selected={tab === t.id} className={`tab${tab === t.id ? ' active' : ''}`} onClick={() => setTab(t.id)}>
+                {t.label}
+                {t.id === 'overview' && assessment?.grade ? <span className="tab-count">{assessment.grade}</span> : null}
+              </button>
+            ))}
+          </nav>
+          {overview ? (
+            <div className="owner-page">
+              <OwnerDashboard
+                kase={kase}
+                assessment={assessment}
+                assessmentLoading={assessmentLoading}
+                assessmentError={assessmentError}
+                cashflow={cashflow}
+                cashflowLoading={artifactLoading.cashflow}
+                analysing={analysing}
+                runStartedAt={runStartedAt}
+                runError={runError}
+                onAnalyse={() => void onAnalyse()}
+                onUpload={(files) => void onUpload(files)}
+                uploading={uploading}
+                readOnly={isSharedFromOthers(kase)}
+                outlook={outlook}
+                outlookLoading={outlookLoading}
+              />
+            </div>
+          ) : (
+            <div className="owner-grid">
+              <main className="wb-center">
+                <div className={`tab-panel panel-${tab}`}>
+                  {tab === 'cashflow' && stageDone(kase, 'cashflow') ? <MarketContextPanel kase={kase} /> : null}
+                  {tab === 'cashflow' ? (
+                    <CashflowView cashflow={cashflow} cashflowDone={stageDone(kase, 'cashflow')} loading={artifactLoading.cashflow} />
+                  ) : null}
+                  {tab === 'readiness' ? <ReadinessView kase={kase} onCaseUpdate={setKase} /> : null}
+                  {tab === 'privacy' ? <PrivacyView kase={kase} /> : null}
+                </div>
+              </main>
+              {viewerAside}
+            </div>
+          )}
+        </div>
+      </ViewerContext.Provider>
+    )
+  }
 
   return (
     <ViewerContext.Provider value={viewerApi}>
@@ -339,14 +527,10 @@ export default function Workbench() {
 
           <main className="wb-center">
             <nav className="tabs" role="tablist">
-              {!staff ? (
-                <span className="portal-tag" title="Owner portal: see what the lender will check before you apply">
-                  <Icon name="user" size={12} /> Owner portal
-                </span>
-              ) : null}
               {tabs.map((t) => {
                 let count: number | null = null
                 if (t.id === 'objections' && challenge) count = challenge.objections.length
+                const grade = t.id === 'assessment' ? (assessment?.grade ?? kase.stats.credit_grade ?? null) : null
                 return (
                   <button
                     key={t.id}
@@ -357,6 +541,7 @@ export default function Workbench() {
                   >
                     {t.label}
                     {count !== null ? <span className="tab-count">{count}</span> : null}
+                    {grade ? <span className={`tab-count tab-grade grade-text-${grade.toLowerCase()}`}>{grade}</span> : null}
                     {t.id === 'decision' && kase.decision ? (
                       <span className="tab-check">
                         <Icon name="check" size={12} />
@@ -385,6 +570,17 @@ export default function Workbench() {
               {tab === 'cashflow' ? (
                 <CashflowView cashflow={cashflow} cashflowDone={stageDone(kase, 'cashflow')} loading={artifactLoading.cashflow} />
               ) : null}
+              {tab === 'assessment' ? (
+                <AssessmentView
+                  assessment={assessment}
+                  loading={assessmentLoading}
+                  error={assessmentError}
+                  cashflowDone={stageDone(kase, 'cashflow')}
+                  figures={figures}
+                  outlook={outlook}
+                  period={cashflow ? `${cashflow.months_covered} months` : 'in the statement period'}
+                />
+              ) : null}
               {tab === 'decision' ? (
                 <>
                   <ReadingAlertsPanel kase={kase} onCaseUpdate={setKase} />
@@ -397,21 +593,7 @@ export default function Workbench() {
             </div>
           </main>
 
-          {bp === 'mid' ? (
-            <>
-              <div className={`drawer-scrim${drawerOpen ? ' open' : ''}`} onClick={() => setDrawerOpen(false)} aria-hidden="true" />
-              <aside className={`wb-right drawer${drawerOpen ? ' open' : ''}`} ref={viewerRef} aria-label="Document viewer" aria-hidden={!drawerOpen}>
-                <button className="drawer-close icon-btn" onClick={() => setDrawerOpen(false)} aria-label="Close viewer">
-                  <Icon name="x" />
-                </button>
-                {viewer}
-              </aside>
-            </>
-          ) : (
-            <aside className="wb-right" ref={viewerRef} aria-label="Document viewer">
-              {viewer}
-            </aside>
-          )}
+          {viewerAside}
         </div>
       </div>
     </ViewerContext.Provider>

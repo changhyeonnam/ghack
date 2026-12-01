@@ -71,6 +71,24 @@ class Privacy(BaseModel):
     letter_notice: dict[str, str] = Field(default_factory=dict)
 
 
+class CreditPolicy(BaseModel):
+    """Indicative cash-flow lending policy for a market. Defaults are illustrative and lender-overridable; they size an
+    unsecured working-capital loan the way cash-flow lenders commonly do (debt-service coverage, a revenue cap and a
+    product cap), they are not a regulator's rule."""
+
+    product: str = "Unsecured working-capital loan"
+    annual_rate: float = Field(0.12, description="Indicative annual interest rate used to size instalments.")
+    tenor_months: int = 12
+    min_dscr: float = Field(1.25, description="Free cash must cover the new instalment this many times.")
+    max_revenue_share: float = Field(0.25, description="Loan cannot exceed this share of annualised business inflow.")
+    product_cap: float = Field(description="Largest amount of this product, in the market currency.")
+    min_amount: float = 0
+    round_to: float = 1
+    grade_bands: dict[str, float] = Field(default_factory=lambda: {"A": 80, "B": 65, "C": 50})
+    grade_limit_factor: dict[str, float] = Field(default_factory=lambda: {"A": 1.0, "B": 0.8, "C": 0.5, "D": 0.0})
+    reference: str = ""
+
+
 class RulePack(BaseModel):
     market: str
     name: str
@@ -88,6 +106,7 @@ class RulePack(BaseModel):
     # deposits, transfer rails, lenders and non-person payees. Extends the cash-flow classifier (tools/cashflow.py).
     statement_patterns: dict[str, list[str]] = Field(default_factory=dict)
     seasonal_peaks: list[dict[str, str]] = Field(default_factory=list, description="Festive / sales seasons {name, start, end}.")
+    credit_policy: Optional[CreditPolicy] = None
     lender: Optional[str] = Field(default=None, description="Set when a lender overlay has been applied.")
     lender_policy_version: Optional[int] = None
     published_at: Optional[str] = None
@@ -106,6 +125,7 @@ class LenderPolicy(BaseModel):
     version: int = 1
     overrides: dict[str, dict[str, Any]] = Field(default_factory=dict, description="requirement id -> {params?, severity?}")
     extra: list[Requirement] = Field(default_factory=list)
+    credit: dict[str, Any] = Field(default_factory=dict, description="CreditPolicy fields this lender sets for itself.")
     updated_at: str = Field(default_factory=utcnow_iso)
     updated_by: Optional[str] = None
 
@@ -192,6 +212,8 @@ def resolve_pack(repo: Any, market: str, lender: Optional[str] = None) -> RulePa
             elif k in _OVERRIDABLE:
                 setattr(r, k, v)
     pack.requirements += [r.model_copy(update={"party": "lender", "added_by": pol.lender}) for r in pol.extra]
+    if pol.credit and pack.credit_policy:
+        pack.credit_policy = CreditPolicy.model_validate({**pack.credit_policy.model_dump(), **pol.credit})
     return pack.model_copy(update={"lender": pol.lender, "lender_policy_version": pol.version})
 
 

@@ -265,8 +265,8 @@ export function CashflowView({ cashflow: cf, cashflowDone, loading }: Props) {
   )
 }
 
-/** Grouped bar chart in inline SVG: inflow vs outflow per month, with axis and hover values. */
-function BarChart({ rows, currency }: { rows: MonthlyRow[]; currency: string }) {
+/** Grouped bar chart in inline SVG: inflow vs outflow per month, with axis and hover values. Also used by the owner dashboard. */
+export function BarChart({ rows, currency }: { rows: MonthlyRow[]; currency: string }) {
   const [hover, setHover] = useState<number | null>(null)
   const W = 640
   const H = 220

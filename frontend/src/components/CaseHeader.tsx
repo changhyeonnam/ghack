@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom'
 import { countryFlag, countryName, formatCompact, formatCost, formatDateTime, formatDuration, formatTokens } from '../format'
 import { isSharedFromOthers } from '../api'
 import type { Case, ChallengeResult, Memo } from '../types'
+import { GradePill } from './AssessmentView'
 import { RecommendationBadge, StatusBadge } from './Badges'
 import { Icon } from './Icons'
 
@@ -92,6 +93,7 @@ export function CaseHeader({ kase, memo, challenge, onExportMemo, onOpenViewer }
               <RecommendationBadge value={memo.draft.recommendation} />
             </div>
           ) : null}
+          <GradePill grade={s.credit_grade} limit={s.credit_max_loan} currency={kase.currency} />
           {onOpenViewer ? (
             <button className="btn btn-secondary btn-sm" onClick={onOpenViewer}>
               <Icon name="eye" /> Viewer

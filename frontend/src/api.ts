@@ -9,6 +9,8 @@ import type {
   Case,
   CaseCreate,
   CashflowSummary,
+  CreditAssessment,
+  Outlook,
   ChallengeResult,
   CustomerLetter,
   DecisionRequest,
@@ -202,6 +204,11 @@ export const attestRequirement = (caseId: string, body: { requirement_id: string
   json<Case>(`/api/cases/${encodeURIComponent(caseId)}/attestations`, 'POST', body)
 export const giveConsent = (caseId: string, purposes: string[], language?: string) =>
   json<Case>(`/api/cases/${encodeURIComponent(caseId)}/consents`, 'POST', { purposes, language })
+/** Indicative credit grade and loan size. Owners get the owner view (no Challenger data), staff the lender view. */
+export const getAssessment = (caseId: string) =>
+  request<CreditAssessment>(`/api/cases/${encodeURIComponent(caseId)}/assessment`)
+/** Money in/out mix, a six-month revenue projection and what similar businesses borrowed. */
+export const getOutlook = (caseId: string) => request<Outlook>(`/api/cases/${encodeURIComponent(caseId)}/outlook`)
 export const getMarketContext = (caseId: string) => request<MarketContext>(`/api/cases/${encodeURIComponent(caseId)}/market-context`)
 export const getMarkets = () => request<MarketSummary[]>('/api/markets')
 export const getRulePack = (market: string, lender?: string | null) =>

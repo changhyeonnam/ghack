@@ -1,6 +1,6 @@
 // Who is using the app and in which portal.
 //
-// Public demo (auth mode "workspace"): no login; the visitor switches between the lender workbench and the owner
+// Public demo (auth mode "workspace"): no login; on the first visit a landing page asks for a role, then the visitor switches between the lender workbench and the owner
 // portal, and the role travels as a header. Production (auth mode "identity_platform"): an Identity Platform ID token
 // whose custom claims carry the role and the lender tenant; the API checks both on every request. Tokens live in
 // sessionStorage (cleared when the tab closes) and are refreshed through the Secure Token API.
@@ -33,15 +33,25 @@ const ROLE_KEY = 'ledgerlens.role'
 const TOKEN_KEY = 'ledgerlens.session'
 
 let config: AuthConfig | null = null
-let current: Session = { mode: 'workspace', role: readRole(), lender: null }
+// Workspace mode: the role the visitor picked on the landing page. null until they pick one (first visit), which
+// is what shows the landing page. Kept in memory as well, for browsers that block storage.
+let memoryRole: Role | null = null
+let current: Session = { mode: 'workspace', role: readRole() ?? 'underwriter', lender: null }
 
-function readRole(): Role {
+/** The role chosen on the landing page in workspace mode, or null when none has been chosen yet. */
+export function readRole(): Role | null {
   try {
     const r = localStorage.getItem(ROLE_KEY)
-    return r === 'owner' ? 'owner' : 'underwriter'
+    if (r === 'owner' || r === 'underwriter' || r === 'lender_admin') return r
+    return r === null ? memoryRole : 'underwriter'
   } catch {
-    return 'underwriter'
+    return memoryRole
   }
+}
+
+/** Workspace mode: true once the visitor has picked a role on the landing page. */
+export function roleChosen(): boolean {
+  return readRole() !== null
 }
 
 function emit() {
@@ -71,7 +81,7 @@ export function setAuthConfig(c: AuthConfig) {
     }
     current = stored && stored.idToken ? { ...stored, mode: 'identity_platform' } : { mode: 'identity_platform', role: 'owner', lender: null }
   } else {
-    current = { mode: 'workspace', role: readRole(), lender: null }
+    current = { mode: 'workspace', role: readRole() ?? 'underwriter', lender: null }
   }
   emit()
 }
@@ -80,6 +90,7 @@ export function setAuthConfig(c: AuthConfig) {
 export function setDemoRole(role: Role) {
   if (current.mode !== 'workspace') return
   current = { ...current, role }
+  memoryRole = role
   try {
     localStorage.setItem(ROLE_KEY, role)
   } catch {
@@ -88,8 +99,25 @@ export function setDemoRole(role: Role) {
   emit()
 }
 
+/** Back to the landing page: forget the chosen role (workspace mode) or sign out (Identity Platform). */
+export function switchRole() {
+  if (current.mode !== 'workspace') {
+    signOut()
+    return
+  }
+  memoryRole = null
+  try {
+    localStorage.removeItem(ROLE_KEY)
+  } catch {
+    // storage blocked: the in-memory flag is enough for this page load
+  }
+  current = { ...current }
+  emit()
+}
+
+/** Workspace mode: signed in once a role has been chosen on the landing page. Identity Platform: holds a token. */
 export function signedIn(): boolean {
-  return current.mode === 'workspace' || !!current.idToken
+  return current.mode === 'workspace' ? roleChosen() : !!current.idToken
 }
 
 export function setTokens(t: { id_token: string; refresh_token: string; expires_in: number; role: Role; lender: string | null }) {
@@ -115,7 +143,7 @@ export function signOut() {
   } catch {
     // ignore
   }
-  current = { mode: current.mode, role: current.mode === 'workspace' ? readRole() : 'owner', lender: null }
+  current = { mode: current.mode, role: current.mode === 'workspace' ? (readRole() ?? 'underwriter') : 'owner', lender: null }
   emit()
 }
 

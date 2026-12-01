@@ -532,6 +532,13 @@ export interface CaseStats {
   n_figures: number
   n_unsourced: number
   n_objections: number
+  /** Indicative pre-assessment, lender view (includes open Challenger objections). */
+  credit_grade?: CreditGrade | null
+  credit_score?: number | null
+  credit_max_loan?: number | null
+  /** Indicative pre-assessment, owner view (never uses the Challenger). */
+  owner_grade?: CreditGrade | null
+  owner_max_loan?: number | null
 }
 
 export type CaseStatus =
@@ -821,4 +828,145 @@ export interface MarketContext {
   lender_debits: { debits: number; amount: number; examples: string[] }
   seasons: Array<{ name: string; start: string; end: string; months: string[]; ratio_to_other_months: number | null; large_one_offs_in_window: Array<{ row_id: string; date: string; amount: number }> }>
   notes: string[]
+}
+
+// ---- Indicative credit assessment (GET /api/cases/{id}/assessment) ----
+export type CreditGrade = 'A' | 'B' | 'C' | 'D'
+export type AssessmentAudience = 'owner' | 'lender'
+export type AssessmentStatus = 'needs_documents' | 'processing' | 'missing_items' | 'ready_to_apply' | 'under_review' | 'decided'
+export type FactorUnit = 'ratio' | 'percent' | 'months' | 'count' | 'currency' | 'score'
+
+export interface GradeCap {
+  reason: string
+  max_grade: CreditGrade
+}
+
+export interface CreditFactor {
+  key: string
+  label: string
+  /** Points available (0 for the integrity penalty). */
+  weight: number
+  /** Points earned; negative for the integrity penalty. */
+  points: number
+  value: number | null
+  unit: FactorUnit
+  detail: string
+  figure_ids: string[]
+  tip: string | null
+}
+
+export type LoanBinding = 'cash_coverage' | 'revenue_share' | 'product_cap' | 'grade' | 'none'
+
+export interface LoanEstimate {
+  currency: string
+  eligible: boolean
+  max_amount: number
+  max_amount_if_resolved: number
+  binding: LoanBinding
+  by_cash_coverage: number
+  by_revenue_share: number
+  product_cap: number
+  grade_factor: number
+  monthly_free_cash: number
+  max_monthly_instalment: number
+  instalment_at_max: number
+  requested_amount: number | null
+  instalment_at_requested: number | null
+  requested_within_limit: boolean | null
+  /** Annual rate as a ratio, e.g. 0.11. */
+  annual_rate: number
+  tenor_months: number
+  min_dscr: number
+  product: string
+  reference: string
+}
+
+export type GapKind = 'document' | 'data' | 'integrity' | 'consent' | 'review'
+export type GapSeverity = 'blocking' | 'required' | 'advisory'
+
+export interface AssessmentGap {
+  kind: GapKind
+  severity: GapSeverity
+  title: string
+  action: string
+  requirement_id: string | null
+}
+
+export interface CreditAssessment {
+  case_id: string
+  market: string
+  market_name: string
+  currency: string
+  audience: AssessmentAudience
+  computed_at: string
+  /** False until the cash-flow stage has run. */
+  available: boolean
+  status: AssessmentStatus
+  status_label: string
+  grade: CreditGrade | null
+  score: number | null
+  uncapped_grade: CreditGrade | null
+  caps: GradeCap[]
+  factors: CreditFactor[]
+  loan: LoanEstimate | null
+  gaps: AssessmentGap[]
+  next_grade: string | null
+  integrity_checked: boolean
+  disclaimer: string
+}
+
+// ---- Owner outlook (GET /api/cases/{id}/outlook) ----
+export interface MixSlice {
+  key: string
+  label: string
+  amount: number
+  /** 0-1; slices are sorted by amount, shares sum to about 1. */
+  share: number
+}
+
+export interface ForecastPoint {
+  /** "YYYY-MM" */
+  month: string
+  /** Fitted trend for history points, the projection otherwise. */
+  expected: number
+  /** 80% band. */
+  low: number
+  high: number
+  /** Observed value for history months; null for the projection. */
+  actual: number | null
+  season: string | null
+}
+
+export interface PeerSummary {
+  source: 'synthetic_cohort' | 'synthetic_cohort_and_platform'
+  source_note: string
+  n_peers: number
+  n_platform_cases: number
+  /** 0-1 */
+  approved_share: number
+  amount_p25: number
+  amount_median: number
+  amount_p75: number
+  typical_grade: string
+  grade_mix: Partial<Record<CreditGrade, number>>
+  peer_inflow_median: number
+  /** 0-100 */
+  inflow_percentile: number
+  /** 0-100 */
+  margin_percentile: number
+  similarity: string
+}
+
+export interface Outlook {
+  case_id: string
+  market: string
+  currency: string
+  computed_at: string
+  available: boolean
+  inflow_mix: MixSlice[]
+  outflow_mix: MixSlice[]
+  forecast: ForecastPoint[]
+  forecast_next_6m_total: number
+  forecast_basis: string
+  peers: PeerSummary | null
 }

@@ -609,6 +609,21 @@ def get_readiness(case_id: str, p: Pipeline = Depends(pipe), who: Principal = De
     return rep.model_dump(mode="json")
 
 
+@app.get("/api/cases/{case_id}/assessment")
+def get_assessment(case_id: str, p: Pipeline = Depends(pipe), who: Principal = Depends(principal_dep)):
+    """Indicative credit grade (A-D) and loan size from the cash-flow model and the market's credit policy.
+    Owners get the pre-assessment without the Challenger's objections; lender staff get the full view."""
+    case = readable_case(p, case_id, who)
+    return p.assessment(case, "owner" if who.role == "owner" else "lender").model_dump(mode="json")
+
+
+@app.get("/api/cases/{case_id}/outlook")
+def get_outlook(case_id: str, p: Pipeline = Depends(pipe), who: Principal = Depends(principal_dep)):
+    """Owner dashboard data: inflow and outflow mix, a 6-month revenue projection and what similar businesses borrowed."""
+    case = readable_case(p, case_id, who)
+    return p.outlook(case).model_dump(mode="json")
+
+
 @app.get("/api/cases/{case_id}/market-context")
 def get_market_context(case_id: str, p: Pipeline = Depends(pipe), who: Principal = Depends(principal_dep)):
     from .compliance.market_context import market_context

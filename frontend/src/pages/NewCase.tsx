@@ -128,7 +128,7 @@ export default function NewCase() {
         consent_language: form.language,
       })
       setCreated(c)
-      toast.success('Case created. Now add documents.')
+      toast.success(owner ? 'Application created. Now add your documents.' : 'Case created. Now add documents.')
     } catch (err) {
       toast.error(`Could not create case: ${errorMessage(err)}`)
     } finally {
@@ -170,16 +170,21 @@ export default function NewCase() {
     void onFiles(e.dataTransfer.files)
   }
 
+  const owner = !isStaff(sess)
   const step = created ? 2 : 1
   const docs = created?.documents ?? []
 
   return (
     <div className="page">
-      <Crumbs items={[{ label: 'Portfolio', to: '/' }, { label: 'New case' }]} />
+      <Crumbs items={[{ label: owner ? 'My applications' : 'Portfolio', to: '/' }, { label: owner ? 'New application' : 'New case' }]} />
       <header className="page-head">
         <div>
-          <h1 className="page-title">New case</h1>
-          <p className="page-sub">Describe the applicant, then upload the raw documents. Intake classifies them automatically.</p>
+          <h1 className="page-title">{owner ? 'New application' : 'New case'}</h1>
+          <p className="page-sub">
+            {owner
+              ? 'Tell us about your business, upload your documents, then press Analyse. You will see your cash flow, what is missing and an indicative limit.'
+              : 'Describe the applicant, then upload the raw documents. Intake classifies them automatically.'}
+          </p>
         </div>
       </header>
 
@@ -338,7 +343,7 @@ export default function NewCase() {
             {!created ? (
               <div className="form-actions">
                 <button type="submit" className="btn btn-primary" disabled={creating}>
-                  {creating ? <Spinner small /> : null} Create case and continue
+                  {creating ? <Spinner small /> : null} {owner ? 'Create application and continue' : 'Create case and continue'}
                   {!creating ? <Icon name="chevron-right" /> : null}
                 </button>
               </div>
@@ -441,12 +446,28 @@ export default function NewCase() {
               </ul>
             ) : null}
 
-            <div className="form-actions">
-              <button className="btn btn-primary" disabled={!created} onClick={() => created && navigate(`/cases/${created.id}`)}>
-                Open workbench <Icon name="chevron-right" />
-              </button>
-              {created && docs.length === 0 ? <span className="muted small">You can also add documents later from the workbench.</span> : null}
-            </div>
+            {owner ? (
+              <div className="form-actions">
+                <button
+                  className="btn btn-primary"
+                  disabled={!created || docs.length === 0 || uploading}
+                  onClick={() => created && navigate(`/cases/${created.id}?analyse=1`)}
+                >
+                  <Icon name="play" /> Analyse my documents
+                </button>
+                <button className="btn btn-secondary" disabled={!created} onClick={() => created && navigate(`/cases/${created.id}`)}>
+                  Go to my dashboard
+                </button>
+                {created && docs.length === 0 ? <span className="muted small">Add at least one bank statement to analyse.</span> : null}
+              </div>
+            ) : (
+              <div className="form-actions">
+                <button className="btn btn-primary" disabled={!created} onClick={() => created && navigate(`/cases/${created.id}`)}>
+                  Open workbench <Icon name="chevron-right" />
+                </button>
+                {created && docs.length === 0 ? <span className="muted small">You can also add documents later from the workbench.</span> : null}
+              </div>
+            )}
           </section>
         </div>
 

@@ -692,6 +692,12 @@ class CaseStats(BaseModel):
     n_figures: int = 0
     n_unsourced: int = 0
     n_objections: int = 0
+    # Indicative pre-assessment (compliance/credit.py), refreshed after each stage and each underwriter action.
+    credit_grade: Optional[str] = None
+    credit_score: Optional[float] = None
+    credit_max_loan: Optional[float] = None
+    owner_grade: Optional[str] = None
+    owner_max_loan: Optional[float] = None
 
 
 CaseStatus = Literal["draft", "documents_uploaded", "processing", "memo_ready", "challenged", "decided", "failed"]

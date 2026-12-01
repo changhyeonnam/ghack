@@ -21,6 +21,8 @@ from .agents.explainer import run_explainer
 from .agents.extractor import run_extraction
 from .agents.intake import run_intake
 from .agents.runner import BudgetExceeded, CacheMiss
+from .compliance import credit as credit_mod
+from .compliance import outlook as outlook_mod
 from .compliance import readiness as readiness_mod
 from .compliance import retention
 from .compliance.rulepack import RulePack, normalize_market, resolve_pack
@@ -147,6 +149,51 @@ class Pipeline:
     def readiness(self, case: Case) -> readiness_mod.ReadinessReport:
         cf = self.artifact(case.id, "cashflow", CashflowSummary)
         return readiness_mod.evaluate(case, self.pack(case), extractions=self.extractions(case.id), cashflow=cf)
+
+    def assessment(self, case: Case, audience: str) -> "credit_mod.CreditAssessment":
+        """Indicative grade and loan size. The owner view never uses the Challenger's objections."""
+        cf = self.artifact(case.id, "cashflow", CashflowSummary)
+        rd = self.readiness(case)
+        ch = self.artifact(case.id, "challenge", ChallengeResult) if audience == "lender" else None
+        return credit_mod.assess(case, self.pack(case), cashflow=cf, readiness=rd, challenge=ch, audience=audience)  # type: ignore[arg-type]
+
+    def outlook(self, case: Case) -> "outlook_mod.Outlook":
+        from .compliance.market_context import market_context
+        cf = self.artifact(case.id, "cashflow", CashflowSummary)
+        pack = self.pack(case)
+        ctx = market_context(self.extractions(case.id), cf, pack) if cf else None
+        return outlook_mod.outlook(case, pack, cf, ctx, self.platform_peer_rows(pack.market, exclude=case.id))
+
+    def platform_peer_rows(self, market: str, exclude: str, limit: int = 200) -> list[tuple[float, float, Optional[float], str]]:
+        """Anonymised (inflow, margin, approved amount or None, grade) of decided cases in a market. Demo copies are skipped
+        so the synthetic demo cases never count as peers of themselves."""
+        rows: list[tuple[float, float, Optional[float], str]] = []
+        for c in self.repo.list_cases():
+            if len(rows) >= limit:
+                break
+            if c.id == exclude or c.is_demo or not c.decision or (c.market or "") != market:
+                continue
+            cf = self.artifact(c.id, "cashflow", CashflowSummary)
+            if not cf or cf.avg_monthly_business_inflow <= 0:
+                continue
+            inflow = cf.avg_monthly_business_inflow
+            ok = c.decision.outcome in ("approve", "approve_with_conditions")
+            rows.append((inflow, (inflow - cf.avg_monthly_outflow) / inflow, (c.requested_amount or c.stats.credit_max_loan) if ok else None,
+                         c.stats.credit_grade or ""))
+        return rows
+
+    def refresh_credit(self, case: Case) -> None:
+        try:
+            lender = self.assessment(case, "lender")
+            owner = self.assessment(case, "owner")
+        except Exception:  # never let the pre-assessment break a stage or a decision
+            log.exception("credit assessment failed for case %s", case.id)
+            return
+        case.stats.credit_grade = lender.grade
+        case.stats.credit_score = lender.score
+        case.stats.credit_max_loan = lender.loan.max_amount if lender.loan else None
+        case.stats.owner_grade = owner.grade
+        case.stats.owner_max_loan = owner.loan.max_amount if owner.loan else None
 
     # ------------------------------------------------------------------ cases & documents
     def create_case(self, body: CaseCreate, *, is_demo: bool = False, tags: Optional[list[str]] = None, expected: Optional[str] = None,
@@ -284,6 +331,8 @@ class Pipeline:
         new_traces = self.repo.list_traces(case.id)[traces_before:]
         st.cached = bool(new_traces) and all(t.cached for t in new_traces)
         self._refresh_stats(case, time.time() - t0, traces_before)
+        if stage in (StageName.cashflow, StageName.challenge):
+            self.refresh_credit(case)
         case.updated_at = utcnow_iso()
         self.repo.save_case(case)
         return case
@@ -374,6 +423,7 @@ class Pipeline:
                 found = True
         if not found:
             case.objection_resolutions.append(ObjectionResolution(objection_id=objection_id, status=status, note=note, by=by, at=utcnow_iso()))  # type: ignore[arg-type]
+        self.refresh_credit(case)
         case.updated_at = utcnow_iso()
         self.repo.save_case(case)
         self.audit(case.id, f"underwriter:{by or 'anonymous'}", "objection_resolved", objection_id=objection_id, status=status, note=note)

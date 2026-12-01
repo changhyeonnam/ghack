@@ -1,7 +1,7 @@
-import { useEffect, useState, type ReactNode } from 'react'
-import { Link, NavLink } from 'react-router-dom'
+import { useEffect, useRef, useState, type ReactNode } from 'react'
+import { Link, NavLink, useNavigate } from 'react-router-dom'
 import { AI_LIMIT_EVENT, getHealth } from '../api'
-import { authConfig, isStaff, setDemoRole, signOut, useSession } from '../session'
+import { authConfig, isStaff, setDemoRole, switchRole, useSession } from '../session'
 import { modelDisplayName } from '../format'
 import type { Health } from '../types'
 import { Icon, LensMark } from './Icons'
@@ -11,6 +11,7 @@ import { useTheme } from './theme'
 export function TopBar() {
   const [theme, toggleTheme] = useTheme()
   const [health, setHealth] = useState<Health | null | 'error'>(null)
+  const staff = isStaff(useSession())
 
   useEffect(() => {
     let cancelled = false
@@ -39,10 +40,10 @@ export function TopBar() {
         </Link>
         <nav className="topnav" aria-label="Primary">
           <NavLink to="/" end className={({ isActive }) => `topnav-link${isActive ? ' active' : ''}`}>
-            Portfolio
+            {staff ? 'Portfolio' : 'My applications'}
           </NavLink>
           <NavLink to="/cases/new" className={({ isActive }) => `topnav-link${isActive ? ' active' : ''}`}>
-            New case
+            {staff ? 'New case' : 'New application'}
           </NavLink>
         </nav>
         <div className="topbar-right">
@@ -76,34 +77,90 @@ export function TopBar() {
   )
 }
 
-/** Workspace (demo) mode: switch between the lender workbench and the owner portal. Identity Platform mode: the
- * role comes from the token's custom claims, so this only shows who is signed in and offers sign-out. */
+/** Workspace (demo) mode: switch between the lender workbench and the owner portal, or go back to the landing page.
+ * Identity Platform mode: the role comes from the token's custom claims, so this shows who is signed in and offers
+ * sign-out (which returns to the landing page). */
 function PortalSwitch() {
   const s = useSession()
+  const navigate = useNavigate()
   const staff = isStaff(s)
+  const [open, setOpen] = useState(false)
+  const ref = useRef<HTMLDivElement>(null)
   const label = s.role === 'owner' ? 'Business owner' : s.role === 'lender_admin' ? 'Lender admin' : 'Underwriter'
   const initials = s.role === 'owner' ? 'OW' : s.role === 'lender_admin' ? 'LA' : 'UW'
-  if (s.mode === 'workspace') {
-    return (
-      <div className="portal-switch segmented segmented-sm" role="group" aria-label="Portal">
-        <button className={`segment${staff ? ' active' : ''}`} onClick={() => setDemoRole('underwriter')} title="Lender workbench">
-          Lender
-        </button>
-        <button className={`segment${!staff ? ' active' : ''}`} onClick={() => setDemoRole('owner')} title="Owner portal">
-          Owner
-        </button>
-      </div>
-    )
-  }
   const lender = s.lender ? authConfig()?.lenders[s.lender] ?? s.lender : null
+  const workspace = s.mode === 'workspace'
+
+  useEffect(() => {
+    if (!open) return
+    const onDoc = (e: MouseEvent) => {
+      if (ref.current && !ref.current.contains(e.target as Node)) setOpen(false)
+    }
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setOpen(false)
+    }
+    document.addEventListener('mousedown', onDoc)
+    document.addEventListener('keydown', onKey)
+    return () => {
+      document.removeEventListener('mousedown', onDoc)
+      document.removeEventListener('keydown', onKey)
+    }
+  }, [open])
+
+  const onSwitch = () => {
+    setOpen(false)
+    navigate('/', { replace: true })
+    switchRole()
+  }
+
   return (
     <>
-      <div className="avatar tip tip-left" data-tip={`Signed in as ${label}${lender ? ` · ${lender}` : ''} (Identity Platform)`} aria-label={label}>
-        <span className="avatar-initials">{initials}</span>
+      {workspace ? (
+        <div className="portal-switch segmented segmented-sm" role="group" aria-label="Portal">
+          <button className={`segment${staff ? ' active' : ''}`} onClick={() => setDemoRole('underwriter')} title="Lender workbench">
+            Lender
+          </button>
+          <button className={`segment${!staff ? ' active' : ''}`} onClick={() => setDemoRole('owner')} title="Owner portal">
+            Owner
+          </button>
+        </div>
+      ) : null}
+      <div className="menu-anchor" ref={ref}>
+        <button
+          type="button"
+          className={`avatar avatar-btn${open ? ' active' : ''}`}
+          aria-haspopup="menu"
+          aria-expanded={open}
+          aria-label={`${label}${lender ? ` · ${lender}` : ''}: account menu`}
+          onClick={() => setOpen((v) => !v)}
+        >
+          <span className="avatar-initials">{initials}</span>
+        </button>
+        {open ? (
+          <div className="menu menu-right" role="menu">
+            <div className="menu-who">
+              <strong>{label}</strong>
+              <span className="muted small">{lender ? lender : workspace ? 'Demo workspace in this browser' : 'Identity Platform'}</span>
+            </div>
+            <div className="menu-sep" />
+            {workspace ? (
+              <button
+                role="menuitem"
+                className="menu-item menu-only-narrow"
+                onClick={() => {
+                  setOpen(false)
+                  setDemoRole(staff ? 'owner' : 'underwriter')
+                }}
+              >
+                <Icon name={staff ? 'user' : 'shield-check'} /> {staff ? 'Open the owner portal' : 'Open the lender workbench'}
+              </button>
+            ) : null}
+            <button role="menuitem" className="menu-item" onClick={onSwitch}>
+              <Icon name="refresh" /> {workspace ? 'Switch role' : 'Sign out and switch role'}
+            </button>
+          </div>
+        ) : null}
       </div>
-      <button type="button" className="btn btn-sm btn-ghost" onClick={() => signOut()}>
-        Sign out
-      </button>
     </>
   )
 }
