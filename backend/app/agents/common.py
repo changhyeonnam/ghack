@@ -134,9 +134,19 @@ def thumbnail_part(repo: Repository, case: Case, d: DocumentMeta, settings: Opti
     return [types.Part.from_text(text=f"doc_id={d.doc_id} filename={d.filename} pages={d.pages}"), types.Part.from_bytes(data=b, mime_type="image/jpeg")]
 
 
+SUPPORTING_KINDS = {"business_registration", "business_permit", "tax_registration", "tax_assessment", "tax_clearance",
+                    "financial_statement", "e_invoice"}
+
+
+def llm_documents(case: Case) -> list:
+    """Documents the cash-flow models read. Registration and tax certificates only feed the market checklist."""
+    return [d for d in case.documents if not d.supporting]
+
+
 def inventory_text(case: Case) -> str:
-    lines = [f"DOCUMENT INVENTORY ({len(case.documents)} files)"]
-    for d in case.documents:
+    docs = llm_documents(case)
+    lines = [f"DOCUMENT INVENTORY ({len(docs)} files)"]
+    for d in docs:
         lines.append(f"- {d.doc_id}: {d.filename} | type={d.doc_type.value if d.doc_type else '?'} | pages={d.pages} | language={d.language or '?'}"
                      + (f" | flags={','.join(f.value for f in flags)}" if (flags := [f for f in d.quality_flags if f.value not in _HIDDEN_FLAGS]) else ""))
     return "\n".join(lines)

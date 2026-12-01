@@ -13,7 +13,7 @@ from ..storage import Repository
 from ..tools.checks import find_unsourced_numerals
 from ..tools.sector_benchmark import lookup_sector_benchmark
 from . import prompts
-from .common import DEMO_DATASET_NOTE, FIG_TOKEN, case_facts, catalog_text, extraction_digest, inventory_text
+from .common import DEMO_DATASET_NOTE, FIG_TOKEN, case_facts, catalog_text, extraction_digest, inventory_text, llm_documents
 from .runner import AgentSpec, CacheMiss, run_agent
 
 log = logging.getLogger("ledgerlens.analyst")
@@ -75,7 +75,7 @@ def assemble_memo(case: Case, draft: MemoDraft, catalog: list[Figure], model: st
 
 async def run_analyst(case: Case, *, cashflow: CashflowSummary, extractions: list[DocumentExtraction], intake: IntakeResult | None,
                       repo: Repository, settings: Settings, mock_context: dict[str, Any]) -> Memo:
-    docs = {d.doc_id: d for d in case.documents}
+    docs = {d.doc_id: d for d in llm_documents(case)}
     bench = lookup_sector_benchmark(case.sector, case.country)
     bench_txt = ("SECTOR REFERENCE (illustrative): " + f"typical monthly revenue band {bench.get('monthly_revenue_band')} {bench.get('currency') or ''}; "
                  f"gross margin {bench.get('gross_margin')}; seasonality: {bench.get('seasonality')}; cash share: {bench.get('cash_share')}")

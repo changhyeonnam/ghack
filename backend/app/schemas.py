@@ -578,6 +578,8 @@ class DocumentMeta(BaseModel):
     quality_flags: list[QualityFlag] = Field(default_factory=list)
     # --- compliance / privacy / OCR (filled by deterministic steps, never by an LLM) ---
     declared_kind: Optional[str] = Field(default=None, description="Evidence kind the uploader declared, e.g. business_registration.")
+    supporting: bool = Field(default=False, description="Registration or tax certificate: checked by keyword for the market checklist, "
+                                                        "never sent to the cash-flow models.")
     evidence_kinds: list[str] = Field(default_factory=list, description="Evidence kinds detected from text in the market's languages.")
     privacy: Optional["DocumentPrivacy"] = None
     page_quality: list["PageQuality"] = Field(default_factory=list)
@@ -738,6 +740,8 @@ class Case(BaseModel):
     decision: Optional[Decision] = None
     objection_resolutions: list[ObjectionResolution] = Field(default_factory=list)
     is_demo: bool = False
+    application_date: Optional[str] = Field(default=None, description="ISO date the application was filed; document age is measured "
+                                                                      "from it (demo cases carry their synthetic filing date).")
     demo_expected_outcome: Optional[str] = None
     tags: list[str] = Field(default_factory=list)
     # Browser workspace that owns the case (X-LedgerLens-Workspace). None = shared/legacy case.

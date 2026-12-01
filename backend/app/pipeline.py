@@ -33,6 +33,7 @@ from .security.privacy import scan_document, secret_for
 from .verification import merge_alerts, verify_case
 from .feedback import compute_priorities, load_priorities
 from .llm.groundtruth import GroundTruth, load_manifests, load_past_index
+from .agents.common import SUPPORTING_KINDS
 from .schemas import (
     AuditEntry, Case, CaseCreate, CashflowSummary, ChallengeResult, ConsentRecord, CustomerLetter, Decision, DocType, DocumentExtraction,
     DocumentMeta, IntakeResult, Memo, Objection, ObjectionResolution, ReadingAlert, SecurityFinding, Severity, SourceRef, StageName, utcnow_iso,
@@ -280,7 +281,10 @@ class Pipeline:
         if not self.repo.has_blob(path):
             self.repo.put_blob(path, data, mime)
         meta = DocumentMeta(doc_id=doc_id, filename=Path(filename).name, mime_type=mime, size_bytes=len(data), pages=pages,
-                            sha256=sha, storage_path=path, page_hashes=list(hashes), declared_kind=declared_kind)
+                            sha256=sha, storage_path=path, page_hashes=list(hashes), declared_kind=declared_kind,
+                            supporting=declared_kind in SUPPORTING_KINDS)
+        if meta.supporting:
+            meta.doc_type = DocType.other
         case.documents.append(meta)
         case.status = "documents_uploaded" if case.status == "draft" else case.status
         case.updated_at = utcnow_iso()
@@ -595,10 +599,20 @@ class Pipeline:
                               consent_purposes=["assessment", "credit_bureau"])
             case = self.create_case(body, is_demo=True, tags=["synthetic", tag], expected=m.get("expected_outcome"), workspace=workspace,
                                     owner_uid=owner_uid)
+            # A/B/C were generated before filing dates were recorded: their statements end in mid-2026.
+            case.application_date = m.get("application_date") or "2026-07-06"
             for d in m["documents"]:
                 p = Path(m["_dir"]) / "docs" / d["filename"]
                 if p.exists():
-                    self.add_document(case, d["filename"], p.read_bytes())
+                    self.add_document(case, d["filename"], p.read_bytes(), declared_kind=d.get("declared_kind"))
+            # Registration and tax certificates added after the recorded runs go last, so the documents the models read
+            # keep their ids and their recorded answers still replay.
+            extra = Path(self.settings.synth_dir) / "supporting" / sid / "manifest_extra.json"
+            if extra.exists():
+                for d in json.loads(extra.read_text("utf-8")).get("documents", []):
+                    p = extra.parent / d["filename"]
+                    if p.exists():
+                        self.add_document(case, d["filename"], p.read_bytes(), declared_kind=d.get("declared_kind"))
             self.repo.save_case(case)
             created.append(case.id)
         return created

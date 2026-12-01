@@ -170,7 +170,7 @@ def _evaluate_one(r: Requirement, progs: set[str], docs_of: Any, consents: set[s
             problems.append(f"{covered} of {need} months covered")
         if missing_m:
             problems.append(f"gaps: {', '.join(missing_m)}")
-        age_ref = _d(case.created_at[:10]) or today
+        age_ref = _d((case.application_date or case.created_at)[:10]) or today
         if end and (age_ref - end).days > max_age:
             problems.append(f"latest statement ends {end.isoformat()}, more than {max_age} days before the application")
         if problems:
@@ -197,7 +197,7 @@ def _evaluate_one(r: Requirement, progs: set[str], docs_of: Any, consents: set[s
         if not dates:
             return ReadinessItem(**base, status="needs_review", message=f"No dated evidence yet; {need} months required.", owner_action=r.owner_hint)
         start = min(dates)
-        months = _months_between(start, _d(case.created_at[:10]) or today)
+        months = _months_between(start, _d((case.application_date or case.created_at)[:10]) or today)
         if months >= need:
             return ReadinessItem(**base, status="met", message=f"Trading evidenced since {start.isoformat()} ({months} months).")
         reg_docs = docs_of(["business_registration"])
