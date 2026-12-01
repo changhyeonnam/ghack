@@ -83,21 +83,7 @@ export function OwnerDashboard({
   const step = ownerStep(status)
   const allDone = status === 'ready_to_apply' || status === 'under_review' || status === 'decided'
 
-  return (
-    <div className="owner-dash">
-      <input
-        ref={fileInput}
-        type="file"
-        multiple
-        hidden
-        accept=".pdf,.jpg,.jpeg,.png,.webp"
-        onChange={(e) => {
-          if (e.target.files && e.target.files.length > 0) onUpload(Array.from(e.target.files))
-          e.target.value = ''
-        }}
-      />
-
-      {/* 1. Status strip */}
+  const statusStrip = (
       <section className={`panel status-strip${allDone ? ' is-ready' : ''}`} aria-label="Application status">
         <ol className="owner-steps">
           {STEPS.map((label, i) => {
@@ -162,8 +148,26 @@ export function OwnerDashboard({
           </div>
         ) : null}
       </section>
+  )
 
-      {/* 2. Hero cards */}
+  return (
+    <div className="owner-dash">
+      <input
+        ref={fileInput}
+        type="file"
+        multiple
+        hidden
+        accept=".pdf,.jpg,.jpeg,.png,.webp"
+        onChange={(e) => {
+          if (e.target.files && e.target.files.length > 0) onUpload(Array.from(e.target.files))
+          e.target.value = ''
+        }}
+      />
+
+      {/* Status strip: first while there are no numbers yet, after the three key blocks once there are */}
+      {!(a && a.available) ? statusStrip : null}
+
+      {/* The three things an owner reads first: what I can borrow, what similar businesses borrowed, my money */}
       {assessmentLoading && !a ? (
         <HeroSkeleton />
       ) : !a || !a.available ? (
@@ -171,11 +175,11 @@ export function OwnerDashboard({
           <EmptyState
             icon={assessmentError ? 'alert-circle' : 'layers'}
             tone={assessmentError ? 'bad' : undefined}
-            title={assessmentError ? 'Your assessment could not be loaded' : 'Your grade and limit appear here'}
+            title={assessmentError ? 'Your assessment could not be loaded' : 'How much you could borrow appears here'}
             hint={
               assessmentError ??
               (busy
-                ? 'We are reading every page and building your monthly cash flow. Your grade and limit appear as soon as that is done.'
+                ? 'We are reading every page and building your monthly cash flow. Your loan estimate appears as soon as that is done.'
                 : kase.documents.length > 0 && ownerDone
                   ? 'We could not find complete months in your bank statements. Upload your bank statement as a PDF from your bank app, then press Analyse again.'
                   : 'Upload at least one bank statement and press Analyse. We read every page, build your monthly cash flow, and check it against your country’s lending rules.')
@@ -194,15 +198,33 @@ export function OwnerDashboard({
           />
         </section>
       ) : (
-        <HeroCards a={a} />
+        <>
+          <div className="owner-priority">
+            <LoanCard a={a} onGaps={() => gapsRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' })} />
+            <section className="panel priority-card">
+              <div className="hero-label">What businesses like yours borrowed</div>
+              {outlookLoading && !outlook ? (
+                <Skeleton w="100%" h={140} radius={8} className="mt-3" />
+              ) : outlook?.peers ? (
+                <PeersCard peers={outlook.peers} currency={outlook.currency} ownLimit={a.loan?.eligible ? a.loan.max_amount : null} />
+              ) : (
+                <p className="muted small">No comparison group for {a.market_name} yet.</p>
+              )}
+            </section>
+          </div>
+          {outlookLoading && !outlook ? (
+            <OutlookSkeleton />
+          ) : outlook && outlook.available && (outlook.inflow_mix.length > 0 || outlook.outflow_mix.length > 0) ? (
+            <section className="panel">
+              <div className="panel-head">
+                <h3 className="panel-title">Your money</h3>
+              </div>
+              <MoneyPie outlook={outlook} period={cashflow ? `${cashflow.months_covered} months` : 'in the statement period'} monthlySurplus={a.loan?.monthly_free_cash ?? null} />
+            </section>
+          ) : null}
+          {statusStrip}
+        </>
       )}
-
-      {/* 2b. Outlook: money mix, projection, peers */}
-      {outlookLoading && !outlook ? (
-        <OutlookSkeleton />
-      ) : outlook && outlook.available ? (
-        <OutlookSections outlook={outlook} period={cashflow ? `${cashflow.months_covered} months` : 'in the statement period'} ownLimit={a?.loan?.eligible ? a.loan.max_amount : null} />
-      ) : null}
 
       {/* 3. Gaps */}
       {a && (a.gaps.length > 0 || a.next_grade) ? (
@@ -404,73 +426,45 @@ function AnalyseProgress({ kase, since }: { kase: Case; since: number | null }) 
   )
 }
 
-function HeroCards({ a }: { a: CreditAssessment }) {
+function LoanCard({ a, onGaps }: { a: CreditAssessment; onGaps: () => void }) {
   const loan = a.loan
   return (
-    <section className="hero-cards" aria-label="Your indicative grade and limit">
-      <div className="hero-card">
-        <div className="hero-label">Indicative grade</div>
-        <div className="hero-grade">
-          <GradeBadge grade={a.grade} size="xl" />
-          <div>
-            <div className="hero-score mono">
-              {a.score === null ? '—' : formatPoints(a.score)} <span className="muted">/ 100</span>
-            </div>
-            {a.grade ? <div className="muted small">{GRADE_MEANING[a.grade]}</div> : null}
+    <section className="panel priority-card loan-card" aria-label="How much you could borrow">
+      <div className="hero-label">How much you could borrow</div>
+      {!loan ? (
+        <div className="muted">No lending policy is set up for {a.market_name} yet.</div>
+      ) : loan.eligible ? (
+        <>
+          <div className="loan-amount mono">{formatCompact(loan.max_amount, loan.currency)}</div>
+          <div className="muted">
+            ≈ <span className="mono">{formatCompact(loan.instalment_at_max, loan.currency)}</span> a month over {loan.tenor_months} months at {formatRate(loan.annual_rate)}
           </div>
+        </>
+      ) : (
+        <>
+          <div className="loan-amount muted">Not eligible yet</div>
+          <div className="small warn-text">Your current records do not support a loan. See what to fix below.</div>
+        </>
+      )}
+      {loan && loan.max_amount_if_resolved > loan.max_amount ? (
+        <button type="button" className="loan-upside" onClick={onGaps}>
+          <Icon name="spark" size={14} />
+          <span>
+            Up to <strong className="mono">{formatCompact(loan.max_amount_if_resolved, loan.currency)}</strong> once the missing items are done
+          </span>
+          <Icon name="chevron-right" size={14} />
+        </button>
+      ) : null}
+      {loan?.eligible ? <RequestedVsLimit loan={loan} /> : null}
+      <div className="loan-grade">
+        <GradeBadge grade={a.grade} size="md" />
+        <div>
+          <div className="small">
+            Grade <strong>{a.grade ?? '—'}</strong> · <span className="mono">{a.score === null ? '—' : formatPoints(a.score)}</span> / 100
+            {a.grade ? <span className="muted"> · {GRADE_MEANING[a.grade]}</span> : null}
+          </div>
+          <CapsNote a={a} />
         </div>
-        <CapsNote a={a} />
-      </div>
-
-      <div className="hero-card">
-        <div className="hero-label">Indicative loan limit</div>
-        {!loan ? (
-          <div className="muted">No lending policy is set up for {a.market_name} yet.</div>
-        ) : loan.eligible ? (
-          <>
-            <div className="hero-amount mono">{formatCompact(loan.max_amount, loan.currency)}</div>
-            <div className="muted small">
-              ≈ <span className="mono">{formatCompact(loan.instalment_at_max, loan.currency)}</span>/month over {loan.tenor_months} months at {formatRate(loan.annual_rate)}
-            </div>
-            {loan.max_amount_if_resolved > loan.max_amount ? (
-              <div className="accent-text small hero-upside">
-                <Icon name="spark" size={12} /> Up to <span className="mono">{formatCompact(loan.max_amount_if_resolved, loan.currency)}</span> once the missing items are done
-              </div>
-            ) : null}
-            <RequestedVsLimit loan={loan} />
-          </>
-        ) : (
-          <>
-            <div className="hero-amount muted">Not eligible yet</div>
-            <div className="small warn-text">Not eligible yet — see what to fix below.</div>
-            {loan.max_amount_if_resolved > 0 ? (
-              <div className="accent-text small hero-upside">
-                <Icon name="spark" size={12} /> Up to <span className="mono">{formatCompact(loan.max_amount_if_resolved, loan.currency)}</span> once the missing items are done
-              </div>
-            ) : null}
-          </>
-        )}
-      </div>
-
-      <div className="hero-card">
-        <div className="hero-label">Monthly cash surplus</div>
-        {loan ? (
-          <>
-            <div className={`hero-amount mono ${loan.monthly_free_cash > 0 ? '' : 'bad'}`}>{formatCompact(loan.monthly_free_cash, loan.currency)}</div>
-            <div className="muted small">What your business keeps in an average month after all money going out.</div>
-            <div className="small hero-dscr">
-              Lenders here want it to cover the instalment <span className="mono">{loan.min_dscr}×</span>
-              {loan.max_monthly_instalment > 0 ? (
-                <span className="muted">
-                  {' '}
-                  — so up to <span className="mono">{formatCompact(loan.max_monthly_instalment, loan.currency)}</span>/month
-                </span>
-              ) : null}
-            </div>
-          </>
-        ) : (
-          <div className="muted">—</div>
-        )}
       </div>
     </section>
   )
@@ -556,34 +550,5 @@ export function OwnerCaseHeader({ kase, assessment, onOpenViewer }: { kase: Case
         </div>
       </div>
     </header>
-  )
-}
-
-function OutlookSections({ outlook, period, ownLimit }: { outlook: Outlook; period: string; ownLimit: number | null }) {
-  const cur = outlook.currency
-  const hasMix = outlook.inflow_mix.length > 0 || outlook.outflow_mix.length > 0
-  return (
-    <>
-      {hasMix ? (
-        <section className="panel">
-          <div className="panel-head">
-            <h3 className="panel-title">Your money at a glance</h3>
-          </div>
-          <MoneyPie outlook={outlook} period={period} />
-        </section>
-      ) : null}
-
-
-      <section className="panel">
-        <div className="panel-head">
-          <h3 className="panel-title">Businesses like yours</h3>
-        </div>
-        {outlook.peers ? (
-          <PeersCard peers={outlook.peers} currency={cur} ownLimit={ownLimit} />
-        ) : (
-          <p className="muted small">No comparison group for this market yet.</p>
-        )}
-      </section>
-    </>
   )
 }

@@ -6177,3 +6177,21 @@ html[data-theme='dark'] {
 .other-market-btn { display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px; border-radius: 999px; cursor: pointer;
   border: 1px solid var(--border-strong); background: var(--surface); color: var(--text); font: inherit; }
 .other-market-btn:hover { border-color: var(--accent); }
+
+/* ---- owner priorities: loan, peers, money ---- */
+.owner-priority { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--s-4); margin-bottom: var(--s-4); }
+.priority-card { margin: 0; display: flex; flex-direction: column; gap: 10px; }
+.loan-card { border: 1.5px solid var(--accent); }
+.loan-amount { font-size: 44px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.05; color: var(--text); }
+.loan-upside { display: inline-flex; align-items: center; gap: 8px; align-self: flex-start; padding: 8px 12px; border-radius: 8px;
+  border: 1px solid var(--accent); background: var(--accent-soft); color: var(--accent-text); font: inherit; font-size: 13px; cursor: pointer; }
+.loan-upside:hover { background: var(--surface); }
+.loan-grade { display: flex; gap: 12px; align-items: flex-start; margin-top: auto; padding-top: 12px; border-top: 1px solid var(--border); }
+.mp-fact.is-key { border-color: var(--good); background: var(--good-soft); }
+.mp-fact.is-key .mp-fact-value { color: var(--good-text, var(--good)); font-size: 20px; }
+.mp-fact.is-bad { border-color: var(--bad); background: var(--bad-soft); }
+@media (max-width: 900px) { .owner-priority { grid-template-columns: 1fr; } .loan-amount { font-size: 36px; } }
+
+.owner-priority > .panel { margin-top: 0; }
+.peers-big { font-size: 44px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.05; color: var(--text); }
+@media (max-width: 900px) { .peers-big { font-size: 36px; } }

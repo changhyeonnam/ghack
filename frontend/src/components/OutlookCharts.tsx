@@ -143,7 +143,7 @@ export function MoneyMix({ outlook, period }: { outlook: Outlook; period: string
 }
 
 /** One large pie: money in or money out (toggle), with the two numbers an owner reads first. */
-export function MoneyPie({ outlook, period }: { outlook: Outlook; period: string }) {
+export function MoneyPie({ outlook, period, monthlySurplus }: { outlook: Outlook; period: string; monthlySurplus?: number | null }) {
   const [side, setSide] = useState<'in' | 'out'>('in')
   const slices = side === 'in' ? outlook.inflow_mix : outlook.outflow_mix
   const cur = outlook.currency
@@ -166,6 +166,13 @@ export function MoneyPie({ outlook, period }: { outlook: Outlook; period: string
       </div>
       <Donut big title="" slices={slices} currency={cur} period={period} ariaLabel={side === 'in' ? 'Money in by source' : 'Money out by kind'} />
       <div className="money-pie-facts">
+        {monthlySurplus !== undefined && monthlySurplus !== null ? (
+          <div className={`mp-fact is-key${monthlySurplus > 0 ? '' : ' is-bad'}`}>
+            <span className="mp-fact-label">You keep each month</span>
+            <span className="mp-fact-value mono">{formatCurrency(monthlySurplus, cur)}</span>
+            <span className="muted small">Average money in minus money out. Lenders size your loan from this.</span>
+          </div>
+        ) : null}
         <div className="mp-fact">
           <span className="mp-fact-label">{side === 'in' ? 'Total money in' : 'Total money out'}</span>
           <span className="mp-fact-value mono">{formatCurrency(total, cur)}</span>
@@ -335,8 +342,9 @@ export function PeersCard({ peers, currency, ownLimit }: { peers: PeerSummary; c
       </div>
 
       <div className="peers-head">
+        <div className="peers-big mono">{formatCompact(peers.amount_median, currency)}</div>
         <div className="peers-headline">
-          Similar businesses borrowed <strong className="mono">{formatCompact(peers.amount_median, currency)}</strong>
+          Typical loan of similar businesses
           <span className="muted">
             {' '}
             (most between <span className="mono">{formatCompact(peers.amount_p25, currency)}</span> and{' '}
