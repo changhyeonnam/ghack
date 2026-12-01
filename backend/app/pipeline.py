@@ -62,6 +62,8 @@ class Pipeline:
         self.settings = settings
         self._locks: dict[str, asyncio.Lock] = {}
         self._gt: Optional[GroundTruth] = None
+        self._facts: dict[str, tuple[int, tuple[str, ...]]] = {}
+        self._stored: set[str] = set()
 
     # ------------------------------------------------------------------ utils
     def lock(self, case_id: str) -> asyncio.Lock:
@@ -189,8 +191,9 @@ class Pipeline:
         pages, hashes = self._doc_facts_stored(sha, data, mime)
         if pages > self.settings.max_pages_per_document:
             raise PipelineError(f"{filename} has {pages} pages; the limit is {self.settings.max_pages_per_document}")
-        if not self.repo.has_blob(path):
+        if path not in self._stored and not self.repo.has_blob(path):  # every demo copy shares one stored blob
             self.repo.put_blob(path, data, mime)
+        self._stored.add(path)
         meta = DocumentMeta(doc_id=doc_id, filename=Path(filename).name, mime_type=mime, size_bytes=len(data), pages=pages,
                             sha256=sha, storage_path=path, page_hashes=list(hashes), declared_kind=declared_kind)
         case.documents.append(meta)
@@ -201,16 +204,20 @@ class Pipeline:
     def _doc_facts_stored(self, sha: str, data: bytes, mime: str) -> tuple[int, tuple[str, ...]]:
         """Page count and perceptual hashes, stored by content so a cold instance does not re-render every demo page
         (seeding the demo copies on a fresh Cloud Run instance took ~50 s without this)."""
+        if sha in self._facts:
+            return self._facts[sha]
         key = f"facts/{sha}.json"
         raw = self.repo.get_blob(key)
         if raw:
             try:
                 d = json.loads(raw)
-                return int(d["pages"]), tuple(d["hashes"])
+                self._facts[sha] = (int(d["pages"]), tuple(d["hashes"]))
+                return self._facts[sha]
             except (ValueError, KeyError):
                 pass
         pages, hashes = _doc_facts(sha, data, mime)
         self.repo.put_blob(key, json.dumps({"pages": pages, "hashes": list(hashes)}).encode(), "application/json")
+        self._facts[sha] = (pages, hashes)
         return pages, hashes
 
     def remove_document(self, case: Case, doc_id: str) -> None:

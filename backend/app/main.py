@@ -407,6 +407,7 @@ def delete_case(case_id: str, p: Pipeline = Depends(pipe), who: Principal = Depe
     if case.status == "decided" and who.mode == "identity_platform":
         raise HTTPException(409, "decided cases follow the retention schedule")
     retention.purge_case(p.repo, case, p.repo.list_cases())
+    p._stored.clear()  # purged blobs must be re-uploaded if the same file comes back
     p.repo.delete_case(case_id)
     return {"deleted": True}
 
@@ -727,6 +728,7 @@ def purge(dry_run: bool = True, p: Pipeline = Depends(pipe), who: Optional[Princ
     for c in due:
         out.append(retention.purge_case(p.repo, c, cases))
         p.audit(c.id, "system", "retention_purged", until=c.retention_until)
+    p._stored.clear()
     return {"dry_run": False, "purged": out}
 
 
