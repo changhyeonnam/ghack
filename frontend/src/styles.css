@@ -6275,3 +6275,10 @@ html[data-theme='dark'] {
 @media (max-width: 899px) { .landing-built { grid-template-columns: minmax(0, 1fr); } }
 
 .tabs .tab { white-space: nowrap; }
+/* Lender tab bar: the main tabs in a row, the rest behind a "more" menu. */
+.tabs-more { position: relative; display: flex; }
+.tabs-more-btn { padding: 0 10px; }
+.tabs-more-btn.active-more { color: var(--text); }
+.tabs-more-menu { position: absolute; top: calc(100% + 4px); right: 0; min-width: 160px; padding: 4px; background: var(--surface); border: 1px solid var(--border); border-radius: 10px; box-shadow: var(--shadow-2); display: flex; flex-direction: column; z-index: 30; }
+.tabs-more-item { text-align: left; padding: 8px 10px; border-radius: 6px; font: inherit; color: var(--text); background: none; border: 0; cursor: pointer; }
+.tabs-more-item:hover, .tabs-more-item:focus-visible { background: var(--surface-3); }

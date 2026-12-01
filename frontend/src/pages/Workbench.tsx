@@ -59,6 +59,52 @@ const OWNER_TABS: Array<{ id: Tab; label: string }> = [
   { id: 'privacy', label: 'Privacy' },
 ]
 
+// Lender tabs shown in the bar; the rest open from the "more" menu (the open tab always stays visible).
+const PRIMARY_TABS = new Set<Tab>(['memo', 'objections', 'assessment', 'integrity', 'decision'])
+
+function MoreTabs({ tabs, onPick }: { tabs: Array<{ id: Tab; label: string }>; onPick: (t: Tab) => void }) {
+  const [open, setOpen] = useState(false)
+  const ref = useRef<HTMLDivElement>(null)
+  useEffect(() => {
+    if (!open) return
+    const close = (e: MouseEvent | KeyboardEvent) => {
+      if (e instanceof KeyboardEvent ? e.key === 'Escape' : !ref.current?.contains(e.target as Node)) setOpen(false)
+    }
+    document.addEventListener('mousedown', close)
+    document.addEventListener('keydown', close)
+    return () => {
+      document.removeEventListener('mousedown', close)
+      document.removeEventListener('keydown', close)
+    }
+  }, [open])
+  if (tabs.length === 0) return null
+  return (
+    <div className="tabs-more" ref={ref}>
+      <button type="button" className={`tab tabs-more-btn${open ? ' active-more' : ''}`} aria-haspopup="menu" aria-expanded={open} aria-label="More tabs" title="More tabs" onClick={() => setOpen((v) => !v)}>
+        <Icon name="more" />
+      </button>
+      {open ? (
+        <div className="tabs-more-menu" role="menu">
+          {tabs.map((t) => (
+            <button
+              key={t.id}
+              type="button"
+              role="menuitem"
+              className="tabs-more-item"
+              onClick={() => {
+                setOpen(false)
+                onPick(t.id)
+              }}
+            >
+              {t.label}
+            </button>
+          ))}
+        </div>
+      ) : null}
+    </div>
+  )
+}
+
 const POLL_MS = 2000
 
 function stageDone(c: Case | null, name: StageName): boolean {
@@ -548,7 +594,7 @@ export default function Workbench() {
 
           <main className="wb-center">
             <nav className="tabs" role="tablist">
-              {tabs.map((t) => {
+              {(staff ? tabs.filter((t) => PRIMARY_TABS.has(t.id) || t.id === tab) : tabs).map((t) => {
                 let count: number | null = null
                 if (t.id === 'objections' && challenge) count = challenge.objections.length
                 if (t.id === 'integrity' && redTeam) count = redTeam.signals.length
@@ -572,6 +618,7 @@ export default function Workbench() {
                   </button>
                 )
               })}
+              {staff ? <MoreTabs tabs={tabs.filter((t) => !PRIMARY_TABS.has(t.id) && t.id !== tab)} onPick={setTab} /> : null}
             </nav>
             <div className={`tab-panel panel-${tab}`}>
               {tab === 'memo' ? (
