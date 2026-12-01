@@ -194,12 +194,16 @@ def _evaluate_one(r: Requirement, progs: set[str], docs_of: Any, consents: set[s
             months = int(a.value)
             st = "met" if months >= need else "problem"
             return ReadinessItem(**base, status=st, message=f"{months} months confirmed by {a.by}.")
+        reg = _d(case.registered_since) if case.registered_since and docs_of(["business_registration"]) else None
+        if reg:
+            dates.append(reg)
         if not dates:
             return ReadinessItem(**base, status="needs_review", message=f"No dated evidence yet; {need} months required.", owner_action=r.owner_hint)
         start = min(dates)
         months = _months_between(start, _d((case.application_date or case.created_at)[:10]) or today)
         if months >= need:
-            return ReadinessItem(**base, status="met", message=f"Trading evidenced since {start.isoformat()} ({months} months).")
+            src = "registered" if reg and start == reg else "trading evidenced"
+            return ReadinessItem(**base, status="met", message=f"{src.capitalize()} since {start.isoformat()} ({months} months).")
         reg_docs = docs_of(["business_registration"])
         return ReadinessItem(**base, status="needs_review" if reg_docs else "problem",
                              message=f"Documents only evidence {months} months (since {start.isoformat()}); {need} required."

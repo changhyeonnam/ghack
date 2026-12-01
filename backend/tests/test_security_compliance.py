@@ -349,6 +349,7 @@ def test_each_lender_tenant_gets_its_own_demo_copies(client):  # noqa: F811
     b = {"X-LedgerLens-Workspace": "tenant-ws-000001", "X-LedgerLens-Lender": "bank-b"}
     ca = client.post("/api/demo/seed", headers=a).json()["cases"]
     cb = client.post("/api/demo/seed", headers=b).json()["cases"]
-    assert len(ca) == 3 and len(cb) == 3 and not set(ca) & set(cb)
+    n = len(list(SYNTH.glob("*/manifest.json")))  # one copy of every synthetic case
+    assert n >= 3 and len(ca) == n and len(cb) == n and not set(ca) & set(cb)
     assert set(client.post("/api/demo/seed", headers=b).json()["cases"]) == set(cb)
     assert {client.get(f"/api/cases/{i}", headers=b).json()["lender"] for i in cb} == {"bank-b"}

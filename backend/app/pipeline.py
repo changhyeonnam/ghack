@@ -34,6 +34,7 @@ from .verification import merge_alerts, verify_case
 from .feedback import compute_priorities, load_priorities
 from .llm.groundtruth import GroundTruth, load_manifests, load_past_index
 from .agents.common import SUPPORTING_KINDS
+from .integrity.gov_records import demo_record
 from .schemas import (
     AuditEntry, Case, CaseCreate, CashflowSummary, ChallengeResult, ConsentRecord, CustomerLetter, Decision, DocType, DocumentExtraction,
     DocumentMeta, IntakeResult, Memo, Objection, ObjectionResolution, ReadingAlert, SecurityFinding, Severity, SourceRef, StageName, utcnow_iso,
@@ -169,7 +170,8 @@ class Pipeline:
         cf = cf if cf is not None else self.artifact(case.id, "cashflow", CashflowSummary)
         exs = exs if exs is not None else self.extractions(case.id)
         names = [case.business_name] + [x.bank_statement.account_holder for x in exs if x.bank_statement and x.bank_statement.account_holder]
-        rep = check(case.id, case.currency, names, exs, cf, self.gov_record(case), self.other_applicants(case))
+        rep = check(case.id, case.currency, names, exs, cf, self.gov_record(case), self.other_applicants(case),
+                    patterns=self.pack(case).statement_patterns)
         return rep
 
     def other_applicants(self, case: Case, limit: int = 300) -> dict[str, list[str]]:
@@ -601,6 +603,8 @@ class Pipeline:
                                     owner_uid=owner_uid)
             # A/B/C were generated before filing dates were recorded: their statements end in mid-2026.
             case.application_date = m.get("application_date") or "2026-07-06"
+            g = demo_record(self.settings.synth_dir, sid, body.country or "")
+            case.registered_since = g.registered_since if g else None
             for d in m["documents"]:
                 p = Path(m["_dir"]) / "docs" / d["filename"]
                 if p.exists():

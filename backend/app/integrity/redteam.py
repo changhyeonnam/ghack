@@ -23,7 +23,7 @@ from typing import Literal, Optional
 from pydantic import BaseModel, Field
 
 from ..schemas import CashflowSummary, DocumentExtraction, SourceRef
-from ..tools.cashflow import _norm, _tokens, flatten_transactions
+from ..tools.cashflow import MarketPatterns, _norm, _tokens, flatten_transactions
 from .gov_records import GovRecord
 
 Kind = Literal["GOV_GAP", "CIRCULAR", "INFORMAL", "OFF_BOOK"]
@@ -77,9 +77,9 @@ class RedTeamReport(BaseModel):
     summary: str = ""
 
 
-def _is_person(name: str) -> bool:
+def _is_person(name: str, mp: Optional[MarketPatterns] = None) -> bool:
     n = _norm(name)
-    if not n or ORG_RE.search(n) or EXPENSE_RE.search(n):
+    if not n or ORG_RE.search(n) or EXPENSE_RE.search(n) or (mp and mp.hit("non_person", n)):
         return False
     toks = [t for t in re.split(r"[^A-Z]+", n) if t]
     return 2 <= len(toks) <= 5
@@ -104,7 +104,9 @@ def _months(a: str, b: str) -> list[str]:
 
 
 def check(case_id: str, currency: str, applicant_names: list[str], extractions: list[DocumentExtraction], cf: Optional[CashflowSummary],
-          gov: Optional[GovRecord], other_applicants: Optional[dict[str, list[str]]] = None) -> RedTeamReport:
+          gov: Optional[GovRecord], other_applicants: Optional[dict[str, list[str]]] = None,
+          patterns: Optional[dict[str, list[str]]] = None) -> RedTeamReport:
+    mp = MarketPatterns.from_lists(patterns) if patterns else None
     rep = RedTeamReport(case_id=case_id, currency=currency, gov_record=gov)
     if not cf or not cf.monthly:
         rep.summary = "Runs once the cash flow is built."
@@ -213,7 +215,7 @@ def check(case_id: str, currency: str, applicant_names: list[str], extractions: 
     # ---- INFORMAL: private loans ----------------------------------------------------------------------------
     informal_monthly = 0.0
     for p, f in by_party.items():
-        if not _is_person(p) or (own and len(_tokens(p) & own) >= min(2, len(own))):
+        if not _is_person(p, mp) or (own and len(_tokens(p) & own) >= min(2, len(own))):
             continue
         outs = sorted(f["out"], key=lambda r: r.d)
         if len(outs) < 4:

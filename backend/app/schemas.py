@@ -740,6 +740,8 @@ class Case(BaseModel):
     decision: Optional[Decision] = None
     objection_resolutions: list[ObjectionResolution] = Field(default_factory=list)
     is_demo: bool = False
+    registered_since: Optional[str] = Field(default=None, description="ISO date the business was registered, from the registration "
+                                                                     "record; counts toward operating history.")
     application_date: Optional[str] = Field(default=None, description="ISO date the application was filed; document age is measured "
                                                                       "from it (demo cases carry their synthetic filing date).")
     demo_expected_outcome: Optional[str] = None
