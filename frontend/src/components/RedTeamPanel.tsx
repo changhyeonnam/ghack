@@ -1,6 +1,4 @@
 // Lender view of the moral-hazard checks: declared vs observed sales, circular flows, private loans, off-book cash.
-import { useEffect, useState } from 'react'
-import { errorMessage, getRedTeam } from '../api'
 import { formatCompact } from '../format'
 import type { RedTeamReport, RedTeamSignal } from '../types'
 import { RefList } from './RefChip'
@@ -14,19 +12,7 @@ const KIND_LABEL: Record<RedTeamSignal['kind'], string> = {
   OFF_BOOK: 'Off-book cash',
 }
 
-export function RedTeamPanel({ caseId, refreshKey }: { caseId: string; refreshKey: string }) {
-  const [rep, setRep] = useState<RedTeamReport | null>(null)
-  const [err, setErr] = useState<string | null>(null)
-  useEffect(() => {
-    let live = true
-    getRedTeam(caseId)
-      .then((r) => live && (setRep(r), setErr(null)))
-      .catch((e) => live && setErr(errorMessage(e)))
-    return () => {
-      live = false
-    }
-  }, [caseId, refreshKey])
-
+export function RedTeamPanel({ report: rep, error: err }: { report: RedTeamReport | null; error: string | null }) {
   return (
     <section className="panel redteam">
       <div className="panel-head">

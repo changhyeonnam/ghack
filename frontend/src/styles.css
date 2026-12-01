@@ -6215,3 +6215,63 @@ html[data-theme='dark'] {
 .rt-signal-head { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
 .rt-signal-meta { display: flex; gap: 14px; color: var(--text-2); }
 @media (max-width: 700px) { .rt-row { grid-template-columns: 1fr; } }
+
+/* ---------- Landing v2 ---------- */
+.landing { max-width: 1080px; padding-top: 7vh; gap: var(--s-5); }
+.landing-title { font-size: clamp(26px, 3.6vw, 40px); line-height: 1.12; max-width: 820px; letter-spacing: -0.03em; }
+.landing-title-accent { color: var(--accent); }
+.landing-sub { max-width: 660px; }
+.landing-proof { list-style: none; margin: var(--s-2) 0 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: var(--s-2); }
+.landing-proof li { display: inline-flex; align-items: baseline; gap: 6px; padding: 6px 12px; border: 1px solid var(--border); border-radius: 999px; background: var(--surface); font-size: var(--fs-sm); color: var(--text-2); }
+.landing-proof strong { font-size: var(--fs-md); color: var(--text); font-variant-numeric: tabular-nums; }
+.landing-pick { text-align: center; margin: var(--s-3) 0 calc(-1 * var(--s-2)); font-size: var(--fs-sm); font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--text-3); }
+.role-card { text-align: left; font: inherit; color: inherit; padding: var(--s-5); gap: var(--s-3); border-width: 1.5px; }
+.role-card-click { cursor: pointer; width: 100%; }
+.role-card-click:hover { transform: translateY(-2px); box-shadow: var(--shadow-2); }
+.role-card-click:focus-visible { outline: 3px solid var(--accent-ring); outline-offset: 2px; }
+.role-owner { border-top: 4px solid var(--good); }
+.role-lender { border-top: 4px solid var(--accent); }
+.role-owner.role-card-click:hover { border-color: color-mix(in srgb, var(--good) 45%, var(--border)); border-top-color: var(--good); }
+.role-lender.role-card-click:hover { border-color: color-mix(in srgb, var(--accent) 45%, var(--border)); border-top-color: var(--accent); }
+.role-head { display: flex; align-items: center; gap: 10px; }
+.role-icon { width: 36px; height: 36px; border-radius: 10px; }
+.role-kicker { font-size: var(--fs-sm); font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; }
+.role-owner .role-kicker { color: var(--good-text); }
+.role-lender .role-kicker { color: var(--accent-text); }
+.role-title { font-size: clamp(20px, 2.2vw, 26px); letter-spacing: -0.025em; line-height: 1.2; }
+.role-body { flex: 1; }
+.role-preview { display: flex; align-items: center; gap: var(--s-3); padding: 14px 16px; border-radius: 12px; background: var(--surface-2); border: 1px solid var(--border); min-height: 96px; }
+.role-owner .role-preview { background: color-mix(in srgb, var(--good-soft) 55%, var(--surface)); }
+.role-preview-lender { flex-direction: column; align-items: stretch; gap: 10px; background: color-mix(in srgb, var(--accent-soft) 55%, var(--surface)); }
+.pv-lines { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.pv-label { font-size: var(--fs-sm); color: var(--text-2); }
+.pv-big { font-size: 24px; font-weight: 700; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
+.pv-row { display: inline-flex; align-items: center; gap: 8px; font-size: var(--fs-sm); color: var(--text-2); }
+.pv-grade { display: inline-flex; width: 22px; height: 22px; border-radius: 6px; align-items: center; justify-content: center; font-weight: 700; font-size: 13px; }
+.pv-grade-a { background: var(--good); color: #fff; }
+.pv-memo { margin: 0; font-size: var(--fs-md); line-height: 1.6; }
+.pv-ref { padding: 1px 6px; border-radius: 6px; background: var(--hl); border-bottom: 2px solid var(--accent); font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.pv-objection { display: flex; align-items: center; gap: 8px; padding: 8px 10px; border-radius: 8px; background: var(--surface); border: 1px solid var(--border); border-left: 3px solid var(--sev-high); font-size: var(--fs-sm); }
+.pv-sev { font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--sev-high); }
+.role-btn { width: 100%; height: 44px; color: #fff; font-weight: 600; }
+.role-btn-owner { background: var(--good); }
+.role-btn-lender { background: var(--accent); }
+.role-card-click:hover .role-btn-owner { background: color-mix(in srgb, var(--good) 88%, #000); }
+.role-card-click:hover .role-btn-lender { background: var(--accent-hover); }
+.role-tenants .role-btn { color: inherit; }
+.landing-markets { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px; }
+.market-chip { display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px; border-radius: 999px; background: var(--surface); border: 1px solid var(--border); font-size: var(--fs-sm); }
+.landing-steps { list-style: none; margin: var(--s-2) 0 0; padding: var(--s-4) 0 0; border-top: 1px solid var(--border); display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s-4); }
+.landing-steps li { display: flex; gap: 12px; align-items: flex-start; }
+.landing-steps strong { display: block; margin-bottom: 2px; }
+.landing-steps p { margin: 0; color: var(--text-2); font-size: var(--fs-sm); }
+.step-n { flex: none; width: 26px; height: 26px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; background: var(--surface-3); font-weight: 700; font-size: 13px; }
+@media (max-width: 899px) { .landing-steps { grid-template-columns: minmax(0, 1fr); } .landing-title br { display: none; } }
+.landing-built { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s-4); margin-top: var(--s-3); }
+.landing-built article { padding: var(--s-4); border-radius: 12px; background: var(--surface); border: 1px solid var(--border); display: flex; flex-direction: column; gap: 6px; }
+.landing-built h3 { font-size: var(--fs-lg); letter-spacing: -0.015em; margin: 0; }
+.built-k { font-size: var(--fs-sm); font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: var(--accent-text); }
+.landing-built ul { margin: 4px 0 0; padding-left: 18px; display: flex; flex-direction: column; gap: 6px; color: var(--text-2); font-size: var(--fs-sm); }
+@media (max-width: 899px) { .landing-built { grid-template-columns: minmax(0, 1fr); } }
+
+.tabs .tab { white-space: nowrap; }

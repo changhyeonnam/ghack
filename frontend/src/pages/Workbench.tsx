@@ -3,6 +3,7 @@ import { useParams, useSearchParams } from 'react-router-dom'
 import {
   errorMessage,
   getAssessment,
+  getRedTeam,
   getOutlook,
   getCase,
   getCashflow,
@@ -33,17 +34,18 @@ import { Crumbs } from '../components/Shell'
 import { useBreakpoint } from '../components/theme'
 import { useToast } from '../components/Toast'
 import { ViewerContext, type ViewerApi, type ViewerSelection } from '../components/viewerContext'
-import type { Case, CashflowSummary, ChallengeResult, CreditAssessment, Figure, Outlook, Memo, ResolutionStatus, SourceRef, StageName } from '../types'
+import type { Case, CashflowSummary, ChallengeResult, CreditAssessment, Figure, Outlook, Memo, RedTeamReport, ResolutionStatus, SourceRef, StageName } from '../types'
 import { STAGE_ORDER } from '../types'
 import { isStaff, useSession } from '../session'
 
-type Tab = 'overview' | 'memo' | 'objections' | 'readiness' | 'cashflow' | 'assessment' | 'decision' | 'privacy' | 'audit'
+type Tab = 'overview' | 'memo' | 'objections' | 'readiness' | 'cashflow' | 'assessment' | 'integrity' | 'decision' | 'privacy' | 'audit'
 const TABS: Array<{ id: Tab; label: string }> = [
   { id: 'memo', label: 'Memo' },
   { id: 'objections', label: 'Objections' },
   { id: 'readiness', label: 'Readiness' },
   { id: 'cashflow', label: 'Cashflow' },
   { id: 'assessment', label: 'Assessment' },
+  { id: 'integrity', label: 'Moral hazard' },
   { id: 'decision', label: 'Decision' },
   { id: 'privacy', label: 'Privacy' },
   { id: 'audit', label: 'Audit' },
@@ -231,6 +233,24 @@ export default function Workbench() {
       cancelled = true
     }
   }, [id, assessmentKey])
+
+  // Moral-hazard checks (lender only) follow the same inputs; loaded here so the tab can show how many fired.
+  const [redTeam, setRedTeam] = useState<RedTeamReport | null>(null)
+  const [redTeamError, setRedTeamError] = useState<string | null>(null)
+  useEffect(() => {
+    if (!assessmentKey || !staff) return
+    let cancelled = false
+    optional(getRedTeam(id))
+      .then((v) => {
+        if (cancelled) return
+        setRedTeam(v)
+        setRedTeamError(null)
+      })
+      .catch((e) => !cancelled && setRedTeamError(errorMessage(e)))
+    return () => {
+      cancelled = true
+    }
+  }, [id, assessmentKey, staff])
 
   // The outlook (money mix, projection, peers) follows the same inputs as the assessment.
   useEffect(() => {
@@ -531,6 +551,7 @@ export default function Workbench() {
               {tabs.map((t) => {
                 let count: number | null = null
                 if (t.id === 'objections' && challenge) count = challenge.objections.length
+                if (t.id === 'integrity' && redTeam) count = redTeam.signals.length
                 const grade = t.id === 'assessment' ? (assessment?.grade ?? kase.stats.credit_grade ?? null) : null
                 return (
                   <button
@@ -582,8 +603,14 @@ export default function Workbench() {
                   period={cashflow ? `${cashflow.months_covered} months` : 'in the statement period'}
                 />
               ) : null}
-              {tab === 'assessment' && stageDone(kase, 'cashflow') ? (
-                <RedTeamPanel caseId={kase.id} refreshKey={assessment?.computed_at ?? kase.updated_at} />
+              {tab === 'integrity' ? (
+                stageDone(kase, 'cashflow') ? (
+                  <RedTeamPanel report={redTeam} error={redTeamError} />
+                ) : (
+                  <section className="panel">
+                    <p className="muted">Moral-hazard checks run once the cash flow is built. Run the analysis first.</p>
+                  </section>
+                )
               ) : null}
               {tab === 'decision' ? (
                 <>
