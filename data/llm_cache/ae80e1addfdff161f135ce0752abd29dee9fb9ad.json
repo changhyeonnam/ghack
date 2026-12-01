@@ -1,0 +1,166 @@
+{
+ "text": "{\"signage_text\":\"LAUNDRY KILAT BERSIH\",\"business_type_guess\":\"bookstore or library with laundry signage overlay\",\"apparent_size\":\"small\",\"inventory_level\":\"dense\",\"observations\":[{\"text\":\"Signage displaying applicant business name mounted above shelves\",\"source\":{\"doc_id\":\"D06\",\"page\":1,\"bbox\":{\"ymin\":42,\"xmin\":331,\"ymax\":112,\"xmax\":668},\"snippet\":\"LAUNDRY KILAT BERSIH\"}},{\"text\":\"QRIS digital payment code sign displayed on front counter\",\"source\":{\"doc_id\":\"D06\",\"page\":1,\"bbox\":{\"ymin\":557,\"xmin\":641,\"ymax\":666,\"xmax\":745},\"snippet\":\"QRIS\"}},{\"text\":\"Large multi-tier shelving unit filled with book-like vertical objects instead of laundry equipment or laundry packages\",\"source\":{\"doc_id\":\"D06\",\"page\":1,\"bbox\":{\"ymin\":150,\"xmin\":42,\"ymax\":599,\"xmax\":957},\"snippet\":null}},{\"text\":\"Front counter or reception desk in front of shelving\",\"source\":{\"doc_id\":\"D06\",\"page\":1,\"bbox\":{\"ymin\":637,\"xmin\":85,\"ymax\":833,\"xmax\":785},\"snippet\":null}},{\"text\":\"Synthetic demo watermark present in bottom right corner\",\"source\":{\"doc_id\":\"D06\",\"page\":1,\"bbox\":{\"ymin\":954,\"xmin\": 792,\"ymax\":995,\"xmax\": 996},\"snippet\":\"SYNTHETIC · FOR DEMO\"}}]}",
+ "parsed": {
+  "signage_text": "LAUNDRY KILAT BERSIH",
+  "business_type_guess": "bookstore or library with laundry signage overlay",
+  "apparent_size": "small",
+  "inventory_level": "dense",
+  "observations": [
+   {
+    "text": "Signage displaying applicant business name mounted above shelves",
+    "source": {
+     "doc_id": "D06",
+     "page": 1,
+     "bbox": {
+      "ymin": 42,
+      "xmin": 331,
+      "ymax": 112,
+      "xmax": 668
+     },
+     "snippet": "LAUNDRY KILAT BERSIH"
+    }
+   },
+   {
+    "text": "QRIS digital payment code sign displayed on front counter",
+    "source": {
+     "doc_id": "D06",
+     "page": 1,
+     "bbox": {
+      "ymin": 557,
+      "xmin": 641,
+      "ymax": 666,
+      "xmax": 745
+     },
+     "snippet": "QRIS"
+    }
+   },
+   {
+    "text": "Large multi-tier shelving unit filled with book-like vertical objects instead of laundry equipment or laundry packages",
+    "source": {
+     "doc_id": "D06",
+     "page": 1,
+     "bbox": {
+      "ymin": 150,
+      "xmin": 42,
+      "ymax": 599,
+      "xmax": 957
+     },
+     "snippet": null
+    }
+   },
+   {
+    "text": "Front counter or reception desk in front of shelving",
+    "source": {
+     "doc_id": "D06",
+     "page": 1,
+     "bbox": {
+      "ymin": 637,
+      "xmin": 85,
+      "ymax": 833,
+      "xmax": 785
+     },
+     "snippet": null
+    }
+   },
+   {
+    "text": "Synthetic demo watermark present in bottom right corner",
+    "source": {
+     "doc_id": "D06",
+     "page": 1,
+     "bbox": {
+      "ymin": 954,
+      "xmin": 792,
+      "ymax": 995,
+      "xmax": 996
+     },
+     "snippet": "SYNTHETIC · FOR DEMO"
+    }
+   }
+  ]
+ },
+ "state": {
+  "output": {
+   "signage_text": "LAUNDRY KILAT BERSIH",
+   "business_type_guess": "bookstore or library with laundry signage overlay",
+   "apparent_size": "small",
+   "inventory_level": "dense",
+   "observations": [
+    {
+     "text": "Signage displaying applicant business name mounted above shelves",
+     "source": {
+      "doc_id": "D06",
+      "page": 1,
+      "bbox": {
+       "ymin": 42,
+       "xmin": 331,
+       "ymax": 112,
+       "xmax": 668
+      },
+      "snippet": "LAUNDRY KILAT BERSIH"
+     }
+    },
+    {
+     "text": "QRIS digital payment code sign displayed on front counter",
+     "source": {
+      "doc_id": "D06",
+      "page": 1,
+      "bbox": {
+       "ymin": 557,
+       "xmin": 641,
+       "ymax": 666,
+       "xmax": 745
+      },
+      "snippet": "QRIS"
+     }
+    },
+    {
+     "text": "Large multi-tier shelving unit filled with book-like vertical objects instead of laundry equipment or laundry packages",
+     "source": {
+      "doc_id": "D06",
+      "page": 1,
+      "bbox": {
+       "ymin": 150,
+       "xmin": 42,
+       "ymax": 599,
+       "xmax": 957
+      }
+     }
+    },
+    {
+     "text": "Front counter or reception desk in front of shelving",
+     "source": {
+      "doc_id": "D06",
+      "page": 1,
+      "bbox": {
+       "ymin": 637,
+       "xmin": 85,
+       "ymax": 833,
+       "xmax": 785
+      }
+     }
+    },
+    {
+     "text": "Synthetic demo watermark present in bottom right corner",
+     "source": {
+      "doc_id": "D06",
+      "page": 1,
+      "bbox": {
+       "ymin": 954,
+       "xmin": 792,
+       "ymax": 995,
+       "xmax": 996
+      },
+      "snippet": "SYNTHETIC · FOR DEMO"
+     }
+    }
+   ]
+  }
+ },
+ "input_tokens": 1490,
+ "output_tokens": 357,
+ "thinking_tokens": 0,
+ "model": "gemini-3.8-flash",
+ "prompt_version": "extractor-v1.1",
+ "agent": "extractor:premises_photo",
+ "cached_at": "2026-12-01T13:18:44+00:00"
+}

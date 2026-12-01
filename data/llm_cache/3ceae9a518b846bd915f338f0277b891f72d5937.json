@@ -1,0 +1,138 @@
+{
+ "text": "{\"signage_text\":\"LAUNDRY KILAT BERSIH\\nCuci • Setrika • Kiloan • Express 6 Jam\",\"business_type_guess\":\"laundry service / laundromat\",\"apparent_size\":\"small\",\"inventory_level\":\"moderate\",\"observations\":[{\"text\":\"Large blue storefront sign displaying 'LAUNDRY KILAT BERSIH' and services offered.\",\"source\":{\"doc_id\":\"D05\",\"page\":1,\"bbox\":{\"ymin\":181,\"xmin\":156,\"ymax\":350,\"xmax\":847},\"snippet\":\"LAUNDRY KILAT BERSIH\\nCuci • Setrika • Kiloan • Express 6 Jam\"}},{\"text\":\"Row of six front-loading washing or drying machines visible across the storefront facade.\",\"source\":{\"doc_id\":\"D05\",\"page\":1,\"bbox\":{\"ymin\":426,\"xmin\":180,\"ymax\":621,\"xmax\":813},\"snippet\":null}},{\"text\":\"Image appears to be a digital illustration or synthetic rendering rather than an authentic photographic image of a real premises.\",\"source\":{\"doc_id\":\"D05\",\"page\":1,\"bbox\":{\"ymin\":149,\"xmin\":119,\"ymax\":640,\"xmax\":884},\"snippet\":null}},{\"text\":\"Synthetic demo watermark tag in the bottom right corner.\",\"source\":{\"doc_id\":\"D05\",\"page\":1,\"bbox\":{\"ymin\":956,\"xmin\": 792,\"ymax\":995,\"xmax\":994},\"snippet\":\"SYNTHETIC · FOR DEMO\"}}]}",
+ "parsed": {
+  "signage_text": "LAUNDRY KILAT BERSIH\nCuci • Setrika • Kiloan • Express 6 Jam",
+  "business_type_guess": "laundry service / laundromat",
+  "apparent_size": "small",
+  "inventory_level": "moderate",
+  "observations": [
+   {
+    "text": "Large blue storefront sign displaying 'LAUNDRY KILAT BERSIH' and services offered.",
+    "source": {
+     "doc_id": "D05",
+     "page": 1,
+     "bbox": {
+      "ymin": 181,
+      "xmin": 156,
+      "ymax": 350,
+      "xmax": 847
+     },
+     "snippet": "LAUNDRY KILAT BERSIH\nCuci • Setrika • Kiloan • Express 6 Jam"
+    }
+   },
+   {
+    "text": "Row of six front-loading washing or drying machines visible across the storefront facade.",
+    "source": {
+     "doc_id": "D05",
+     "page": 1,
+     "bbox": {
+      "ymin": 426,
+      "xmin": 180,
+      "ymax": 621,
+      "xmax": 813
+     },
+     "snippet": null
+    }
+   },
+   {
+    "text": "Image appears to be a digital illustration or synthetic rendering rather than an authentic photographic image of a real premises.",
+    "source": {
+     "doc_id": "D05",
+     "page": 1,
+     "bbox": {
+      "ymin": 149,
+      "xmin": 119,
+      "ymax": 640,
+      "xmax": 884
+     },
+     "snippet": null
+    }
+   },
+   {
+    "text": "Synthetic demo watermark tag in the bottom right corner.",
+    "source": {
+     "doc_id": "D05",
+     "page": 1,
+     "bbox": {
+      "ymin": 956,
+      "xmin": 792,
+      "ymax": 995,
+      "xmax": 994
+     },
+     "snippet": "SYNTHETIC · FOR DEMO"
+    }
+   }
+  ]
+ },
+ "state": {
+  "output": {
+   "signage_text": "LAUNDRY KILAT BERSIH\nCuci • Setrika • Kiloan • Express 6 Jam",
+   "business_type_guess": "laundry service / laundromat",
+   "apparent_size": "small",
+   "inventory_level": "moderate",
+   "observations": [
+    {
+     "text": "Large blue storefront sign displaying 'LAUNDRY KILAT BERSIH' and services offered.",
+     "source": {
+      "doc_id": "D05",
+      "page": 1,
+      "bbox": {
+       "ymin": 181,
+       "xmin": 156,
+       "ymax": 350,
+       "xmax": 847
+      },
+      "snippet": "LAUNDRY KILAT BERSIH\nCuci • Setrika • Kiloan • Express 6 Jam"
+     }
+    },
+    {
+     "text": "Row of six front-loading washing or drying machines visible across the storefront facade.",
+     "source": {
+      "doc_id": "D05",
+      "page": 1,
+      "bbox": {
+       "ymin": 426,
+       "xmin": 180,
+       "ymax": 621,
+       "xmax": 813
+      }
+     }
+    },
+    {
+     "text": "Image appears to be a digital illustration or synthetic rendering rather than an authentic photographic image of a real premises.",
+     "source": {
+      "doc_id": "D05",
+      "page": 1,
+      "bbox": {
+       "ymin": 149,
+       "xmin": 119,
+       "ymax": 640,
+       "xmax": 884
+      }
+     }
+    },
+    {
+     "text": "Synthetic demo watermark tag in the bottom right corner.",
+     "source": {
+      "doc_id": "D05",
+      "page": 1,
+      "bbox": {
+       "ymin": 956,
+       "xmin": 792,
+       "ymax": 995,
+       "xmax": 994
+      },
+      "snippet": "SYNTHETIC · FOR DEMO"
+     }
+    }
+   ]
+  }
+ },
+ "input_tokens": 1490,
+ "output_tokens": 350,
+ "thinking_tokens": 0,
+ "model": "gemini-3.8-flash",
+ "prompt_version": "extractor-v1.1",
+ "agent": "extractor:premises_photo",
+ "cached_at": "2026-12-01T13:18:38+00:00"
+}

@@ -1,0 +1,152 @@
+{
+ "text": "{\"merchant\":\"(주)그린팩\",\"date\":\"2026-09-17\",\"receipt_number\":\"INV-2640\",\"currency\":\"KRW\",\"total\":{\"value\":810000,\"source\":{\"doc_id\":\"D04\",\"page\":1,\"bbox\":{\"ymin\":676,\"xmin\":699,\"ymax\":701,\"xmax\":886},\"snippet\":\"KRW 810,000\"}},\"items\":[{\"description\":\"배달용기 대 (200)\",\"amount\":288000,\"source\":{\"doc_id\":\"D04\",\"page\":1,\"bbox\":{\"ymin\":393,\"xmin\":108,\"ymax\":460,\"xmax\":890},\"snippet\":\"배달용기 대 (200)\\n 6 x 48,000 288,000\"}},{\"description\":\"비닐봉투 (500)\",\"amount\":186000,\"source\":{\"doc_id\":\"D04\",\"page\":1,\"bbox\":{\"ymin\":471,\"xmin\":107,\"ymax\":538,\"xmax\":890},\"snippet\":\"비닐봉투 (500)\\n 6 x 31,000 186,000\"}},{\"description\":\"수저세트 (500)\",\"amount\":336000,\"source\":{\"doc_id\":\"D04\",\"page\":1,\"bbox\":{\"ymin\":549,\"xmin\":107,\"ymax\":617,\"xmax\":888},\"snippet\":\"수저세트 (500)\\n 8 x 42,000 336,000\"}}],\"payment_method\":\"현금 결제\",\"direction\":\"purchase\",\"handwritten\":false}",
+ "parsed": {
+  "merchant": "(주)그린팩",
+  "date": "2026-09-17",
+  "receipt_number": "INV-2640",
+  "currency": "KRW",
+  "total": {
+   "value": 810000.0,
+   "source": {
+    "doc_id": "D04",
+    "page": 1,
+    "bbox": {
+     "ymin": 676,
+     "xmin": 699,
+     "ymax": 701,
+     "xmax": 886
+    },
+    "snippet": "KRW 810,000"
+   }
+  },
+  "items": [
+   {
+    "description": "배달용기 대 (200)",
+    "amount": 288000.0,
+    "source": {
+     "doc_id": "D04",
+     "page": 1,
+     "bbox": {
+      "ymin": 393,
+      "xmin": 108,
+      "ymax": 460,
+      "xmax": 890
+     },
+     "snippet": "배달용기 대 (200)\n 6 x 48,000 288,000"
+    }
+   },
+   {
+    "description": "비닐봉투 (500)",
+    "amount": 186000.0,
+    "source": {
+     "doc_id": "D04",
+     "page": 1,
+     "bbox": {
+      "ymin": 471,
+      "xmin": 107,
+      "ymax": 538,
+      "xmax": 890
+     },
+     "snippet": "비닐봉투 (500)\n 6 x 31,000 186,000"
+    }
+   },
+   {
+    "description": "수저세트 (500)",
+    "amount": 336000.0,
+    "source": {
+     "doc_id": "D04",
+     "page": 1,
+     "bbox": {
+      "ymin": 549,
+      "xmin": 107,
+      "ymax": 617,
+      "xmax": 888
+     },
+     "snippet": "수저세트 (500)\n 8 x 42,000 336,000"
+    }
+   }
+  ],
+  "payment_method": "현금 결제",
+  "direction": "purchase",
+  "handwritten": false
+ },
+ "state": {
+  "output": {
+   "merchant": "(주)그린팩",
+   "date": "2026-09-17",
+   "receipt_number": "INV-2640",
+   "currency": "KRW",
+   "total": {
+    "value": 810000.0,
+    "source": {
+     "doc_id": "D04",
+     "page": 1,
+     "bbox": {
+      "ymin": 676,
+      "xmin": 699,
+      "ymax": 701,
+      "xmax": 886
+     },
+     "snippet": "KRW 810,000"
+    }
+   },
+   "items": [
+    {
+     "description": "배달용기 대 (200)",
+     "amount": 288000.0,
+     "source": {
+      "doc_id": "D04",
+      "page": 1,
+      "bbox": {
+       "ymin": 393,
+       "xmin": 108,
+       "ymax": 460,
+       "xmax": 890
+      },
+      "snippet": "배달용기 대 (200)\n 6 x 48,000 288,000"
+     }
+    },
+    {
+     "description": "비닐봉투 (500)",
+     "amount": 186000.0,
+     "source": {
+      "doc_id": "D04",
+      "page": 1,
+      "bbox": {
+       "ymin": 471,
+       "xmin": 107,
+       "ymax": 538,
+       "xmax": 890
+      },
+      "snippet": "비닐봉투 (500)\n 6 x 31,000 186,000"
+     }
+    },
+    {
+     "description": "수저세트 (500)",
+     "amount": 336000.0,
+     "source": {
+      "doc_id": "D04",
+      "page": 1,
+      "bbox": {
+       "ymin": 549,
+       "xmin": 107,
+       "ymax": 617,
+       "xmax": 888
+      },
+      "snippet": "수저세트 (500)\n 8 x 42,000 336,000"
+     }
+    }
+   ],
+   "payment_method": "현금 결제",
+   "direction": "purchase",
+   "handwritten": false
+  }
+ },
+ "input_tokens": 1953,
+ "output_tokens": 408,
+ "thinking_tokens": 0,
+ "model": "gemini-3.8-flash",
+ "prompt_version": "extractor-v1.1",
+ "agent": "extractor:receipt",
+ "cached_at": "2026-12-01T13:15:53+00:00"
+}

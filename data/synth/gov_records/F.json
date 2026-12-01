@@ -1,0 +1,26 @@
+{
+ "market": "ID",
+ "record_type": "UMKM turnover reported under PP 55/2022 (final tax regime)",
+ "business_name": "Laundry Kilat Bersih",
+ "registration_id": "NIB 2202 1104 7781 6",
+ "registered_since": "2022-02-21",
+ "currency": "IDR",
+ "periods": [
+  {
+   "period_start": "2026-04-01",
+   "period_end": "2026-06-30",
+   "declared_revenue": 183872000.0,
+   "filed_on": "2026-07-20",
+   "reference": "BPE-Q2-2026-F0412"
+  },
+  {
+   "period_start": "2026-07-01",
+   "period_end": "2026-09-30",
+   "declared_revenue": 186675000.0,
+   "filed_on": "2026-10-20",
+   "reference": "BPE-Q3-2026-F0587"
+  }
+ ],
+ "declared_staff": 4,
+ "note": "SYNTHETIC demo record. Consistent with the bank statement."
+}

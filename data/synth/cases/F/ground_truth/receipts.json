@@ -1,0 +1,110 @@
+[
+ {
+  "filename": "receipt_01.jpg",
+  "merchant": "TOKO KIMIA JAYA",
+  "date": "2026-06-18",
+  "receipt_number": "TO-5029",
+  "currency": "IDR",
+  "total": 4510000,
+  "direction": "purchase",
+  "handwritten": false,
+  "paid_by_bank_transfer": true,
+  "items": [
+   {
+    "description": "Deterjen cair 20L x4",
+    "amount": 1140000
+   },
+   {
+    "description": "Pewangi laundry 20L x8",
+    "amount": 2480000
+   },
+   {
+    "description": "Pemutih 5L x5",
+    "amount": 360000
+   },
+   {
+    "description": "Softener 20L x2",
+    "amount": 530000
+   }
+  ],
+  "total_bbox": [
+   687,
+   106,
+   736,
+   905
+  ],
+  "image_size": [
+   716,
+   932
+  ],
+  "trap_ids": []
+ },
+ {
+  "filename": "receipt_02.jpg",
+  "merchant": "GROSIR PLASTIK SURYA",
+  "date": "2026-08-26",
+  "receipt_number": "GR-3743",
+  "currency": "IDR",
+  "total": 1398000,
+  "direction": "purchase",
+  "handwritten": false,
+  "paid_by_bank_transfer": true,
+  "items": [
+   {
+    "description": "Plastik laundry 40x60 (1 bal) x6",
+    "amount": 1110000
+   },
+   {
+    "description": "Hanger plastik (1 lusin) x3",
+    "amount": 108000
+   },
+   {
+    "description": "Label nota (10 pak) x4",
+    "amount": 180000
+   }
+  ],
+  "total_bbox": [
+   664,
+   95,
+   714,
+   899
+  ],
+  "image_size": [
+   712,
+   862
+  ],
+  "trap_ids": []
+ },
+ {
+  "filename": "receipt_03.jpg",
+  "merchant": "AGEN GAS PERTAMINA",
+  "date": "2026-09-25",
+  "receipt_number": "AG-6095",
+  "currency": "IDR",
+  "total": 3440000,
+  "direction": "purchase",
+  "handwritten": false,
+  "paid_by_bank_transfer": false,
+  "items": [
+   {
+    "description": "LPG 12kg x8",
+    "amount": 1720000
+   },
+   {
+    "description": "LPG 50kg x2",
+    "amount": 1720000
+   }
+  ],
+  "total_bbox": [
+   638,
+   94,
+   688,
+   902
+  ],
+  "image_size": [
+   708,
+   792
+  ],
+  "trap_ids": []
+ }
+]

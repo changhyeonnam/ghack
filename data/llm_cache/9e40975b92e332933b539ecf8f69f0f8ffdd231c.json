@@ -1,0 +1,220 @@
+{
+ "text": "{\n  \"headline\": \"Aling Nena's Sari-Sari Store demonstrates stable operations and consistent positive net cash flow to support credit consideration.\",\n  \"sections\": [\n    {\n      \"heading\": \"Business overview\",\n      \"paragraphs\": [\n        \"Aling Nena's Sari-Sari Store is a neighbourhood grocery business operating in the Philippines. Photographs of the premises dated in the file verify a functioning physical retail store with branded signage, dense shelf inventory, and active customer payment channels such as GCash.\",\n        \"The applicant seeks a loan of {fig:APP.requested_amount} to finance retail working capital. Daily operational inflows are channelled through an account with Pasig River Savings Bank under the name of Elena Bautista.\"\n      ],\n      \"figure_ids\": [\n        \"APP.requested_amount\"\n      ]\n    },\n    {\n      \"heading\": \"Cash flow\",\n      \"paragraphs\": [\n        \"Bank statements covering the six-month period from May 2026 through October 2026 reflect an average monthly business inflow of {fig:CF.avg_monthly_business_inflow} alongside average monthly disbursements of {fig:CF.avg_monthly_outflow}. Total period deposits reached {fig:CF.total_inflow} against outflows of {fig:CF.total_outflow}, yielding an average net monthly cash surplus of {fig:CF.avg_monthly_net}.\",\n        \"Cash generation remained positive in all six observed months. Performance ranged from a net addition of {fig:CF.m.2026-07.net} in July 2026 to {fig:CF.m.2026-09.net} in September 2026. The ending balance expanded steadily from {fig:DOC.D01.opening_balance} at inception to {fig:DOC.D01.closing_balance} by October 2026.\"\n      ],\n      \"figure_ids\": [\n        \"CF.avg_monthly_business_inflow\",\n        \"CF.avg_monthly_outflow\",\n        \"CF.total_inflow\",\n        \"CF.total_outflow\",\n        \"CF.avg_monthly_net\",\n        \"CF.m.2026-07.net\",\n        \"CF.m.2026-09.net\",\n        \"DOC.D01.opening_balance\",\n        \"DOC.D01.closing_balance\"\n      ]\n    },\n    {\n      \"heading\": \"Revenue quality and concentration\",\n      \"paragraphs\": [\n        \"Revenue exhibits exceptional stability, displaying a monthly inflow volatility coefficient of variation of {fig:CF.inflow_volatility_cv} and a steady upward trend of {fig:CF.revenue_trend_pct}. A cumulative total of {fig:CF.cash_deposit_total} across regular branch cash deposits confirms steady retail patronage without dependence on lumpy unverified credits.\",\n        \"Only a modest share of {fig:CF.end_of_month_concentration} of inflows arrives in the final five days of the month, indicating smooth operational collections across each monthly cycle rather than artificial end-of-month inflation.\"\n      ],\n      \"figure_ids\": [\n        \"CF.inflow_volatility_cv\",\n        \"CF.revenue_trend_pct\",\n        \"CF.cash_deposit_total\",\n        \"CF.end_of_month_concentration\"\n      ]\n    },\n    {\n      \"heading\": \"Obligations and leverage\",\n      \"paragraphs\": [\n        \"The account shows regular recurring operational disbursements, including fixed stall rent of {fig:CF.recurring.3.amount} paid monthly, utility connectivity payments of {fig:CF.recurring.4.amount} to PLDT, and regular personal transfers of {fig:CF.recurring.2.amount} to Joy Dela Cruz. In addition, an existing recurring loan obligation to BPI absorbs {fig:CF.recurring_debt_service_monthly} each month.\",\n        \"Three-month cumulative net capacity stands at {fig:CF.suggested_capacity}, which compares against the total loan request of {fig:APP.requested_amount}. The requested facility size represents {fig:CF.request_to_capacity} times illustrative three-month buffer, suggesting that debt sizing or structuring should align carefully with monthly free surplus.\"\n      ],\n      \"figure_ids\": [\n        \"CF.recurring.3.amount\",\n        \"CF.recurring.4.amount\",\n        \"CF.recurring.2.amount\",\n        \"CF.recurring_debt_service_monthly\",\n        \"CF.suggested_capacity\",\n        \"APP.requested_amount\",\n        \"CF.request_to_capacity\"\n      ]\n    },\n    {\n      \"heading\": \"Document quality and coverage\",\n      \"paragraphs\": [\n        \"The six-month primary statement from Pasig River Savings Bank covers {fig:CF.months_covered} with {fig:CF.months_missing_count} missing months, uninterrupted transaction continuity, and zero balance breaks. Supporting purchase receipts from commercial suppliers like Puregold and Coca-Cola total {fig:CF.receipts_purchases_total} across {fig:CF.receipts_count} receipts, matching the typical inventory outflow items observed on the account statements.\"\n      ],\n      \"figure_ids\": [\n        \"CF.months_covered\",\n        \"CF.months_missing_count\",\n        \"CF.receipts_purchases_total\",\n        \"CF.receipts_count\"\n      ]\n    },\n    {\n      \"heading\": \"Recommendation\",\n      \"paragraphs\": [\n        \"Approval with conditions is recommended. The store possesses documented revenue stability, verified premises, and unbroken positive monthly operating margins, though exposure sizing should be managed relative to existing recurring debt repayments.\"\n      ],\n      \"figure_ids\": []\n    }\n  ],\n  \"key_figure_ids\": [\n    \"CF.avg_monthly_business_inflow\",\n    \"CF.avg_monthly_net\",\n    \"CF.cash_deposit_total\",\n    \"CF.recurring_debt_service_monthly\",\n    \"CF.suggested_capacity\",\n    \"APP.requested_amount\"\n  ],\n  \"strengths\": [\n    \"Continuous six-month history of positive net operating cash generation with rising closing bank balances.\",\n    \"Very low revenue volatility and absence of artificial round-tripping or balance breaks.\",\n    \"Physical presence and commercial inventory evidenced by storefront photos and verified supplier purchase receipts.\"\n  ],\n  \"concerns\": [\n    \"Active recurring debt service to BPI creates existing monthly senior commitments.\",\n    \"Requested facility amount exceeds illustrative short-term net capacity multiplier.\"\n  ],\n  \"recommendation\": \"approve_with_conditions\",\n  \"conditions\": [\n    \"Verification of current outstanding principal balance and final repayment maturity for the existing BPI credit obligation.\",\n    \"Establishment of a structured amortization schedule or appropriate tenor sizing to keep new debt service well within proven monthly net surplus.\"\n  ],\n  \"rationale\": \"The borrower maintains legitimate, highly steady grocery operations with an unblemished six-month cash collection history and positive free cash flows, warranting approval under disciplined repayment terms.\"\n}",
+ "parsed": {
+  "headline": "Aling Nena's Sari-Sari Store demonstrates stable operations and consistent positive net cash flow to support credit consideration.",
+  "sections": [
+   {
+    "heading": "Business overview",
+    "paragraphs": [
+     "Aling Nena's Sari-Sari Store is a neighbourhood grocery business operating in the Philippines. Photographs of the premises dated in the file verify a functioning physical retail store with branded signage, dense shelf inventory, and active customer payment channels such as GCash.",
+     "The applicant seeks a loan of {fig:APP.requested_amount} to finance retail working capital. Daily operational inflows are channelled through an account with Pasig River Savings Bank under the name of Elena Bautista."
+    ],
+    "figure_ids": [
+     "APP.requested_amount"
+    ]
+   },
+   {
+    "heading": "Cash flow",
+    "paragraphs": [
+     "Bank statements covering the six-month period from May 2026 through October 2026 reflect an average monthly business inflow of {fig:CF.avg_monthly_business_inflow} alongside average monthly disbursements of {fig:CF.avg_monthly_outflow}. Total period deposits reached {fig:CF.total_inflow} against outflows of {fig:CF.total_outflow}, yielding an average net monthly cash surplus of {fig:CF.avg_monthly_net}.",
+     "Cash generation remained positive in all six observed months. Performance ranged from a net addition of {fig:CF.m.2026-07.net} in July 2026 to {fig:CF.m.2026-09.net} in September 2026. The ending balance expanded steadily from {fig:DOC.D01.opening_balance} at inception to {fig:DOC.D01.closing_balance} by October 2026."
+    ],
+    "figure_ids": [
+     "CF.avg_monthly_business_inflow",
+     "CF.avg_monthly_outflow",
+     "CF.total_inflow",
+     "CF.total_outflow",
+     "CF.avg_monthly_net",
+     "CF.m.2026-07.net",
+     "CF.m.2026-09.net",
+     "DOC.D01.opening_balance",
+     "DOC.D01.closing_balance"
+    ]
+   },
+   {
+    "heading": "Revenue quality and concentration",
+    "paragraphs": [
+     "Revenue exhibits exceptional stability, displaying a monthly inflow volatility coefficient of variation of {fig:CF.inflow_volatility_cv} and a steady upward trend of {fig:CF.revenue_trend_pct}. A cumulative total of {fig:CF.cash_deposit_total} across regular branch cash deposits confirms steady retail patronage without dependence on lumpy unverified credits.",
+     "Only a modest share of {fig:CF.end_of_month_concentration} of inflows arrives in the final five days of the month, indicating smooth operational collections across each monthly cycle rather than artificial end-of-month inflation."
+    ],
+    "figure_ids": [
+     "CF.inflow_volatility_cv",
+     "CF.revenue_trend_pct",
+     "CF.cash_deposit_total",
+     "CF.end_of_month_concentration"
+    ]
+   },
+   {
+    "heading": "Obligations and leverage",
+    "paragraphs": [
+     "The account shows regular recurring operational disbursements, including fixed stall rent of {fig:CF.recurring.3.amount} paid monthly, utility connectivity payments of {fig:CF.recurring.4.amount} to PLDT, and regular personal transfers of {fig:CF.recurring.2.amount} to Joy Dela Cruz. In addition, an existing recurring loan obligation to BPI absorbs {fig:CF.recurring_debt_service_monthly} each month.",
+     "Three-month cumulative net capacity stands at {fig:CF.suggested_capacity}, which compares against the total loan request of {fig:APP.requested_amount}. The requested facility size represents {fig:CF.request_to_capacity} times illustrative three-month buffer, suggesting that debt sizing or structuring should align carefully with monthly free surplus."
+    ],
+    "figure_ids": [
+     "CF.recurring.3.amount",
+     "CF.recurring.4.amount",
+     "CF.recurring.2.amount",
+     "CF.recurring_debt_service_monthly",
+     "CF.suggested_capacity",
+     "APP.requested_amount",
+     "CF.request_to_capacity"
+    ]
+   },
+   {
+    "heading": "Document quality and coverage",
+    "paragraphs": [
+     "The six-month primary statement from Pasig River Savings Bank covers {fig:CF.months_covered} with {fig:CF.months_missing_count} missing months, uninterrupted transaction continuity, and zero balance breaks. Supporting purchase receipts from commercial suppliers like Puregold and Coca-Cola total {fig:CF.receipts_purchases_total} across {fig:CF.receipts_count} receipts, matching the typical inventory outflow items observed on the account statements."
+    ],
+    "figure_ids": [
+     "CF.months_covered",
+     "CF.months_missing_count",
+     "CF.receipts_purchases_total",
+     "CF.receipts_count"
+    ]
+   },
+   {
+    "heading": "Recommendation",
+    "paragraphs": [
+     "Approval with conditions is recommended. The store possesses documented revenue stability, verified premises, and unbroken positive monthly operating margins, though exposure sizing should be managed relative to existing recurring debt repayments."
+    ],
+    "figure_ids": []
+   }
+  ],
+  "key_figure_ids": [
+   "CF.avg_monthly_business_inflow",
+   "CF.avg_monthly_net",
+   "CF.cash_deposit_total",
+   "CF.recurring_debt_service_monthly",
+   "CF.suggested_capacity",
+   "APP.requested_amount"
+  ],
+  "strengths": [
+   "Continuous six-month history of positive net operating cash generation with rising closing bank balances.",
+   "Very low revenue volatility and absence of artificial round-tripping or balance breaks.",
+   "Physical presence and commercial inventory evidenced by storefront photos and verified supplier purchase receipts."
+  ],
+  "concerns": [
+   "Active recurring debt service to BPI creates existing monthly senior commitments.",
+   "Requested facility amount exceeds illustrative short-term net capacity multiplier."
+  ],
+  "recommendation": "approve_with_conditions",
+  "conditions": [
+   "Verification of current outstanding principal balance and final repayment maturity for the existing BPI credit obligation.",
+   "Establishment of a structured amortization schedule or appropriate tenor sizing to keep new debt service well within proven monthly net surplus."
+  ],
+  "rationale": "The borrower maintains legitimate, highly steady grocery operations with an unblemished six-month cash collection history and positive free cash flows, warranting approval under disciplined repayment terms."
+ },
+ "state": {
+  "output": {
+   "headline": "Aling Nena's Sari-Sari Store demonstrates stable operations and consistent positive net cash flow to support credit consideration.",
+   "sections": [
+    {
+     "heading": "Business overview",
+     "paragraphs": [
+      "Aling Nena's Sari-Sari Store is a neighbourhood grocery business operating in the Philippines. Photographs of the premises dated in the file verify a functioning physical retail store with branded signage, dense shelf inventory, and active customer payment channels such as GCash.",
+      "The applicant seeks a loan of {fig:APP.requested_amount} to finance retail working capital. Daily operational inflows are channelled through an account with Pasig River Savings Bank under the name of Elena Bautista."
+     ],
+     "figure_ids": [
+      "APP.requested_amount"
+     ]
+    },
+    {
+     "heading": "Cash flow",
+     "paragraphs": [
+      "Bank statements covering the six-month period from May 2026 through October 2026 reflect an average monthly business inflow of {fig:CF.avg_monthly_business_inflow} alongside average monthly disbursements of {fig:CF.avg_monthly_outflow}. Total period deposits reached {fig:CF.total_inflow} against outflows of {fig:CF.total_outflow}, yielding an average net monthly cash surplus of {fig:CF.avg_monthly_net}.",
+      "Cash generation remained positive in all six observed months. Performance ranged from a net addition of {fig:CF.m.2026-07.net} in July 2026 to {fig:CF.m.2026-09.net} in September 2026. The ending balance expanded steadily from {fig:DOC.D01.opening_balance} at inception to {fig:DOC.D01.closing_balance} by October 2026."
+     ],
+     "figure_ids": [
+      "CF.avg_monthly_business_inflow",
+      "CF.avg_monthly_outflow",
+      "CF.total_inflow",
+      "CF.total_outflow",
+      "CF.avg_monthly_net",
+      "CF.m.2026-07.net",
+      "CF.m.2026-09.net",
+      "DOC.D01.opening_balance",
+      "DOC.D01.closing_balance"
+     ]
+    },
+    {
+     "heading": "Revenue quality and concentration",
+     "paragraphs": [
+      "Revenue exhibits exceptional stability, displaying a monthly inflow volatility coefficient of variation of {fig:CF.inflow_volatility_cv} and a steady upward trend of {fig:CF.revenue_trend_pct}. A cumulative total of {fig:CF.cash_deposit_total} across regular branch cash deposits confirms steady retail patronage without dependence on lumpy unverified credits.",
+      "Only a modest share of {fig:CF.end_of_month_concentration} of inflows arrives in the final five days of the month, indicating smooth operational collections across each monthly cycle rather than artificial end-of-month inflation."
+     ],
+     "figure_ids": [
+      "CF.inflow_volatility_cv",
+      "CF.revenue_trend_pct",
+      "CF.cash_deposit_total",
+      "CF.end_of_month_concentration"
+     ]
+    },
+    {
+     "heading": "Obligations and leverage",
+     "paragraphs": [
+      "The account shows regular recurring operational disbursements, including fixed stall rent of {fig:CF.recurring.3.amount} paid monthly, utility connectivity payments of {fig:CF.recurring.4.amount} to PLDT, and regular personal transfers of {fig:CF.recurring.2.amount} to Joy Dela Cruz. In addition, an existing recurring loan obligation to BPI absorbs {fig:CF.recurring_debt_service_monthly} each month.",
+      "Three-month cumulative net capacity stands at {fig:CF.suggested_capacity}, which compares against the total loan request of {fig:APP.requested_amount}. The requested facility size represents {fig:CF.request_to_capacity} times illustrative three-month buffer, suggesting that debt sizing or structuring should align carefully with monthly free surplus."
+     ],
+     "figure_ids": [
+      "CF.recurring.3.amount",
+      "CF.recurring.4.amount",
+      "CF.recurring.2.amount",
+      "CF.recurring_debt_service_monthly",
+      "CF.suggested_capacity",
+      "APP.requested_amount",
+      "CF.request_to_capacity"
+     ]
+    },
+    {
+     "heading": "Document quality and coverage",
+     "paragraphs": [
+      "The six-month primary statement from Pasig River Savings Bank covers {fig:CF.months_covered} with {fig:CF.months_missing_count} missing months, uninterrupted transaction continuity, and zero balance breaks. Supporting purchase receipts from commercial suppliers like Puregold and Coca-Cola total {fig:CF.receipts_purchases_total} across {fig:CF.receipts_count} receipts, matching the typical inventory outflow items observed on the account statements."
+     ],
+     "figure_ids": [
+      "CF.months_covered",
+      "CF.months_missing_count",
+      "CF.receipts_purchases_total",
+      "CF.receipts_count"
+     ]
+    },
+    {
+     "heading": "Recommendation",
+     "paragraphs": [
+      "Approval with conditions is recommended. The store possesses documented revenue stability, verified premises, and unbroken positive monthly operating margins, though exposure sizing should be managed relative to existing recurring debt repayments."
+     ],
+     "figure_ids": []
+    }
+   ],
+   "key_figure_ids": [
+    "CF.avg_monthly_business_inflow",
+    "CF.avg_monthly_net",
+    "CF.cash_deposit_total",
+    "CF.recurring_debt_service_monthly",
+    "CF.suggested_capacity",
+    "APP.requested_amount"
+   ],
+   "strengths": [
+    "Continuous six-month history of positive net operating cash generation with rising closing bank balances.",
+    "Very low revenue volatility and absence of artificial round-tripping or balance breaks.",
+    "Physical presence and commercial inventory evidenced by storefront photos and verified supplier purchase receipts."
+   ],
+   "concerns": [
+    "Active recurring debt service to BPI creates existing monthly senior commitments.",
+    "Requested facility amount exceeds illustrative short-term net capacity multiplier."
+   ],
+   "recommendation": "approve_with_conditions",
+   "conditions": [
+    "Verification of current outstanding principal balance and final repayment maturity for the existing BPI credit obligation.",
+    "Establishment of a structured amortization schedule or appropriate tenor sizing to keep new debt service well within proven monthly net surplus."
+   ],
+   "rationale": "The borrower maintains legitimate, highly steady grocery operations with an unblemished six-month cash collection history and positive free cash flows, warranting approval under disciplined repayment terms."
+  }
+ },
+ "input_tokens": 7510,
+ "output_tokens": 1615,
+ "thinking_tokens": 0,
+ "model": "gemini-3.8-flash",
+ "prompt_version": "analyst-v1.4",
+ "agent": "analyst",
+ "cached_at": "2026-12-01T13:25:19+00:00"
+}

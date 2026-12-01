@@ -1,0 +1,182 @@
+{
+ "text": "{\n  \"merchant\": \"PRIMA FLOUR TRADING PTE LTD\",\n  \"date\": \"2026-06-29\",\n  \"receipt_number\": \"PR-8369\",\n  \"currency\": \"SGD\",\n  \"total\": {\n    \"value\": 1076.1,\n    \"source\": {\n      \"doc_id\": \"D02\",\n      \"page\": 1,\n      \"bbox\": {\n        \"ymin\": 687,\n        \"xmin\": 699,\n        \"ymax\": 711,\n        \"xmax\": 894\n      },\n      \"snippet\": \"SGD 1,076.10\"\n    }\n  },\n  \"items\": [\n    {\n      \"description\": \"Bread flour 25kg (5 x 38.50)\",\n      \"amount\": 192.5,\n      \"source\": {\n        \"doc_id\": \"D02\",\n        \"page\": 1,\n        \"bbox\": {\n          \"ymin\": 372,\n          \"xmin\": 109,\n          \"ymax\": 432,\n          \"xmax\": 884\n        },\n        \"snippet\": \"Bread flour 25kg\\n5 x 38.50\\n192.50\"\n      }\n    },\n    {\n      \"description\": \"Cake flour 25kg (6 x 41.00)\",\n      \"amount\": 246.0,\n      \"source\": {\n        \"doc_id\": \"D02\",\n        \"page\": 1,\n        \"bbox\": {\n          \"ymin\": 444,\n          \"xmin\": 111,\n          \"ymax\": 505,\n          \"xmax\": 884\n        },\n        \"snippet\": \"Cake flour 25kg\\n6 x 41.00\\n246.00\"\n      }\n    },\n    {\n      \"description\": \"Caster sugar 25kg (7 x 46.80)\",\n      \"amount\": 327.6,\n      \"source\": {\n        \"doc_id\": \"D02\",\n        \"page\": 1,\n        \"bbox\": {\n          \"ymin\": 516,\n          \"xmin\": 114,\n          \"ymax\": 578,\n          \"xmax\": 887\n        },\n        \"snippet\": \"Caster sugar 25kg\\n7 x 46.80\\n327.60\"\n      }\n    },\n    {\n      \"description\": \"Butter unsalted 5kg (5 x 62.00)\",\n      \"amount\": 310.0,\n      \"source\": {\n        \"doc_id\": \"D02\",\n        \"page\": 1,\n        \"bbox\": {\n          \"ymin\": 589,\n          \"xmin\": 117,\n          \"ymax\": 651,\n          \"xmax\": 889\n        },\n        \"snippet\": \"Butter unsalted 5kg\\n5 x 62.00\\n310.00\"\n      }\n    }\n  ],\n  \"payment_method\": \"FAST transfer\",\n  \"direction\": \"purchase\",\n  \"handwritten\": false\n}",
+ "parsed": {
+  "merchant": "PRIMA FLOUR TRADING PTE LTD",
+  "date": "2026-06-29",
+  "receipt_number": "PR-8369",
+  "currency": "SGD",
+  "total": {
+   "value": 1076.1,
+   "source": {
+    "doc_id": "D02",
+    "page": 1,
+    "bbox": {
+     "ymin": 687,
+     "xmin": 699,
+     "ymax": 711,
+     "xmax": 894
+    },
+    "snippet": "SGD 1,076.10"
+   }
+  },
+  "items": [
+   {
+    "description": "Bread flour 25kg (5 x 38.50)",
+    "amount": 192.5,
+    "source": {
+     "doc_id": "D02",
+     "page": 1,
+     "bbox": {
+      "ymin": 372,
+      "xmin": 109,
+      "ymax": 432,
+      "xmax": 884
+     },
+     "snippet": "Bread flour 25kg\n5 x 38.50\n192.50"
+    }
+   },
+   {
+    "description": "Cake flour 25kg (6 x 41.00)",
+    "amount": 246.0,
+    "source": {
+     "doc_id": "D02",
+     "page": 1,
+     "bbox": {
+      "ymin": 444,
+      "xmin": 111,
+      "ymax": 505,
+      "xmax": 884
+     },
+     "snippet": "Cake flour 25kg\n6 x 41.00\n246.00"
+    }
+   },
+   {
+    "description": "Caster sugar 25kg (7 x 46.80)",
+    "amount": 327.6,
+    "source": {
+     "doc_id": "D02",
+     "page": 1,
+     "bbox": {
+      "ymin": 516,
+      "xmin": 114,
+      "ymax": 578,
+      "xmax": 887
+     },
+     "snippet": "Caster sugar 25kg\n7 x 46.80\n327.60"
+    }
+   },
+   {
+    "description": "Butter unsalted 5kg (5 x 62.00)",
+    "amount": 310.0,
+    "source": {
+     "doc_id": "D02",
+     "page": 1,
+     "bbox": {
+      "ymin": 589,
+      "xmin": 117,
+      "ymax": 651,
+      "xmax": 889
+     },
+     "snippet": "Butter unsalted 5kg\n5 x 62.00\n310.00"
+    }
+   }
+  ],
+  "payment_method": "FAST transfer",
+  "direction": "purchase",
+  "handwritten": false
+ },
+ "state": {
+  "output": {
+   "merchant": "PRIMA FLOUR TRADING PTE LTD",
+   "date": "2026-06-29",
+   "receipt_number": "PR-8369",
+   "currency": "SGD",
+   "total": {
+    "value": 1076.1,
+    "source": {
+     "doc_id": "D02",
+     "page": 1,
+     "bbox": {
+      "ymin": 687,
+      "xmin": 699,
+      "ymax": 711,
+      "xmax": 894
+     },
+     "snippet": "SGD 1,076.10"
+    }
+   },
+   "items": [
+    {
+     "description": "Bread flour 25kg (5 x 38.50)",
+     "amount": 192.5,
+     "source": {
+      "doc_id": "D02",
+      "page": 1,
+      "bbox": {
+       "ymin": 372,
+       "xmin": 109,
+       "ymax": 432,
+       "xmax": 884
+      },
+      "snippet": "Bread flour 25kg\n5 x 38.50\n192.50"
+     }
+    },
+    {
+     "description": "Cake flour 25kg (6 x 41.00)",
+     "amount": 246.0,
+     "source": {
+      "doc_id": "D02",
+      "page": 1,
+      "bbox": {
+       "ymin": 444,
+       "xmin": 111,
+       "ymax": 505,
+       "xmax": 884
+      },
+      "snippet": "Cake flour 25kg\n6 x 41.00\n246.00"
+     }
+    },
+    {
+     "description": "Caster sugar 25kg (7 x 46.80)",
+     "amount": 327.6,
+     "source": {
+      "doc_id": "D02",
+      "page": 1,
+      "bbox": {
+       "ymin": 516,
+       "xmin": 114,
+       "ymax": 578,
+       "xmax": 887
+      },
+      "snippet": "Caster sugar 25kg\n7 x 46.80\n327.60"
+     }
+    },
+    {
+     "description": "Butter unsalted 5kg (5 x 62.00)",
+     "amount": 310.0,
+     "source": {
+      "doc_id": "D02",
+      "page": 1,
+      "bbox": {
+       "ymin": 589,
+       "xmin": 117,
+       "ymax": 651,
+       "xmax": 889
+      },
+      "snippet": "Butter unsalted 5kg\n5 x 62.00\n310.00"
+     }
+    }
+   ],
+   "payment_method": "FAST transfer",
+   "direction": "purchase",
+   "handwritten": false
+  }
+ },
+ "input_tokens": 1926,
+ "output_tokens": 803,
+ "thinking_tokens": 0,
+ "model": "gemini-3.8-flash",
+ "prompt_version": "extractor-v1.1",
+ "agent": "extractor:receipt",
+ "cached_at": "2026-12-01T13:13:38+00:00"
+}

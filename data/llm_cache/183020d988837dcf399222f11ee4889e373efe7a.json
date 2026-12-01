@@ -1,0 +1,152 @@
+{
+ "text": "{\n  \"merchant\": \"COCA-COLA BEVERAGES PH\",\n  \"date\": \"2026-09-29\",\n  \"receipt_number\": \"CO-7420\",\n  \"currency\": \"PHP\",\n  \"total\": {\n    \"value\": 6140.0,\n    \"source\": {\n      \"doc_id\": \"D04\",\n      \"page\": 1,\n      \"bbox\": {\n        \"ymin\": 671,\n        \"xmin\": 703,\n        \"ymax\": 696,\n        \"xmax\": 894\n      },\n      \"snippet\": \"PHP 6,140.00\"\n    }\n  },\n  \"items\": [\n    {\n      \"description\": \"Coke 1.5L (case 12) 3 x 780.00\",\n      \"amount\": 2340.0,\n      \"source\": {\n        \"doc_id\": \"D04\",\n        \"page\": 1,\n        \"bbox\": {\n          \"ymin\": 396,\n          \"xmin\": 104,\n          \"ymax\": 458,\n          \"xmax\": 894\n        },\n        \"snippet\": \"Coke 1.5L (case 12)\\n  3 x 780.00                      2,340.00\"\n      }\n    },\n    {\n      \"description\": \"Sprite 1.5L (case 12) 3 x 760.00\",\n      \"amount\": 2280.0,\n      \"source\": {\n        \"doc_id\": \"D04\",\n        \"page\": 1,\n        \"bbox\": {\n          \"ymin\": 476,\n          \"xmin\": 105,\n          \"ymax\": 539,\n          \"xmax\": 893\n        },\n        \"snippet\": \"Sprite 1.5L (case 12)\\n  3 x 760.00                      2,280.00\"\n      }\n    },\n    {\n      \"description\": \"Royal 1.5L (case 12) 2 x 760.00\",\n      \"amount\": 1520.0,\n      \"source\": {\n        \"doc_id\": \"D04\",\n        \"page\": 1,\n        \"bbox\": {\n          \"ymin\": 556,\n          \"xmin\": 105,\n          \"ymax\": 617,\n          \"xmax\": 894\n        },\n        \"snippet\": \"Royal 1.5L (case 12)\\n  2 x 760.00                      1,520.00\"\n      }\n    }\n  ],\n  \"payment_method\": \"Cash\",\n  \"direction\": \"purchase\",\n  \"handwritten\": false\n}",
+ "parsed": {
+  "merchant": "COCA-COLA BEVERAGES PH",
+  "date": "2026-09-29",
+  "receipt_number": "CO-7420",
+  "currency": "PHP",
+  "total": {
+   "value": 6140.0,
+   "source": {
+    "doc_id": "D04",
+    "page": 1,
+    "bbox": {
+     "ymin": 671,
+     "xmin": 703,
+     "ymax": 696,
+     "xmax": 894
+    },
+    "snippet": "PHP 6,140.00"
+   }
+  },
+  "items": [
+   {
+    "description": "Coke 1.5L (case 12) 3 x 780.00",
+    "amount": 2340.0,
+    "source": {
+     "doc_id": "D04",
+     "page": 1,
+     "bbox": {
+      "ymin": 396,
+      "xmin": 104,
+      "ymax": 458,
+      "xmax": 894
+     },
+     "snippet": "Coke 1.5L (case 12)\n  3 x 780.00                      2,340.00"
+    }
+   },
+   {
+    "description": "Sprite 1.5L (case 12) 3 x 760.00",
+    "amount": 2280.0,
+    "source": {
+     "doc_id": "D04",
+     "page": 1,
+     "bbox": {
+      "ymin": 476,
+      "xmin": 105,
+      "ymax": 539,
+      "xmax": 893
+     },
+     "snippet": "Sprite 1.5L (case 12)\n  3 x 760.00                      2,280.00"
+    }
+   },
+   {
+    "description": "Royal 1.5L (case 12) 2 x 760.00",
+    "amount": 1520.0,
+    "source": {
+     "doc_id": "D04",
+     "page": 1,
+     "bbox": {
+      "ymin": 556,
+      "xmin": 105,
+      "ymax": 617,
+      "xmax": 894
+     },
+     "snippet": "Royal 1.5L (case 12)\n  2 x 760.00                      1,520.00"
+    }
+   }
+  ],
+  "payment_method": "Cash",
+  "direction": "purchase",
+  "handwritten": false
+ },
+ "state": {
+  "output": {
+   "merchant": "COCA-COLA BEVERAGES PH",
+   "date": "2026-09-29",
+   "receipt_number": "CO-7420",
+   "currency": "PHP",
+   "total": {
+    "value": 6140.0,
+    "source": {
+     "doc_id": "D04",
+     "page": 1,
+     "bbox": {
+      "ymin": 671,
+      "xmin": 703,
+      "ymax": 696,
+      "xmax": 894
+     },
+     "snippet": "PHP 6,140.00"
+    }
+   },
+   "items": [
+    {
+     "description": "Coke 1.5L (case 12) 3 x 780.00",
+     "amount": 2340.0,
+     "source": {
+      "doc_id": "D04",
+      "page": 1,
+      "bbox": {
+       "ymin": 396,
+       "xmin": 104,
+       "ymax": 458,
+       "xmax": 894
+      },
+      "snippet": "Coke 1.5L (case 12)\n  3 x 780.00                      2,340.00"
+     }
+    },
+    {
+     "description": "Sprite 1.5L (case 12) 3 x 760.00",
+     "amount": 2280.0,
+     "source": {
+      "doc_id": "D04",
+      "page": 1,
+      "bbox": {
+       "ymin": 476,
+       "xmin": 105,
+       "ymax": 539,
+       "xmax": 893
+      },
+      "snippet": "Sprite 1.5L (case 12)\n  3 x 760.00                      2,280.00"
+     }
+    },
+    {
+     "description": "Royal 1.5L (case 12) 2 x 760.00",
+     "amount": 1520.0,
+     "source": {
+      "doc_id": "D04",
+      "page": 1,
+      "bbox": {
+       "ymin": 556,
+       "xmin": 105,
+       "ymax": 617,
+       "xmax": 894
+      },
+      "snippet": "Royal 1.5L (case 12)\n  2 x 760.00                      1,520.00"
+     }
+    }
+   ],
+   "payment_method": "Cash",
+   "direction": "purchase",
+   "handwritten": false
+  }
+ },
+ "input_tokens": 1965,
+ "output_tokens": 703,
+ "thinking_tokens": 0,
+ "model": "gemini-3.8-flash",
+ "prompt_version": "extractor-v1.1",
+ "agent": "extractor:receipt",
+ "cached_at": "2026-12-01T13:23:50+00:00"
+}

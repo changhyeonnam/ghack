@@ -1,0 +1,94 @@
+{
+ "case_id": "H",
+ "name": "Aling Nena's Sari-Sari Store",
+ "business_name": "Aling Nena's Sari-Sari Store",
+ "sector": "neighbourhood grocery (sari-sari store)",
+ "country": "PH",
+ "city": "Quezon City",
+ "language": "en",
+ "currency": "PHP",
+ "requested_amount": 150000,
+ "expected_outcome": "approve_with_conditions",
+ "account_holder": "ELENA BAUTISTA",
+ "bank_name": "Pasig River Savings Bank (synthetic)",
+ "application_date": "2026-11-10",
+ "registered_since": "2020-06-29",
+ "notes": "Thin-margin grocery: GCash QR and cash sales, a small bank loan, rainy-season dip Jun-Sep.",
+ "documents": [
+  {
+   "filename": "statement_2026-05_2026-10.pdf",
+   "doc_type": "bank_statement",
+   "pages": 5,
+   "ground_truth": "ground_truth/bank_statement.json",
+   "description": "6-month bank statement, May-Oct 2026"
+  },
+  {
+   "filename": "receipt_01.jpg",
+   "doc_type": "receipt",
+   "pages": 1,
+   "ground_truth": "ground_truth/receipts.json",
+   "description": "supplier invoice - PUREGOLD PRICE CLUB"
+  },
+  {
+   "filename": "receipt_02.jpg",
+   "doc_type": "receipt",
+   "pages": 1,
+   "ground_truth": "ground_truth/receipts.json",
+   "description": "supplier invoice - SAN ROQUE TRADING"
+  },
+  {
+   "filename": "receipt_03.jpg",
+   "doc_type": "receipt",
+   "pages": 1,
+   "ground_truth": "ground_truth/receipts.json",
+   "description": "supplier invoice - COCA-COLA BEVERAGES PH"
+  },
+  {
+   "filename": "premises_01.jpg",
+   "doc_type": "premises_photo",
+   "pages": 1,
+   "ground_truth": null,
+   "description": "storefront"
+  },
+  {
+   "filename": "premises_02.jpg",
+   "doc_type": "premises_photo",
+   "pages": 1,
+   "ground_truth": null,
+   "description": "interior"
+  },
+  {
+   "filename": "dti_business_name_registration.pdf",
+   "doc_type": "other",
+   "declared_kind": "business_registration",
+   "pages": 1,
+   "ground_truth": null,
+   "description": "DTI Certificate of Business Name Registration",
+   "supporting": true
+  },
+  {
+   "filename": "mayors_permit_2026.pdf",
+   "doc_type": "other",
+   "declared_kind": "business_permit",
+   "pages": 1,
+   "ground_truth": null,
+   "description": "Mayor's Permit 2026 (Quezon City)",
+   "supporting": true
+  },
+  {
+   "filename": "bir_form_2303_certificate_of_registration.pdf",
+   "doc_type": "other",
+   "declared_kind": "tax_registration",
+   "pages": 1,
+   "ground_truth": null,
+   "description": "BIR Form 2303 Certificate of Registration",
+   "supporting": true
+  }
+ ],
+ "traps": [],
+ "generated_with": {
+  "generator": "data/synth/gen_extra.py",
+  "seed": 11,
+  "synthetic": true
+ }
+}

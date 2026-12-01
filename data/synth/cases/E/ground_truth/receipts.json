@@ -1,0 +1,118 @@
+[
+ {
+  "filename": "receipt_01.jpg",
+  "merchant": "(주)한빛푸드",
+  "date": "2026-06-17",
+  "receipt_number": "INV-8272",
+  "currency": "KRW",
+  "total": 1246000,
+  "direction": "purchase",
+  "handwritten": false,
+  "paid_by_bank_transfer": true,
+  "items": [
+   {
+    "description": "국내산 돼지목살 5kg x3",
+    "amount": 276000
+   },
+   {
+    "description": "쌀 20kg x8",
+    "amount": 512000
+   },
+   {
+    "description": "참기름 1.8L x7",
+    "amount": 266000
+   },
+   {
+    "description": "양파 15kg x8",
+    "amount": 192000
+   }
+  ],
+  "total_bbox": [
+   692,
+   98,
+   734,
+   906
+  ],
+  "image_size": [
+   708,
+   926
+  ],
+  "trap_ids": []
+ },
+ {
+  "filename": "receipt_02.jpg",
+  "merchant": "망원청과",
+  "date": "2026-08-06",
+  "receipt_number": "INV-8872",
+  "currency": "KRW",
+  "total": 331000,
+  "direction": "purchase",
+  "handwritten": false,
+  "paid_by_bank_transfer": true,
+  "items": [
+   {
+    "description": "대파 1단 x6",
+    "amount": 27000
+   },
+   {
+    "description": "애호박 10개 x6",
+    "amount": 108000
+   },
+   {
+    "description": "깻잎 1kg x3",
+    "amount": 66000
+   },
+   {
+    "description": "청양고추 2kg x5",
+    "amount": 130000
+   }
+  ],
+  "total_bbox": [
+   687,
+   106,
+   736,
+   905
+  ],
+  "image_size": [
+   716,
+   932
+  ],
+  "trap_ids": []
+ },
+ {
+  "filename": "receipt_03.jpg",
+  "merchant": "(주)그린팩",
+  "date": "2026-09-17",
+  "receipt_number": "INV-2640",
+  "currency": "KRW",
+  "total": 810000,
+  "direction": "purchase",
+  "handwritten": false,
+  "paid_by_bank_transfer": false,
+  "items": [
+   {
+    "description": "배달용기 대 (200) x6",
+    "amount": 288000
+   },
+   {
+    "description": "비닐봉투 (500) x6",
+    "amount": 186000
+   },
+   {
+    "description": "수저세트 (500) x8",
+    "amount": 336000
+   }
+  ],
+  "total_bbox": [
+   664,
+   95,
+   714,
+   899
+  ],
+  "image_size": [
+   712,
+   862
+  ],
+  "trap_ids": []
+ }
+]

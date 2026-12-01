@@ -1,0 +1,152 @@
+{
+ "text": "{\n  \"merchant\": \"CONG TY TNHH CA PHE TAY NGUYEN\",\n  \"date\": \"2026-06-08\",\n  \"receipt_number\": \"CO-8891\",\n  \"currency\": \"VND\",\n  \"total\": {\n    \"value\": 4900000,\n    \"source\": {\n      \"doc_id\": \"D02\",\n      \"page\": 1,\n      \"bbox\": {\n        \"ymin\": 673,\n        \"xmin\": 678,\n        \"ymax\": 699,\n        \"xmax\": 887\n      },\n      \"snippet\": \"VND 4.900.000\"\n    }\n  },\n  \"items\": [\n    {\n      \"description\": \"Ca phe Robusta rang xay 5kg (2 x 1.150.000)\",\n      \"amount\": 2300000,\n      \"source\": {\n        \"doc_id\": \"D02\",\n        \"page\": 1,\n        \"bbox\": {\n          \"ymin\": 439,\n          \"xmin\": 756,\n          \"ymax\": 460,\n          \"xmax\": 890\n        },\n        \"snippet\": \"2.300.000\"\n      }\n    },\n    {\n      \"description\": \"Ca phe Arabica rang 2kg (2 x 980.000)\",\n      \"amount\": 1960000,\n      \"source\": {\n        \"doc_id\": \"D02\",\n        \"page\": 1,\n        \"bbox\": {\n          \"ymin\": 517,\n          \"xmin\": 757,\n          \"ymax\": 539,\n          \"xmax\": 889\n        },\n        \"snippet\": \"1.960.000\"\n      }\n    },\n    {\n      \"description\": \"Ca phe Culi 2kg (1 x 640.000)\",\n      \"amount\": 640000,\n      \"source\": {\n        \"doc_id\": \"D02\",\n        \"page\": 1,\n        \"bbox\": {\n          \"ymin\": 597,\n          \"xmin\": 778,\n          \"ymax\": 618,\n          \"xmax\": 889\n        },\n        \"snippet\": \"640.000\"\n      }\n    }\n  ],\n  \"payment_method\": \"Chuyen khoan\",\n  \"direction\": \"purchase\",\n  \"handwritten\": false\n}",
+ "parsed": {
+  "merchant": "CONG TY TNHH CA PHE TAY NGUYEN",
+  "date": "2026-06-08",
+  "receipt_number": "CO-8891",
+  "currency": "VND",
+  "total": {
+   "value": 4900000.0,
+   "source": {
+    "doc_id": "D02",
+    "page": 1,
+    "bbox": {
+     "ymin": 673,
+     "xmin": 678,
+     "ymax": 699,
+     "xmax": 887
+    },
+    "snippet": "VND 4.900.000"
+   }
+  },
+  "items": [
+   {
+    "description": "Ca phe Robusta rang xay 5kg (2 x 1.150.000)",
+    "amount": 2300000.0,
+    "source": {
+     "doc_id": "D02",
+     "page": 1,
+     "bbox": {
+      "ymin": 439,
+      "xmin": 756,
+      "ymax": 460,
+      "xmax": 890
+     },
+     "snippet": "2.300.000"
+    }
+   },
+   {
+    "description": "Ca phe Arabica rang 2kg (2 x 980.000)",
+    "amount": 1960000.0,
+    "source": {
+     "doc_id": "D02",
+     "page": 1,
+     "bbox": {
+      "ymin": 517,
+      "xmin": 757,
+      "ymax": 539,
+      "xmax": 889
+     },
+     "snippet": "1.960.000"
+    }
+   },
+   {
+    "description": "Ca phe Culi 2kg (1 x 640.000)",
+    "amount": 640000.0,
+    "source": {
+     "doc_id": "D02",
+     "page": 1,
+     "bbox": {
+      "ymin": 597,
+      "xmin": 778,
+      "ymax": 618,
+      "xmax": 889
+     },
+     "snippet": "640.000"
+    }
+   }
+  ],
+  "payment_method": "Chuyen khoan",
+  "direction": "purchase",
+  "handwritten": false
+ },
+ "state": {
+  "output": {
+   "merchant": "CONG TY TNHH CA PHE TAY NGUYEN",
+   "date": "2026-06-08",
+   "receipt_number": "CO-8891",
+   "currency": "VND",
+   "total": {
+    "value": 4900000.0,
+    "source": {
+     "doc_id": "D02",
+     "page": 1,
+     "bbox": {
+      "ymin": 673,
+      "xmin": 678,
+      "ymax": 699,
+      "xmax": 887
+     },
+     "snippet": "VND 4.900.000"
+    }
+   },
+   "items": [
+    {
+     "description": "Ca phe Robusta rang xay 5kg (2 x 1.150.000)",
+     "amount": 2300000.0,
+     "source": {
+      "doc_id": "D02",
+      "page": 1,
+      "bbox": {
+       "ymin": 439,
+       "xmin": 756,
+       "ymax": 460,
+       "xmax": 890
+      },
+      "snippet": "2.300.000"
+     }
+    },
+    {
+     "description": "Ca phe Arabica rang 2kg (2 x 980.000)",
+     "amount": 1960000.0,
+     "source": {
+      "doc_id": "D02",
+      "page": 1,
+      "bbox": {
+       "ymin": 517,
+       "xmin": 757,
+       "ymax": 539,
+       "xmax": 889
+      },
+      "snippet": "1.960.000"
+     }
+    },
+    {
+     "description": "Ca phe Culi 2kg (1 x 640.000)",
+     "amount": 640000.0,
+     "source": {
+      "doc_id": "D02",
+      "page": 1,
+      "bbox": {
+       "ymin": 597,
+       "xmin": 778,
+       "ymax": 618,
+       "xmax": 889
+      },
+      "snippet": "640.000"
+     }
+    }
+   ],
+   "payment_method": "Chuyen khoan",
+   "direction": "purchase",
+   "handwritten": false
+  }
+ },
+ "input_tokens": 1956,
+ "output_tokens": 636,
+ "thinking_tokens": 0,
+ "model": "gemini-3.8-flash",
+ "prompt_version": "extractor-v1.1",
+ "agent": "extractor:receipt",
+ "cached_at": "2026-12-01T13:21:39+00:00"
+}

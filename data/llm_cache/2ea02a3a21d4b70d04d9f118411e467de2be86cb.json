@@ -1,0 +1,1706 @@
+{
+ "text": "{\n  \"bank_name\": \"한빛디지털은행 (synthetic)\",\n  \"account_holder\": \"박서연\",\n  \"account_number_masked\": \"352-****-4417-21\",\n  \"address\": null,\n  \"currency\": \"KRW\",\n  \"period_start\": null,\n  \"period_end\": null,\n  \"opening_balance\": null,\n  \"closing_balance\": null,\n  \"transactions\": [\n    {\n      \"row_id\": \"T0001\",\n      \"date\": \"2026-07-17\",\n      \"description\": \"현금입금 ATM\",\n      \"counterparty\": null,\n      \"debit\": 0,\n      \"credit\": 986000,\n      \"balance_after\": 48296190,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 4,\n        \"bbox\": {\n          \"ymin\": 137,\n          \"xmin\": 61,\n          \"ymax\": 154,\n          \"xmax\": 937\n        },\n        \"snippet\": \"2026.07.17 HB26071763314 현금입금 ATM 986,000 48,296,190\"\n      }\n    },\n    {\n      \"row_id\": \"T0002\",\n      \"date\": \"2026-07-17\",\n      \"description\": \"식자재 대금 (주)한빛푸드\",\n      \"counterparty\": \"(주)한빛푸드\",\n      \"debit\": 1600000,\n      \"credit\": 0,\n      \"balance_after\": 46696190,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 4,\n        \"bbox\": {\n          \"ymin\": 156,\n          \"xmin\": 61,\n          \"ymax\": 172,\n          \"xmax\": 937\n        },\n        \"snippet\": \"2026.07.17 HB26071701557 식자재 대금 (주)한빛푸드 1,600,000 46,696,190\"\n      }\n    },\n    {\n      \"row_id\": \"T0003\",\n      \"date\": \"2026-07-20\",\n      \"description\": \"한전 전기요금\",\n      \"counterparty\": \"한전\",\n      \"debit\": 580210,\n      \"credit\": 0,\n      \"balance_after\": 46115980,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 4,\n        \"bbox\": {\n          \"ymin\": 174,\n          \"xmin\": 61,\n          \"ymax\": 190,\n          \"xmax\": 937\n        },\n        \"snippet\": \"2026.07.20 HB26072066818 한전 전기요금 580,210 46,115,980\"\n      }\n    },\n    {\n      \"row_id\": \"T0004\",\n      \"date\": \"2026-07-21\",\n      \"description\": \"수산물 납품대금 마포수산\",\n      \"counterparty\": \"마포수산\",\n      \"debit\": 1814000,\n      \"credit\": 0,\n      \"balance_after\": 44301980,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 4,\n        \"bbox\": {\n          \"ymin\": 193,\n          \"xmin\": 61,\n          \"ymax\": 208,\n          \"xmax\": 937\n        },\n        \"snippet\": \"2026.07.21 HB26072156117 수산물 납품대금 마포수산 1,814,000 44,301,980\"\n      }\n    },\n    {\n      \"row_id\": \"T0005\",\n      \"date\": \"2026-07-22\",\n      \"description\": \"KB국민카드 가맹점대금\",\n      \"counterparty\": \"KB국민카드\",\n      \"debit\": 0,\n      \"credit\": 1176000,\n      \"balance_after\": 45477980,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 4,\n        \"bbox\": {\n          \"ymin\": 211,\n          \"xmin\": 61,\n          \"ymax\": 227,\n          \"xmax\": 937\n        },\n        \"snippet\": \"2026.07.22 HB26072249597 KB국민카드 가맹점대금 1,176,000 45,477,980\"\n      }\n    },\n    {\n      \"row_id\": \"T0006\",\n      \"date\": \"2026-07-22\",\n      \"description\": \"쿠팡이츠 정산\",\n      \"counterparty\": \"쿠팡이츠\",\n      \"debit\": 0,\n      \"credit\": 1527000,\n      \"balance_after\": 47004980,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 4,\n        \"bbox\": {\n          \"ymin\": 230,\n          \"xmin\": 61,\n          \"ymax\": 245,\n          \"xmax\": 937\n        },\n        \"snippet\": \"2026.07.22 HB26072276166 쿠팡이츠 정산 1,527,000 47,004,980\"\n      }\n    },\n    {\n      \"row_id\": \"T0007\",\n      \"date\": \"2026-07-22\",\n      \"description\": \"도시가스 요금\",\n      \"counterparty\": null,\n      \"debit\": 459610,\n      \"credit\": 0,\n      \"balance_after\": 46545370,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 4,\n        \"bbox\": {\n          \"ymin\": 248,\n          \"xmin\": 61,\n          \"ymax\": 264,\n          \"xmax\": 937\n        },\n        \"snippet\": \"2026.07.22 HB26072267962 도시가스 요금 459,610 46,545,370\"\n      }\n    },\n    {\n      \"row_id\": \"T0008\",\n      \"date\": \"2026-07-23\",\n      \"description\": \"현대카드 가맹점대금\",\n      \"counterparty\": \"현대카드\",\n      \"debit\": 0,\n      \"credit\": 1192000,\n      \"balance_after\": 47737370,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 4,\n        \"bbox\": {\n          \"ymin\": 266,\n          \"xmin\": 61,\n          \"ymax\": 282,\n          \"xmax\": 937\n        },\n        \"snippet\": \"2026.07.23 HB26072338864 현대카드 가맹점대금 1,192,000 47,737,370\"\n      }\n    },\n    {\n      \"row_id\": \"T0009\",\n      \"date\": \"2026-07-24\",\n      \"description\": \"배민 정산 우아한형제들\",\n      \"counterparty\": \"우아한형제들\",\n      \"debit\": 0,\n      \"credit\": 1838000,\n      \"balance_after\": 49575370,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 4,\n        \"bbox\": {\n          \"ymin\": 285,\n          \"xmin\": 61,\n          \"ymax\": 300,\n          \"xmax\": 937\n        },\n        \"snippet\": \"2026.07.24 HB26072407574 배민 정산 우아한형제들 1,838,000 49,575,370\"\n      }\n    },\n    {\n      \"row_id\": \"T0010\",\n      \"date\": \"2026-07-24\",\n      \"description\": \"삼성카드 가맹점대금\",\n      \"counterparty\": \"삼성카드\",\n      \"debit\": 0,\n      \"credit\": 1045000,\n      \"balance_after\": 50620370,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 4,\n        \"bbox\": {\n          \"ymin\": 303,\n          \"xmin\": 61,\n          \"ymax\": 319,\n          \"xmax\": 937\n        },\n        \"snippet\": \"2026.07.24 HB26072406650 삼성카드 가맹점대금 1,045,000 50,620,370\"\n      }\n    },\n    {\n      \"row_id\": \"T0011\",\n      \"date\": \"2026-07-24\",\n      \"description\": \"부가세 납부 2026년 1기 확정\",\n      \"counterparty\": null,\n      \"debit\": 1850000,\n      \"credit\": 0,\n      \"balance_after\": 48770370,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 4,\n        \"bbox\": {\n          \"ymin\": 322,\n          \"xmin\": 61,\n          \"ymax\": 338,\n          \"xmax\": 937\n        },\n        \"snippet\": \"2026.07.24 HB26072431425 부가세 납부 2026년 1기 확정 1,850,000 48,770,370\"\n      }\n    },\n    {\n      \"row_id\": \"T0012\",\n      \"date\": \"2026-07-27\",\n      \"description\": \"신한카드 가맹점대금\",\n      \"counterparty\": \"신한카드\",\n      \"debit\": 0,\n      \"credit\": 1914000,\n      \"balance_after\": 50684370,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 4,\n        \"bbox\": {\n          \"ymin\": 340,\n          \"xmin\": 61,\n          \"ymax\": 356,\n          \"xmax\": 937\n        },\n        \"snippet\": \"2026.07.27 HB26072784488 신한카드 가맹점대금 1,914,000 50,684,370\"\n      }\n    },\n    {\n      \"row_id\": \"T0013\",\n      \"date\": \"2026-07-28\",\n      \"description\": \"BC카드 카드매출\",\n      \"counterparty\": \"BC카드\",\n      \"debit\": 0,\n      \"credit\": 1144000,\n      \"balance_after\": 51828370,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 4,\n        \"bbox\": {\n          \"ymin\": 358,\n          \"xmin\": 61,\n          \"ymax\": 374,\n          \"xmax\": 937\n        },\n        \"snippet\": \"2026.07.28 HB26072850750 BC카드 카드매출 1,144,000 51,828,370\"\n      }\n    },\n    {\n      \"row_id\": \"T0014\",\n      \"date\": \"2026-07-28\",\n      \"description\": \"채소 납품대금 망원청과\",\n      \"counterparty\": \"망원청과\",\n      \"debit\": 1662000,\n      \"credit\": 0,\n      \"balance_after\": 50166370,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 4,\n        \"bbox\": {\n          \"ymin\": 377,\n          \"xmin\": 61,\n          \"ymax\": 393,\n          \"xmax\": 937\n        },\n        \"snippet\": \"2026.07.28 HB26072823469 채소 납품대금 망원청과 1,662,000 50,166,370\"\n      }\n    },\n    {\n      \"row_id\": \"T0015\",\n      \"date\": \"2026-07-30\",\n      \"description\": \"KB국민카드 카드매출\",\n      \"counterparty\": \"KB국민카드\",\n      \"debit\": 0,\n      \"credit\": 1948000,\n      \"balance_after\": 52114370,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 4,\n        \"bbox\": {\n          \"ymin\": 395,\n          \"xmin\": 61,\n          \"ymax\": 411,\n          \"xmax\": 937\n        },\n        \"snippet\": \"2026.07.30 HB26073098549 KB국민카드 카드매출 1,948,000 52,114,370\"\n      }\n    },\n    {\n      \"row_id\": \"T0016\",\n      \"date\": \"2026-07-30\",\n      \"description\": \"포장재 대금 (주)그린팩\",\n      \"counterparty\": \"(주)그린팩\",\n      \"debit\": 1937000,\n      \"credit\": 0,\n      \"balance_after\": 50177370,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 4,\n        \"bbox\": {\n          \"ymin\": 414,\n          \"xmin\": 61,\n          \"ymax\": 429,\n          \"xmax\": 937\n        },\n        \"snippet\": \"2026.07.30 HB26073050087 포장재 대금 (주)그린팩 1,937,000 50,177,370\"\n      }\n    },\n    {\n      \"row_id\": \"T0017\",\n      \"date\": \"2026-08-03\",\n      \"description\": \"현금입금 ATM\",\n      \"counterparty\": null,\n      \"debit\": 0,\n      \"credit\": 868000,\n      \"balance_after\": 51045370,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 4,\n        \"bbox\": {\n          \"ymin\": 432,\n          \"xmin\": 61,\n          \"ymax\": 448,\n          \"xmax\": 937\n        },\n        \"snippet\": \"2026.08.03 HB26080393879 현금입금 ATM 868,000 51,045,370\"\n      }\n    },\n    {\n      \"row_id\": \"T0018\",\n      \"date\": \"2026-08-03\",\n      \"description\": \"바로고 배달대행 수수료\",\n      \"counterparty\": \"바로고\",\n      \"debit\": 1308540,\n      \"credit\": 0,\n      \"balance_after\": 49736830,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 4,\n        \"bbox\": {\n          \"ymin\": 451,\n          \"xmin\": 61,\n          \"ymax\": 466,\n          \"xmax\": 937\n        },\n        \"snippet\": \"2026.08.03 HB26080351520 바로고 배달대행 수수료 1,308,540 49,736,830\"\n      }\n    },\n    {\n      \"row_id\": \"T0019\",\n      \"date\": \"2026-08-03\",\n      \"description\": \"식자재 대금 (주)한빛푸드\",\n      \"counterparty\": \"(주)한빛푸드\",\n      \"debit\": 1652000,\n      \"credit\": 0,\n      \"balance_after\": 48084830,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 4,\n        \"bbox\": {\n          \"ymin\": 469,\n          \"xmin\": 61,\n          \"ymax\": 485,\n          \"xmax\": 937\n        },\n        \"snippet\": \"2026.08.03 HB26080344830 식자재 대금 (주)한빛푸드 1,652,000 48,084,830\"\n      }\n    },\n    {\n      \"row_id\": \"T0020\",\n      \"date\": \"2026-08-05\",\n      \"description\": \"배민 정산 우아한형제들\",\n      \"counterparty\": \"우아한형제들\",\n      \"debit\": 0,\n      \"credit\": 1771000,\n      \"balance_after\": 49855830,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 4,\n        \"bbox\": {\n          \"ymin\": 487,\n          \"xmin\": 61,\n          \"ymax\": 503,\n          \"xmax\": 937\n        },\n        \"snippet\": \"2026.08.05 HB26080540477 배민 정산 우아한형제들 1,771,000 49,855,830\"\n      }\n    },\n    {\n      \"row_id\": \"T0021\",\n      \"date\": \"2026-08-05\",\n      \"description\": \"임대료 이채 망원동 상가\",\n      \"counterparty\": \"망원동 상가\",\n      \"debit\": 3300000,\n      \"credit\": 0,\n      \"balance_after\": 46555830,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 4,\n        \"bbox\": {\n          \"ymin\": 506,\n          \"xmin\": 61,\n          \"ymax\": 522,\n          \"xmax\": 937\n        },\n        \"snippet\": \"2026.08.05 HB26080568950 임대료 이채 망원동 상가 3,300,000 46,555,830\"\n      }\n    },\n    {\n      \"row_id\": \"T0022\",\n      \"date\": \"2026-08-06\",\n      \"description\": \"신한카드 가맹점대금\",\n      \"counterparty\": \"신한카드\",\n      \"debit\": 0,\n      \"credit\": 1670000,\n      \"balance_after\": 48225830,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 4,\n        \"bbox\": {\n          \"ymin\": 524,\n          \"xmin\": 61,\n          \"ymax\": 540,\n          \"xmax\": 937\n        },\n        \"snippet\": \"2026.08.06 HB26080688366 신한카드 가맹점대금 1,670,000 48,225,830\"\n      }\n    },\n    {\n      \"row_id\": \"T0023\",\n      \"date\": \"2026-08-06\",\n      \"description\": \"납품대금 망원청과\",\n      \"counterparty\": \"망원청과\",\n      \"debit\": 331000,\n      \"credit\": 0,\n      \"balance_after\": 47894830,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 4,\n        \"bbox\": {\n          \"ymin\": 542,\n          \"xmin\": 61,\n          \"ymax\": 558,\n          \"xmax\": 937\n        },\n        \"snippet\": \"2026.08.06 HB26080680485 납품대금 망원청과 331,000 47,894,830\"\n      }\n    },\n    {\n      \"row_id\": \"T0024\",\n      \"date\": \"2026-08-06\",\n      \"description\": \"수산물 납품대금 마포수산\",\n      \"counterparty\": \"마포수산\",\n      \"debit\": 1688000,\n      \"credit\": 0,\n      \"balance_after\": 46206830,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 4,\n        \"bbox\": {\n          \"ymin\": 561,\n          \"xmin\": 61,\n          \"ymax\": 577,\n          \"xmax\": 937\n        },\n        \"snippet\": \"2026.08.06 HB26080629744 수산물 납품대금 마포수산 1,688,000 46,206,830\"\n      }\n    },\n    {\n      \"row_id\": \"T0025\",\n      \"date\": \"2026-08-07\",\n      \"description\": \"KB국민카드 카드매출\",\n      \"counterparty\": \"KB국민카드\",\n      \"debit\": 0,\n      \"credit\": 1691000,\n      \"balance_after\": 47897830,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 4,\n        \"bbox\": {\n          \"ymin\": 579,\n          \"xmin\": 61,\n          \"ymax\": 595,\n          \"xmax\": 937\n        },\n        \"snippet\": \"2026.08.07 HB26080744740 KB국민카드 카드매출 1,691,000 47,897,830\"\n      }\n    },\n    {\n      \"row_id\": \"T0026\",\n      \"date\": \"2026-08-07\",\n      \"description\": \"삼성카드 가맹점대금\",\n      \"counterparty\": \"삼성카드\",\n      \"debit\": 0,\n      \"credit\": 1512000,\n      \"balance_after\": 49409830,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 4,\n        \"bbox\": {\n          \"ymin\": 598,\n          \"xmin\": 61,\n          \"ymax\": 614,\n          \"xmax\": 937\n        },\n        \"snippet\": \"2026.08.07 HB26080790091 삼성카드 가맹점대금 1,512,000 49,409,830\"\n      }\n    },\n    {\n      \"row_id\": \"T0027\",\n      \"date\": \"2026-08-10\",\n      \"description\": \"BC카드 카드매출\",\n      \"counterparty\": \"BC카드\",\n      \"debit\": 0,\n      \"credit\": 1223000,\n      \"balance_after\": 50632830,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 4,\n        \"bbox\": {\n          \"ymin\": 616,\n          \"xmin\": 61,\n          \"ymax\": 632,\n          \"xmax\": 937\n        },\n        \"snippet\": \"2026.08.10 HB26081087372 BC카드 카드매출 1,223,000 50,632,830\"\n      }\n    },\n    {\n      \"row_id\": \"T0028\",\n      \"date\": \"2026-08-10\",\n      \"description\": \"건강보험 자동이체\",\n      \"counterparty\": null,\n      \"debit\": 245000,\n      \"credit\": 0,\n      \"balance_after\": 50387830,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 4,\n        \"bbox\": {\n          \"ymin\": 634,\n          \"xmin\": 61,\n          \"ymax\": 650,\n          \"xmax\": 937\n        },\n        \"snippet\": \"2026.08.10 HB26081082420 건강보험 자동이체 245,000 50,387,830\"\n      }\n    },\n    {\n      \"row_id\": \"T0029\",\n      \"date\": \"2026-08-10\",\n      \"description\": \"관리비 자동이체\",\n      \"counterparty\": null,\n      \"debit\": 398060,\n      \"credit\": 0,\n      \"balance_after\": 49989770,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 4,\n        \"bbox\": {\n          \"ymin\": 653,\n          \"xmin\": 61,\n          \"ymax\": 669,\n          \"xmax\": 937\n        },\n        \"snippet\": \"2026.08.10 HB26081025392 관리비 자동이체 398,060 49,989,770\"\n      }\n    },\n    {\n      \"row_id\": \"T0030\",\n      \"date\": \"2026-08-10\",\n      \"description\": \"국민연금 자동이체\",\n      \"counterparty\": null,\n      \"debit\": 360000,\n      \"credit\": 0,\n      \"balance_after\": 49629770,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 4,\n        \"bbox\": {\n          \"ymin\": 671,\n          \"xmin\": 61,\n          \"ymax\": 687,\n          \"xmax\": 937\n        },\n        \"snippet\": \"2026.08.10 HB26081098419 국민연금 자동이체 360,000 49,629,770\"\n      }\n    },\n    {\n      \"row_id\": \"T0031\",\n      \"date\": \"2026-08-10\",\n      \"description\": \"급여 이민준\",\n      \"counterparty\": \"이민준\",\n      \"debit\": 2350000,\n      \"credit\": 0,\n      \"balance_after\": 47279770,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 4,\n        \"bbox\": {\n          \"ymin\": 690,\n          \"xmin\": 61,\n          \"ymax\": 706,\n          \"xmax\": 937\n        },\n        \"snippet\": \"2026.08.10 HB26081033623 급여 이민준 2,350,000 47,279,770\"\n      }\n    },\n    {\n      \"row_id\": \"T0032\",\n      \"date\": \"2026-08-10\",\n      \"description\": \"급여 정하늘\",\n      \"counterparty\": \"정하늘\",\n      \"debit\": 2250000,\n      \"credit\": 0,\n      \"balance_after\": 45029770,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 4,\n        \"bbox\": {\n          \"ymin\": 708,\n          \"xmin\": 61,\n          \"ymax\": 724,\n          \"xmax\": 937\n        },\n        \"snippet\": \"2026.08.10 HB26081098391 급여 정하늘 2,250,000 45,029,770\"\n      }\n    },\n    {\n      \"row_id\": \"T0033\",\n      \"date\": \"2026-08-10\",\n      \"description\": \"급여 최유나(파트)\",\n      \"counterparty\": \"최유나\",\n      \"debit\": 1237890,\n      \"credit\": 0,\n      \"balance_after\": 43791880,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 4,\n        \"bbox\": {\n          \"ymin\": 726,\n          \"xmin\": 61,\n          \"ymax\": 742,\n          \"xmax\": 937\n        },\n        \"snippet\": \"2026.08.10 HB26081006960 급여 최유나(파트) 1,237,890 43,791,880\"\n      }\n    },\n    {\n      \"row_id\": \"T0034\",\n      \"date\": \"2026-08-11\",\n      \"description\": \"배민 정산 우아한형제들\",\n      \"counterparty\": \"우아한형제들\",\n      \"debit\": 0,\n      \"credit\": 2344000,\n      \"balance_after\": 46135880,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 4,\n        \"bbox\": {\n          \"ymin\": 745,\n          \"xmin\": 61,\n          \"ymax\": 761,\n          \"xmax\": 937\n        },\n        \"snippet\": \"2026.08.11 HB26081170990 배민 정산 우아한형제들 2,344,000 46,135,880\"\n      }\n    },\n    {\n      \"row_id\": \"T0035\",\n      \"date\": \"2026-08-11\",\n      \"description\": \"채소 납품대금 망원청과\",\n      \"counterparty\": \"망원청과\",\n      \"debit\": 1707000,\n      \"credit\": 0,\n      \"balance_after\": 44428880,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 4,\n        \"bbox\": {\n          \"ymin\": 763,\n          \"xmin\": 61,\n          \"ymax\": 779,\n          \"xmax\": 937\n        },\n        \"snippet\": \"2026.08.11 HB26081196396 채소 납품대금 망원청과 1,707,000 44,428,880\"\n      }\n    },\n    {\n      \"row_id\": \"T0036\",\n      \"date\": \"2026-08-12\",\n      \"description\": \"포장재 대금 (주)그린팩\",\n      \"counterparty\": \"(주)그린팩\",\n      \"debit\": 2287000,\n      \"credit\": 0,\n      \"balance_after\": 42141880,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 4,\n        \"bbox\": {\n          \"ymin\": 782,\n          \"xmin\": 61,\n          \"ymax\": 798,\n          \"xmax\": 937\n        },\n        \"snippet\": \"2026.08.12 HB26081247126 포장재 대금 (주)그린팩 2,287,000 42,141,880\"\n      }\n    },\n    {\n      \"row_id\": \"T0037\",\n      \"date\": \"2026-08-13\",\n      \"description\": \"신한카드 가맹점대금\",\n      \"counterparty\": \"신한카드\",\n      \"debit\": 0,\n      \"credit\": 1976000,\n      \"balance_after\": 44117880,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 4,\n        \"bbox\": {\n          \"ymin\": 800,\n          \"xmin\": 61,\n          \"ymax\": 816,\n          \"xmax\": 937\n        },\n        \"snippet\": \"2026.08.13 HB26081373739 신한카드 가맹점대금 1,976,000 44,117,880\"\n      }\n    },\n    {\n      \"row_id\": \"T0038\",\n      \"date\": \"2026-08-13\",\n      \"description\": \"현대카드 가맹점대금\",\n      \"counterparty\": \"현대카드\",\n      \"debit\": 0,\n      \"credit\": 1349000,\n      \"balance_after\": 45466880,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 4,\n        \"bbox\": {\n          \"ymin\": 819,\n          \"xmin\": 61,\n          \"ymax\": 834,\n          \"xmax\": 937\n        },\n        \"snippet\": \"2026.08.13 HB26081358482 현대카드 가맹점대금 1,349,000 45,466,880\"\n      }\n    },\n    {\n      \"row_id\": \"T0039\",\n      \"date\": \"2026-08-14\",\n      \"description\": \"KB국민카드 카드매출\",\n      \"counterparty\": \"KB국민카드\",\n      \"debit\": 0,\n      \"credit\": 1858000,\n      \"balance_after\": 47324880,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 4,\n        \"bbox\": {\n          \"ymin\": 837,\n          \"xmin\": 61,\n          \"ymax\": 853,\n          \"xmax\": 937\n        },\n        \"snippet\": \"2026.08.14 HB26081462047 KB국민카드 카드매출 1,858,000 47,324,880\"\n      }\n    },\n    {\n      \"row_id\": \"T0040\",\n      \"date\": \"2026-08-14\",\n      \"description\": \"쿠팡이츠 정산\",\n      \"counterparty\": \"쿠팡이츠\",\n      \"debit\": 0,\n      \"credit\": 1330000,\n      \"balance_after\": 48654880,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 4,\n        \"bbox\": {\n          \"ymin\": 855,\n          \"xmin\": 61,\n          \"ymax\": 871,\n          \"xmax\": 937\n        },\n        \"snippet\": \"2026.08.14 HB26081434479 쿠팡이츠 정산 1,330,000 48,654,880\"\n      }\n    },\n    {\n      \"row_id\": \"T0041\",\n      \"date\": \"2026-08-17\",\n      \"description\": \"KT 인터넷 요금\",\n      \"counterparty\": \"KT\",\n      \"debit\": 66000,\n      \"credit\": 0,\n      \"balance_after\": 48588880,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 4,\n        \"bbox\": {\n          \"ymin\": 874,\n          \"xmin\": 61,\n          \"ymax\": 890,\n          \"xmax\": 937\n        },\n        \"snippet\": \"2026.08.17 HB26081753561 KT 인터넷 요금 66,000 48,588,880\"\n      }\n    },\n    {\n      \"row_id\": \"T0042\",\n      \"date\": \"2026-08-18\",\n      \"description\": \"삼성카드 가맹점대금\",\n      \"counterparty\": \"삼성카드\",\n      \"debit\": 0,\n      \"credit\": 1397000,\n      \"balance_after\": 49985880,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 4,\n        \"bbox\": {\n          \"ymin\": 892,\n          \"xmin\": 61,\n          \"ymax\": 908,\n          \"xmax\": 937\n        },\n        \"snippet\": \"2026.08.18 HB26081826951 삼성카드 가맹점대금 1,397,000 49,985,880\"\n      }\n    }\n  ]\n}",
+ "parsed": {
+  "bank_name": "한빛디지털은행 (synthetic)",
+  "account_holder": "박서연",
+  "account_number_masked": "352-****-4417-21",
+  "address": null,
+  "currency": "KRW",
+  "period_start": null,
+  "period_end": null,
+  "opening_balance": null,
+  "closing_balance": null,
+  "transactions": [
+   {
+    "row_id": "T0001",
+    "date": "2026-07-17",
+    "description": "현금입금 ATM",
+    "counterparty": null,
+    "debit": 0.0,
+    "credit": 986000.0,
+    "balance_after": 48296190.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 4,
+     "bbox": {
+      "ymin": 137,
+      "xmin": 61,
+      "ymax": 154,
+      "xmax": 937
+     },
+     "snippet": "2026.07.17 HB26071763314 현금입금 ATM 986,000 48,296,190"
+    }
+   },
+   {
+    "row_id": "T0002",
+    "date": "2026-07-17",
+    "description": "식자재 대금 (주)한빛푸드",
+    "counterparty": "(주)한빛푸드",
+    "debit": 1600000.0,
+    "credit": 0.0,
+    "balance_after": 46696190.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 4,
+     "bbox": {
+      "ymin": 156,
+      "xmin": 61,
+      "ymax": 172,
+      "xmax": 937
+     },
+     "snippet": "2026.07.17 HB26071701557 식자재 대금 (주)한빛푸드 1,600,000 46,696,190"
+    }
+   },
+   {
+    "row_id": "T0003",
+    "date": "2026-07-20",
+    "description": "한전 전기요금",
+    "counterparty": "한전",
+    "debit": 580210.0,
+    "credit": 0.0,
+    "balance_after": 46115980.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 4,
+     "bbox": {
+      "ymin": 174,
+      "xmin": 61,
+      "ymax": 190,
+      "xmax": 937
+     },
+     "snippet": "2026.07.20 HB26072066818 한전 전기요금 580,210 46,115,980"
+    }
+   },
+   {
+    "row_id": "T0004",
+    "date": "2026-07-21",
+    "description": "수산물 납품대금 마포수산",
+    "counterparty": "마포수산",
+    "debit": 1814000.0,
+    "credit": 0.0,
+    "balance_after": 44301980.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 4,
+     "bbox": {
+      "ymin": 193,
+      "xmin": 61,
+      "ymax": 208,
+      "xmax": 937
+     },
+     "snippet": "2026.07.21 HB26072156117 수산물 납품대금 마포수산 1,814,000 44,301,980"
+    }
+   },
+   {
+    "row_id": "T0005",
+    "date": "2026-07-22",
+    "description": "KB국민카드 가맹점대금",
+    "counterparty": "KB국민카드",
+    "debit": 0.0,
+    "credit": 1176000.0,
+    "balance_after": 45477980.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 4,
+     "bbox": {
+      "ymin": 211,
+      "xmin": 61,
+      "ymax": 227,
+      "xmax": 937
+     },
+     "snippet": "2026.07.22 HB26072249597 KB국민카드 가맹점대금 1,176,000 45,477,980"
+    }
+   },
+   {
+    "row_id": "T0006",
+    "date": "2026-07-22",
+    "description": "쿠팡이츠 정산",
+    "counterparty": "쿠팡이츠",
+    "debit": 0.0,
+    "credit": 1527000.0,
+    "balance_after": 47004980.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 4,
+     "bbox": {
+      "ymin": 230,
+      "xmin": 61,
+      "ymax": 245,
+      "xmax": 937
+     },
+     "snippet": "2026.07.22 HB26072276166 쿠팡이츠 정산 1,527,000 47,004,980"
+    }
+   },
+   {
+    "row_id": "T0007",
+    "date": "2026-07-22",
+    "description": "도시가스 요금",
+    "counterparty": null,
+    "debit": 459610.0,
+    "credit": 0.0,
+    "balance_after": 46545370.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 4,
+     "bbox": {
+      "ymin": 248,
+      "xmin": 61,
+      "ymax": 264,
+      "xmax": 937
+     },
+     "snippet": "2026.07.22 HB26072267962 도시가스 요금 459,610 46,545,370"
+    }
+   },
+   {
+    "row_id": "T0008",
+    "date": "2026-07-23",
+    "description": "현대카드 가맹점대금",
+    "counterparty": "현대카드",
+    "debit": 0.0,
+    "credit": 1192000.0,
+    "balance_after": 47737370.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 4,
+     "bbox": {
+      "ymin": 266,
+      "xmin": 61,
+      "ymax": 282,
+      "xmax": 937
+     },
+     "snippet": "2026.07.23 HB26072338864 현대카드 가맹점대금 1,192,000 47,737,370"
+    }
+   },
+   {
+    "row_id": "T0009",
+    "date": "2026-07-24",
+    "description": "배민 정산 우아한형제들",
+    "counterparty": "우아한형제들",
+    "debit": 0.0,
+    "credit": 1838000.0,
+    "balance_after": 49575370.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 4,
+     "bbox": {
+      "ymin": 285,
+      "xmin": 61,
+      "ymax": 300,
+      "xmax": 937
+     },
+     "snippet": "2026.07.24 HB26072407574 배민 정산 우아한형제들 1,838,000 49,575,370"
+    }
+   },
+   {
+    "row_id": "T0010",
+    "date": "2026-07-24",
+    "description": "삼성카드 가맹점대금",
+    "counterparty": "삼성카드",
+    "debit": 0.0,
+    "credit": 1045000.0,
+    "balance_after": 50620370.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 4,
+     "bbox": {
+      "ymin": 303,
+      "xmin": 61,
+      "ymax": 319,
+      "xmax": 937
+     },
+     "snippet": "2026.07.24 HB26072406650 삼성카드 가맹점대금 1,045,000 50,620,370"
+    }
+   },
+   {
+    "row_id": "T0011",
+    "date": "2026-07-24",
+    "description": "부가세 납부 2026년 1기 확정",
+    "counterparty": null,
+    "debit": 1850000.0,
+    "credit": 0.0,
+    "balance_after": 48770370.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 4,
+     "bbox": {
+      "ymin": 322,
+      "xmin": 61,
+      "ymax": 338,
+      "xmax": 937
+     },
+     "snippet": "2026.07.24 HB26072431425 부가세 납부 2026년 1기 확정 1,850,000 48,770,370"
+    }
+   },
+   {
+    "row_id": "T0012",
+    "date": "2026-07-27",
+    "description": "신한카드 가맹점대금",
+    "counterparty": "신한카드",
+    "debit": 0.0,
+    "credit": 1914000.0,
+    "balance_after": 50684370.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 4,
+     "bbox": {
+      "ymin": 340,
+      "xmin": 61,
+      "ymax": 356,
+      "xmax": 937
+     },
+     "snippet": "2026.07.27 HB26072784488 신한카드 가맹점대금 1,914,000 50,684,370"
+    }
+   },
+   {
+    "row_id": "T0013",
+    "date": "2026-07-28",
+    "description": "BC카드 카드매출",
+    "counterparty": "BC카드",
+    "debit": 0.0,
+    "credit": 1144000.0,
+    "balance_after": 51828370.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 4,
+     "bbox": {
+      "ymin": 358,
+      "xmin": 61,
+      "ymax": 374,
+      "xmax": 937
+     },
+     "snippet": "2026.07.28 HB26072850750 BC카드 카드매출 1,144,000 51,828,370"
+    }
+   },
+   {
+    "row_id": "T0014",
+    "date": "2026-07-28",
+    "description": "채소 납품대금 망원청과",
+    "counterparty": "망원청과",
+    "debit": 1662000.0,
+    "credit": 0.0,
+    "balance_after": 50166370.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 4,
+     "bbox": {
+      "ymin": 377,
+      "xmin": 61,
+      "ymax": 393,
+      "xmax": 937
+     },
+     "snippet": "2026.07.28 HB26072823469 채소 납품대금 망원청과 1,662,000 50,166,370"
+    }
+   },
+   {
+    "row_id": "T0015",
+    "date": "2026-07-30",
+    "description": "KB국민카드 카드매출",
+    "counterparty": "KB국민카드",
+    "debit": 0.0,
+    "credit": 1948000.0,
+    "balance_after": 52114370.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 4,
+     "bbox": {
+      "ymin": 395,
+      "xmin": 61,
+      "ymax": 411,
+      "xmax": 937
+     },
+     "snippet": "2026.07.30 HB26073098549 KB국민카드 카드매출 1,948,000 52,114,370"
+    }
+   },
+   {
+    "row_id": "T0016",
+    "date": "2026-07-30",
+    "description": "포장재 대금 (주)그린팩",
+    "counterparty": "(주)그린팩",
+    "debit": 1937000.0,
+    "credit": 0.0,
+    "balance_after": 50177370.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 4,
+     "bbox": {
+      "ymin": 414,
+      "xmin": 61,
+      "ymax": 429,
+      "xmax": 937
+     },
+     "snippet": "2026.07.30 HB26073050087 포장재 대금 (주)그린팩 1,937,000 50,177,370"
+    }
+   },
+   {
+    "row_id": "T0017",
+    "date": "2026-08-03",
+    "description": "현금입금 ATM",
+    "counterparty": null,
+    "debit": 0.0,
+    "credit": 868000.0,
+    "balance_after": 51045370.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 4,
+     "bbox": {
+      "ymin": 432,
+      "xmin": 61,
+      "ymax": 448,
+      "xmax": 937
+     },
+     "snippet": "2026.08.03 HB26080393879 현금입금 ATM 868,000 51,045,370"
+    }
+   },
+   {
+    "row_id": "T0018",
+    "date": "2026-08-03",
+    "description": "바로고 배달대행 수수료",
+    "counterparty": "바로고",
+    "debit": 1308540.0,
+    "credit": 0.0,
+    "balance_after": 49736830.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 4,
+     "bbox": {
+      "ymin": 451,
+      "xmin": 61,
+      "ymax": 466,
+      "xmax": 937
+     },
+     "snippet": "2026.08.03 HB26080351520 바로고 배달대행 수수료 1,308,540 49,736,830"
+    }
+   },
+   {
+    "row_id": "T0019",
+    "date": "2026-08-03",
+    "description": "식자재 대금 (주)한빛푸드",
+    "counterparty": "(주)한빛푸드",
+    "debit": 1652000.0,
+    "credit": 0.0,
+    "balance_after": 48084830.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 4,
+     "bbox": {
+      "ymin": 469,
+      "xmin": 61,
+      "ymax": 485,
+      "xmax": 937
+     },
+     "snippet": "2026.08.03 HB26080344830 식자재 대금 (주)한빛푸드 1,652,000 48,084,830"
+    }
+   },
+   {
+    "row_id": "T0020",
+    "date": "2026-08-05",
+    "description": "배민 정산 우아한형제들",
+    "counterparty": "우아한형제들",
+    "debit": 0.0,
+    "credit": 1771000.0,
+    "balance_after": 49855830.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 4,
+     "bbox": {
+      "ymin": 487,
+      "xmin": 61,
+      "ymax": 503,
+      "xmax": 937
+     },
+     "snippet": "2026.08.05 HB26080540477 배민 정산 우아한형제들 1,771,000 49,855,830"
+    }
+   },
+   {
+    "row_id": "T0021",
+    "date": "2026-08-05",
+    "description": "임대료 이채 망원동 상가",
+    "counterparty": "망원동 상가",
+    "debit": 3300000.0,
+    "credit": 0.0,
+    "balance_after": 46555830.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 4,
+     "bbox": {
+      "ymin": 506,
+      "xmin": 61,
+      "ymax": 522,
+      "xmax": 937
+     },
+     "snippet": "2026.08.05 HB26080568950 임대료 이채 망원동 상가 3,300,000 46,555,830"
+    }
+   },
+   {
+    "row_id": "T0022",
+    "date": "2026-08-06",
+    "description": "신한카드 가맹점대금",
+    "counterparty": "신한카드",
+    "debit": 0.0,
+    "credit": 1670000.0,
+    "balance_after": 48225830.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 4,
+     "bbox": {
+      "ymin": 524,
+      "xmin": 61,
+      "ymax": 540,
+      "xmax": 937
+     },
+     "snippet": "2026.08.06 HB26080688366 신한카드 가맹점대금 1,670,000 48,225,830"
+    }
+   },
+   {
+    "row_id": "T0023",
+    "date": "2026-08-06",
+    "description": "납품대금 망원청과",
+    "counterparty": "망원청과",
+    "debit": 331000.0,
+    "credit": 0.0,
+    "balance_after": 47894830.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 4,
+     "bbox": {
+      "ymin": 542,
+      "xmin": 61,
+      "ymax": 558,
+      "xmax": 937
+     },
+     "snippet": "2026.08.06 HB26080680485 납품대금 망원청과 331,000 47,894,830"
+    }
+   },
+   {
+    "row_id": "T0024",
+    "date": "2026-08-06",
+    "description": "수산물 납품대금 마포수산",
+    "counterparty": "마포수산",
+    "debit": 1688000.0,
+    "credit": 0.0,
+    "balance_after": 46206830.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 4,
+     "bbox": {
+      "ymin": 561,
+      "xmin": 61,
+      "ymax": 577,
+      "xmax": 937
+     },
+     "snippet": "2026.08.06 HB26080629744 수산물 납품대금 마포수산 1,688,000 46,206,830"
+    }
+   },
+   {
+    "row_id": "T0025",
+    "date": "2026-08-07",
+    "description": "KB국민카드 카드매출",
+    "counterparty": "KB국민카드",
+    "debit": 0.0,
+    "credit": 1691000.0,
+    "balance_after": 47897830.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 4,
+     "bbox": {
+      "ymin": 579,
+      "xmin": 61,
+      "ymax": 595,
+      "xmax": 937
+     },
+     "snippet": "2026.08.07 HB26080744740 KB국민카드 카드매출 1,691,000 47,897,830"
+    }
+   },
+   {
+    "row_id": "T0026",
+    "date": "2026-08-07",
+    "description": "삼성카드 가맹점대금",
+    "counterparty": "삼성카드",
+    "debit": 0.0,
+    "credit": 1512000.0,
+    "balance_after": 49409830.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 4,
+     "bbox": {
+      "ymin": 598,
+      "xmin": 61,
+      "ymax": 614,
+      "xmax": 937
+     },
+     "snippet": "2026.08.07 HB26080790091 삼성카드 가맹점대금 1,512,000 49,409,830"
+    }
+   },
+   {
+    "row_id": "T0027",
+    "date": "2026-08-10",
+    "description": "BC카드 카드매출",
+    "counterparty": "BC카드",
+    "debit": 0.0,
+    "credit": 1223000.0,
+    "balance_after": 50632830.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 4,
+     "bbox": {
+      "ymin": 616,
+      "xmin": 61,
+      "ymax": 632,
+      "xmax": 937
+     },
+     "snippet": "2026.08.10 HB26081087372 BC카드 카드매출 1,223,000 50,632,830"
+    }
+   },
+   {
+    "row_id": "T0028",
+    "date": "2026-08-10",
+    "description": "건강보험 자동이체",
+    "counterparty": null,
+    "debit": 245000.0,
+    "credit": 0.0,
+    "balance_after": 50387830.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 4,
+     "bbox": {
+      "ymin": 634,
+      "xmin": 61,
+      "ymax": 650,
+      "xmax": 937
+     },
+     "snippet": "2026.08.10 HB26081082420 건강보험 자동이체 245,000 50,387,830"
+    }
+   },
+   {
+    "row_id": "T0029",
+    "date": "2026-08-10",
+    "description": "관리비 자동이체",
+    "counterparty": null,
+    "debit": 398060.0,
+    "credit": 0.0,
+    "balance_after": 49989770.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 4,
+     "bbox": {
+      "ymin": 653,
+      "xmin": 61,
+      "ymax": 669,
+      "xmax": 937
+     },
+     "snippet": "2026.08.10 HB26081025392 관리비 자동이체 398,060 49,989,770"
+    }
+   },
+   {
+    "row_id": "T0030",
+    "date": "2026-08-10",
+    "description": "국민연금 자동이체",
+    "counterparty": null,
+    "debit": 360000.0,
+    "credit": 0.0,
+    "balance_after": 49629770.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 4,
+     "bbox": {
+      "ymin": 671,
+      "xmin": 61,
+      "ymax": 687,
+      "xmax": 937
+     },
+     "snippet": "2026.08.10 HB26081098419 국민연금 자동이체 360,000 49,629,770"
+    }
+   },
+   {
+    "row_id": "T0031",
+    "date": "2026-08-10",
+    "description": "급여 이민준",
+    "counterparty": "이민준",
+    "debit": 2350000.0,
+    "credit": 0.0,
+    "balance_after": 47279770.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 4,
+     "bbox": {
+      "ymin": 690,
+      "xmin": 61,
+      "ymax": 706,
+      "xmax": 937
+     },
+     "snippet": "2026.08.10 HB26081033623 급여 이민준 2,350,000 47,279,770"
+    }
+   },
+   {
+    "row_id": "T0032",
+    "date": "2026-08-10",
+    "description": "급여 정하늘",
+    "counterparty": "정하늘",
+    "debit": 2250000.0,
+    "credit": 0.0,
+    "balance_after": 45029770.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 4,
+     "bbox": {
+      "ymin": 708,
+      "xmin": 61,
+      "ymax": 724,
+      "xmax": 937
+     },
+     "snippet": "2026.08.10 HB26081098391 급여 정하늘 2,250,000 45,029,770"
+    }
+   },
+   {
+    "row_id": "T0033",
+    "date": "2026-08-10",
+    "description": "급여 최유나(파트)",
+    "counterparty": "최유나",
+    "debit": 1237890.0,
+    "credit": 0.0,
+    "balance_after": 43791880.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 4,
+     "bbox": {
+      "ymin": 726,
+      "xmin": 61,
+      "ymax": 742,
+      "xmax": 937
+     },
+     "snippet": "2026.08.10 HB26081006960 급여 최유나(파트) 1,237,890 43,791,880"
+    }
+   },
+   {
+    "row_id": "T0034",
+    "date": "2026-08-11",
+    "description": "배민 정산 우아한형제들",
+    "counterparty": "우아한형제들",
+    "debit": 0.0,
+    "credit": 2344000.0,
+    "balance_after": 46135880.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 4,
+     "bbox": {
+      "ymin": 745,
+      "xmin": 61,
+      "ymax": 761,
+      "xmax": 937
+     },
+     "snippet": "2026.08.11 HB26081170990 배민 정산 우아한형제들 2,344,000 46,135,880"
+    }
+   },
+   {
+    "row_id": "T0035",
+    "date": "2026-08-11",
+    "description": "채소 납품대금 망원청과",
+    "counterparty": "망원청과",
+    "debit": 1707000.0,
+    "credit": 0.0,
+    "balance_after": 44428880.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 4,
+     "bbox": {
+      "ymin": 763,
+      "xmin": 61,
+      "ymax": 779,
+      "xmax": 937
+     },
+     "snippet": "2026.08.11 HB26081196396 채소 납품대금 망원청과 1,707,000 44,428,880"
+    }
+   },
+   {
+    "row_id": "T0036",
+    "date": "2026-08-12",
+    "description": "포장재 대금 (주)그린팩",
+    "counterparty": "(주)그린팩",
+    "debit": 2287000.0,
+    "credit": 0.0,
+    "balance_after": 42141880.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 4,
+     "bbox": {
+      "ymin": 782,
+      "xmin": 61,
+      "ymax": 798,
+      "xmax": 937
+     },
+     "snippet": "2026.08.12 HB26081247126 포장재 대금 (주)그린팩 2,287,000 42,141,880"
+    }
+   },
+   {
+    "row_id": "T0037",
+    "date": "2026-08-13",
+    "description": "신한카드 가맹점대금",
+    "counterparty": "신한카드",
+    "debit": 0.0,
+    "credit": 1976000.0,
+    "balance_after": 44117880.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 4,
+     "bbox": {
+      "ymin": 800,
+      "xmin": 61,
+      "ymax": 816,
+      "xmax": 937
+     },
+     "snippet": "2026.08.13 HB26081373739 신한카드 가맹점대금 1,976,000 44,117,880"
+    }
+   },
+   {
+    "row_id": "T0038",
+    "date": "2026-08-13",
+    "description": "현대카드 가맹점대금",
+    "counterparty": "현대카드",
+    "debit": 0.0,
+    "credit": 1349000.0,
+    "balance_after": 45466880.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 4,
+     "bbox": {
+      "ymin": 819,
+      "xmin": 61,
+      "ymax": 834,
+      "xmax": 937
+     },
+     "snippet": "2026.08.13 HB26081358482 현대카드 가맹점대금 1,349,000 45,466,880"
+    }
+   },
+   {
+    "row_id": "T0039",
+    "date": "2026-08-14",
+    "description": "KB국민카드 카드매출",
+    "counterparty": "KB국민카드",
+    "debit": 0.0,
+    "credit": 1858000.0,
+    "balance_after": 47324880.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 4,
+     "bbox": {
+      "ymin": 837,
+      "xmin": 61,
+      "ymax": 853,
+      "xmax": 937
+     },
+     "snippet": "2026.08.14 HB26081462047 KB국민카드 카드매출 1,858,000 47,324,880"
+    }
+   },
+   {
+    "row_id": "T0040",
+    "date": "2026-08-14",
+    "description": "쿠팡이츠 정산",
+    "counterparty": "쿠팡이츠",
+    "debit": 0.0,
+    "credit": 1330000.0,
+    "balance_after": 48654880.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 4,
+     "bbox": {
+      "ymin": 855,
+      "xmin": 61,
+      "ymax": 871,
+      "xmax": 937
+     },
+     "snippet": "2026.08.14 HB26081434479 쿠팡이츠 정산 1,330,000 48,654,880"
+    }
+   },
+   {
+    "row_id": "T0041",
+    "date": "2026-08-17",
+    "description": "KT 인터넷 요금",
+    "counterparty": "KT",
+    "debit": 66000.0,
+    "credit": 0.0,
+    "balance_after": 48588880.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 4,
+     "bbox": {
+      "ymin": 874,
+      "xmin": 61,
+      "ymax": 890,
+      "xmax": 937
+     },
+     "snippet": "2026.08.17 HB26081753561 KT 인터넷 요금 66,000 48,588,880"
+    }
+   },
+   {
+    "row_id": "T0042",
+    "date": "2026-08-18",
+    "description": "삼성카드 가맹점대금",
+    "counterparty": "삼성카드",
+    "debit": 0.0,
+    "credit": 1397000.0,
+    "balance_after": 49985880.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 4,
+     "bbox": {
+      "ymin": 892,
+      "xmin": 61,
+      "ymax": 908,
+      "xmax": 937
+     },
+     "snippet": "2026.08.18 HB26081826951 삼성카드 가맹점대금 1,397,000 49,985,880"
+    }
+   }
+  ]
+ },
+ "state": {
+  "output": {
+   "bank_name": "한빛디지털은행 (synthetic)",
+   "account_holder": "박서연",
+   "account_number_masked": "352-****-4417-21",
+   "currency": "KRW",
+   "transactions": [
+    {
+     "row_id": "T0001",
+     "date": "2026-07-17",
+     "description": "현금입금 ATM",
+     "debit": 0.0,
+     "credit": 986000.0,
+     "balance_after": 48296190.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 4,
+      "bbox": {
+       "ymin": 137,
+       "xmin": 61,
+       "ymax": 154,
+       "xmax": 937
+      },
+      "snippet": "2026.07.17 HB26071763314 현금입금 ATM 986,000 48,296,190"
+     }
+    },
+    {
+     "row_id": "T0002",
+     "date": "2026-07-17",
+     "description": "식자재 대금 (주)한빛푸드",
+     "counterparty": "(주)한빛푸드",
+     "debit": 1600000.0,
+     "credit": 0.0,
+     "balance_after": 46696190.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 4,
+      "bbox": {
+       "ymin": 156,
+       "xmin": 61,
+       "ymax": 172,
+       "xmax": 937
+      },
+      "snippet": "2026.07.17 HB26071701557 식자재 대금 (주)한빛푸드 1,600,000 46,696,190"
+     }
+    },
+    {
+     "row_id": "T0003",
+     "date": "2026-07-20",
+     "description": "한전 전기요금",
+     "counterparty": "한전",
+     "debit": 580210.0,
+     "credit": 0.0,
+     "balance_after": 46115980.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 4,
+      "bbox": {
+       "ymin": 174,
+       "xmin": 61,
+       "ymax": 190,
+       "xmax": 937
+      },
+      "snippet": "2026.07.20 HB26072066818 한전 전기요금 580,210 46,115,980"
+     }
+    },
+    {
+     "row_id": "T0004",
+     "date": "2026-07-21",
+     "description": "수산물 납품대금 마포수산",
+     "counterparty": "마포수산",
+     "debit": 1814000.0,
+     "credit": 0.0,
+     "balance_after": 44301980.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 4,
+      "bbox": {
+       "ymin": 193,
+       "xmin": 61,
+       "ymax": 208,
+       "xmax": 937
+      },
+      "snippet": "2026.07.21 HB26072156117 수산물 납품대금 마포수산 1,814,000 44,301,980"
+     }
+    },
+    {
+     "row_id": "T0005",
+     "date": "2026-07-22",
+     "description": "KB국민카드 가맹점대금",
+     "counterparty": "KB국민카드",
+     "debit": 0.0,
+     "credit": 1176000.0,
+     "balance_after": 45477980.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 4,
+      "bbox": {
+       "ymin": 211,
+       "xmin": 61,
+       "ymax": 227,
+       "xmax": 937
+      },
+      "snippet": "2026.07.22 HB26072249597 KB국민카드 가맹점대금 1,176,000 45,477,980"
+     }
+    },
+    {
+     "row_id": "T0006",
+     "date": "2026-07-22",
+     "description": "쿠팡이츠 정산",
+     "counterparty": "쿠팡이츠",
+     "debit": 0.0,
+     "credit": 1527000.0,
+     "balance_after": 47004980.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 4,
+      "bbox": {
+       "ymin": 230,
+       "xmin": 61,
+       "ymax": 245,
+       "xmax": 937
+      },
+      "snippet": "2026.07.22 HB26072276166 쿠팡이츠 정산 1,527,000 47,004,980"
+     }
+    },
+    {
+     "row_id": "T0007",
+     "date": "2026-07-22",
+     "description": "도시가스 요금",
+     "debit": 459610.0,
+     "credit": 0.0,
+     "balance_after": 46545370.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 4,
+      "bbox": {
+       "ymin": 248,
+       "xmin": 61,
+       "ymax": 264,
+       "xmax": 937
+      },
+      "snippet": "2026.07.22 HB26072267962 도시가스 요금 459,610 46,545,370"
+     }
+    },
+    {
+     "row_id": "T0008",
+     "date": "2026-07-23",
+     "description": "현대카드 가맹점대금",
+     "counterparty": "현대카드",
+     "debit": 0.0,
+     "credit": 1192000.0,
+     "balance_after": 47737370.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 4,
+      "bbox": {
+       "ymin": 266,
+       "xmin": 61,
+       "ymax": 282,
+       "xmax": 937
+      },
+      "snippet": "2026.07.23 HB26072338864 현대카드 가맹점대금 1,192,000 47,737,370"
+     }
+    },
+    {
+     "row_id": "T0009",
+     "date": "2026-07-24",
+     "description": "배민 정산 우아한형제들",
+     "counterparty": "우아한형제들",
+     "debit": 0.0,
+     "credit": 1838000.0,
+     "balance_after": 49575370.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 4,
+      "bbox": {
+       "ymin": 285,
+       "xmin": 61,
+       "ymax": 300,
+       "xmax": 937
+      },
+      "snippet": "2026.07.24 HB26072407574 배민 정산 우아한형제들 1,838,000 49,575,370"
+     }
+    },
+    {
+     "row_id": "T0010",
+     "date": "2026-07-24",
+     "description": "삼성카드 가맹점대금",
+     "counterparty": "삼성카드",
+     "debit": 0.0,
+     "credit": 1045000.0,
+     "balance_after": 50620370.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 4,
+      "bbox": {
+       "ymin": 303,
+       "xmin": 61,
+       "ymax": 319,
+       "xmax": 937
+      },
+      "snippet": "2026.07.24 HB26072406650 삼성카드 가맹점대금 1,045,000 50,620,370"
+     }
+    },
+    {
+     "row_id": "T0011",
+     "date": "2026-07-24",
+     "description": "부가세 납부 2026년 1기 확정",
+     "debit": 1850000.0,
+     "credit": 0.0,
+     "balance_after": 48770370.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 4,
+      "bbox": {
+       "ymin": 322,
+       "xmin": 61,
+       "ymax": 338,
+       "xmax": 937
+      },
+      "snippet": "2026.07.24 HB26072431425 부가세 납부 2026년 1기 확정 1,850,000 48,770,370"
+     }
+    },
+    {
+     "row_id": "T0012",
+     "date": "2026-07-27",
+     "description": "신한카드 가맹점대금",
+     "counterparty": "신한카드",
+     "debit": 0.0,
+     "credit": 1914000.0,
+     "balance_after": 50684370.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 4,
+      "bbox": {
+       "ymin": 340,
+       "xmin": 61,
+       "ymax": 356,
+       "xmax": 937
+      },
+      "snippet": "2026.07.27 HB26072784488 신한카드 가맹점대금 1,914,000 50,684,370"
+     }
+    },
+    {
+     "row_id": "T0013",
+     "date": "2026-07-28",
+     "description": "BC카드 카드매출",
+     "counterparty": "BC카드",
+     "debit": 0.0,
+     "credit": 1144000.0,
+     "balance_after": 51828370.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 4,
+      "bbox": {
+       "ymin": 358,
+       "xmin": 61,
+       "ymax": 374,
+       "xmax": 937
+      },
+      "snippet": "2026.07.28 HB26072850750 BC카드 카드매출 1,144,000 51,828,370"
+     }
+    },
+    {
+     "row_id": "T0014",
+     "date": "2026-07-28",
+     "description": "채소 납품대금 망원청과",
+     "counterparty": "망원청과",
+     "debit": 1662000.0,
+     "credit": 0.0,
+     "balance_after": 50166370.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 4,
+      "bbox": {
+       "ymin": 377,
+       "xmin": 61,
+       "ymax": 393,
+       "xmax": 937
+      },
+      "snippet": "2026.07.28 HB26072823469 채소 납품대금 망원청과 1,662,000 50,166,370"
+     }
+    },
+    {
+     "row_id": "T0015",
+     "date": "2026-07-30",
+     "description": "KB국민카드 카드매출",
+     "counterparty": "KB국민카드",
+     "debit": 0.0,
+     "credit": 1948000.0,
+     "balance_after": 52114370.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 4,
+      "bbox": {
+       "ymin": 395,
+       "xmin": 61,
+       "ymax": 411,
+       "xmax": 937
+      },
+      "snippet": "2026.07.30 HB26073098549 KB국민카드 카드매출 1,948,000 52,114,370"
+     }
+    },
+    {
+     "row_id": "T0016",
+     "date": "2026-07-30",
+     "description": "포장재 대금 (주)그린팩",
+     "counterparty": "(주)그린팩",
+     "debit": 1937000.0,
+     "credit": 0.0,
+     "balance_after": 50177370.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 4,
+      "bbox": {
+       "ymin": 414,
+       "xmin": 61,
+       "ymax": 429,
+       "xmax": 937
+      },
+      "snippet": "2026.07.30 HB26073050087 포장재 대금 (주)그린팩 1,937,000 50,177,370"
+     }
+    },
+    {
+     "row_id": "T0017",
+     "date": "2026-08-03",
+     "description": "현금입금 ATM",
+     "debit": 0.0,
+     "credit": 868000.0,
+     "balance_after": 51045370.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 4,
+      "bbox": {
+       "ymin": 432,
+       "xmin": 61,
+       "ymax": 448,
+       "xmax": 937
+      },
+      "snippet": "2026.08.03 HB26080393879 현금입금 ATM 868,000 51,045,370"
+     }
+    },
+    {
+     "row_id": "T0018",
+     "date": "2026-08-03",
+     "description": "바로고 배달대행 수수료",
+     "counterparty": "바로고",
+     "debit": 1308540.0,
+     "credit": 0.0,
+     "balance_after": 49736830.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 4,
+      "bbox": {
+       "ymin": 451,
+       "xmin": 61,
+       "ymax": 466,
+       "xmax": 937
+      },
+      "snippet": "2026.08.03 HB26080351520 바로고 배달대행 수수료 1,308,540 49,736,830"
+     }
+    },
+    {
+     "row_id": "T0019",
+     "date": "2026-08-03",
+     "description": "식자재 대금 (주)한빛푸드",
+     "counterparty": "(주)한빛푸드",
+     "debit": 1652000.0,
+     "credit": 0.0,
+     "balance_after": 48084830.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 4,
+      "bbox": {
+       "ymin": 469,
+       "xmin": 61,
+       "ymax": 485,
+       "xmax": 937
+      },
+      "snippet": "2026.08.03 HB26080344830 식자재 대금 (주)한빛푸드 1,652,000 48,084,830"
+     }
+    },
+    {
+     "row_id": "T0020",
+     "date": "2026-08-05",
+     "description": "배민 정산 우아한형제들",
+     "counterparty": "우아한형제들",
+     "debit": 0.0,
+     "credit": 1771000.0,
+     "balance_after": 49855830.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 4,
+      "bbox": {
+       "ymin": 487,
+       "xmin": 61,
+       "ymax": 503,
+       "xmax": 937
+      },
+      "snippet": "2026.08.05 HB26080540477 배민 정산 우아한형제들 1,771,000 49,855,830"
+     }
+    },
+    {
+     "row_id": "T0021",
+     "date": "2026-08-05",
+     "description": "임대료 이채 망원동 상가",
+     "counterparty": "망원동 상가",
+     "debit": 3300000.0,
+     "credit": 0.0,
+     "balance_after": 46555830.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 4,
+      "bbox": {
+       "ymin": 506,
+       "xmin": 61,
+       "ymax": 522,
+       "xmax": 937
+      },
+      "snippet": "2026.08.05 HB26080568950 임대료 이채 망원동 상가 3,300,000 46,555,830"
+     }
+    },
+    {
+     "row_id": "T0022",
+     "date": "2026-08-06",
+     "description": "신한카드 가맹점대금",
+     "counterparty": "신한카드",
+     "debit": 0.0,
+     "credit": 1670000.0,
+     "balance_after": 48225830.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 4,
+      "bbox": {
+       "ymin": 524,
+       "xmin": 61,
+       "ymax": 540,
+       "xmax": 937
+      },
+      "snippet": "2026.08.06 HB26080688366 신한카드 가맹점대금 1,670,000 48,225,830"
+     }
+    },
+    {
+     "row_id": "T0023",
+     "date": "2026-08-06",
+     "description": "납품대금 망원청과",
+     "counterparty": "망원청과",
+     "debit": 331000.0,
+     "credit": 0.0,
+     "balance_after": 47894830.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 4,
+      "bbox": {
+       "ymin": 542,
+       "xmin": 61,
+       "ymax": 558,
+       "xmax": 937
+      },
+      "snippet": "2026.08.06 HB26080680485 납품대금 망원청과 331,000 47,894,830"
+     }
+    },
+    {
+     "row_id": "T0024",
+     "date": "2026-08-06",
+     "description": "수산물 납품대금 마포수산",
+     "counterparty": "마포수산",
+     "debit": 1688000.0,
+     "credit": 0.0,
+     "balance_after": 46206830.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 4,
+      "bbox": {
+       "ymin": 561,
+       "xmin": 61,
+       "ymax": 577,
+       "xmax": 937
+      },
+      "snippet": "2026.08.06 HB26080629744 수산물 납품대금 마포수산 1,688,000 46,206,830"
+     }
+    },
+    {
+     "row_id": "T0025",
+     "date": "2026-08-07",
+     "description": "KB국민카드 카드매출",
+     "counterparty": "KB국민카드",
+     "debit": 0.0,
+     "credit": 1691000.0,
+     "balance_after": 47897830.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 4,
+      "bbox": {
+       "ymin": 579,
+       "xmin": 61,
+       "ymax": 595,
+       "xmax": 937
+      },
+      "snippet": "2026.08.07 HB26080744740 KB국민카드 카드매출 1,691,000 47,897,830"
+     }
+    },
+    {
+     "row_id": "T0026",
+     "date": "2026-08-07",
+     "description": "삼성카드 가맹점대금",
+     "counterparty": "삼성카드",
+     "debit": 0.0,
+     "credit": 1512000.0,
+     "balance_after": 49409830.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 4,
+      "bbox": {
+       "ymin": 598,
+       "xmin": 61,
+       "ymax": 614,
+       "xmax": 937
+      },
+      "snippet": "2026.08.07 HB26080790091 삼성카드 가맹점대금 1,512,000 49,409,830"
+     }
+    },
+    {
+     "row_id": "T0027",
+     "date": "2026-08-10",
+     "description": "BC카드 카드매출",
+     "counterparty": "BC카드",
+     "debit": 0.0,
+     "credit": 1223000.0,
+     "balance_after": 50632830.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 4,
+      "bbox": {
+       "ymin": 616,
+       "xmin": 61,
+       "ymax": 632,
+       "xmax": 937
+      },
+      "snippet": "2026.08.10 HB26081087372 BC카드 카드매출 1,223,000 50,632,830"
+     }
+    },
+    {
+     "row_id": "T0028",
+     "date": "2026-08-10",
+     "description": "건강보험 자동이체",
+     "debit": 245000.0,
+     "credit": 0.0,
+     "balance_after": 50387830.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 4,
+      "bbox": {
+       "ymin": 634,
+       "xmin": 61,
+       "ymax": 650,
+       "xmax": 937
+      },
+      "snippet": "2026.08.10 HB26081082420 건강보험 자동이체 245,000 50,387,830"
+     }
+    },
+    {
+     "row_id": "T0029",
+     "date": "2026-08-10",
+     "description": "관리비 자동이체",
+     "debit": 398060.0,
+     "credit": 0.0,
+     "balance_after": 49989770.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 4,
+      "bbox": {
+       "ymin": 653,
+       "xmin": 61,
+       "ymax": 669,
+       "xmax": 937
+      },
+      "snippet": "2026.08.10 HB26081025392 관리비 자동이체 398,060 49,989,770"
+     }
+    },
+    {
+     "row_id": "T0030",
+     "date": "2026-08-10",
+     "description": "국민연금 자동이체",
+     "debit": 360000.0,
+     "credit": 0.0,
+     "balance_after": 49629770.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 4,
+      "bbox": {
+       "ymin": 671,
+       "xmin": 61,
+       "ymax": 687,
+       "xmax": 937
+      },
+      "snippet": "2026.08.10 HB26081098419 국민연금 자동이체 360,000 49,629,770"
+     }
+    },
+    {
+     "row_id": "T0031",
+     "date": "2026-08-10",
+     "description": "급여 이민준",
+     "counterparty": "이민준",
+     "debit": 2350000.0,
+     "credit": 0.0,
+     "balance_after": 47279770.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 4,
+      "bbox": {
+       "ymin": 690,
+       "xmin": 61,
+       "ymax": 706,
+       "xmax": 937
+      },
+      "snippet": "2026.08.10 HB26081033623 급여 이민준 2,350,000 47,279,770"
+     }
+    },
+    {
+     "row_id": "T0032",
+     "date": "2026-08-10",
+     "description": "급여 정하늘",
+     "counterparty": "정하늘",
+     "debit": 2250000.0,
+     "credit": 0.0,
+     "balance_after": 45029770.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 4,
+      "bbox": {
+       "ymin": 708,
+       "xmin": 61,
+       "ymax": 724,
+       "xmax": 937
+      },
+      "snippet": "2026.08.10 HB26081098391 급여 정하늘 2,250,000 45,029,770"
+     }
+    },
+    {
+     "row_id": "T0033",
+     "date": "2026-08-10",
+     "description": "급여 최유나(파트)",
+     "counterparty": "최유나",
+     "debit": 1237890.0,
+     "credit": 0.0,
+     "balance_after": 43791880.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 4,
+      "bbox": {
+       "ymin": 726,
+       "xmin": 61,
+       "ymax": 742,
+       "xmax": 937
+      },
+      "snippet": "2026.08.10 HB26081006960 급여 최유나(파트) 1,237,890 43,791,880"
+     }
+    },
+    {
+     "row_id": "T0034",
+     "date": "2026-08-11",
+     "description": "배민 정산 우아한형제들",
+     "counterparty": "우아한형제들",
+     "debit": 0.0,
+     "credit": 2344000.0,
+     "balance_after": 46135880.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 4,
+      "bbox": {
+       "ymin": 745,
+       "xmin": 61,
+       "ymax": 761,
+       "xmax": 937
+      },
+      "snippet": "2026.08.11 HB26081170990 배민 정산 우아한형제들 2,344,000 46,135,880"
+     }
+    },
+    {
+     "row_id": "T0035",
+     "date": "2026-08-11",
+     "description": "채소 납품대금 망원청과",
+     "counterparty": "망원청과",
+     "debit": 1707000.0,
+     "credit": 0.0,
+     "balance_after": 44428880.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 4,
+      "bbox": {
+       "ymin": 763,
+       "xmin": 61,
+       "ymax": 779,
+       "xmax": 937
+      },
+      "snippet": "2026.08.11 HB26081196396 채소 납품대금 망원청과 1,707,000 44,428,880"
+     }
+    },
+    {
+     "row_id": "T0036",
+     "date": "2026-08-12",
+     "description": "포장재 대금 (주)그린팩",
+     "counterparty": "(주)그린팩",
+     "debit": 2287000.0,
+     "credit": 0.0,
+     "balance_after": 42141880.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 4,
+      "bbox": {
+       "ymin": 782,
+       "xmin": 61,
+       "ymax": 798,
+       "xmax": 937
+      },
+      "snippet": "2026.08.12 HB26081247126 포장재 대금 (주)그린팩 2,287,000 42,141,880"
+     }
+    },
+    {
+     "row_id": "T0037",
+     "date": "2026-08-13",
+     "description": "신한카드 가맹점대금",
+     "counterparty": "신한카드",
+     "debit": 0.0,
+     "credit": 1976000.0,
+     "balance_after": 44117880.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 4,
+      "bbox": {
+       "ymin": 800,
+       "xmin": 61,
+       "ymax": 816,
+       "xmax": 937
+      },
+      "snippet": "2026.08.13 HB26081373739 신한카드 가맹점대금 1,976,000 44,117,880"
+     }
+    },
+    {
+     "row_id": "T0038",
+     "date": "2026-08-13",
+     "description": "현대카드 가맹점대금",
+     "counterparty": "현대카드",
+     "debit": 0.0,
+     "credit": 1349000.0,
+     "balance_after": 45466880.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 4,
+      "bbox": {
+       "ymin": 819,
+       "xmin": 61,
+       "ymax": 834,
+       "xmax": 937
+      },
+      "snippet": "2026.08.13 HB26081358482 현대카드 가맹점대금 1,349,000 45,466,880"
+     }
+    },
+    {
+     "row_id": "T0039",
+     "date": "2026-08-14",
+     "description": "KB국민카드 카드매출",
+     "counterparty": "KB국민카드",
+     "debit": 0.0,
+     "credit": 1858000.0,
+     "balance_after": 47324880.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 4,
+      "bbox": {
+       "ymin": 837,
+       "xmin": 61,
+       "ymax": 853,
+       "xmax": 937
+      },
+      "snippet": "2026.08.14 HB26081462047 KB국민카드 카드매출 1,858,000 47,324,880"
+     }
+    },
+    {
+     "row_id": "T0040",
+     "date": "2026-08-14",
+     "description": "쿠팡이츠 정산",
+     "counterparty": "쿠팡이츠",
+     "debit": 0.0,
+     "credit": 1330000.0,
+     "balance_after": 48654880.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 4,
+      "bbox": {
+       "ymin": 855,
+       "xmin": 61,
+       "ymax": 871,
+       "xmax": 937
+      },
+      "snippet": "2026.08.14 HB26081434479 쿠팡이츠 정산 1,330,000 48,654,880"
+     }
+    },
+    {
+     "row_id": "T0041",
+     "date": "2026-08-17",
+     "description": "KT 인터넷 요금",
+     "counterparty": "KT",
+     "debit": 66000.0,
+     "credit": 0.0,
+     "balance_after": 48588880.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 4,
+      "bbox": {
+       "ymin": 874,
+       "xmin": 61,
+       "ymax": 890,
+       "xmax": 937
+      },
+      "snippet": "2026.08.17 HB26081753561 KT 인터넷 요금 66,000 48,588,880"
+     }
+    },
+    {
+     "row_id": "T0042",
+     "date": "2026-08-18",
+     "description": "삼성카드 가맹점대금",
+     "counterparty": "삼성카드",
+     "debit": 0.0,
+     "credit": 1397000.0,
+     "balance_after": 49985880.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 4,
+      "bbox": {
+       "ymin": 892,
+       "xmin": 61,
+       "ymax": 908,
+       "xmax": 937
+      },
+      "snippet": "2026.08.18 HB26081826951 삼성카드 가맹점대금 1,397,000 49,985,880"
+     }
+    }
+   ]
+  }
+ },
+ "input_tokens": 2854,
+ "output_tokens": 10034,
+ "thinking_tokens": 0,
+ "model": "gemini-3.8-flash",
+ "prompt_version": "extractor-page-v1.0",
+ "agent": "extractor:bank_statement:page",
+ "cached_at": "2026-12-01T13:16:21+00:00"
+}

@@ -1,0 +1,260 @@
+{
+ "text": "{\n  \"headline\": \"온기식당 demonstrates steady operational cash flow and strong liquidity across six complete statement months, supporting the requested financing amount.\",\n  \"sections\": [\n    {\n      \"heading\": \"Business overview\",\n      \"paragraphs\": [\n        \"온기식당 is a small food and dining business operating in Korea, specializing in home-style Korean meals such as pork stir-fry and soybean paste stew as seen in exterior premises photography D05. The applicant requested a loan of {fig:APP.requested_amount}.\",\n        \"Premises photographs D05 and D06 display the business trade name. Notably, while D05 depicts a dining exterior, D06 shows an interior counter with bookshelves and retail fixtures alongside a ZeroPay payment terminal, suggesting either multi-use retail space or shared operations that should be clarified.\"\n      ],\n      \"figure_ids\": [\"APP.requested_amount\"]\n    },\n    {\n      \"heading\": \"Cash flow\",\n      \"paragraphs\": [\n        \"Across the six-month bank statement D01 covering May 2026 through October 2026, the business demonstrated consistent cash inflows. Total inflow reached {fig:CF.total_inflow} against total outflow of {fig:CF.total_outflow}, producing average monthly business inflow of {fig:CF.avg_monthly_business_inflow} and average monthly outflow of {fig:CF.avg_monthly_outflow}.\",\n        \"Monthly net cash flow was positive throughout the entire review period, averaging {fig:CF.avg_monthly_net}. Monthly business inflow ranged from {fig:CF.m.2026-05.business_inflow} in May 2026 to {fig:CF.m.2026-09.business_inflow} in September 2026, exhibiting an upward monthly trend of {fig:CF.revenue_trend_pct} and very low volatility with a coefficient of variation of {fig:CF.inflow_volatility_cv}.\",\n        \"The business built a solid liquidity cushion over the observation window, with the bank balance rising from an opening level of {fig:DOC.D01.opening_balance} to {fig:DOC.D01.closing_balance} by the end of October 2026.\"\n      ],\n      \"figure_ids\": [\n        \"CF.total_inflow\",\n        \"CF.total_outflow\",\n        \"CF.avg_monthly_business_inflow\",\n        \"CF.avg_monthly_outflow\",\n        \"CF.avg_monthly_net\",\n        \"CF.m.2026-05.business_inflow\",\n        \"CF.m.2026-09.business_inflow\",\n        \"CF.revenue_trend_pct\",\n        \"CF.inflow_volatility_cv\",\n        \"DOC.D01.opening_balance\",\n        \"DOC.D01.closing_balance\"\n      ]\n    },\n    {\n      \"heading\": \"Revenue quality and concentration\",\n      \"paragraphs\": [\n        \"Revenue exhibits strong characteristics of an active dining establishment, primarily composed of card settlement payouts and food delivery platforms. Over the six-month period, marketplace and delivery platform payouts totaled {fig:CF.platform_payout_total}, including recurring settlements from Baemin such as {fig:TX.T0209} in September 2026 and {fig:TX.T0111} in July 2026. Card merchant settlements from Shinhan Card contributed regular tranches, including {fig:TX.T0231} in October 2026.\",\n        \"Cash deposits accounted for {fig:CF.cash_deposit_total} across twelve transactions, indicating that cash handling forms a manageable proportion of total receipts. Inflow concentration in the final five days of the month is modest at {fig:CF.end_of_month_concentration}, and no self-transfers, round-trips, or large non-operational one-offs were detected.\"\n      ],\n      \"figure_ids\": [\n        \"CF.platform_payout_total\",\n        \"TX.T0209\",\n        \"TX.T0111\",\n        \"TX.T0231\",\n        \"CF.cash_deposit_total\",\n        \"CF.end_of_month_concentration\"\n      ]\n    },\n    {\n      \"heading\": \"Obligations and leverage\",\n      \"paragraphs\": [\n        \"Bank statement debits reveal regular operational overheads without evidence of unserviced formal bank debt or predatory borrowing. Fixed facility rent is paid regularly to Mangwon-dong Commercial, including debits of {fig:TX.T0008} in May 2026 and {fig:TX.T0225} in October 2026, totaling {fig:CF.recurring.3.occurrences} observed occurrences at {fig:CF.recurring.3.amount} each.\",\n        \"Payroll obligations are met consistently on the tenth of each month, with recurring transfers of {fig:CF.recurring.1.amount} to Lee Min-jun for {fig:CF.recurring.1.occurrences} occurrences and {fig:CF.recurring.2.amount} to Jeong Ha-neul for {fig:CF.recurring.2.occurrences} occurrences. Social insurance and utility debits are also maintained regularly, with national pension debits of {fig:CF.recurring.4.amount}, health insurance of {fig:CF.recurring.5.amount}, and telecommunication expenses of {fig:CF.recurring.6.amount}.\",\n        \"Supplier purchase receipts D02, D03, and D04 substantiate inventory replenishment totaling {fig:CF.receipts_purchases_total}, including food supplies from Hanbit Food of {fig:DOC.D02.total} and fresh produce of {fig:DOC.D03.total}.\"\n      ],\n      \"figure_ids\": [\n        \"TX.T0008\",\n        \"TX.T0225\",\n        \"CF.recurring.3.occurrences\",\n        \"CF.recurring.3.amount\",\n        \"CF.recurring.1.amount\",\n        \"CF.recurring.1.occurrences\",\n        \"CF.recurring.2.amount\",\n        \"CF.recurring.2.occurrences\",\n        \"CF.recurring.4.amount\",\n        \"CF.recurring.5.amount\",\n        \"CF.recurring.6.amount\",\n        \"CF.receipts_purchases_total\",\n        \"DOC.D02.total\",\n        \"DOC.D03.total\"\n      ]\n    },\n    {\n      \"heading\": \"Document quality and coverage\",\n      \"paragraphs\": [\n        \"The file provides uninterrupted six-month coverage from May 2026 through October 2026 via bank statement D01, with zero missing months ({fig:CF.months_missing_count} missing across {fig:CF.months_covered} covered). Opening and closing balances reconcile cleanly across all statement pages.\",\n        \"Supplier receipts D02 through D04 match typical small-restaurant procurement categories. Exterior photo D05 confirms physical restaurant signage, while interior photo D06 presents retail and bookstore furnishings under the same trade name, warranting a brief operational verification prior to final contract execution.\"\n      ],\n      \"figure_ids\": [\n        \"CF.months_missing_count\",\n        \"CF.months_covered\"\n      ]\n    },\n    {\n      \"heading\": \"Recommendation\",\n      \"paragraphs\": [\n        \"Approval with conditions is recommended for the requested facility of {fig:APP.requested_amount}. The requested amount represents {fig:CF.request_to_capacity} of the illustrative repayment capacity of {fig:CF.suggested_capacity}, and the business holds an ending cash balance of {fig:DOC.D01.closing_balance}, well exceeding the requested principal.\",\n        \"The facility should be disbursed subject to standard identity confirmation and a brief verification of premises usage to clarify the dual restaurant and retail layout observed in D05 and D06.\"\n      ],\n      \"figure_ids\": [\n        \"APP.requested_amount\",\n        \"CF.request_to_capacity\",\n        \"CF.suggested_capacity\",\n        \"DOC.D01.closing_balance\"\n      ]\n    }\n  ],\n  \"key_figure_ids\": [\n    \"APP.requested_amount\",\n    \"CF.avg_monthly_business_inflow\",\n    \"CF.avg_monthly_net\",\n    \"CF.suggested_capacity\",\n    \"CF.request_to_capacity\",\n    \"DOC.D01.closing_balance\"\n  ],\n  \"strengths\": [\n    \"Consistently positive monthly net cash flow across all six statement months with no balance breaks.\",\n    \"Substantial liquid reserve buffer, with ending cash balances exceeding the entire requested loan amount.\",\n    \"Stable revenue composition anchored by verified delivery platform payouts and payment card settlements.\",\n    \"Punctual and consistent monthly payments for commercial rent, staff wages, and mandatory social insurances.\"\n  ],\n  \"concerns\": [\n    \"Premises photograph D06 depicts a retail counter and book shelving that diverges from the dining space shown in D05, requiring operational confirmation.\",\n    \"A portion of revenue is collected in cash deposits, though it represents a minor fraction of overall turnover.\"\n  ],\n  \"recommendation\": \"approve_with_conditions\",\n  \"conditions\": [\n    \"Provide a brief written confirmation or site visit note clarifying the premises setup and business activities conducted across D05 and D06.\",\n    \"Submit business registration certificate matching applicant name Park Seo-yeon and trade name 온기식당 prior to drawdown.\",\n    \"Establish automated direct debit for loan servicing linked to the primary operating account.\"\n  ],\n  \"rationale\": \"온기식당 demonstrates stable, expanding monthly operating cash flows and strong debt-service capacity. With average monthly net cash flow comfortably covering debt service and an accumulated liquidity reserve exceeding the total requested facility, credit risk is low. A conditional approval appropriately addresses minor physical premises layout questions while facilitating prompt funding.\"\n}",
+ "parsed": {
+  "headline": "온기식당 demonstrates steady operational cash flow and strong liquidity across six complete statement months, supporting the requested financing amount.",
+  "sections": [
+   {
+    "heading": "Business overview",
+    "paragraphs": [
+     "온기식당 is a small food and dining business operating in Korea, specializing in home-style Korean meals such as pork stir-fry and soybean paste stew as seen in exterior premises photography D05. The applicant requested a loan of {fig:APP.requested_amount}.",
+     "Premises photographs D05 and D06 display the business trade name. Notably, while D05 depicts a dining exterior, D06 shows an interior counter with bookshelves and retail fixtures alongside a ZeroPay payment terminal, suggesting either multi-use retail space or shared operations that should be clarified."
+    ],
+    "figure_ids": [
+     "APP.requested_amount"
+    ]
+   },
+   {
+    "heading": "Cash flow",
+    "paragraphs": [
+     "Across the six-month bank statement D01 covering May 2026 through October 2026, the business demonstrated consistent cash inflows. Total inflow reached {fig:CF.total_inflow} against total outflow of {fig:CF.total_outflow}, producing average monthly business inflow of {fig:CF.avg_monthly_business_inflow} and average monthly outflow of {fig:CF.avg_monthly_outflow}.",
+     "Monthly net cash flow was positive throughout the entire review period, averaging {fig:CF.avg_monthly_net}. Monthly business inflow ranged from {fig:CF.m.2026-05.business_inflow} in May 2026 to {fig:CF.m.2026-09.business_inflow} in September 2026, exhibiting an upward monthly trend of {fig:CF.revenue_trend_pct} and very low volatility with a coefficient of variation of {fig:CF.inflow_volatility_cv}.",
+     "The business built a solid liquidity cushion over the observation window, with the bank balance rising from an opening level of {fig:DOC.D01.opening_balance} to {fig:DOC.D01.closing_balance} by the end of October 2026."
+    ],
+    "figure_ids": [
+     "CF.total_inflow",
+     "CF.total_outflow",
+     "CF.avg_monthly_business_inflow",
+     "CF.avg_monthly_outflow",
+     "CF.avg_monthly_net",
+     "CF.m.2026-05.business_inflow",
+     "CF.m.2026-09.business_inflow",
+     "CF.revenue_trend_pct",
+     "CF.inflow_volatility_cv",
+     "DOC.D01.opening_balance",
+     "DOC.D01.closing_balance"
+    ]
+   },
+   {
+    "heading": "Revenue quality and concentration",
+    "paragraphs": [
+     "Revenue exhibits strong characteristics of an active dining establishment, primarily composed of card settlement payouts and food delivery platforms. Over the six-month period, marketplace and delivery platform payouts totaled {fig:CF.platform_payout_total}, including recurring settlements from Baemin such as {fig:TX.T0209} in September 2026 and {fig:TX.T0111} in July 2026. Card merchant settlements from Shinhan Card contributed regular tranches, including {fig:TX.T0231} in October 2026.",
+     "Cash deposits accounted for {fig:CF.cash_deposit_total} across twelve transactions, indicating that cash handling forms a manageable proportion of total receipts. Inflow concentration in the final five days of the month is modest at {fig:CF.end_of_month_concentration}, and no self-transfers, round-trips, or large non-operational one-offs were detected."
+    ],
+    "figure_ids": [
+     "CF.platform_payout_total",
+     "TX.T0209",
+     "TX.T0111",
+     "TX.T0231",
+     "CF.cash_deposit_total",
+     "CF.end_of_month_concentration"
+    ]
+   },
+   {
+    "heading": "Obligations and leverage",
+    "paragraphs": [
+     "Bank statement debits reveal regular operational overheads without evidence of unserviced formal bank debt or predatory borrowing. Fixed facility rent is paid regularly to Mangwon-dong Commercial, including debits of {fig:TX.T0008} in May 2026 and {fig:TX.T0225} in October 2026, totaling {fig:CF.recurring.3.occurrences} observed occurrences at {fig:CF.recurring.3.amount} each.",
+     "Payroll obligations are met consistently on the tenth of each month, with recurring transfers of {fig:CF.recurring.1.amount} to Lee Min-jun for {fig:CF.recurring.1.occurrences} occurrences and {fig:CF.recurring.2.amount} to Jeong Ha-neul for {fig:CF.recurring.2.occurrences} occurrences. Social insurance and utility debits are also maintained regularly, with national pension debits of {fig:CF.recurring.4.amount}, health insurance of {fig:CF.recurring.5.amount}, and telecommunication expenses of {fig:CF.recurring.6.amount}.",
+     "Supplier purchase receipts D02, D03, and D04 substantiate inventory replenishment totaling {fig:CF.receipts_purchases_total}, including food supplies from Hanbit Food of {fig:DOC.D02.total} and fresh produce of {fig:DOC.D03.total}."
+    ],
+    "figure_ids": [
+     "TX.T0008",
+     "TX.T0225",
+     "CF.recurring.3.occurrences",
+     "CF.recurring.3.amount",
+     "CF.recurring.1.amount",
+     "CF.recurring.1.occurrences",
+     "CF.recurring.2.amount",
+     "CF.recurring.2.occurrences",
+     "CF.recurring.4.amount",
+     "CF.recurring.5.amount",
+     "CF.recurring.6.amount",
+     "CF.receipts_purchases_total",
+     "DOC.D02.total",
+     "DOC.D03.total"
+    ]
+   },
+   {
+    "heading": "Document quality and coverage",
+    "paragraphs": [
+     "The file provides uninterrupted six-month coverage from May 2026 through October 2026 via bank statement D01, with zero missing months ({fig:CF.months_missing_count} missing across {fig:CF.months_covered} covered). Opening and closing balances reconcile cleanly across all statement pages.",
+     "Supplier receipts D02 through D04 match typical small-restaurant procurement categories. Exterior photo D05 confirms physical restaurant signage, while interior photo D06 presents retail and bookstore furnishings under the same trade name, warranting a brief operational verification prior to final contract execution."
+    ],
+    "figure_ids": [
+     "CF.months_missing_count",
+     "CF.months_covered"
+    ]
+   },
+   {
+    "heading": "Recommendation",
+    "paragraphs": [
+     "Approval with conditions is recommended for the requested facility of {fig:APP.requested_amount}. The requested amount represents {fig:CF.request_to_capacity} of the illustrative repayment capacity of {fig:CF.suggested_capacity}, and the business holds an ending cash balance of {fig:DOC.D01.closing_balance}, well exceeding the requested principal.",
+     "The facility should be disbursed subject to standard identity confirmation and a brief verification of premises usage to clarify the dual restaurant and retail layout observed in D05 and D06."
+    ],
+    "figure_ids": [
+     "APP.requested_amount",
+     "CF.request_to_capacity",
+     "CF.suggested_capacity",
+     "DOC.D01.closing_balance"
+    ]
+   }
+  ],
+  "key_figure_ids": [
+   "APP.requested_amount",
+   "CF.avg_monthly_business_inflow",
+   "CF.avg_monthly_net",
+   "CF.suggested_capacity",
+   "CF.request_to_capacity",
+   "DOC.D01.closing_balance"
+  ],
+  "strengths": [
+   "Consistently positive monthly net cash flow across all six statement months with no balance breaks.",
+   "Substantial liquid reserve buffer, with ending cash balances exceeding the entire requested loan amount.",
+   "Stable revenue composition anchored by verified delivery platform payouts and payment card settlements.",
+   "Punctual and consistent monthly payments for commercial rent, staff wages, and mandatory social insurances."
+  ],
+  "concerns": [
+   "Premises photograph D06 depicts a retail counter and book shelving that diverges from the dining space shown in D05, requiring operational confirmation.",
+   "A portion of revenue is collected in cash deposits, though it represents a minor fraction of overall turnover."
+  ],
+  "recommendation": "approve_with_conditions",
+  "conditions": [
+   "Provide a brief written confirmation or site visit note clarifying the premises setup and business activities conducted across D05 and D06.",
+   "Submit business registration certificate matching applicant name Park Seo-yeon and trade name 온기식당 prior to drawdown.",
+   "Establish automated direct debit for loan servicing linked to the primary operating account."
+  ],
+  "rationale": "온기식당 demonstrates stable, expanding monthly operating cash flows and strong debt-service capacity. With average monthly net cash flow comfortably covering debt service and an accumulated liquidity reserve exceeding the total requested facility, credit risk is low. A conditional approval appropriately addresses minor physical premises layout questions while facilitating prompt funding."
+ },
+ "state": {
+  "output": {
+   "headline": "온기식당 demonstrates steady operational cash flow and strong liquidity across six complete statement months, supporting the requested financing amount.",
+   "sections": [
+    {
+     "heading": "Business overview",
+     "paragraphs": [
+      "온기식당 is a small food and dining business operating in Korea, specializing in home-style Korean meals such as pork stir-fry and soybean paste stew as seen in exterior premises photography D05. The applicant requested a loan of {fig:APP.requested_amount}.",
+      "Premises photographs D05 and D06 display the business trade name. Notably, while D05 depicts a dining exterior, D06 shows an interior counter with bookshelves and retail fixtures alongside a ZeroPay payment terminal, suggesting either multi-use retail space or shared operations that should be clarified."
+     ],
+     "figure_ids": [
+      "APP.requested_amount"
+     ]
+    },
+    {
+     "heading": "Cash flow",
+     "paragraphs": [
+      "Across the six-month bank statement D01 covering May 2026 through October 2026, the business demonstrated consistent cash inflows. Total inflow reached {fig:CF.total_inflow} against total outflow of {fig:CF.total_outflow}, producing average monthly business inflow of {fig:CF.avg_monthly_business_inflow} and average monthly outflow of {fig:CF.avg_monthly_outflow}.",
+      "Monthly net cash flow was positive throughout the entire review period, averaging {fig:CF.avg_monthly_net}. Monthly business inflow ranged from {fig:CF.m.2026-05.business_inflow} in May 2026 to {fig:CF.m.2026-09.business_inflow} in September 2026, exhibiting an upward monthly trend of {fig:CF.revenue_trend_pct} and very low volatility with a coefficient of variation of {fig:CF.inflow_volatility_cv}.",
+      "The business built a solid liquidity cushion over the observation window, with the bank balance rising from an opening level of {fig:DOC.D01.opening_balance} to {fig:DOC.D01.closing_balance} by the end of October 2026."
+     ],
+     "figure_ids": [
+      "CF.total_inflow",
+      "CF.total_outflow",
+      "CF.avg_monthly_business_inflow",
+      "CF.avg_monthly_outflow",
+      "CF.avg_monthly_net",
+      "CF.m.2026-05.business_inflow",
+      "CF.m.2026-09.business_inflow",
+      "CF.revenue_trend_pct",
+      "CF.inflow_volatility_cv",
+      "DOC.D01.opening_balance",
+      "DOC.D01.closing_balance"
+     ]
+    },
+    {
+     "heading": "Revenue quality and concentration",
+     "paragraphs": [
+      "Revenue exhibits strong characteristics of an active dining establishment, primarily composed of card settlement payouts and food delivery platforms. Over the six-month period, marketplace and delivery platform payouts totaled {fig:CF.platform_payout_total}, including recurring settlements from Baemin such as {fig:TX.T0209} in September 2026 and {fig:TX.T0111} in July 2026. Card merchant settlements from Shinhan Card contributed regular tranches, including {fig:TX.T0231} in October 2026.",
+      "Cash deposits accounted for {fig:CF.cash_deposit_total} across twelve transactions, indicating that cash handling forms a manageable proportion of total receipts. Inflow concentration in the final five days of the month is modest at {fig:CF.end_of_month_concentration}, and no self-transfers, round-trips, or large non-operational one-offs were detected."
+     ],
+     "figure_ids": [
+      "CF.platform_payout_total",
+      "TX.T0209",
+      "TX.T0111",
+      "TX.T0231",
+      "CF.cash_deposit_total",
+      "CF.end_of_month_concentration"
+     ]
+    },
+    {
+     "heading": "Obligations and leverage",
+     "paragraphs": [
+      "Bank statement debits reveal regular operational overheads without evidence of unserviced formal bank debt or predatory borrowing. Fixed facility rent is paid regularly to Mangwon-dong Commercial, including debits of {fig:TX.T0008} in May 2026 and {fig:TX.T0225} in October 2026, totaling {fig:CF.recurring.3.occurrences} observed occurrences at {fig:CF.recurring.3.amount} each.",
+      "Payroll obligations are met consistently on the tenth of each month, with recurring transfers of {fig:CF.recurring.1.amount} to Lee Min-jun for {fig:CF.recurring.1.occurrences} occurrences and {fig:CF.recurring.2.amount} to Jeong Ha-neul for {fig:CF.recurring.2.occurrences} occurrences. Social insurance and utility debits are also maintained regularly, with national pension debits of {fig:CF.recurring.4.amount}, health insurance of {fig:CF.recurring.5.amount}, and telecommunication expenses of {fig:CF.recurring.6.amount}.",
+      "Supplier purchase receipts D02, D03, and D04 substantiate inventory replenishment totaling {fig:CF.receipts_purchases_total}, including food supplies from Hanbit Food of {fig:DOC.D02.total} and fresh produce of {fig:DOC.D03.total}."
+     ],
+     "figure_ids": [
+      "TX.T0008",
+      "TX.T0225",
+      "CF.recurring.3.occurrences",
+      "CF.recurring.3.amount",
+      "CF.recurring.1.amount",
+      "CF.recurring.1.occurrences",
+      "CF.recurring.2.amount",
+      "CF.recurring.2.occurrences",
+      "CF.recurring.4.amount",
+      "CF.recurring.5.amount",
+      "CF.recurring.6.amount",
+      "CF.receipts_purchases_total",
+      "DOC.D02.total",
+      "DOC.D03.total"
+     ]
+    },
+    {
+     "heading": "Document quality and coverage",
+     "paragraphs": [
+      "The file provides uninterrupted six-month coverage from May 2026 through October 2026 via bank statement D01, with zero missing months ({fig:CF.months_missing_count} missing across {fig:CF.months_covered} covered). Opening and closing balances reconcile cleanly across all statement pages.",
+      "Supplier receipts D02 through D04 match typical small-restaurant procurement categories. Exterior photo D05 confirms physical restaurant signage, while interior photo D06 presents retail and bookstore furnishings under the same trade name, warranting a brief operational verification prior to final contract execution."
+     ],
+     "figure_ids": [
+      "CF.months_missing_count",
+      "CF.months_covered"
+     ]
+    },
+    {
+     "heading": "Recommendation",
+     "paragraphs": [
+      "Approval with conditions is recommended for the requested facility of {fig:APP.requested_amount}. The requested amount represents {fig:CF.request_to_capacity} of the illustrative repayment capacity of {fig:CF.suggested_capacity}, and the business holds an ending cash balance of {fig:DOC.D01.closing_balance}, well exceeding the requested principal.",
+      "The facility should be disbursed subject to standard identity confirmation and a brief verification of premises usage to clarify the dual restaurant and retail layout observed in D05 and D06."
+     ],
+     "figure_ids": [
+      "APP.requested_amount",
+      "CF.request_to_capacity",
+      "CF.suggested_capacity",
+      "DOC.D01.closing_balance"
+     ]
+    }
+   ],
+   "key_figure_ids": [
+    "APP.requested_amount",
+    "CF.avg_monthly_business_inflow",
+    "CF.avg_monthly_net",
+    "CF.suggested_capacity",
+    "CF.request_to_capacity",
+    "DOC.D01.closing_balance"
+   ],
+   "strengths": [
+    "Consistently positive monthly net cash flow across all six statement months with no balance breaks.",
+    "Substantial liquid reserve buffer, with ending cash balances exceeding the entire requested loan amount.",
+    "Stable revenue composition anchored by verified delivery platform payouts and payment card settlements.",
+    "Punctual and consistent monthly payments for commercial rent, staff wages, and mandatory social insurances."
+   ],
+   "concerns": [
+    "Premises photograph D06 depicts a retail counter and book shelving that diverges from the dining space shown in D05, requiring operational confirmation.",
+    "A portion of revenue is collected in cash deposits, though it represents a minor fraction of overall turnover."
+   ],
+   "recommendation": "approve_with_conditions",
+   "conditions": [
+    "Provide a brief written confirmation or site visit note clarifying the premises setup and business activities conducted across D05 and D06.",
+    "Submit business registration certificate matching applicant name Park Seo-yeon and trade name 온기식당 prior to drawdown.",
+    "Establish automated direct debit for loan servicing linked to the primary operating account."
+   ],
+   "rationale": "온기식당 demonstrates stable, expanding monthly operating cash flows and strong debt-service capacity. With average monthly net cash flow comfortably covering debt service and an accumulated liquidity reserve exceeding the total requested facility, credit risk is low. A conditional approval appropriately addresses minor physical premises layout questions while facilitating prompt funding."
+  }
+ },
+ "input_tokens": 8067,
+ "output_tokens": 2287,
+ "thinking_tokens": 0,
+ "model": "gemini-3.8-flash",
+ "prompt_version": "analyst-v1.4",
+ "agent": "analyst",
+ "cached_at": "2026-12-01T13:17:18+00:00"
+}

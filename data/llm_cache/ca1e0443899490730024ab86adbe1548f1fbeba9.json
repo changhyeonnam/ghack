@@ -1,0 +1,152 @@
+{
+ "text": "{\"merchant\":\"SAN ROQUE TRADING\",\"date\":\"2026-03-08\",\"receipt_number\":\"SA-7088\",\"currency\":\"PHP\",\"total\":{\"value\":5060,\"source\":{\"doc_id\":\"D03\",\"page\":1,\"bbox\":{\"ymin\":660,\"xmin\":703,\"ymax\":684,\"xmax\":890},\"snippet\":\"PHP 5,060.00\"}},\"items\":[{\"description\":\"Coffee 3-in-1 (box 50) 1 x 380.00\",\"amount\":380,\"source\":{\"doc_id\":\"D03\",\"page\":1,\"bbox\":{\"ymin\":402,\"xmin\":114,\"ymax\":469,\"xmax\":877},\"snippet\":\"Coffee 3-in-1 (box 50)\\n1 x 380.00\\n380.00\"}},{\"description\":\"Laundry soap bar (case) 3 x 840.00\",\"amount\":2520,\"source\":{\"doc_id\":\"D03\",\"page\":1,\"bbox\":{\"ymin\":478,\"xmin\":119,\"ymax\":546,\"xmax\":880},\"snippet\":\"Laundry soap bar (case)\\n3 x 840.00\\n2,520.00\"}},{\"description\":\"Shampoo sachet (box 144) 3 x 720.00\",\"amount\":2160,\"source\":{\"doc_id\":\"D03\",\"page\":1,\"bbox\":{\"ymin\":555,\"xmin\":122,\"ymax\":624,\"xmax\":884},\"snippet\":\"Shampoo sachet (box 144)\\n3 x 720.00\\n2,160.00\"}}],\"payment_method\":\"InstaPay\",\"direction\":\"purchase\",\"handwritten\":false}",
+ "parsed": {
+  "merchant": "SAN ROQUE TRADING",
+  "date": "2026-03-08",
+  "receipt_number": "SA-7088",
+  "currency": "PHP",
+  "total": {
+   "value": 5060.0,
+   "source": {
+    "doc_id": "D03",
+    "page": 1,
+    "bbox": {
+     "ymin": 660,
+     "xmin": 703,
+     "ymax": 684,
+     "xmax": 890
+    },
+    "snippet": "PHP 5,060.00"
+   }
+  },
+  "items": [
+   {
+    "description": "Coffee 3-in-1 (box 50) 1 x 380.00",
+    "amount": 380.0,
+    "source": {
+     "doc_id": "D03",
+     "page": 1,
+     "bbox": {
+      "ymin": 402,
+      "xmin": 114,
+      "ymax": 469,
+      "xmax": 877
+     },
+     "snippet": "Coffee 3-in-1 (box 50)\n1 x 380.00\n380.00"
+    }
+   },
+   {
+    "description": "Laundry soap bar (case) 3 x 840.00",
+    "amount": 2520.0,
+    "source": {
+     "doc_id": "D03",
+     "page": 1,
+     "bbox": {
+      "ymin": 478,
+      "xmin": 119,
+      "ymax": 546,
+      "xmax": 880
+     },
+     "snippet": "Laundry soap bar (case)\n3 x 840.00\n2,520.00"
+    }
+   },
+   {
+    "description": "Shampoo sachet (box 144) 3 x 720.00",
+    "amount": 2160.0,
+    "source": {
+     "doc_id": "D03",
+     "page": 1,
+     "bbox": {
+      "ymin": 555,
+      "xmin": 122,
+      "ymax": 624,
+      "xmax": 884
+     },
+     "snippet": "Shampoo sachet (box 144)\n3 x 720.00\n2,160.00"
+    }
+   }
+  ],
+  "payment_method": "InstaPay",
+  "direction": "purchase",
+  "handwritten": false
+ },
+ "state": {
+  "output": {
+   "merchant": "SAN ROQUE TRADING",
+   "date": "2026-03-08",
+   "receipt_number": "SA-7088",
+   "currency": "PHP",
+   "total": {
+    "value": 5060.0,
+    "source": {
+     "doc_id": "D03",
+     "page": 1,
+     "bbox": {
+      "ymin": 660,
+      "xmin": 703,
+      "ymax": 684,
+      "xmax": 890
+     },
+     "snippet": "PHP 5,060.00"
+    }
+   },
+   "items": [
+    {
+     "description": "Coffee 3-in-1 (box 50) 1 x 380.00",
+     "amount": 380.0,
+     "source": {
+      "doc_id": "D03",
+      "page": 1,
+      "bbox": {
+       "ymin": 402,
+       "xmin": 114,
+       "ymax": 469,
+       "xmax": 877
+      },
+      "snippet": "Coffee 3-in-1 (box 50)\n1 x 380.00\n380.00"
+     }
+    },
+    {
+     "description": "Laundry soap bar (case) 3 x 840.00",
+     "amount": 2520.0,
+     "source": {
+      "doc_id": "D03",
+      "page": 1,
+      "bbox": {
+       "ymin": 478,
+       "xmin": 119,
+       "ymax": 546,
+       "xmax": 880
+      },
+      "snippet": "Laundry soap bar (case)\n3 x 840.00\n2,520.00"
+     }
+    },
+    {
+     "description": "Shampoo sachet (box 144) 3 x 720.00",
+     "amount": 2160.0,
+     "source": {
+      "doc_id": "D03",
+      "page": 1,
+      "bbox": {
+       "ymin": 555,
+       "xmin": 122,
+       "ymax": 624,
+       "xmax": 884
+      },
+      "snippet": "Shampoo sachet (box 144)\n3 x 720.00\n2,160.00"
+     }
+    }
+   ],
+   "payment_method": "InstaPay",
+   "direction": "purchase",
+   "handwritten": false
+  }
+ },
+ "input_tokens": 1944,
+ "output_tokens": 431,
+ "thinking_tokens": 0,
+ "model": "gemini-3.8-flash",
+ "prompt_version": "extractor-v1.1",
+ "agent": "extractor:receipt",
+ "cached_at": "2026-12-01T13:23:47+00:00"
+}

@@ -1,0 +1,182 @@
+{
+ "text": "{\n  \"documents\": [\n    {\n      \"doc_id\": \"D01\",\n      \"doc_type\": \"bank_statement\",\n      \"language\": \"vi\",\n      \"currency\": \"VND\",\n      \"quality_flags\": [\n        \"synthetic_watermark\"\n      ],\n      \"confidence\": 0.98,\n      \"summary\": \"Bank statement from Ngan Hang So Song Han for account holder Tran Van Minh covering transactions from May 2026.\"\n    },\n    {\n      \"doc_id\": \"D02\",\n      \"doc_type\": \"receipt\",\n      \"language\": \"vi\",\n      \"currency\": \"VND\",\n      \"quality_flags\": [\n        \"synthetic_watermark\"\n      ],\n      \"confidence\": 0.95,\n      \"summary\": \"Supplier invoice from Cong Ty TNHH Ca Phe Tay Nguyen to Ca phe Gio Bien for coffee bean purchases totaling 4,900,000 VND.\"\n    },\n    {\n      \"doc_id\": \"D03\",\n      \"doc_type\": \"receipt\",\n      \"language\": \"vi\",\n      \"currency\": \"VND\",\n      \"quality_flags\": [\n        \"synthetic_watermark\"\n      ],\n      \"confidence\": 0.95,\n      \"summary\": \"Purchase invoice from Cong Ty TNHH Thuc Pham Mien Trung for condensed milk, fresh milk, and sugar totaling 7,430,000 VND.\"\n    },\n    {\n      \"doc_id\": \"D04\",\n      \"doc_type\": \"receipt\",\n      \"language\": \"vi\",\n      \"currency\": \"VND\",\n      \"quality_flags\": [\n        \"synthetic_watermark\"\n      ],\n      \"confidence\": 0.95,\n      \"summary\": \"Receipt from Cho Han Hang Hoa for fresh fruit purchases totaling 2,295,000 VND.\"\n    },\n    {\n      \"doc_id\": \"D05\",\n      \"doc_type\": \"premises_photo\",\n      \"language\": \"vi\",\n      \"currency\": null,\n      \"quality_flags\": [\n        \"synthetic_watermark\"\n      ],\n      \"confidence\": 0.9,\n      \"summary\": \"Exterior storefront illustration/photo of Gio Bien Coffee.\"\n    },\n    {\n      \"doc_id\": \"D06\",\n      \"doc_type\": \"premises_photo\",\n      \"language\": \"vi\",\n      \"currency\": null,\n      \"quality_flags\": [\n        \"synthetic_watermark\"\n      ],\n      \"confidence\": 0.9,\n      \"summary\": \"Interior illustration/photo of Gio Bien Coffee counter and display shelf with a VietQR code.\"\n    }\n  ],\n  \"business_name_candidates\": [\n    \"Cà phê Gió Biển\",\n    \"GIÓ BIỂN COFFEE\",\n    \"TRAN VAN MINH\",\n    \"CONG TY TNHH CA PHE TAY NGUYEN\",\n    \"CONG TY TNHH THUC PHAM MIEN TRUNG\",\n    \"CHO HAN HANG HOA\"\n  ],\n  \"location_candidates\": [\n    \"CN Hai Chau, Da Nang\",\n    \"112 VO NGUYEN GIAP\",\n    \"45 Le Duan, Buon Ma Thuot\",\n    \"88 Dien Bien Phu, Da Nang\",\n    \"Cho Han, 119 Tran Phu, Da Nang\"\n  ],\n  \"notes\": \"All documents carry synthetic watermarks and appear to be digitally generated or illustrative demo materials.\"\n}",
+ "parsed": {
+  "documents": [
+   {
+    "doc_id": "D01",
+    "doc_type": "bank_statement",
+    "language": "vi",
+    "currency": "VND",
+    "quality_flags": [
+     "synthetic_watermark"
+    ],
+    "confidence": 0.98,
+    "summary": "Bank statement from Ngan Hang So Song Han for account holder Tran Van Minh covering transactions from May 2026."
+   },
+   {
+    "doc_id": "D02",
+    "doc_type": "receipt",
+    "language": "vi",
+    "currency": "VND",
+    "quality_flags": [
+     "synthetic_watermark"
+    ],
+    "confidence": 0.95,
+    "summary": "Supplier invoice from Cong Ty TNHH Ca Phe Tay Nguyen to Ca phe Gio Bien for coffee bean purchases totaling 4,900,000 VND."
+   },
+   {
+    "doc_id": "D03",
+    "doc_type": "receipt",
+    "language": "vi",
+    "currency": "VND",
+    "quality_flags": [
+     "synthetic_watermark"
+    ],
+    "confidence": 0.95,
+    "summary": "Purchase invoice from Cong Ty TNHH Thuc Pham Mien Trung for condensed milk, fresh milk, and sugar totaling 7,430,000 VND."
+   },
+   {
+    "doc_id": "D04",
+    "doc_type": "receipt",
+    "language": "vi",
+    "currency": "VND",
+    "quality_flags": [
+     "synthetic_watermark"
+    ],
+    "confidence": 0.95,
+    "summary": "Receipt from Cho Han Hang Hoa for fresh fruit purchases totaling 2,295,000 VND."
+   },
+   {
+    "doc_id": "D05",
+    "doc_type": "premises_photo",
+    "language": "vi",
+    "currency": null,
+    "quality_flags": [
+     "synthetic_watermark"
+    ],
+    "confidence": 0.9,
+    "summary": "Exterior storefront illustration/photo of Gio Bien Coffee."
+   },
+   {
+    "doc_id": "D06",
+    "doc_type": "premises_photo",
+    "language": "vi",
+    "currency": null,
+    "quality_flags": [
+     "synthetic_watermark"
+    ],
+    "confidence": 0.9,
+    "summary": "Interior illustration/photo of Gio Bien Coffee counter and display shelf with a VietQR code."
+   }
+  ],
+  "business_name_candidates": [
+   "Cà phê Gió Biển",
+   "GIÓ BIỂN COFFEE",
+   "TRAN VAN MINH",
+   "CONG TY TNHH CA PHE TAY NGUYEN",
+   "CONG TY TNHH THUC PHAM MIEN TRUNG",
+   "CHO HAN HANG HOA"
+  ],
+  "location_candidates": [
+   "CN Hai Chau, Da Nang",
+   "112 VO NGUYEN GIAP",
+   "45 Le Duan, Buon Ma Thuot",
+   "88 Dien Bien Phu, Da Nang",
+   "Cho Han, 119 Tran Phu, Da Nang"
+  ],
+  "notes": "All documents carry synthetic watermarks and appear to be digitally generated or illustrative demo materials."
+ },
+ "state": {
+  "output": {
+   "documents": [
+    {
+     "doc_id": "D01",
+     "doc_type": "bank_statement",
+     "language": "vi",
+     "currency": "VND",
+     "quality_flags": [
+      "synthetic_watermark"
+     ],
+     "confidence": 0.98,
+     "summary": "Bank statement from Ngan Hang So Song Han for account holder Tran Van Minh covering transactions from May 2026."
+    },
+    {
+     "doc_id": "D02",
+     "doc_type": "receipt",
+     "language": "vi",
+     "currency": "VND",
+     "quality_flags": [
+      "synthetic_watermark"
+     ],
+     "confidence": 0.95,
+     "summary": "Supplier invoice from Cong Ty TNHH Ca Phe Tay Nguyen to Ca phe Gio Bien for coffee bean purchases totaling 4,900,000 VND."
+    },
+    {
+     "doc_id": "D03",
+     "doc_type": "receipt",
+     "language": "vi",
+     "currency": "VND",
+     "quality_flags": [
+      "synthetic_watermark"
+     ],
+     "confidence": 0.95,
+     "summary": "Purchase invoice from Cong Ty TNHH Thuc Pham Mien Trung for condensed milk, fresh milk, and sugar totaling 7,430,000 VND."
+    },
+    {
+     "doc_id": "D04",
+     "doc_type": "receipt",
+     "language": "vi",
+     "currency": "VND",
+     "quality_flags": [
+      "synthetic_watermark"
+     ],
+     "confidence": 0.95,
+     "summary": "Receipt from Cho Han Hang Hoa for fresh fruit purchases totaling 2,295,000 VND."
+    },
+    {
+     "doc_id": "D05",
+     "doc_type": "premises_photo",
+     "language": "vi",
+     "quality_flags": [
+      "synthetic_watermark"
+     ],
+     "confidence": 0.9,
+     "summary": "Exterior storefront illustration/photo of Gio Bien Coffee."
+    },
+    {
+     "doc_id": "D06",
+     "doc_type": "premises_photo",
+     "language": "vi",
+     "quality_flags": [
+      "synthetic_watermark"
+     ],
+     "confidence": 0.9,
+     "summary": "Interior illustration/photo of Gio Bien Coffee counter and display shelf with a VietQR code."
+    }
+   ],
+   "business_name_candidates": [
+    "Cà phê Gió Biển",
+    "GIÓ BIỂN COFFEE",
+    "TRAN VAN MINH",
+    "CONG TY TNHH CA PHE TAY NGUYEN",
+    "CONG TY TNHH THUC PHAM MIEN TRUNG",
+    "CHO HAN HANG HOA"
+   ],
+   "location_candidates": [
+    "CN Hai Chau, Da Nang",
+    "112 VO NGUYEN GIAP",
+    "45 Le Duan, Buon Ma Thuot",
+    "88 Dien Bien Phu, Da Nang",
+    "Cho Han, 119 Tran Phu, Da Nang"
+   ],
+   "notes": "All documents carry synthetic watermarks and appear to be digitally generated or illustrative demo materials."
+  }
+ },
+ "input_tokens": 4309,
+ "output_tokens": 832,
+ "thinking_tokens": 0,
+ "model": "gemini-3.8-flash",
+ "prompt_version": "intake-v1.0",
+ "agent": "intake",
+ "cached_at": "2026-12-01T13:21:27+00:00"
+}

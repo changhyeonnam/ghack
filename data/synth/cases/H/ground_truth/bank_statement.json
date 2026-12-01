@@ -1,0 +1,3045 @@
+{
+ "account_holder": "ELENA BAUTISTA",
+ "bank_name": "Pasig River Savings Bank (synthetic)",
+ "account_masked": "0118-****-**-3054",
+ "currency": "PHP",
+ "period_start": "2026-05-01",
+ "period_end": "2026-10-31",
+ "opening_balance": 24310.75,
+ "closing_balance": 118546.67,
+ "opening_balance_bbox": [
+  239,
+  60,
+  258,
+  940
+ ],
+ "opening_balance_page": 1,
+ "closing_balance_bbox": [
+  301,
+  60,
+  319,
+  940
+ ],
+ "closing_balance_page": 5,
+ "pages": 5,
+ "months_covered": [
+  "2026-05",
+  "2026-06",
+  "2026-07",
+  "2026-08",
+  "2026-09",
+  "2026-10"
+ ],
+ "sections": [
+  {
+   "label": "2026-05",
+   "opening_balance": 24310.75,
+   "closing_balance": 118546.67,
+   "opening_bbox": [
+    239,
+    60,
+    258,
+    940
+   ],
+   "opening_page": 1,
+   "closing_bbox": [
+    301,
+    60,
+    319,
+    940
+   ],
+   "closing_page": 5
+  }
+ ],
+ "balance_breaks": [],
+ "transactions": [
+  {
+   "row_id": "T0001",
+   "date": "2026-05-01",
+   "description": "RENT PAYMENT - STALL 14 KAMUNING",
+   "counterparty": "KAMUNING STALL RENT",
+   "debit": 6500.0,
+   "credit": 0.0,
+   "balance_after": 17810.75,
+   "page": 1,
+   "bbox": [
+    258,
+    60,
+    276,
+    940
+   ],
+   "ref": "PR26050197451",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0002",
+   "date": "2026-05-04",
+   "description": "GCASH QR SETTLEMENT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 6839.5,
+   "balance_after": 24650.25,
+   "page": 1,
+   "bbox": [
+    276,
+    60,
+    295,
+    940
+   ],
+   "ref": "PR26050423104",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0003",
+   "date": "2026-05-04",
+   "description": "PURCHASE - PUREGOLD PRICE CLUB WHOLESALE",
+   "counterparty": "PUREGOLD PRICE CLUB",
+   "debit": 22493.98,
+   "credit": 0.0,
+   "balance_after": 2156.27,
+   "page": 1,
+   "bbox": [
+    295,
+    60,
+    313,
+    940
+   ],
+   "ref": "PR26050477768",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0004",
+   "date": "2026-05-05",
+   "description": "CASH DEPOSIT KAMUNING BRANCH",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 20642.58,
+   "balance_after": 22798.85,
+   "page": 1,
+   "bbox": [
+    313,
+    60,
+    331,
+    940
+   ],
+   "ref": "PR26050507903",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0005",
+   "date": "2026-05-06",
+   "description": "CASH DEPOSIT KAMUNING BRANCH",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 19933.23,
+   "balance_after": 42732.08,
+   "page": 1,
+   "bbox": [
+    331,
+    60,
+    350,
+    940
+   ],
+   "ref": "PR26050673109",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0006",
+   "date": "2026-05-06",
+   "description": "GCASH QR SETTLEMENT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 9711.95,
+   "balance_after": 52444.03,
+   "page": 1,
+   "bbox": [
+    350,
+    60,
+    368,
+    940
+   ],
+   "ref": "PR26050654521",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0007",
+   "date": "2026-05-07",
+   "description": "BPI LOAN AMORTIZATION 0098-1422",
+   "counterparty": "BPI",
+   "debit": 10800.0,
+   "credit": 0.0,
+   "balance_after": 41644.03,
+   "page": 1,
+   "bbox": [
+    368,
+    60,
+    387,
+    940
+   ],
+   "ref": "PR26050727708",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0008",
+   "date": "2026-05-11",
+   "description": "GCASH QR SETTLEMENT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 9441.8,
+   "balance_after": 51085.83,
+   "page": 1,
+   "bbox": [
+    387,
+    60,
+    405,
+    940
+   ],
+   "ref": "PR26051101460",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0009",
+   "date": "2026-05-11",
+   "description": "BILLS PAYMENT PLDT HOME FIBR",
+   "counterparty": "PLDT",
+   "debit": 1699.0,
+   "credit": 0.0,
+   "balance_after": 49386.83,
+   "page": 1,
+   "bbox": [
+    405,
+    60,
+    423,
+    940
+   ],
+   "ref": "PR26051192229",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0010",
+   "date": "2026-05-11",
+   "description": "PURCHASE - SUPPLIER SAN ROQUE TRADING",
+   "counterparty": "SAN ROQUE TRADING",
+   "debit": 24696.27,
+   "credit": 0.0,
+   "balance_after": 24690.56,
+   "page": 1,
+   "bbox": [
+    423,
+    60,
+    442,
+    940
+   ],
+   "ref": "PR26051178178",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0011",
+   "date": "2026-05-12",
+   "description": "GCASH QR SETTLEMENT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 11344.64,
+   "balance_after": 36035.2,
+   "page": 1,
+   "bbox": [
+    442,
+    60,
+    460,
+    940
+   ],
+   "ref": "PR26051267418",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0012",
+   "date": "2026-05-14",
+   "description": "CASH DEPOSIT KAMUNING BRANCH",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 19453.04,
+   "balance_after": 55488.24,
+   "page": 1,
+   "bbox": [
+    460,
+    60,
+    479,
+    940
+   ],
+   "ref": "PR26051458432",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0013",
+   "date": "2026-05-14",
+   "description": "PURCHASE - COCA-COLA BEVERAGES PH",
+   "counterparty": "COCA-COLA BEVERAGES PH",
+   "debit": 24626.45,
+   "credit": 0.0,
+   "balance_after": 30861.79,
+   "page": 1,
+   "bbox": [
+    479,
+    60,
+    497,
+    940
+   ],
+   "ref": "PR26051468561",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0014",
+   "date": "2026-05-15",
+   "description": "GCASH QR SETTLEMENT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 8564.18,
+   "balance_after": 39425.97,
+   "page": 1,
+   "bbox": [
+    497,
+    60,
+    516,
+    940
+   ],
+   "ref": "PR26051591915",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0015",
+   "date": "2026-05-15",
+   "description": "INSTAPAY SALARY - JOY DELA CRUZ",
+   "counterparty": "JOY DELA CRUZ",
+   "debit": 9500.0,
+   "credit": 0.0,
+   "balance_after": 29925.97,
+   "page": 1,
+   "bbox": [
+    516,
+    60,
+    534,
+    940
+   ],
+   "ref": "PR26051533741",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0016",
+   "date": "2026-05-15",
+   "description": "PURCHASE - PUREGOLD PRICE CLUB WHOLESALE",
+   "counterparty": "PUREGOLD PRICE CLUB",
+   "debit": 20780.3,
+   "credit": 0.0,
+   "balance_after": 9145.67,
+   "page": 1,
+   "bbox": [
+    534,
+    60,
+    552,
+    940
+   ],
+   "ref": "PR26051539106",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0017",
+   "date": "2026-05-17",
+   "description": "CASH DEPOSIT KAMUNING BRANCH",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 12180.95,
+   "balance_after": 21326.62,
+   "page": 1,
+   "bbox": [
+    552,
+    60,
+    571,
+    940
+   ],
+   "ref": "PR26051768690",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0018",
+   "date": "2026-05-20",
+   "description": "GCASH QR SETTLEMENT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 7651.46,
+   "balance_after": 28978.08,
+   "page": 1,
+   "bbox": [
+    571,
+    60,
+    589,
+    940
+   ],
+   "ref": "PR26052055164",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0019",
+   "date": "2026-05-21",
+   "description": "PURCHASE - SUPPLIER SAN ROQUE TRADING",
+   "counterparty": "SAN ROQUE TRADING",
+   "debit": 18592.33,
+   "credit": 0.0,
+   "balance_after": 10385.75,
+   "page": 1,
+   "bbox": [
+    589,
+    60,
+    608,
+    940
+   ],
+   "ref": "PR26052180443",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0020",
+   "date": "2026-05-22",
+   "description": "GCASH QR SETTLEMENT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 6412.8,
+   "balance_after": 16798.55,
+   "page": 1,
+   "bbox": [
+    608,
+    60,
+    626,
+    940
+   ],
+   "ref": "PR26052299091",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0021",
+   "date": "2026-05-22",
+   "description": "BILLS PAYMENT MAYNILAD",
+   "counterparty": "MAYNILAD",
+   "debit": 910.8,
+   "credit": 0.0,
+   "balance_after": 15887.75,
+   "page": 1,
+   "bbox": [
+    626,
+    60,
+    644,
+    940
+   ],
+   "ref": "PR26052204247",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0022",
+   "date": "2026-05-22",
+   "description": "BILLS PAYMENT MERALCO",
+   "counterparty": "MERALCO",
+   "debit": 4278.69,
+   "credit": 0.0,
+   "balance_after": 11609.06,
+   "page": 1,
+   "bbox": [
+    644,
+    60,
+    663,
+    940
+   ],
+   "ref": "PR26052280379",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0023",
+   "date": "2026-05-23",
+   "description": "CASH DEPOSIT KAMUNING BRANCH",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 15879.34,
+   "balance_after": 27488.4,
+   "page": 1,
+   "bbox": [
+    663,
+    60,
+    681,
+    940
+   ],
+   "ref": "PR26052316755",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0024",
+   "date": "2026-05-25",
+   "description": "GCASH QR SETTLEMENT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 9920.82,
+   "balance_after": 37409.22,
+   "page": 1,
+   "bbox": [
+    681,
+    60,
+    700,
+    940
+   ],
+   "ref": "PR26052518407",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0025",
+   "date": "2026-05-29",
+   "description": "GCASH QR SETTLEMENT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 9977.19,
+   "balance_after": 47386.41,
+   "page": 1,
+   "bbox": [
+    700,
+    60,
+    718,
+    940
+   ],
+   "ref": "PR26052970888",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0026",
+   "date": "2026-05-29",
+   "description": "PURCHASE - COCA-COLA BEVERAGES PH",
+   "counterparty": "COCA-COLA BEVERAGES PH",
+   "debit": 15861.53,
+   "credit": 0.0,
+   "balance_after": 31524.88,
+   "page": 1,
+   "bbox": [
+    718,
+    60,
+    736,
+    940
+   ],
+   "ref": "PR26052938517",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0027",
+   "date": "2026-05-30",
+   "description": "CASH DEPOSIT KAMUNING BRANCH",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 13552.46,
+   "balance_after": 45077.34,
+   "page": 1,
+   "bbox": [
+    736,
+    60,
+    755,
+    940
+   ],
+   "ref": "PR26053056623",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0028",
+   "date": "2026-06-01",
+   "description": "GCASH QR SETTLEMENT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 7984.63,
+   "balance_after": 53061.97,
+   "page": 1,
+   "bbox": [
+    755,
+    60,
+    773,
+    940
+   ],
+   "ref": "PR26060114697",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0029",
+   "date": "2026-06-01",
+   "description": "RENT PAYMENT - STALL 14 KAMUNING",
+   "counterparty": "KAMUNING STALL RENT",
+   "debit": 6500.0,
+   "credit": 0.0,
+   "balance_after": 46561.97,
+   "page": 1,
+   "bbox": [
+    773,
+    60,
+    792,
+    940
+   ],
+   "ref": "PR26060163171",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0030",
+   "date": "2026-06-02",
+   "description": "CASH DEPOSIT KAMUNING BRANCH",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 18364.57,
+   "balance_after": 64926.54,
+   "page": 1,
+   "bbox": [
+    792,
+    60,
+    810,
+    940
+   ],
+   "ref": "PR26060251103",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0031",
+   "date": "2026-06-03",
+   "description": "PURCHASE - PUREGOLD PRICE CLUB WHOLESALE",
+   "counterparty": "PUREGOLD PRICE CLUB",
+   "debit": 17622.87,
+   "credit": 0.0,
+   "balance_after": 47303.67,
+   "page": 1,
+   "bbox": [
+    810,
+    60,
+    828,
+    940
+   ],
+   "ref": "PR26060371682",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0032",
+   "date": "2026-06-04",
+   "description": "GCASH QR SETTLEMENT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 10381.07,
+   "balance_after": 57684.74,
+   "page": 2,
+   "bbox": [
+    135,
+    60,
+    153,
+    940
+   ],
+   "ref": "PR26060471685",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0033",
+   "date": "2026-06-05",
+   "description": "GCASH QR SETTLEMENT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 10493.95,
+   "balance_after": 68178.69,
+   "page": 2,
+   "bbox": [
+    153,
+    60,
+    172,
+    940
+   ],
+   "ref": "PR26060566837",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0034",
+   "date": "2026-06-05",
+   "description": "PURCHASE - SUPPLIER SAN ROQUE TRADING",
+   "counterparty": "SAN ROQUE TRADING",
+   "debit": 20943.65,
+   "credit": 0.0,
+   "balance_after": 47235.04,
+   "page": 2,
+   "bbox": [
+    172,
+    60,
+    190,
+    940
+   ],
+   "ref": "PR26060547848",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0035",
+   "date": "2026-06-08",
+   "description": "BPI LOAN AMORTIZATION 0098-1422",
+   "counterparty": "BPI",
+   "debit": 10800.0,
+   "credit": 0.0,
+   "balance_after": 36435.04,
+   "page": 2,
+   "bbox": [
+    190,
+    60,
+    208,
+    940
+   ],
+   "ref": "PR26060847256",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0036",
+   "date": "2026-06-10",
+   "description": "CASH DEPOSIT KAMUNING BRANCH",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 21099.43,
+   "balance_after": 57534.47,
+   "page": 2,
+   "bbox": [
+    208,
+    60,
+    227,
+    940
+   ],
+   "ref": "PR26061036873",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0037",
+   "date": "2026-06-10",
+   "description": "GCASH QR SETTLEMENT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 6637.33,
+   "balance_after": 64171.8,
+   "page": 2,
+   "bbox": [
+    227,
+    60,
+    245,
+    940
+   ],
+   "ref": "PR26061033574",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0038",
+   "date": "2026-06-10",
+   "description": "BILLS PAYMENT PLDT HOME FIBR",
+   "counterparty": "PLDT",
+   "debit": 1699.0,
+   "credit": 0.0,
+   "balance_after": 62472.8,
+   "page": 2,
+   "bbox": [
+    245,
+    60,
+    264,
+    940
+   ],
+   "ref": "PR26061090051",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0039",
+   "date": "2026-06-10",
+   "description": "PURCHASE - COCA-COLA BEVERAGES PH",
+   "counterparty": "COCA-COLA BEVERAGES PH",
+   "debit": 21951.75,
+   "credit": 0.0,
+   "balance_after": 40521.05,
+   "page": 2,
+   "bbox": [
+    264,
+    60,
+    282,
+    940
+   ],
+   "ref": "PR26061080950",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0040",
+   "date": "2026-06-13",
+   "description": "CASH DEPOSIT KAMUNING BRANCH",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 16858.27,
+   "balance_after": 57379.32,
+   "page": 2,
+   "bbox": [
+    282,
+    60,
+    301,
+    940
+   ],
+   "ref": "PR26061303913",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0041",
+   "date": "2026-06-15",
+   "description": "INSTAPAY SALARY - JOY DELA CRUZ",
+   "counterparty": "JOY DELA CRUZ",
+   "debit": 9500.0,
+   "credit": 0.0,
+   "balance_after": 47879.32,
+   "page": 2,
+   "bbox": [
+    301,
+    60,
+    319,
+    940
+   ],
+   "ref": "PR26061559496",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0042",
+   "date": "2026-06-16",
+   "description": "GCASH QR SETTLEMENT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 8128.07,
+   "balance_after": 56007.39,
+   "page": 2,
+   "bbox": [
+    319,
+    60,
+    337,
+    940
+   ],
+   "ref": "PR26061688063",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0043",
+   "date": "2026-06-17",
+   "description": "PURCHASE - PUREGOLD PRICE CLUB WHOLESALE",
+   "counterparty": "PUREGOLD PRICE CLUB",
+   "debit": 15898.04,
+   "credit": 0.0,
+   "balance_after": 40109.35,
+   "page": 2,
+   "bbox": [
+    337,
+    60,
+    356,
+    940
+   ],
+   "ref": "PR26061736126",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0044",
+   "date": "2026-06-18",
+   "description": "GCASH QR SETTLEMENT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 8433.66,
+   "balance_after": 48543.01,
+   "page": 2,
+   "bbox": [
+    356,
+    60,
+    374,
+    940
+   ],
+   "ref": "PR26061823420",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0045",
+   "date": "2026-06-19",
+   "description": "CASH DEPOSIT KAMUNING BRANCH",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 14918.87,
+   "balance_after": 63461.88,
+   "page": 2,
+   "bbox": [
+    374,
+    60,
+    393,
+    940
+   ],
+   "ref": "PR26061934723",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0046",
+   "date": "2026-06-19",
+   "description": "GCASH QR SETTLEMENT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 9312.23,
+   "balance_after": 72774.11,
+   "page": 2,
+   "bbox": [
+    393,
+    60,
+    411,
+    940
+   ],
+   "ref": "PR26061920664",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0047",
+   "date": "2026-06-19",
+   "description": "PURCHASE - SUPPLIER SAN ROQUE TRADING",
+   "counterparty": "SAN ROQUE TRADING",
+   "debit": 15036.37,
+   "credit": 0.0,
+   "balance_after": 57737.74,
+   "page": 2,
+   "bbox": [
+    411,
+    60,
+    429,
+    940
+   ],
+   "ref": "PR26061943218",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0048",
+   "date": "2026-06-22",
+   "description": "CASH DEPOSIT KAMUNING BRANCH",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 14015.56,
+   "balance_after": 71753.3,
+   "page": 2,
+   "bbox": [
+    429,
+    60,
+    448,
+    940
+   ],
+   "ref": "PR26062274590",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0049",
+   "date": "2026-06-22",
+   "description": "BILLS PAYMENT MAYNILAD",
+   "counterparty": "MAYNILAD",
+   "debit": 919.04,
+   "credit": 0.0,
+   "balance_after": 70834.26,
+   "page": 2,
+   "bbox": [
+    448,
+    60,
+    466,
+    940
+   ],
+   "ref": "PR26062218388",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0050",
+   "date": "2026-06-22",
+   "description": "BILLS PAYMENT MERALCO",
+   "counterparty": "MERALCO",
+   "debit": 3671.21,
+   "credit": 0.0,
+   "balance_after": 67163.05,
+   "page": 2,
+   "bbox": [
+    466,
+    60,
+    485,
+    940
+   ],
+   "ref": "PR26062296955",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0051",
+   "date": "2026-06-22",
+   "description": "PURCHASE - PUREGOLD PRICE CLUB",
+   "counterparty": "PUREGOLD PRICE CLUB",
+   "debit": 9180.0,
+   "credit": 0.0,
+   "balance_after": 57983.05,
+   "page": 2,
+   "bbox": [
+    485,
+    60,
+    503,
+    940
+   ],
+   "ref": "PR26062278420",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0052",
+   "date": "2026-06-25",
+   "description": "GCASH QR SETTLEMENT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 9962.34,
+   "balance_after": 67945.39,
+   "page": 2,
+   "bbox": [
+    503,
+    60,
+    521,
+    940
+   ],
+   "ref": "PR26062504590",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0053",
+   "date": "2026-06-26",
+   "description": "CASH DEPOSIT KAMUNING BRANCH",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 15407.51,
+   "balance_after": 83352.9,
+   "page": 2,
+   "bbox": [
+    521,
+    60,
+    540,
+    940
+   ],
+   "ref": "PR26062638651",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0054",
+   "date": "2026-06-26",
+   "description": "GCASH QR SETTLEMENT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 7761.74,
+   "balance_after": 91114.64,
+   "page": 2,
+   "bbox": [
+    540,
+    60,
+    558,
+    940
+   ],
+   "ref": "PR26062685141",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0055",
+   "date": "2026-06-30",
+   "description": "PURCHASE - COCA-COLA BEVERAGES PH",
+   "counterparty": "COCA-COLA BEVERAGES PH",
+   "debit": 25196.71,
+   "credit": 0.0,
+   "balance_after": 65917.93,
+   "page": 2,
+   "bbox": [
+    558,
+    60,
+    577,
+    940
+   ],
+   "ref": "PR26063039267",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0056",
+   "date": "2026-07-01",
+   "description": "GCASH QR SETTLEMENT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 10062.72,
+   "balance_after": 75980.65,
+   "page": 2,
+   "bbox": [
+    577,
+    60,
+    595,
+    940
+   ],
+   "ref": "PR26070190425",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0057",
+   "date": "2026-07-01",
+   "description": "RENT PAYMENT - STALL 14 KAMUNING",
+   "counterparty": "KAMUNING STALL RENT",
+   "debit": 6500.0,
+   "credit": 0.0,
+   "balance_after": 69480.65,
+   "page": 2,
+   "bbox": [
+    595,
+    60,
+    614,
+    940
+   ],
+   "ref": "PR26070102268",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0058",
+   "date": "2026-07-01",
+   "description": "PURCHASE - PUREGOLD PRICE CLUB WHOLESALE",
+   "counterparty": "PUREGOLD PRICE CLUB",
+   "debit": 20764.52,
+   "credit": 0.0,
+   "balance_after": 48716.13,
+   "page": 2,
+   "bbox": [
+    614,
+    60,
+    632,
+    940
+   ],
+   "ref": "PR26070108287",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0059",
+   "date": "2026-07-02",
+   "description": "CASH DEPOSIT KAMUNING BRANCH",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 17503.65,
+   "balance_after": 66219.78,
+   "page": 2,
+   "bbox": [
+    632,
+    60,
+    650,
+    940
+   ],
+   "ref": "PR26070277128",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0060",
+   "date": "2026-07-06",
+   "description": "PURCHASE - SUPPLIER SAN ROQUE TRADING",
+   "counterparty": "SAN ROQUE TRADING",
+   "debit": 19127.7,
+   "credit": 0.0,
+   "balance_after": 47092.08,
+   "page": 2,
+   "bbox": [
+    650,
+    60,
+    669,
+    940
+   ],
+   "ref": "PR26070675691",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0061",
+   "date": "2026-07-07",
+   "description": "GCASH QR SETTLEMENT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 9146.6,
+   "balance_after": 56238.68,
+   "page": 2,
+   "bbox": [
+    669,
+    60,
+    687,
+    940
+   ],
+   "ref": "PR26070764596",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0062",
+   "date": "2026-07-07",
+   "description": "BPI LOAN AMORTIZATION 0098-1422",
+   "counterparty": "BPI",
+   "debit": 10800.0,
+   "credit": 0.0,
+   "balance_after": 45438.68,
+   "page": 2,
+   "bbox": [
+    687,
+    60,
+    706,
+    940
+   ],
+   "ref": "PR26070723197",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0063",
+   "date": "2026-07-09",
+   "description": "CASH DEPOSIT KAMUNING BRANCH",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 15318.93,
+   "balance_after": 60757.61,
+   "page": 2,
+   "bbox": [
+    706,
+    60,
+    724,
+    940
+   ],
+   "ref": "PR26070974603",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0064",
+   "date": "2026-07-09",
+   "description": "GCASH QR SETTLEMENT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 10470.85,
+   "balance_after": 71228.46,
+   "page": 2,
+   "bbox": [
+    724,
+    60,
+    742,
+    940
+   ],
+   "ref": "PR26070976863",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0065",
+   "date": "2026-07-10",
+   "description": "GCASH QR SETTLEMENT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 8886.18,
+   "balance_after": 80114.64,
+   "page": 2,
+   "bbox": [
+    742,
+    60,
+    761,
+    940
+   ],
+   "ref": "PR26071091064",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0066",
+   "date": "2026-07-10",
+   "description": "BILLS PAYMENT PLDT HOME FIBR",
+   "counterparty": "PLDT",
+   "debit": 1699.0,
+   "credit": 0.0,
+   "balance_after": 78415.64,
+   "page": 2,
+   "bbox": [
+    761,
+    60,
+    779,
+    940
+   ],
+   "ref": "PR26071076508",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0067",
+   "date": "2026-07-12",
+   "description": "CASH DEPOSIT KAMUNING BRANCH",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 15277.53,
+   "balance_after": 93693.17,
+   "page": 2,
+   "bbox": [
+    779,
+    60,
+    798,
+    940
+   ],
+   "ref": "PR26071242517",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0068",
+   "date": "2026-07-13",
+   "description": "PURCHASE - COCA-COLA BEVERAGES PH",
+   "counterparty": "COCA-COLA BEVERAGES PH",
+   "debit": 17996.31,
+   "credit": 0.0,
+   "balance_after": 75696.86,
+   "page": 2,
+   "bbox": [
+    798,
+    60,
+    816,
+    940
+   ],
+   "ref": "PR26071343943",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0069",
+   "date": "2026-07-15",
+   "description": "GCASH QR SETTLEMENT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 7180.94,
+   "balance_after": 82877.8,
+   "page": 2,
+   "bbox": [
+    816,
+    60,
+    834,
+    940
+   ],
+   "ref": "PR26071588435",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0070",
+   "date": "2026-07-15",
+   "description": "INSTAPAY SALARY - JOY DELA CRUZ",
+   "counterparty": "JOY DELA CRUZ",
+   "debit": 9500.0,
+   "credit": 0.0,
+   "balance_after": 73377.8,
+   "page": 2,
+   "bbox": [
+    834,
+    60,
+    853,
+    940
+   ],
+   "ref": "PR26071570689",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0071",
+   "date": "2026-07-16",
+   "description": "PURCHASE - PUREGOLD PRICE CLUB WHOLESALE",
+   "counterparty": "PUREGOLD PRICE CLUB",
+   "debit": 17639.13,
+   "credit": 0.0,
+   "balance_after": 55738.67,
+   "page": 2,
+   "bbox": [
+    853,
+    60,
+    871,
+    940
+   ],
+   "ref": "PR26071687553",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0072",
+   "date": "2026-07-18",
+   "description": "CASH DEPOSIT KAMUNING BRANCH",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 18352.29,
+   "balance_after": 74090.96,
+   "page": 2,
+   "bbox": [
+    871,
+    60,
+    890,
+    940
+   ],
+   "ref": "PR26071831912",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0073",
+   "date": "2026-07-20",
+   "description": "GCASH QR SETTLEMENT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 7682.94,
+   "balance_after": 81773.9,
+   "page": 2,
+   "bbox": [
+    890,
+    60,
+    908,
+    940
+   ],
+   "ref": "PR26072026492",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0074",
+   "date": "2026-07-22",
+   "description": "GCASH QR SETTLEMENT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 8845.97,
+   "balance_after": 90619.87,
+   "page": 3,
+   "bbox": [
+    135,
+    60,
+    153,
+    940
+   ],
+   "ref": "PR26072294787",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0075",
+   "date": "2026-07-22",
+   "description": "BILLS PAYMENT MAYNILAD",
+   "counterparty": "MAYNILAD",
+   "debit": 828.8,
+   "credit": 0.0,
+   "balance_after": 89791.07,
+   "page": 3,
+   "bbox": [
+    153,
+    60,
+    172,
+    940
+   ],
+   "ref": "PR26072260592",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0076",
+   "date": "2026-07-22",
+   "description": "BILLS PAYMENT MERALCO",
+   "counterparty": "MERALCO",
+   "debit": 3899.88,
+   "credit": 0.0,
+   "balance_after": 85891.19,
+   "page": 3,
+   "bbox": [
+    172,
+    60,
+    190,
+    940
+   ],
+   "ref": "PR26072235149",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0077",
+   "date": "2026-07-24",
+   "description": "CASH DEPOSIT KAMUNING BRANCH",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 20245.6,
+   "balance_after": 106136.79,
+   "page": 3,
+   "bbox": [
+    190,
+    60,
+    208,
+    940
+   ],
+   "ref": "PR26072403964",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0078",
+   "date": "2026-07-24",
+   "description": "BIR 2551Q PERCENTAGE TAX",
+   "counterparty": "BIR",
+   "debit": 15890.42,
+   "credit": 0.0,
+   "balance_after": 90246.37,
+   "page": 3,
+   "bbox": [
+    208,
+    60,
+    227,
+    940
+   ],
+   "ref": "PR26072403344",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0079",
+   "date": "2026-07-27",
+   "description": "GCASH QR SETTLEMENT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 6893.58,
+   "balance_after": 97139.95,
+   "page": 3,
+   "bbox": [
+    227,
+    60,
+    245,
+    940
+   ],
+   "ref": "PR26072714947",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0080",
+   "date": "2026-07-27",
+   "description": "PURCHASE - SUPPLIER SAN ROQUE TRADING",
+   "counterparty": "SAN ROQUE TRADING",
+   "debit": 28387.4,
+   "credit": 0.0,
+   "balance_after": 68752.55,
+   "page": 3,
+   "bbox": [
+    245,
+    60,
+    264,
+    940
+   ],
+   "ref": "PR26072757698",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0081",
+   "date": "2026-07-29",
+   "description": "GCASH QR SETTLEMENT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 8522.29,
+   "balance_after": 77274.84,
+   "page": 3,
+   "bbox": [
+    264,
+    60,
+    282,
+    940
+   ],
+   "ref": "PR26072969269",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0082",
+   "date": "2026-07-30",
+   "description": "CASH DEPOSIT KAMUNING BRANCH",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 12179.35,
+   "balance_after": 89454.19,
+   "page": 3,
+   "bbox": [
+    282,
+    60,
+    301,
+    940
+   ],
+   "ref": "PR26073083290",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0083",
+   "date": "2026-07-30",
+   "description": "PURCHASE - COCA-COLA BEVERAGES PH",
+   "counterparty": "COCA-COLA BEVERAGES PH",
+   "debit": 19679.43,
+   "credit": 0.0,
+   "balance_after": 69774.76,
+   "page": 3,
+   "bbox": [
+    301,
+    60,
+    319,
+    940
+   ],
+   "ref": "PR26073009043",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0084",
+   "date": "2026-08-03",
+   "description": "GCASH QR SETTLEMENT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 6493.65,
+   "balance_after": 76268.41,
+   "page": 3,
+   "bbox": [
+    319,
+    60,
+    337,
+    940
+   ],
+   "ref": "PR26080343847",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0085",
+   "date": "2026-08-03",
+   "description": "RENT PAYMENT - STALL 14 KAMUNING",
+   "counterparty": "KAMUNING STALL RENT",
+   "debit": 6500.0,
+   "credit": 0.0,
+   "balance_after": 69768.41,
+   "page": 3,
+   "bbox": [
+    337,
+    60,
+    356,
+    940
+   ],
+   "ref": "PR26080391555",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0086",
+   "date": "2026-08-03",
+   "description": "PURCHASE - SAN ROQUE TRADING",
+   "counterparty": "SAN ROQUE TRADING",
+   "debit": 5060.0,
+   "credit": 0.0,
+   "balance_after": 64708.41,
+   "page": 3,
+   "bbox": [
+    356,
+    60,
+    374,
+    940
+   ],
+   "ref": "PR26080314292",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0087",
+   "date": "2026-08-04",
+   "description": "CASH DEPOSIT KAMUNING BRANCH",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 12666.89,
+   "balance_after": 77375.3,
+   "page": 3,
+   "bbox": [
+    374,
+    60,
+    393,
+    940
+   ],
+   "ref": "PR26080494076",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0088",
+   "date": "2026-08-04",
+   "description": "PURCHASE - PUREGOLD PRICE CLUB WHOLESALE",
+   "counterparty": "PUREGOLD PRICE CLUB",
+   "debit": 17806.44,
+   "credit": 0.0,
+   "balance_after": 59568.86,
+   "page": 3,
+   "bbox": [
+    393,
+    60,
+    411,
+    940
+   ],
+   "ref": "PR26080423207",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0089",
+   "date": "2026-08-06",
+   "description": "GCASH QR SETTLEMENT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 8645.87,
+   "balance_after": 68214.73,
+   "page": 3,
+   "bbox": [
+    411,
+    60,
+    429,
+    940
+   ],
+   "ref": "PR26080677560",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0090",
+   "date": "2026-08-07",
+   "description": "BPI LOAN AMORTIZATION 0098-1422",
+   "counterparty": "BPI",
+   "debit": 10800.0,
+   "credit": 0.0,
+   "balance_after": 57414.73,
+   "page": 3,
+   "bbox": [
+    429,
+    60,
+    448,
+    940
+   ],
+   "ref": "PR26080799458",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0091",
+   "date": "2026-08-10",
+   "description": "CASH DEPOSIT KAMUNING BRANCH",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 20030.37,
+   "balance_after": 77445.1,
+   "page": 3,
+   "bbox": [
+    448,
+    60,
+    466,
+    940
+   ],
+   "ref": "PR26081095989",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0092",
+   "date": "2026-08-10",
+   "description": "BILLS PAYMENT PLDT HOME FIBR",
+   "counterparty": "PLDT",
+   "debit": 1699.0,
+   "credit": 0.0,
+   "balance_after": 75746.1,
+   "page": 3,
+   "bbox": [
+    466,
+    60,
+    485,
+    940
+   ],
+   "ref": "PR26081019724",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0093",
+   "date": "2026-08-11",
+   "description": "CASH DEPOSIT KAMUNING BRANCH",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 16401.81,
+   "balance_after": 92147.91,
+   "page": 3,
+   "bbox": [
+    485,
+    60,
+    503,
+    940
+   ],
+   "ref": "PR26081163125",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0094",
+   "date": "2026-08-11",
+   "description": "GCASH QR SETTLEMENT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 9846.72,
+   "balance_after": 101994.63,
+   "page": 3,
+   "bbox": [
+    503,
+    60,
+    521,
+    940
+   ],
+   "ref": "PR26081157435",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0095",
+   "date": "2026-08-11",
+   "description": "PURCHASE - SUPPLIER SAN ROQUE TRADING",
+   "counterparty": "SAN ROQUE TRADING",
+   "debit": 24403.5,
+   "credit": 0.0,
+   "balance_after": 77591.13,
+   "page": 3,
+   "bbox": [
+    521,
+    60,
+    540,
+    940
+   ],
+   "ref": "PR26081100453",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0096",
+   "date": "2026-08-12",
+   "description": "GCASH QR SETTLEMENT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 5802.14,
+   "balance_after": 83393.27,
+   "page": 3,
+   "bbox": [
+    540,
+    60,
+    558,
+    940
+   ],
+   "ref": "PR26081229315",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0097",
+   "date": "2026-08-12",
+   "description": "PURCHASE - COCA-COLA BEVERAGES PH",
+   "counterparty": "COCA-COLA BEVERAGES PH",
+   "debit": 24561.42,
+   "credit": 0.0,
+   "balance_after": 58831.85,
+   "page": 3,
+   "bbox": [
+    558,
+    60,
+    577,
+    940
+   ],
+   "ref": "PR26081271965",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0098",
+   "date": "2026-08-14",
+   "description": "GCASH QR SETTLEMENT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 9882.63,
+   "balance_after": 68714.48,
+   "page": 3,
+   "bbox": [
+    577,
+    60,
+    595,
+    940
+   ],
+   "ref": "PR26081480532",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0099",
+   "date": "2026-08-17",
+   "description": "INSTAPAY SALARY - JOY DELA CRUZ",
+   "counterparty": "JOY DELA CRUZ",
+   "debit": 9500.0,
+   "credit": 0.0,
+   "balance_after": 59214.48,
+   "page": 3,
+   "bbox": [
+    595,
+    60,
+    614,
+    940
+   ],
+   "ref": "PR26081755561",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0100",
+   "date": "2026-08-18",
+   "description": "CASH DEPOSIT KAMUNING BRANCH",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 16974.11,
+   "balance_after": 76188.59,
+   "page": 3,
+   "bbox": [
+    614,
+    60,
+    632,
+    940
+   ],
+   "ref": "PR26081879238",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0101",
+   "date": "2026-08-19",
+   "description": "GCASH QR SETTLEMENT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 9144.12,
+   "balance_after": 85332.71,
+   "page": 3,
+   "bbox": [
+    632,
+    60,
+    650,
+    940
+   ],
+   "ref": "PR26081942385",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0102",
+   "date": "2026-08-19",
+   "description": "PURCHASE - PUREGOLD PRICE CLUB WHOLESALE",
+   "counterparty": "PUREGOLD PRICE CLUB",
+   "debit": 15921.92,
+   "credit": 0.0,
+   "balance_after": 69410.79,
+   "page": 3,
+   "bbox": [
+    650,
+    60,
+    669,
+    940
+   ],
+   "ref": "PR26081999561",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0103",
+   "date": "2026-08-21",
+   "description": "CASH DEPOSIT KAMUNING BRANCH",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 12917.16,
+   "balance_after": 82327.95,
+   "page": 3,
+   "bbox": [
+    669,
+    60,
+    687,
+    940
+   ],
+   "ref": "PR26082172736",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0104",
+   "date": "2026-08-24",
+   "description": "GCASH QR SETTLEMENT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 8124.6,
+   "balance_after": 90452.55,
+   "page": 3,
+   "bbox": [
+    687,
+    60,
+    706,
+    940
+   ],
+   "ref": "PR26082444388",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0105",
+   "date": "2026-08-24",
+   "description": "BILLS PAYMENT MAYNILAD",
+   "counterparty": "MAYNILAD",
+   "debit": 823.96,
+   "credit": 0.0,
+   "balance_after": 89628.59,
+   "page": 3,
+   "bbox": [
+    706,
+    60,
+    724,
+    940
+   ],
+   "ref": "PR26082458141",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0106",
+   "date": "2026-08-24",
+   "description": "BILLS PAYMENT MERALCO",
+   "counterparty": "MERALCO",
+   "debit": 3945.77,
+   "credit": 0.0,
+   "balance_after": 85682.82,
+   "page": 3,
+   "bbox": [
+    724,
+    60,
+    742,
+    940
+   ],
+   "ref": "PR26082491738",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0107",
+   "date": "2026-08-24",
+   "description": "PURCHASE - SUPPLIER SAN ROQUE TRADING",
+   "counterparty": "SAN ROQUE TRADING",
+   "debit": 14288.71,
+   "credit": 0.0,
+   "balance_after": 71394.11,
+   "page": 3,
+   "bbox": [
+    742,
+    60,
+    761,
+    940
+   ],
+   "ref": "PR26082466794",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0108",
+   "date": "2026-08-26",
+   "description": "GCASH QR SETTLEMENT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 10292.38,
+   "balance_after": 81686.49,
+   "page": 3,
+   "bbox": [
+    761,
+    60,
+    779,
+    940
+   ],
+   "ref": "PR26082670214",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0109",
+   "date": "2026-08-28",
+   "description": "GCASH QR SETTLEMENT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 9621.55,
+   "balance_after": 91308.04,
+   "page": 3,
+   "bbox": [
+    779,
+    60,
+    798,
+    940
+   ],
+   "ref": "PR26082877660",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0110",
+   "date": "2026-08-31",
+   "description": "CASH DEPOSIT KAMUNING BRANCH",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 20092.13,
+   "balance_after": 111400.17,
+   "page": 3,
+   "bbox": [
+    798,
+    60,
+    816,
+    940
+   ],
+   "ref": "PR26083111963",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0111",
+   "date": "2026-08-31",
+   "description": "PURCHASE - COCA-COLA BEVERAGES PH",
+   "counterparty": "COCA-COLA BEVERAGES PH",
+   "debit": 21811.73,
+   "credit": 0.0,
+   "balance_after": 89588.44,
+   "page": 3,
+   "bbox": [
+    816,
+    60,
+    834,
+    940
+   ],
+   "ref": "PR26083165491",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0112",
+   "date": "2026-09-01",
+   "description": "RENT PAYMENT - STALL 14 KAMUNING",
+   "counterparty": "KAMUNING STALL RENT",
+   "debit": 6500.0,
+   "credit": 0.0,
+   "balance_after": 83088.44,
+   "page": 3,
+   "bbox": [
+    834,
+    60,
+    853,
+    940
+   ],
+   "ref": "PR26090126937",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0113",
+   "date": "2026-09-01",
+   "description": "PURCHASE - PUREGOLD PRICE CLUB WHOLESALE",
+   "counterparty": "PUREGOLD PRICE CLUB",
+   "debit": 19724.48,
+   "credit": 0.0,
+   "balance_after": 63363.96,
+   "page": 3,
+   "bbox": [
+    853,
+    60,
+    871,
+    940
+   ],
+   "ref": "PR26090129818",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0114",
+   "date": "2026-09-02",
+   "description": "GCASH QR SETTLEMENT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 6656.61,
+   "balance_after": 70020.57,
+   "page": 3,
+   "bbox": [
+    871,
+    60,
+    890,
+    940
+   ],
+   "ref": "PR26090245298",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0115",
+   "date": "2026-09-03",
+   "description": "CASH DEPOSIT KAMUNING BRANCH",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 14817.27,
+   "balance_after": 84837.84,
+   "page": 3,
+   "bbox": [
+    890,
+    60,
+    908,
+    940
+   ],
+   "ref": "PR26090333676",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0116",
+   "date": "2026-09-03",
+   "description": "GCASH QR SETTLEMENT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 9050.4,
+   "balance_after": 93888.24,
+   "page": 4,
+   "bbox": [
+    135,
+    60,
+    153,
+    940
+   ],
+   "ref": "PR26090398779",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0117",
+   "date": "2026-09-07",
+   "description": "CASH DEPOSIT KAMUNING BRANCH",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 15938.55,
+   "balance_after": 109826.79,
+   "page": 4,
+   "bbox": [
+    153,
+    60,
+    172,
+    940
+   ],
+   "ref": "PR26090776872",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0118",
+   "date": "2026-09-07",
+   "description": "BPI LOAN AMORTIZATION 0098-1422",
+   "counterparty": "BPI",
+   "debit": 10800.0,
+   "credit": 0.0,
+   "balance_after": 99026.79,
+   "page": 4,
+   "bbox": [
+    172,
+    60,
+    190,
+    940
+   ],
+   "ref": "PR26090757943",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0119",
+   "date": "2026-09-09",
+   "description": "GCASH QR SETTLEMENT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 8807.74,
+   "balance_after": 107834.53,
+   "page": 4,
+   "bbox": [
+    190,
+    60,
+    208,
+    940
+   ],
+   "ref": "PR26090937951",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0120",
+   "date": "2026-09-09",
+   "description": "PURCHASE - SUPPLIER SAN ROQUE TRADING",
+   "counterparty": "SAN ROQUE TRADING",
+   "debit": 24885.71,
+   "credit": 0.0,
+   "balance_after": 82948.82,
+   "page": 4,
+   "bbox": [
+    208,
+    60,
+    227,
+    940
+   ],
+   "ref": "PR26090964838",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0121",
+   "date": "2026-09-10",
+   "description": "GCASH QR SETTLEMENT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 7291.13,
+   "balance_after": 90239.95,
+   "page": 4,
+   "bbox": [
+    227,
+    60,
+    245,
+    940
+   ],
+   "ref": "PR26091011974",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0122",
+   "date": "2026-09-10",
+   "description": "BILLS PAYMENT PLDT HOME FIBR",
+   "counterparty": "PLDT",
+   "debit": 1699.0,
+   "credit": 0.0,
+   "balance_after": 88540.95,
+   "page": 4,
+   "bbox": [
+    245,
+    60,
+    264,
+    940
+   ],
+   "ref": "PR26091005614",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0123",
+   "date": "2026-09-11",
+   "description": "PURCHASE - COCA-COLA BEVERAGES PH",
+   "counterparty": "COCA-COLA BEVERAGES PH",
+   "debit": 21489.19,
+   "credit": 0.0,
+   "balance_after": 67051.76,
+   "page": 4,
+   "bbox": [
+    264,
+    60,
+    282,
+    940
+   ],
+   "ref": "PR26091113336",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0124",
+   "date": "2026-09-13",
+   "description": "CASH DEPOSIT KAMUNING BRANCH",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 14091.43,
+   "balance_after": 81143.19,
+   "page": 4,
+   "bbox": [
+    282,
+    60,
+    301,
+    940
+   ],
+   "ref": "PR26091301821",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0125",
+   "date": "2026-09-15",
+   "description": "INSTAPAY SALARY - JOY DELA CRUZ",
+   "counterparty": "JOY DELA CRUZ",
+   "debit": 9500.0,
+   "credit": 0.0,
+   "balance_after": 71643.19,
+   "page": 4,
+   "bbox": [
+    301,
+    60,
+    319,
+    940
+   ],
+   "ref": "PR26091535535",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0126",
+   "date": "2026-09-16",
+   "description": "GCASH QR SETTLEMENT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 11404.73,
+   "balance_after": 83047.92,
+   "page": 4,
+   "bbox": [
+    319,
+    60,
+    337,
+    940
+   ],
+   "ref": "PR26091619008",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0127",
+   "date": "2026-09-17",
+   "description": "GCASH QR SETTLEMENT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 7273.4,
+   "balance_after": 90321.32,
+   "page": 4,
+   "bbox": [
+    337,
+    60,
+    356,
+    940
+   ],
+   "ref": "PR26091728560",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0128",
+   "date": "2026-09-18",
+   "description": "PURCHASE - PUREGOLD PRICE CLUB WHOLESALE",
+   "counterparty": "PUREGOLD PRICE CLUB",
+   "debit": 21685.78,
+   "credit": 0.0,
+   "balance_after": 68635.54,
+   "page": 4,
+   "bbox": [
+    356,
+    60,
+    374,
+    940
+   ],
+   "ref": "PR26091832215",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0129",
+   "date": "2026-09-19",
+   "description": "CASH DEPOSIT KAMUNING BRANCH",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 20120.82,
+   "balance_after": 88756.36,
+   "page": 4,
+   "bbox": [
+    374,
+    60,
+    393,
+    940
+   ],
+   "ref": "PR26091967448",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0130",
+   "date": "2026-09-22",
+   "description": "GCASH QR SETTLEMENT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 7776.98,
+   "balance_after": 96533.34,
+   "page": 4,
+   "bbox": [
+    393,
+    60,
+    411,
+    940
+   ],
+   "ref": "PR26092246397",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0131",
+   "date": "2026-09-22",
+   "description": "BILLS PAYMENT MAYNILAD",
+   "counterparty": "MAYNILAD",
+   "debit": 838.16,
+   "credit": 0.0,
+   "balance_after": 95695.18,
+   "page": 4,
+   "bbox": [
+    411,
+    60,
+    429,
+    940
+   ],
+   "ref": "PR26092214297",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0132",
+   "date": "2026-09-22",
+   "description": "BILLS PAYMENT MERALCO",
+   "counterparty": "MERALCO",
+   "debit": 4002.24,
+   "credit": 0.0,
+   "balance_after": 91692.94,
+   "page": 4,
+   "bbox": [
+    429,
+    60,
+    448,
+    940
+   ],
+   "ref": "PR26092224182",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0133",
+   "date": "2026-09-22",
+   "description": "PURCHASE - SUPPLIER SAN ROQUE TRADING",
+   "counterparty": "SAN ROQUE TRADING",
+   "debit": 22774.56,
+   "credit": 0.0,
+   "balance_after": 68918.38,
+   "page": 4,
+   "bbox": [
+    448,
+    60,
+    466,
+    940
+   ],
+   "ref": "PR26092208822",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0134",
+   "date": "2026-09-24",
+   "description": "CASH DEPOSIT KAMUNING BRANCH",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 15324.43,
+   "balance_after": 84242.81,
+   "page": 4,
+   "bbox": [
+    466,
+    60,
+    485,
+    940
+   ],
+   "ref": "PR26092438089",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0135",
+   "date": "2026-09-25",
+   "description": "GCASH QR SETTLEMENT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 10291.54,
+   "balance_after": 94534.35,
+   "page": 4,
+   "bbox": [
+    485,
+    60,
+    503,
+    940
+   ],
+   "ref": "PR26092537832",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0136",
+   "date": "2026-09-25",
+   "description": "PURCHASE - COCA-COLA BEVERAGES PH",
+   "counterparty": "COCA-COLA BEVERAGES PH",
+   "debit": 16010.68,
+   "credit": 0.0,
+   "balance_after": 78523.67,
+   "page": 4,
+   "bbox": [
+    503,
+    60,
+    521,
+    940
+   ],
+   "ref": "PR26092593733",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0137",
+   "date": "2026-09-26",
+   "description": "CASH DEPOSIT KAMUNING BRANCH",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 20963.99,
+   "balance_after": 99487.66,
+   "page": 4,
+   "bbox": [
+    521,
+    60,
+    540,
+    940
+   ],
+   "ref": "PR26092628246",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0138",
+   "date": "2026-09-30",
+   "description": "GCASH QR SETTLEMENT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 11008.77,
+   "balance_after": 110496.43,
+   "page": 4,
+   "bbox": [
+    540,
+    60,
+    558,
+    940
+   ],
+   "ref": "PR26093099388",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0139",
+   "date": "2026-10-01",
+   "description": "GCASH QR SETTLEMENT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 10414.83,
+   "balance_after": 120911.26,
+   "page": 4,
+   "bbox": [
+    558,
+    60,
+    577,
+    940
+   ],
+   "ref": "PR26100156269",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0140",
+   "date": "2026-10-01",
+   "description": "RENT PAYMENT - STALL 14 KAMUNING",
+   "counterparty": "KAMUNING STALL RENT",
+   "debit": 6500.0,
+   "credit": 0.0,
+   "balance_after": 114411.26,
+   "page": 4,
+   "bbox": [
+    577,
+    60,
+    595,
+    940
+   ],
+   "ref": "PR26100158516",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0141",
+   "date": "2026-10-01",
+   "description": "PURCHASE - PUREGOLD PRICE CLUB WHOLESALE",
+   "counterparty": "PUREGOLD PRICE CLUB",
+   "debit": 23001.6,
+   "credit": 0.0,
+   "balance_after": 91409.66,
+   "page": 4,
+   "bbox": [
+    595,
+    60,
+    614,
+    940
+   ],
+   "ref": "PR26100184179",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0142",
+   "date": "2026-10-03",
+   "description": "CASH DEPOSIT KAMUNING BRANCH",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 13601.89,
+   "balance_after": 105011.55,
+   "page": 4,
+   "bbox": [
+    614,
+    60,
+    632,
+    940
+   ],
+   "ref": "PR26100371568",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0143",
+   "date": "2026-10-05",
+   "description": "GCASH QR SETTLEMENT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 10531.05,
+   "balance_after": 115542.6,
+   "page": 4,
+   "bbox": [
+    632,
+    60,
+    650,
+    940
+   ],
+   "ref": "PR26100510933",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0144",
+   "date": "2026-10-07",
+   "description": "BPI LOAN AMORTIZATION 0098-1422",
+   "counterparty": "BPI",
+   "debit": 10800.0,
+   "credit": 0.0,
+   "balance_after": 104742.6,
+   "page": 4,
+   "bbox": [
+    650,
+    60,
+    669,
+    940
+   ],
+   "ref": "PR26100777968",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0145",
+   "date": "2026-10-07",
+   "description": "PURCHASE - SUPPLIER SAN ROQUE TRADING",
+   "counterparty": "SAN ROQUE TRADING",
+   "debit": 23179.31,
+   "credit": 0.0,
+   "balance_after": 81563.29,
+   "page": 4,
+   "bbox": [
+    669,
+    60,
+    687,
+    940
+   ],
+   "ref": "PR26100793841",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0146",
+   "date": "2026-10-08",
+   "description": "GCASH QR SETTLEMENT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 9990.62,
+   "balance_after": 91553.91,
+   "page": 4,
+   "bbox": [
+    687,
+    60,
+    706,
+    940
+   ],
+   "ref": "PR26100870224",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0147",
+   "date": "2026-10-10",
+   "description": "CASH DEPOSIT KAMUNING BRANCH",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 19228.65,
+   "balance_after": 110782.56,
+   "page": 4,
+   "bbox": [
+    706,
+    60,
+    724,
+    940
+   ],
+   "ref": "PR26101058722",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0148",
+   "date": "2026-10-11",
+   "description": "CASH DEPOSIT KAMUNING BRANCH",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 17551.06,
+   "balance_after": 128333.62,
+   "page": 4,
+   "bbox": [
+    724,
+    60,
+    742,
+    940
+   ],
+   "ref": "PR26101144780",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0149",
+   "date": "2026-10-12",
+   "description": "BILLS PAYMENT PLDT HOME FIBR",
+   "counterparty": "PLDT",
+   "debit": 1699.0,
+   "credit": 0.0,
+   "balance_after": 126634.62,
+   "page": 4,
+   "bbox": [
+    742,
+    60,
+    761,
+    940
+   ],
+   "ref": "PR26101236283",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0150",
+   "date": "2026-10-12",
+   "description": "PURCHASE - COCA-COLA BEVERAGES PH",
+   "counterparty": "COCA-COLA BEVERAGES PH",
+   "debit": 23469.36,
+   "credit": 0.0,
+   "balance_after": 103165.26,
+   "page": 4,
+   "bbox": [
+    761,
+    60,
+    779,
+    940
+   ],
+   "ref": "PR26101251167",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0151",
+   "date": "2026-10-13",
+   "description": "GCASH QR SETTLEMENT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 8725.67,
+   "balance_after": 111890.93,
+   "page": 4,
+   "bbox": [
+    779,
+    60,
+    798,
+    940
+   ],
+   "ref": "PR26101362031",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0152",
+   "date": "2026-10-15",
+   "description": "GCASH QR SETTLEMENT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 8639.32,
+   "balance_after": 120530.25,
+   "page": 4,
+   "bbox": [
+    798,
+    60,
+    816,
+    940
+   ],
+   "ref": "PR26101521645",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0153",
+   "date": "2026-10-15",
+   "description": "INSTAPAY SALARY - JOY DELA CRUZ",
+   "counterparty": "JOY DELA CRUZ",
+   "debit": 9500.0,
+   "credit": 0.0,
+   "balance_after": 111030.25,
+   "page": 4,
+   "bbox": [
+    816,
+    60,
+    834,
+    940
+   ],
+   "ref": "PR26101538528",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0154",
+   "date": "2026-10-16",
+   "description": "PURCHASE - PUREGOLD PRICE CLUB WHOLESALE",
+   "counterparty": "PUREGOLD PRICE CLUB",
+   "debit": 17136.86,
+   "credit": 0.0,
+   "balance_after": 93893.39,
+   "page": 4,
+   "bbox": [
+    834,
+    60,
+    853,
+    940
+   ],
+   "ref": "PR26101651728",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0155",
+   "date": "2026-10-19",
+   "description": "GCASH QR SETTLEMENT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 7049.09,
+   "balance_after": 100942.48,
+   "page": 4,
+   "bbox": [
+    853,
+    60,
+    871,
+    940
+   ],
+   "ref": "PR26101912600",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0156",
+   "date": "2026-10-20",
+   "description": "CASH DEPOSIT KAMUNING BRANCH",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 19741.88,
+   "balance_after": 120684.36,
+   "page": 4,
+   "bbox": [
+    871,
+    60,
+    890,
+    940
+   ],
+   "ref": "PR26102034043",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0157",
+   "date": "2026-10-21",
+   "description": "PURCHASE - SUPPLIER SAN ROQUE TRADING",
+   "counterparty": "SAN ROQUE TRADING",
+   "debit": 30154.05,
+   "credit": 0.0,
+   "balance_after": 90530.31,
+   "page": 4,
+   "bbox": [
+    890,
+    60,
+    908,
+    940
+   ],
+   "ref": "PR26102198377",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0158",
+   "date": "2026-10-22",
+   "description": "CASH DEPOSIT KAMUNING BRANCH",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 20573.42,
+   "balance_after": 111103.73,
+   "page": 5,
+   "bbox": [
+    135,
+    60,
+    153,
+    940
+   ],
+   "ref": "PR26102241941",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0159",
+   "date": "2026-10-22",
+   "description": "GCASH QR SETTLEMENT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 12266.24,
+   "balance_after": 123369.97,
+   "page": 5,
+   "bbox": [
+    153,
+    60,
+    172,
+    940
+   ],
+   "ref": "PR26102235846",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0160",
+   "date": "2026-10-22",
+   "description": "BILLS PAYMENT MAYNILAD",
+   "counterparty": "MAYNILAD",
+   "debit": 836.52,
+   "credit": 0.0,
+   "balance_after": 122533.45,
+   "page": 5,
+   "bbox": [
+    172,
+    60,
+    190,
+    940
+   ],
+   "ref": "PR26102286580",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0161",
+   "date": "2026-10-22",
+   "description": "BILLS PAYMENT MERALCO",
+   "counterparty": "MERALCO",
+   "debit": 3616.7,
+   "credit": 0.0,
+   "balance_after": 118916.75,
+   "page": 5,
+   "bbox": [
+    190,
+    60,
+    208,
+    940
+   ],
+   "ref": "PR26102239102",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0162",
+   "date": "2026-10-26",
+   "description": "GCASH QR SETTLEMENT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 9875.3,
+   "balance_after": 128792.05,
+   "page": 5,
+   "bbox": [
+    208,
+    60,
+    227,
+    940
+   ],
+   "ref": "PR26102645747",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0163",
+   "date": "2026-10-26",
+   "description": "BIR 2551Q PERCENTAGE TAX",
+   "counterparty": "BIR",
+   "debit": 17570.11,
+   "credit": 0.0,
+   "balance_after": 111221.94,
+   "page": 5,
+   "bbox": [
+    227,
+    60,
+    245,
+    940
+   ],
+   "ref": "PR26102631505",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0164",
+   "date": "2026-10-28",
+   "description": "CASH DEPOSIT KAMUNING BRANCH",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 18631.81,
+   "balance_after": 129853.75,
+   "page": 5,
+   "bbox": [
+    245,
+    60,
+    264,
+    940
+   ],
+   "ref": "PR26102885338",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0165",
+   "date": "2026-10-30",
+   "description": "GCASH QR SETTLEMENT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 8409.93,
+   "balance_after": 138263.68,
+   "page": 5,
+   "bbox": [
+    264,
+    60,
+    282,
+    940
+   ],
+   "ref": "PR26103079923",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0166",
+   "date": "2026-10-30",
+   "description": "PURCHASE - COCA-COLA BEVERAGES PH",
+   "counterparty": "COCA-COLA BEVERAGES PH",
+   "debit": 19717.01,
+   "credit": 0.0,
+   "balance_after": 118546.67,
+   "page": 5,
+   "bbox": [
+    282,
+    60,
+    301,
+    940
+   ],
+   "ref": "PR26103024730",
+   "trap_ids": []
+  }
+ ]
+}

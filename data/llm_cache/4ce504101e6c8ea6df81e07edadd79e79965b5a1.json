@@ -1,0 +1,166 @@
+{
+ "text": "{\n  \"signage_text\": \"온기식당\",\n  \"business_type_guess\": \"bookstore / cafe / retail\",\n  \"apparent_size\": \"small\",\n  \"inventory_level\": \"moderate\",\n  \"observations\": [\n    {\n      \"text\": \"Signboard displaying the business name 온기식당 mounted on the wall above the shelving unit.\",\n      \"source\": {\n        \"doc_id\": \"D06\",\n        \"page\": 1,\n        \"bbox\": {\n          \"ymin\": 44,\n          \"xmin\": 331,\n          \"ymax\": 113,\n          \"xmax\": 668\n        },\n        \"snippet\": \"온기식당\"\n      }\n    },\n    {\n      \"text\": \"Large wooden bookcase or shelving unit filled with colorful books or rectangular stock items.\",\n      \"source\": {\n        \"doc_id\": \"D06\",\n        \"page\": 1,\n        \"bbox\": {\n          \"ymin\": 149,\n          \"xmin\": 43,\n          \"ymax\": 599,\n          \"xmax\": 957\n        },\n        \"snippet\": null\n      }\n    },\n    {\n      \"text\": \"ZeroPay QR payment stand located on the wooden counter desk.\",\n      \"source\": {\n        \"doc_id\": \"D06\",\n        \"page\": 1,\n        \"bbox\": {\n          \"ymin\": 560,\n          \"xmin\": 640,\n          \"ymax\": 665,\n          \"xmax\": 743\n        },\n        \"snippet\": \"제로페이\"\n      }\n    },\n    {\n      \"text\": \"Wooden checkout counter desk in the foreground in front of the shelves.\",\n      \"source\": {\n        \"doc_id\": \"D06\",\n        \"page\": 1,\n        \"bbox\": {\n          \"ymin\": 637,\n          \"xmin\": 85,\n          \"ymax\": 831,\n          \"xmax\": 786\n        },\n        \"snippet\": null\n      }\n    },\n    {\n      \"text\": \"Image is an illustration/synthetic graphic representation marked with SYNTHETIC · FOR DEMO watermark.\",\n      \"source\": {\n        \"doc_id\": \"D06\",\n        \"page\": 1,\n        \"bbox\": {\n          \"ymin\": 956,\n          \"xmin\": 792,\n          \"ymax\": 994,\n          \"xmax\": 995\n        },\n        \"snippet\": \"SYNTHETIC · FOR DEMO\"\n      }\n    }\n  ]\n}",
+ "parsed": {
+  "signage_text": "온기식당",
+  "business_type_guess": "bookstore / cafe / retail",
+  "apparent_size": "small",
+  "inventory_level": "moderate",
+  "observations": [
+   {
+    "text": "Signboard displaying the business name 온기식당 mounted on the wall above the shelving unit.",
+    "source": {
+     "doc_id": "D06",
+     "page": 1,
+     "bbox": {
+      "ymin": 44,
+      "xmin": 331,
+      "ymax": 113,
+      "xmax": 668
+     },
+     "snippet": "온기식당"
+    }
+   },
+   {
+    "text": "Large wooden bookcase or shelving unit filled with colorful books or rectangular stock items.",
+    "source": {
+     "doc_id": "D06",
+     "page": 1,
+     "bbox": {
+      "ymin": 149,
+      "xmin": 43,
+      "ymax": 599,
+      "xmax": 957
+     },
+     "snippet": null
+    }
+   },
+   {
+    "text": "ZeroPay QR payment stand located on the wooden counter desk.",
+    "source": {
+     "doc_id": "D06",
+     "page": 1,
+     "bbox": {
+      "ymin": 560,
+      "xmin": 640,
+      "ymax": 665,
+      "xmax": 743
+     },
+     "snippet": "제로페이"
+    }
+   },
+   {
+    "text": "Wooden checkout counter desk in the foreground in front of the shelves.",
+    "source": {
+     "doc_id": "D06",
+     "page": 1,
+     "bbox": {
+      "ymin": 637,
+      "xmin": 85,
+      "ymax": 831,
+      "xmax": 786
+     },
+     "snippet": null
+    }
+   },
+   {
+    "text": "Image is an illustration/synthetic graphic representation marked with SYNTHETIC · FOR DEMO watermark.",
+    "source": {
+     "doc_id": "D06",
+     "page": 1,
+     "bbox": {
+      "ymin": 956,
+      "xmin": 792,
+      "ymax": 994,
+      "xmax": 995
+     },
+     "snippet": "SYNTHETIC · FOR DEMO"
+    }
+   }
+  ]
+ },
+ "state": {
+  "output": {
+   "signage_text": "온기식당",
+   "business_type_guess": "bookstore / cafe / retail",
+   "apparent_size": "small",
+   "inventory_level": "moderate",
+   "observations": [
+    {
+     "text": "Signboard displaying the business name 온기식당 mounted on the wall above the shelving unit.",
+     "source": {
+      "doc_id": "D06",
+      "page": 1,
+      "bbox": {
+       "ymin": 44,
+       "xmin": 331,
+       "ymax": 113,
+       "xmax": 668
+      },
+      "snippet": "온기식당"
+     }
+    },
+    {
+     "text": "Large wooden bookcase or shelving unit filled with colorful books or rectangular stock items.",
+     "source": {
+      "doc_id": "D06",
+      "page": 1,
+      "bbox": {
+       "ymin": 149,
+       "xmin": 43,
+       "ymax": 599,
+       "xmax": 957
+      }
+     }
+    },
+    {
+     "text": "ZeroPay QR payment stand located on the wooden counter desk.",
+     "source": {
+      "doc_id": "D06",
+      "page": 1,
+      "bbox": {
+       "ymin": 560,
+       "xmin": 640,
+       "ymax": 665,
+       "xmax": 743
+      },
+      "snippet": "제로페이"
+     }
+    },
+    {
+     "text": "Wooden checkout counter desk in the foreground in front of the shelves.",
+     "source": {
+      "doc_id": "D06",
+      "page": 1,
+      "bbox": {
+       "ymin": 637,
+       "xmin": 85,
+       "ymax": 831,
+       "xmax": 786
+      }
+     }
+    },
+    {
+     "text": "Image is an illustration/synthetic graphic representation marked with SYNTHETIC · FOR DEMO watermark.",
+     "source": {
+      "doc_id": "D06",
+      "page": 1,
+      "bbox": {
+       "ymin": 956,
+       "xmin": 792,
+       "ymax": 994,
+       "xmax": 995
+      },
+      "snippet": "SYNTHETIC · FOR DEMO"
+     }
+    }
+   ]
+  }
+ },
+ "input_tokens": 1488,
+ "output_tokens": 630,
+ "thinking_tokens": 0,
+ "model": "gemini-3.8-flash",
+ "prompt_version": "extractor-v1.1",
+ "agent": "extractor:premises_photo",
+ "cached_at": "2026-12-01T13:15:58+00:00"
+}

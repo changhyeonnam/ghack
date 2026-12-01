@@ -1,0 +1,103 @@
+{
+ "case_id": "D",
+ "name": "Kopi & Crumb Bakehouse",
+ "business_name": "Kopi & Crumb Bakehouse",
+ "sector": "bakery and cafe",
+ "country": "SG",
+ "city": "Singapore (Tampines)",
+ "language": "en",
+ "currency": "SGD",
+ "requested_amount": 80000,
+ "expected_outcome": "approve",
+ "account_holder": "KOPI & CRUMB BAKEHOUSE",
+ "bank_name": "Straits Harbour Bank (synthetic)",
+ "application_date": "2026-11-10",
+ "registered_since": "2021-08-16",
+ "notes": "Strong control case: steady growth, ~25-30% cash margin, no borrowing, full registration and tax documents.",
+ "documents": [
+  {
+   "filename": "bank_statement_2026-05_2026-10.pdf",
+   "doc_type": "bank_statement",
+   "pages": 7,
+   "ground_truth": "ground_truth/bank_statement.json",
+   "description": "6-month bank statement, May-Oct 2026"
+  },
+  {
+   "filename": "receipt_01.jpg",
+   "doc_type": "receipt",
+   "pages": 1,
+   "ground_truth": "ground_truth/receipts.json",
+   "description": "supplier invoice - PRIMA FLOUR TRADING PTE LTD"
+  },
+  {
+   "filename": "receipt_02.jpg",
+   "doc_type": "receipt",
+   "pages": 1,
+   "ground_truth": "ground_truth/receipts.json",
+   "description": "supplier invoice - DAIRY FARMERS SUPPLY PTE LTD"
+  },
+  {
+   "filename": "receipt_03.jpg",
+   "doc_type": "receipt",
+   "pages": 1,
+   "ground_truth": "ground_truth/receipts.json",
+   "description": "supplier invoice - SENG HUAT PACKAGING"
+  },
+  {
+   "filename": "premises_01.jpg",
+   "doc_type": "premises_photo",
+   "pages": 1,
+   "ground_truth": null,
+   "description": "storefront"
+  },
+  {
+   "filename": "premises_02.jpg",
+   "doc_type": "premises_photo",
+   "pages": 1,
+   "ground_truth": null,
+   "description": "interior"
+  },
+  {
+   "filename": "acra_bizfile_business_profile.pdf",
+   "doc_type": "other",
+   "declared_kind": "business_registration",
+   "pages": 1,
+   "ground_truth": null,
+   "description": "ACRA Bizfile business profile",
+   "supporting": true
+  },
+  {
+   "filename": "iras_notice_of_assessment_YA2026.pdf",
+   "doc_type": "other",
+   "declared_kind": "tax_assessment",
+   "pages": 1,
+   "ground_truth": null,
+   "description": "IRAS Notice of Assessment, Year of Assessment 2026",
+   "supporting": true
+  },
+  {
+   "filename": "financial_statements_FY2024.pdf",
+   "doc_type": "other",
+   "declared_kind": "financial_statement",
+   "pages": 1,
+   "ground_truth": null,
+   "description": "Unaudited financial statements FY2024",
+   "supporting": true
+  },
+  {
+   "filename": "financial_statements_FY2025.pdf",
+   "doc_type": "other",
+   "declared_kind": "financial_statement",
+   "pages": 1,
+   "ground_truth": null,
+   "description": "Unaudited financial statements FY2025",
+   "supporting": true
+  }
+ ],
+ "traps": [],
+ "generated_with": {
+  "generator": "data/synth/gen_extra.py",
+  "seed": 11,
+  "synthetic": true
+ }
+}

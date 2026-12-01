@@ -10,6 +10,7 @@ data/runtime/
 benchmark/results/*.tmp
 data/runtime_benchmark/
 data/runtime_live/
+data/runtime_record/
 benchmark/*.log
 
 # motion graphics renders

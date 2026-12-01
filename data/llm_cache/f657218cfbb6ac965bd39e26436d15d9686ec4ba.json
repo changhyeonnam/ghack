@@ -1,0 +1,182 @@
+{
+ "text": "{\"merchant\":\"PUREGOLD PRICE CLUB\",\"date\":\"2026-06-22\",\"receipt_number\":\"PU-8151\",\"currency\":\"PHP\",\"total\":{\"value\":9180.0,\"source\":{\"doc_id\":\"D02\",\"page\":1,\"bbox\":{\"ymin\":693,\"xmin\":696,\"ymax\":721,\"xmax\":890},\"snippet\":\"PHP 9,180.00\"}},\"items\":[{\"description\":\"Rice 25kg sack (2 x 1,350.00)\",\"amount\":2700.0,\"source\":{\"doc_id\":\"D02\",\"page\":1,\"bbox\":{\"ymin\":361,\"xmin\":107,\"ymax\":430,\"xmax\":893},\"snippet\":\"Rice 25kg sack\\n 2 x 1,350.00 2,700.00\"}},{\"description\":\"Canned sardines (100) (2 x 1,890.00)\",\"amount\":3780.0,\"source\":{\"doc_id\":\"D02\",\"page\":1,\"bbox\":{\"ymin\":434,\"xmin\":106,\"ymax\":502,\"xmax\":893},\"snippet\":\"Canned sardines (100)\\n 2 x 1,890.00 3,780.00\"}},{\"description\":\"Instant noodles (case of 72) (2 x 720.00)\",\"amount\":1440.0,\"source\":{\"doc_id\":\"D02\",\"page\":1,\"bbox\":{\"ymin\":508,\"xmin\":106,\"ymax\":574,\"xmax\":891},\"snippet\":\"Instant noodles (case of 72)\\n 2 x 720.00 1,440.00\"}},{\"description\":\"Cooking oil 1L x12 (1 x 1,260.00)\",\"amount\":1260.0,\"source\":{\"doc_id\":\"D02\",\"page\":1,\"bbox\":{\"ymin\":579,\"xmin\":104,\"ymax\":646,\"xmax\":890},\"snippet\":\"Cooking oil 1L x12\\n 1 x 1,260.00 1,260.00\"}}],\"payment_method\":\"InstaPay\",\"direction\":\"purchase\",\"handwritten\":false}",
+ "parsed": {
+  "merchant": "PUREGOLD PRICE CLUB",
+  "date": "2026-06-22",
+  "receipt_number": "PU-8151",
+  "currency": "PHP",
+  "total": {
+   "value": 9180.0,
+   "source": {
+    "doc_id": "D02",
+    "page": 1,
+    "bbox": {
+     "ymin": 693,
+     "xmin": 696,
+     "ymax": 721,
+     "xmax": 890
+    },
+    "snippet": "PHP 9,180.00"
+   }
+  },
+  "items": [
+   {
+    "description": "Rice 25kg sack (2 x 1,350.00)",
+    "amount": 2700.0,
+    "source": {
+     "doc_id": "D02",
+     "page": 1,
+     "bbox": {
+      "ymin": 361,
+      "xmin": 107,
+      "ymax": 430,
+      "xmax": 893
+     },
+     "snippet": "Rice 25kg sack\n 2 x 1,350.00 2,700.00"
+    }
+   },
+   {
+    "description": "Canned sardines (100) (2 x 1,890.00)",
+    "amount": 3780.0,
+    "source": {
+     "doc_id": "D02",
+     "page": 1,
+     "bbox": {
+      "ymin": 434,
+      "xmin": 106,
+      "ymax": 502,
+      "xmax": 893
+     },
+     "snippet": "Canned sardines (100)\n 2 x 1,890.00 3,780.00"
+    }
+   },
+   {
+    "description": "Instant noodles (case of 72) (2 x 720.00)",
+    "amount": 1440.0,
+    "source": {
+     "doc_id": "D02",
+     "page": 1,
+     "bbox": {
+      "ymin": 508,
+      "xmin": 106,
+      "ymax": 574,
+      "xmax": 891
+     },
+     "snippet": "Instant noodles (case of 72)\n 2 x 720.00 1,440.00"
+    }
+   },
+   {
+    "description": "Cooking oil 1L x12 (1 x 1,260.00)",
+    "amount": 1260.0,
+    "source": {
+     "doc_id": "D02",
+     "page": 1,
+     "bbox": {
+      "ymin": 579,
+      "xmin": 104,
+      "ymax": 646,
+      "xmax": 890
+     },
+     "snippet": "Cooking oil 1L x12\n 1 x 1,260.00 1,260.00"
+    }
+   }
+  ],
+  "payment_method": "InstaPay",
+  "direction": "purchase",
+  "handwritten": false
+ },
+ "state": {
+  "output": {
+   "merchant": "PUREGOLD PRICE CLUB",
+   "date": "2026-06-22",
+   "receipt_number": "PU-8151",
+   "currency": "PHP",
+   "total": {
+    "value": 9180.0,
+    "source": {
+     "doc_id": "D02",
+     "page": 1,
+     "bbox": {
+      "ymin": 693,
+      "xmin": 696,
+      "ymax": 721,
+      "xmax": 890
+     },
+     "snippet": "PHP 9,180.00"
+    }
+   },
+   "items": [
+    {
+     "description": "Rice 25kg sack (2 x 1,350.00)",
+     "amount": 2700.0,
+     "source": {
+      "doc_id": "D02",
+      "page": 1,
+      "bbox": {
+       "ymin": 361,
+       "xmin": 107,
+       "ymax": 430,
+       "xmax": 893
+      },
+      "snippet": "Rice 25kg sack\n 2 x 1,350.00 2,700.00"
+     }
+    },
+    {
+     "description": "Canned sardines (100) (2 x 1,890.00)",
+     "amount": 3780.0,
+     "source": {
+      "doc_id": "D02",
+      "page": 1,
+      "bbox": {
+       "ymin": 434,
+       "xmin": 106,
+       "ymax": 502,
+       "xmax": 893
+      },
+      "snippet": "Canned sardines (100)\n 2 x 1,890.00 3,780.00"
+     }
+    },
+    {
+     "description": "Instant noodles (case of 72) (2 x 720.00)",
+     "amount": 1440.0,
+     "source": {
+      "doc_id": "D02",
+      "page": 1,
+      "bbox": {
+       "ymin": 508,
+       "xmin": 106,
+       "ymax": 574,
+       "xmax": 891
+      },
+      "snippet": "Instant noodles (case of 72)\n 2 x 720.00 1,440.00"
+     }
+    },
+    {
+     "description": "Cooking oil 1L x12 (1 x 1,260.00)",
+     "amount": 1260.0,
+     "source": {
+      "doc_id": "D02",
+      "page": 1,
+      "bbox": {
+       "ymin": 579,
+       "xmin": 104,
+       "ymax": 646,
+       "xmax": 890
+      },
+      "snippet": "Cooking oil 1L x12\n 1 x 1,260.00 1,260.00"
+     }
+    }
+   ],
+   "payment_method": "InstaPay",
+   "direction": "purchase",
+   "handwritten": false
+  }
+ },
+ "input_tokens": 1959,
+ "output_tokens": 548,
+ "thinking_tokens": 0,
+ "model": "gemini-3.8-flash",
+ "prompt_version": "extractor-v1.1",
+ "agent": "extractor:receipt",
+ "cached_at": "2026-12-01T13:23:43+00:00"
+}

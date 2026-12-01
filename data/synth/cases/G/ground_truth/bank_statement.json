@@ -1,0 +1,4989 @@
+{
+ "account_holder": "TRAN VAN MINH",
+ "bank_name": "Ngan Hang So Song Han (synthetic)",
+ "account_masked": "1903 **** **** 2268",
+ "currency": "VND",
+ "period_start": "2026-05-01",
+ "period_end": "2026-10-31",
+ "opening_balance": 142600000.0,
+ "closing_balance": 437866900.0,
+ "opening_balance_bbox": [
+  239,
+  60,
+  258,
+  940
+ ],
+ "opening_balance_page": 1,
+ "closing_balance_bbox": [
+  742,
+  60,
+  761,
+  940
+ ],
+ "closing_balance_page": 7,
+ "pages": 7,
+ "months_covered": [
+  "2026-05",
+  "2026-06",
+  "2026-07",
+  "2026-08",
+  "2026-09",
+  "2026-10"
+ ],
+ "sections": [
+  {
+   "label": "2026-05",
+   "opening_balance": 142600000.0,
+   "closing_balance": 437866900.0,
+   "opening_bbox": [
+    239,
+    60,
+    258,
+    940
+   ],
+   "opening_page": 1,
+   "closing_bbox": [
+    742,
+    60,
+    761,
+    940
+   ],
+   "closing_page": 7
+  }
+ ],
+ "balance_breaks": [],
+ "transactions": [
+  {
+   "row_id": "T0001",
+   "date": "2026-05-01",
+   "description": "NOP TIEN MAT TAI CN HAI CHAU",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 6764000,
+   "balance_after": 149364000.0,
+   "page": 1,
+   "bbox": [
+    258,
+    60,
+    276,
+    940
+   ],
+   "ref": "SHN26050151557",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0002",
+   "date": "2026-05-01",
+   "description": "TIEN THUE NHA T05/2026 - 112 VO NGUYEN GIAP",
+   "counterparty": "THUE NHA VO NGUYEN GIAP",
+   "debit": 35000000.0,
+   "credit": 0.0,
+   "balance_after": 114364000.0,
+   "page": 1,
+   "bbox": [
+    276,
+    60,
+    295,
+    940
+   ],
+   "ref": "SHN26050109600",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0003",
+   "date": "2026-05-01",
+   "description": "NCC CA PHE HAT - CONG TY TNHH CA PHE TAY NGU",
+   "counterparty": "CONG TY TNHH CA PHE TAY NGUYEN",
+   "debit": 13851000.0,
+   "credit": 0.0,
+   "balance_after": 100513000.0,
+   "page": 1,
+   "bbox": [
+    295,
+    60,
+    313,
+    940
+   ],
+   "ref": "SHN26050134869",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0004",
+   "date": "2026-05-02",
+   "description": "VIETQR NHAN TIEN BAN HANG",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 10504000,
+   "balance_after": 111017000.0,
+   "page": 1,
+   "bbox": [
+    313,
+    60,
+    331,
+    940
+   ],
+   "ref": "SHN26050209466",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0005",
+   "date": "2026-05-04",
+   "description": "VIETQR NHAN TIEN BAN HANG",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 13046000,
+   "balance_after": 124063000.0,
+   "page": 1,
+   "bbox": [
+    331,
+    60,
+    350,
+    940
+   ],
+   "ref": "SHN26050449490",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0006",
+   "date": "2026-05-05",
+   "description": "SHOPEE FOOD PAYOUT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 7481000,
+   "balance_after": 131544000.0,
+   "page": 1,
+   "bbox": [
+    350,
+    60,
+    368,
+    940
+   ],
+   "ref": "SHN26050545702",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0007",
+   "date": "2026-05-05",
+   "description": "LUONG NHAN VIEN T05 - BUI THI THU",
+   "counterparty": "BUI THI THU",
+   "debit": 4900000.0,
+   "credit": 0.0,
+   "balance_after": 126644000.0,
+   "page": 1,
+   "bbox": [
+    368,
+    60,
+    387,
+    940
+   ],
+   "ref": "SHN26050595429",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0008",
+   "date": "2026-05-05",
+   "description": "LUONG NHAN VIEN T05 - DANG MINH KHOA",
+   "counterparty": "DANG MINH KHOA",
+   "debit": 5300000.0,
+   "credit": 0.0,
+   "balance_after": 121344000.0,
+   "page": 1,
+   "bbox": [
+    387,
+    60,
+    405,
+    940
+   ],
+   "ref": "SHN26050596204",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0009",
+   "date": "2026-05-05",
+   "description": "LUONG NHAN VIEN T05 - HO VAN NAM",
+   "counterparty": "HO VAN NAM",
+   "debit": 5700000.0,
+   "credit": 0.0,
+   "balance_after": 115644000.0,
+   "page": 1,
+   "bbox": [
+    405,
+    60,
+    423,
+    940
+   ],
+   "ref": "SHN26050596144",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0010",
+   "date": "2026-05-05",
+   "description": "LUONG NHAN VIEN T05 - LE VAN TUAN",
+   "counterparty": "LE VAN TUAN",
+   "debit": 6200000.0,
+   "credit": 0.0,
+   "balance_after": 109444000.0,
+   "page": 1,
+   "bbox": [
+    423,
+    60,
+    442,
+    940
+   ],
+   "ref": "SHN26050581615",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0011",
+   "date": "2026-05-05",
+   "description": "LUONG NHAN VIEN T05 - NGUYEN THI HOA",
+   "counterparty": "NGUYEN THI HOA",
+   "debit": 6600000.0,
+   "credit": 0.0,
+   "balance_after": 102844000.0,
+   "page": 1,
+   "bbox": [
+    442,
+    60,
+    460,
+    940
+   ],
+   "ref": "SHN26050599866",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0012",
+   "date": "2026-05-05",
+   "description": "LUONG NHAN VIEN T05 - PHAM THI MAI",
+   "counterparty": "PHAM THI MAI",
+   "debit": 5900000.0,
+   "credit": 0.0,
+   "balance_after": 96944000.0,
+   "page": 1,
+   "bbox": [
+    460,
+    60,
+    479,
+    940
+   ],
+   "ref": "SHN26050572395",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0013",
+   "date": "2026-05-05",
+   "description": "LUONG NHAN VIEN T05 - VO THI LAN",
+   "counterparty": "VO THI LAN",
+   "debit": 5400000.0,
+   "credit": 0.0,
+   "balance_after": 91544000.0,
+   "page": 1,
+   "bbox": [
+    479,
+    60,
+    497,
+    940
+   ],
+   "ref": "SHN26050575741",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0014",
+   "date": "2026-05-05",
+   "description": "NCC SUA DUONG - CONG TY TNHH THUC PHAM MIE",
+   "counterparty": "CONG TY TNHH THUC PHAM MIEN TRUNG",
+   "debit": 18633000.0,
+   "credit": 0.0,
+   "balance_after": 72911000.0,
+   "page": 1,
+   "bbox": [
+    497,
+    60,
+    516,
+    940
+   ],
+   "ref": "SHN26050590441",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0015",
+   "date": "2026-05-06",
+   "description": "GRAB PAYOUT GRABFOOD MERCHANT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 11368000,
+   "balance_after": 84279000.0,
+   "page": 1,
+   "bbox": [
+    516,
+    60,
+    534,
+    940
+   ],
+   "ref": "SHN26050693286",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0016",
+   "date": "2026-05-06",
+   "description": "MERCHANT SETTLEMENT POS THE",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 12547000,
+   "balance_after": 96826000.0,
+   "page": 1,
+   "bbox": [
+    534,
+    60,
+    552,
+    940
+   ],
+   "ref": "SHN26050666040",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0017",
+   "date": "2026-05-08",
+   "description": "MERCHANT SETTLEMENT POS THE",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 9924000,
+   "balance_after": 106750000.0,
+   "page": 1,
+   "bbox": [
+    552,
+    60,
+    571,
+    940
+   ],
+   "ref": "SHN26050814164",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0018",
+   "date": "2026-05-08",
+   "description": "THANH TOAN QUANG CAO - META PLATFORMS IREL",
+   "counterparty": "META PLATFORMS IRELAND LTD",
+   "debit": 5166900.0,
+   "credit": 0.0,
+   "balance_after": 101583100.0,
+   "page": 1,
+   "bbox": [
+    571,
+    60,
+    589,
+    940
+   ],
+   "ref": "SHN26050823499",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0019",
+   "date": "2026-05-09",
+   "description": "VIETQR NHAN TIEN BAN HANG",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 12692000,
+   "balance_after": 114275100.0,
+   "page": 1,
+   "bbox": [
+    589,
+    60,
+    608,
+    940
+   ],
+   "ref": "SHN26050942433",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0020",
+   "date": "2026-05-11",
+   "description": "NCC BANH TRAI CAY - CHO HAN HANG HOA",
+   "counterparty": "CHO HAN",
+   "debit": 14443000.0,
+   "credit": 0.0,
+   "balance_after": 99832100.0,
+   "page": 1,
+   "bbox": [
+    608,
+    60,
+    626,
+    940
+   ],
+   "ref": "SHN26051157130",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0021",
+   "date": "2026-05-12",
+   "description": "VIETQR NHAN TIEN BAN HANG",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 10710000,
+   "balance_after": 110542100.0,
+   "page": 1,
+   "bbox": [
+    626,
+    60,
+    644,
+    940
+   ],
+   "ref": "SHN26051287614",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0022",
+   "date": "2026-05-12",
+   "description": "VIETTEL INTERNET CAP QUANG",
+   "counterparty": "VIETTEL",
+   "debit": 495000.0,
+   "credit": 0.0,
+   "balance_after": 110047100.0,
+   "page": 1,
+   "bbox": [
+    644,
+    60,
+    663,
+    940
+   ],
+   "ref": "SHN26051217133",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0023",
+   "date": "2026-05-12",
+   "description": "NCC LY NHUA BAO BI - CONG TY TNHH BAO BI SONG",
+   "counterparty": "CONG TY TNHH BAO BI SONG HAN",
+   "debit": 13992000.0,
+   "credit": 0.0,
+   "balance_after": 96055100.0,
+   "page": 1,
+   "bbox": [
+    663,
+    60,
+    681,
+    940
+   ],
+   "ref": "SHN26051290883",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0024",
+   "date": "2026-05-13",
+   "description": "VIETQR NHAN TIEN BAN HANG",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 10038000,
+   "balance_after": 106093100.0,
+   "page": 1,
+   "bbox": [
+    681,
+    60,
+    700,
+    940
+   ],
+   "ref": "SHN26051352338",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0025",
+   "date": "2026-05-14",
+   "description": "GRAB PAYOUT GRABFOOD MERCHANT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 9760000,
+   "balance_after": 115853100.0,
+   "page": 1,
+   "bbox": [
+    700,
+    60,
+    718,
+    940
+   ],
+   "ref": "SHN26051483578",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0026",
+   "date": "2026-05-15",
+   "description": "NOP TIEN MAT TAI CN HAI CHAU",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 8791000,
+   "balance_after": 124644100.0,
+   "page": 1,
+   "bbox": [
+    718,
+    60,
+    736,
+    940
+   ],
+   "ref": "SHN26051519625",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0027",
+   "date": "2026-05-15",
+   "description": "NCC CA PHE HAT - CONG TY TNHH CA PHE TAY NGU",
+   "counterparty": "CONG TY TNHH CA PHE TAY NGUYEN",
+   "debit": 13110000.0,
+   "credit": 0.0,
+   "balance_after": 111534100.0,
+   "page": 1,
+   "bbox": [
+    736,
+    60,
+    755,
+    940
+   ],
+   "ref": "SHN26051535953",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0028",
+   "date": "2026-05-16",
+   "description": "VIETQR NHAN TIEN BAN HANG",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 12991000,
+   "balance_after": 124525100.0,
+   "page": 1,
+   "bbox": [
+    755,
+    60,
+    773,
+    940
+   ],
+   "ref": "SHN26051626446",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0029",
+   "date": "2026-05-18",
+   "description": "MERCHANT SETTLEMENT POS THE",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 10015000,
+   "balance_after": 134540100.0,
+   "page": 1,
+   "bbox": [
+    773,
+    60,
+    792,
+    940
+   ],
+   "ref": "SHN26051809760",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0030",
+   "date": "2026-05-18",
+   "description": "CAP NUOC DA NANG TIEN NUOC",
+   "counterparty": "CTY CAP NUOC DA NANG",
+   "debit": 1493000.0,
+   "credit": 0.0,
+   "balance_after": 133047100.0,
+   "page": 1,
+   "bbox": [
+    792,
+    60,
+    810,
+    940
+   ],
+   "ref": "SHN26051845690",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0031",
+   "date": "2026-05-18",
+   "description": "EVNCPC DA NANG TIEN DIEN",
+   "counterparty": "EVN",
+   "debit": 8118100.0,
+   "credit": 0.0,
+   "balance_after": 124929000.0,
+   "page": 1,
+   "bbox": [
+    810,
+    60,
+    828,
+    940
+   ],
+   "ref": "SHN26051876247",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0032",
+   "date": "2026-05-19",
+   "description": "GRAB PAYOUT GRABFOOD MERCHANT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 9675000,
+   "balance_after": 134604000.0,
+   "page": 2,
+   "bbox": [
+    135,
+    60,
+    153,
+    940
+   ],
+   "ref": "SHN26051991172",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0033",
+   "date": "2026-05-19",
+   "description": "VIETQR NHAN TIEN BAN HANG",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 14483000,
+   "balance_after": 149087000.0,
+   "page": 2,
+   "bbox": [
+    153,
+    60,
+    172,
+    940
+   ],
+   "ref": "SHN26051925110",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0034",
+   "date": "2026-05-20",
+   "description": "MERCHANT SETTLEMENT POS THE",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 9580000,
+   "balance_after": 158667000.0,
+   "page": 2,
+   "bbox": [
+    172,
+    60,
+    190,
+    940
+   ],
+   "ref": "SHN26052057674",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0035",
+   "date": "2026-05-20",
+   "description": "NCC SUA DUONG - CONG TY TNHH THUC PHAM MIE",
+   "counterparty": "CONG TY TNHH THUC PHAM MIEN TRUNG",
+   "debit": 12806000.0,
+   "credit": 0.0,
+   "balance_after": 145861000.0,
+   "page": 2,
+   "bbox": [
+    190,
+    60,
+    208,
+    940
+   ],
+   "ref": "SHN26052067865",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0036",
+   "date": "2026-05-21",
+   "description": "NOP TIEN MAT TAI CN HAI CHAU",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 8896000,
+   "balance_after": 154757000.0,
+   "page": 2,
+   "bbox": [
+    208,
+    60,
+    227,
+    940
+   ],
+   "ref": "SHN26052151635",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0037",
+   "date": "2026-05-23",
+   "description": "VIETQR NHAN TIEN BAN HANG",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 14301000,
+   "balance_after": 169058000.0,
+   "page": 2,
+   "bbox": [
+    227,
+    60,
+    245,
+    940
+   ],
+   "ref": "SHN26052323925",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0038",
+   "date": "2026-05-25",
+   "description": "GRAB PAYOUT GRABFOOD MERCHANT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 11156000,
+   "balance_after": 180214000.0,
+   "page": 2,
+   "bbox": [
+    245,
+    60,
+    264,
+    940
+   ],
+   "ref": "SHN26052591789",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0039",
+   "date": "2026-05-26",
+   "description": "MERCHANT SETTLEMENT POS THE",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 10383000,
+   "balance_after": 190597000.0,
+   "page": 2,
+   "bbox": [
+    264,
+    60,
+    282,
+    940
+   ],
+   "ref": "SHN26052611271",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0040",
+   "date": "2026-05-26",
+   "description": "NOP TIEN MAT TAI CN HAI CHAU",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 7018000,
+   "balance_after": 197615000.0,
+   "page": 2,
+   "bbox": [
+    282,
+    60,
+    301,
+    940
+   ],
+   "ref": "SHN26052641572",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0041",
+   "date": "2026-05-26",
+   "description": "VIETQR NHAN TIEN BAN HANG",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 11245000,
+   "balance_after": 208860000.0,
+   "page": 2,
+   "bbox": [
+    301,
+    60,
+    319,
+    940
+   ],
+   "ref": "SHN26052693661",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0042",
+   "date": "2026-05-26",
+   "description": "NCC BANH TRAI CAY - CHO HAN HANG HOA",
+   "counterparty": "CHO HAN",
+   "debit": 18115000.0,
+   "credit": 0.0,
+   "balance_after": 190745000.0,
+   "page": 2,
+   "bbox": [
+    319,
+    60,
+    337,
+    940
+   ],
+   "ref": "SHN26052630436",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0043",
+   "date": "2026-05-28",
+   "description": "SHOPEE FOOD PAYOUT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 8254000,
+   "balance_after": 198999000.0,
+   "page": 2,
+   "bbox": [
+    337,
+    60,
+    356,
+    940
+   ],
+   "ref": "SHN26052885436",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0044",
+   "date": "2026-05-29",
+   "description": "NCC LY NHUA BAO BI - CONG TY TNHH BAO BI SONG",
+   "counterparty": "CONG TY TNHH BAO BI SONG HAN",
+   "debit": 15682000.0,
+   "credit": 0.0,
+   "balance_after": 183317000.0,
+   "page": 2,
+   "bbox": [
+    356,
+    60,
+    374,
+    940
+   ],
+   "ref": "SHN26052935657",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0045",
+   "date": "2026-05-30",
+   "description": "VIETQR NHAN TIEN BAN HANG",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 10622000,
+   "balance_after": 193939000.0,
+   "page": 2,
+   "bbox": [
+    374,
+    60,
+    393,
+    940
+   ],
+   "ref": "SHN26053024723",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0046",
+   "date": "2026-06-01",
+   "description": "NOP TIEN MAT TAI CN HAI CHAU",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 10219000,
+   "balance_after": 204158000.0,
+   "page": 2,
+   "bbox": [
+    393,
+    60,
+    411,
+    940
+   ],
+   "ref": "SHN26060118525",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0047",
+   "date": "2026-06-01",
+   "description": "SHOPEE FOOD PAYOUT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 8970000,
+   "balance_after": 213128000.0,
+   "page": 2,
+   "bbox": [
+    411,
+    60,
+    429,
+    940
+   ],
+   "ref": "SHN26060185435",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0048",
+   "date": "2026-06-01",
+   "description": "TIEN THUE NHA T06/2026 - 112 VO NGUYEN GIAP",
+   "counterparty": "THUE NHA VO NGUYEN GIAP",
+   "debit": 35000000.0,
+   "credit": 0.0,
+   "balance_after": 178128000.0,
+   "page": 2,
+   "bbox": [
+    429,
+    60,
+    448,
+    940
+   ],
+   "ref": "SHN26060149280",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0049",
+   "date": "2026-06-01",
+   "description": "NCC CA PHE HAT - CONG TY TNHH CA PHE TAY NGU",
+   "counterparty": "CONG TY TNHH CA PHE TAY NGUYEN",
+   "debit": 14606000.0,
+   "credit": 0.0,
+   "balance_after": 163522000.0,
+   "page": 2,
+   "bbox": [
+    448,
+    60,
+    466,
+    940
+   ],
+   "ref": "SHN26060160622",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0050",
+   "date": "2026-06-02",
+   "description": "VIETQR NHAN TIEN BAN HANG",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 15494000,
+   "balance_after": 179016000.0,
+   "page": 2,
+   "bbox": [
+    466,
+    60,
+    485,
+    940
+   ],
+   "ref": "SHN26060258274",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0051",
+   "date": "2026-06-03",
+   "description": "GRAB PAYOUT GRABFOOD MERCHANT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 11108000,
+   "balance_after": 190124000.0,
+   "page": 2,
+   "bbox": [
+    485,
+    60,
+    503,
+    940
+   ],
+   "ref": "SHN26060390004",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0052",
+   "date": "2026-06-03",
+   "description": "MERCHANT SETTLEMENT POS THE",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 14345000,
+   "balance_after": 204469000.0,
+   "page": 2,
+   "bbox": [
+    503,
+    60,
+    521,
+    940
+   ],
+   "ref": "SHN26060308452",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0053",
+   "date": "2026-06-05",
+   "description": "LUONG NHAN VIEN T06 - BUI THI THU",
+   "counterparty": "BUI THI THU",
+   "debit": 4900000.0,
+   "credit": 0.0,
+   "balance_after": 199569000.0,
+   "page": 2,
+   "bbox": [
+    521,
+    60,
+    540,
+    940
+   ],
+   "ref": "SHN26060556097",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0054",
+   "date": "2026-06-05",
+   "description": "LUONG NHAN VIEN T06 - DANG MINH KHOA",
+   "counterparty": "DANG MINH KHOA",
+   "debit": 5300000.0,
+   "credit": 0.0,
+   "balance_after": 194269000.0,
+   "page": 2,
+   "bbox": [
+    540,
+    60,
+    558,
+    940
+   ],
+   "ref": "SHN26060549678",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0055",
+   "date": "2026-06-05",
+   "description": "LUONG NHAN VIEN T06 - HO VAN NAM",
+   "counterparty": "HO VAN NAM",
+   "debit": 5700000.0,
+   "credit": 0.0,
+   "balance_after": 188569000.0,
+   "page": 2,
+   "bbox": [
+    558,
+    60,
+    577,
+    940
+   ],
+   "ref": "SHN26060501766",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0056",
+   "date": "2026-06-05",
+   "description": "LUONG NHAN VIEN T06 - LE VAN TUAN",
+   "counterparty": "LE VAN TUAN",
+   "debit": 6200000.0,
+   "credit": 0.0,
+   "balance_after": 182369000.0,
+   "page": 2,
+   "bbox": [
+    577,
+    60,
+    595,
+    940
+   ],
+   "ref": "SHN26060504663",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0057",
+   "date": "2026-06-05",
+   "description": "LUONG NHAN VIEN T06 - NGUYEN THI HOA",
+   "counterparty": "NGUYEN THI HOA",
+   "debit": 6600000.0,
+   "credit": 0.0,
+   "balance_after": 175769000.0,
+   "page": 2,
+   "bbox": [
+    595,
+    60,
+    614,
+    940
+   ],
+   "ref": "SHN26060551767",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0058",
+   "date": "2026-06-05",
+   "description": "LUONG NHAN VIEN T06 - PHAM THI MAI",
+   "counterparty": "PHAM THI MAI",
+   "debit": 5900000.0,
+   "credit": 0.0,
+   "balance_after": 169869000.0,
+   "page": 2,
+   "bbox": [
+    614,
+    60,
+    632,
+    940
+   ],
+   "ref": "SHN26060500305",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0059",
+   "date": "2026-06-05",
+   "description": "LUONG NHAN VIEN T06 - VO THI LAN",
+   "counterparty": "VO THI LAN",
+   "debit": 5400000.0,
+   "credit": 0.0,
+   "balance_after": 164469000.0,
+   "page": 2,
+   "bbox": [
+    632,
+    60,
+    650,
+    940
+   ],
+   "ref": "SHN26060587112",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0060",
+   "date": "2026-06-05",
+   "description": "NCC SUA DUONG - CONG TY TNHH THUC PHAM MIE",
+   "counterparty": "CONG TY TNHH THUC PHAM MIEN TRUNG",
+   "debit": 14310000.0,
+   "credit": 0.0,
+   "balance_after": 150159000.0,
+   "page": 2,
+   "bbox": [
+    650,
+    60,
+    669,
+    940
+   ],
+   "ref": "SHN26060524921",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0061",
+   "date": "2026-06-06",
+   "description": "VIETQR NHAN TIEN BAN HANG",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 9587000,
+   "balance_after": 159746000.0,
+   "page": 2,
+   "bbox": [
+    669,
+    60,
+    687,
+    940
+   ],
+   "ref": "SHN26060680244",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0062",
+   "date": "2026-06-08",
+   "description": "GRAB PAYOUT GRABFOOD MERCHANT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 9498000,
+   "balance_after": 169244000.0,
+   "page": 2,
+   "bbox": [
+    687,
+    60,
+    706,
+    940
+   ],
+   "ref": "SHN26060812219",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0063",
+   "date": "2026-06-08",
+   "description": "THANH TOAN QUANG CAO - META PLATFORMS IREL",
+   "counterparty": "META PLATFORMS IRELAND LTD",
+   "debit": 5660300.0,
+   "credit": 0.0,
+   "balance_after": 163583700.0,
+   "page": 2,
+   "bbox": [
+    706,
+    60,
+    724,
+    940
+   ],
+   "ref": "SHN26060888895",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0064",
+   "date": "2026-06-08",
+   "description": "NCC BANH TRAI CAY - CHO HAN HANG HOA",
+   "counterparty": "CHO HAN",
+   "debit": 15623000.0,
+   "credit": 0.0,
+   "balance_after": 147960700.0,
+   "page": 2,
+   "bbox": [
+    724,
+    60,
+    742,
+    940
+   ],
+   "ref": "SHN26060803322",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0065",
+   "date": "2026-06-08",
+   "description": "NCC THANH TOAN HANG - CONG TY TNHH CA PHE T",
+   "counterparty": "CONG TY TNHH CA PHE TAY NGUYEN",
+   "debit": 4900000,
+   "credit": 0.0,
+   "balance_after": 143060700.0,
+   "page": 2,
+   "bbox": [
+    742,
+    60,
+    761,
+    940
+   ],
+   "ref": "SHN26060888282",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0066",
+   "date": "2026-06-09",
+   "description": "NOP TIEN MAT TAI CN HAI CHAU",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 9430000,
+   "balance_after": 152490700.0,
+   "page": 2,
+   "bbox": [
+    761,
+    60,
+    779,
+    940
+   ],
+   "ref": "SHN26060913482",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0067",
+   "date": "2026-06-09",
+   "description": "VIETQR NHAN TIEN BAN HANG",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 8778000,
+   "balance_after": 161268700.0,
+   "page": 2,
+   "bbox": [
+    779,
+    60,
+    798,
+    940
+   ],
+   "ref": "SHN26060946218",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0068",
+   "date": "2026-06-10",
+   "description": "MERCHANT SETTLEMENT POS THE",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 10820000,
+   "balance_after": 172088700.0,
+   "page": 2,
+   "bbox": [
+    798,
+    60,
+    816,
+    940
+   ],
+   "ref": "SHN26061015064",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0069",
+   "date": "2026-06-10",
+   "description": "VIETQR NHAN TIEN BAN HANG",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 15027000,
+   "balance_after": 187115700.0,
+   "page": 2,
+   "bbox": [
+    816,
+    60,
+    834,
+    940
+   ],
+   "ref": "SHN26061077909",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0070",
+   "date": "2026-06-12",
+   "description": "VIETTEL INTERNET CAP QUANG",
+   "counterparty": "VIETTEL",
+   "debit": 495000.0,
+   "credit": 0.0,
+   "balance_after": 186620700.0,
+   "page": 2,
+   "bbox": [
+    834,
+    60,
+    853,
+    940
+   ],
+   "ref": "SHN26061212038",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0071",
+   "date": "2026-06-14",
+   "description": "VIETQR NHAN TIEN BAN HANG",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 9992000,
+   "balance_after": 196612700.0,
+   "page": 2,
+   "bbox": [
+    853,
+    60,
+    871,
+    940
+   ],
+   "ref": "SHN26061403320",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0072",
+   "date": "2026-06-15",
+   "description": "NCC LY NHUA BAO BI - CONG TY TNHH BAO BI SONG",
+   "counterparty": "CONG TY TNHH BAO BI SONG HAN",
+   "debit": 12926000.0,
+   "credit": 0.0,
+   "balance_after": 183686700.0,
+   "page": 2,
+   "bbox": [
+    871,
+    60,
+    890,
+    940
+   ],
+   "ref": "SHN26061508314",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0073",
+   "date": "2026-06-16",
+   "description": "NCC CA PHE HAT - CONG TY TNHH CA PHE TAY NGU",
+   "counterparty": "CONG TY TNHH CA PHE TAY NGUYEN",
+   "debit": 13375000.0,
+   "credit": 0.0,
+   "balance_after": 170311700.0,
+   "page": 2,
+   "bbox": [
+    890,
+    60,
+    908,
+    940
+   ],
+   "ref": "SHN26061633940",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0074",
+   "date": "2026-06-17",
+   "description": "MERCHANT SETTLEMENT POS THE",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 8836000,
+   "balance_after": 179147700.0,
+   "page": 3,
+   "bbox": [
+    135,
+    60,
+    153,
+    940
+   ],
+   "ref": "SHN26061730920",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0075",
+   "date": "2026-06-17",
+   "description": "NOP TIEN MAT TAI CN HAI CHAU",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 6468000,
+   "balance_after": 185615700.0,
+   "page": 3,
+   "bbox": [
+    153,
+    60,
+    172,
+    940
+   ],
+   "ref": "SHN26061707009",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0076",
+   "date": "2026-06-17",
+   "description": "VIETQR NHAN TIEN BAN HANG",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 12283000,
+   "balance_after": 197898700.0,
+   "page": 3,
+   "bbox": [
+    172,
+    60,
+    190,
+    940
+   ],
+   "ref": "SHN26061770837",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0077",
+   "date": "2026-06-18",
+   "description": "GRAB PAYOUT GRABFOOD MERCHANT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 14009000,
+   "balance_after": 211907700.0,
+   "page": 3,
+   "bbox": [
+    190,
+    60,
+    208,
+    940
+   ],
+   "ref": "SHN26061880294",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0078",
+   "date": "2026-06-18",
+   "description": "MERCHANT SETTLEMENT POS THE",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 9222000,
+   "balance_after": 221129700.0,
+   "page": 3,
+   "bbox": [
+    208,
+    60,
+    227,
+    940
+   ],
+   "ref": "SHN26061811882",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0079",
+   "date": "2026-06-18",
+   "description": "CAP NUOC DA NANG TIEN NUOC",
+   "counterparty": "CTY CAP NUOC DA NANG",
+   "debit": 1710700.0,
+   "credit": 0.0,
+   "balance_after": 219419000.0,
+   "page": 3,
+   "bbox": [
+    227,
+    60,
+    245,
+    940
+   ],
+   "ref": "SHN26061833721",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0080",
+   "date": "2026-06-18",
+   "description": "EVNCPC DA NANG TIEN DIEN",
+   "counterparty": "EVN",
+   "debit": 8896200.0,
+   "credit": 0.0,
+   "balance_after": 210522800.0,
+   "page": 3,
+   "bbox": [
+    245,
+    60,
+    264,
+    940
+   ],
+   "ref": "SHN26061803604",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0081",
+   "date": "2026-06-20",
+   "description": "VIETQR NHAN TIEN BAN HANG",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 14230000,
+   "balance_after": 224752800.0,
+   "page": 3,
+   "bbox": [
+    264,
+    60,
+    282,
+    940
+   ],
+   "ref": "SHN26062099636",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0082",
+   "date": "2026-06-22",
+   "description": "VIETQR NHAN TIEN BAN HANG",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 13175000,
+   "balance_after": 237927800.0,
+   "page": 3,
+   "bbox": [
+    282,
+    60,
+    301,
+    940
+   ],
+   "ref": "SHN26062265550",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0083",
+   "date": "2026-06-22",
+   "description": "NCC SUA DUONG - CONG TY TNHH THUC PHAM MIE",
+   "counterparty": "CONG TY TNHH THUC PHAM MIEN TRUNG",
+   "debit": 18364000.0,
+   "credit": 0.0,
+   "balance_after": 219563800.0,
+   "page": 3,
+   "bbox": [
+    301,
+    60,
+    319,
+    940
+   ],
+   "ref": "SHN26062279060",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0084",
+   "date": "2026-06-24",
+   "description": "SHOPEE FOOD PAYOUT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 7230000,
+   "balance_after": 226793800.0,
+   "page": 3,
+   "bbox": [
+    319,
+    60,
+    337,
+    940
+   ],
+   "ref": "SHN26062427519",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0085",
+   "date": "2026-06-24",
+   "description": "NCC BANH TRAI CAY - CHO HAN HANG HOA",
+   "counterparty": "CHO HAN",
+   "debit": 16249000.0,
+   "credit": 0.0,
+   "balance_after": 210544800.0,
+   "page": 3,
+   "bbox": [
+    337,
+    60,
+    356,
+    940
+   ],
+   "ref": "SHN26062410668",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0086",
+   "date": "2026-06-26",
+   "description": "MERCHANT SETTLEMENT POS THE",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 10776000,
+   "balance_after": 221320800.0,
+   "page": 3,
+   "bbox": [
+    356,
+    60,
+    374,
+    940
+   ],
+   "ref": "SHN26062608388",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0087",
+   "date": "2026-06-26",
+   "description": "VIETQR NHAN TIEN BAN HANG",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 15693000,
+   "balance_after": 237013800.0,
+   "page": 3,
+   "bbox": [
+    374,
+    60,
+    393,
+    940
+   ],
+   "ref": "SHN26062666401",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0088",
+   "date": "2026-06-26",
+   "description": "NCC LY NHUA BAO BI - CONG TY TNHH BAO BI SONG",
+   "counterparty": "CONG TY TNHH BAO BI SONG HAN",
+   "debit": 13845000.0,
+   "credit": 0.0,
+   "balance_after": 223168800.0,
+   "page": 3,
+   "bbox": [
+    393,
+    60,
+    411,
+    940
+   ],
+   "ref": "SHN26062643449",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0089",
+   "date": "2026-06-27",
+   "description": "NOP TIEN MAT TAI CN HAI CHAU",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 6282000,
+   "balance_after": 229450800.0,
+   "page": 3,
+   "bbox": [
+    411,
+    60,
+    429,
+    940
+   ],
+   "ref": "SHN26062769018",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0090",
+   "date": "2026-06-28",
+   "description": "VIETQR NHAN TIEN BAN HANG",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 9939000,
+   "balance_after": 239389800.0,
+   "page": 3,
+   "bbox": [
+    429,
+    60,
+    448,
+    940
+   ],
+   "ref": "SHN26062864446",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0091",
+   "date": "2026-06-29",
+   "description": "GRAB PAYOUT GRABFOOD MERCHANT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 8584000,
+   "balance_after": 247973800.0,
+   "page": 3,
+   "bbox": [
+    448,
+    60,
+    466,
+    940
+   ],
+   "ref": "SHN26062912424",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0092",
+   "date": "2026-07-01",
+   "description": "GRAB PAYOUT GRABFOOD MERCHANT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 8922000,
+   "balance_after": 256895800.0,
+   "page": 3,
+   "bbox": [
+    466,
+    60,
+    485,
+    940
+   ],
+   "ref": "SHN26070194761",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0093",
+   "date": "2026-07-01",
+   "description": "VIETQR NHAN TIEN BAN HANG",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 15915000,
+   "balance_after": 272810800.0,
+   "page": 3,
+   "bbox": [
+    485,
+    60,
+    503,
+    940
+   ],
+   "ref": "SHN26070133877",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0094",
+   "date": "2026-07-01",
+   "description": "TIEN THUE NHA T07/2026 - 112 VO NGUYEN GIAP",
+   "counterparty": "THUE NHA VO NGUYEN GIAP",
+   "debit": 35000000.0,
+   "credit": 0.0,
+   "balance_after": 237810800.0,
+   "page": 3,
+   "bbox": [
+    503,
+    60,
+    521,
+    940
+   ],
+   "ref": "SHN26070129089",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0095",
+   "date": "2026-07-02",
+   "description": "MERCHANT SETTLEMENT POS THE",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 8923000,
+   "balance_after": 246733800.0,
+   "page": 3,
+   "bbox": [
+    521,
+    60,
+    540,
+    940
+   ],
+   "ref": "SHN26070206025",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0096",
+   "date": "2026-07-02",
+   "description": "NCC CA PHE HAT - CONG TY TNHH CA PHE TAY NGU",
+   "counterparty": "CONG TY TNHH CA PHE TAY NGUYEN",
+   "debit": 15605000.0,
+   "credit": 0.0,
+   "balance_after": 231128800.0,
+   "page": 3,
+   "bbox": [
+    540,
+    60,
+    558,
+    940
+   ],
+   "ref": "SHN26070299737",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0097",
+   "date": "2026-07-04",
+   "description": "NOP TIEN MAT TAI CN HAI CHAU",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 10169000,
+   "balance_after": 241297800.0,
+   "page": 3,
+   "bbox": [
+    558,
+    60,
+    577,
+    940
+   ],
+   "ref": "SHN26070471133",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0098",
+   "date": "2026-07-04",
+   "description": "VIETQR NHAN TIEN BAN HANG",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 14895000,
+   "balance_after": 256192800.0,
+   "page": 3,
+   "bbox": [
+    577,
+    60,
+    595,
+    940
+   ],
+   "ref": "SHN26070405212",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0099",
+   "date": "2026-07-06",
+   "description": "SHOPEE FOOD PAYOUT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 10476000,
+   "balance_after": 266668800.0,
+   "page": 3,
+   "bbox": [
+    595,
+    60,
+    614,
+    940
+   ],
+   "ref": "SHN26070611951",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0100",
+   "date": "2026-07-06",
+   "description": "LUONG NHAN VIEN T07 - BUI THI THU",
+   "counterparty": "BUI THI THU",
+   "debit": 4900000.0,
+   "credit": 0.0,
+   "balance_after": 261768800.0,
+   "page": 3,
+   "bbox": [
+    614,
+    60,
+    632,
+    940
+   ],
+   "ref": "SHN26070669278",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0101",
+   "date": "2026-07-06",
+   "description": "LUONG NHAN VIEN T07 - DANG MINH KHOA",
+   "counterparty": "DANG MINH KHOA",
+   "debit": 5300000.0,
+   "credit": 0.0,
+   "balance_after": 256468800.0,
+   "page": 3,
+   "bbox": [
+    632,
+    60,
+    650,
+    940
+   ],
+   "ref": "SHN26070641066",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0102",
+   "date": "2026-07-06",
+   "description": "LUONG NHAN VIEN T07 - HO VAN NAM",
+   "counterparty": "HO VAN NAM",
+   "debit": 5700000.0,
+   "credit": 0.0,
+   "balance_after": 250768800.0,
+   "page": 3,
+   "bbox": [
+    650,
+    60,
+    669,
+    940
+   ],
+   "ref": "SHN26070684547",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0103",
+   "date": "2026-07-06",
+   "description": "LUONG NHAN VIEN T07 - LE VAN TUAN",
+   "counterparty": "LE VAN TUAN",
+   "debit": 6200000.0,
+   "credit": 0.0,
+   "balance_after": 244568800.0,
+   "page": 3,
+   "bbox": [
+    669,
+    60,
+    687,
+    940
+   ],
+   "ref": "SHN26070675348",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0104",
+   "date": "2026-07-06",
+   "description": "LUONG NHAN VIEN T07 - NGUYEN THI HOA",
+   "counterparty": "NGUYEN THI HOA",
+   "debit": 6600000.0,
+   "credit": 0.0,
+   "balance_after": 237968800.0,
+   "page": 3,
+   "bbox": [
+    687,
+    60,
+    706,
+    940
+   ],
+   "ref": "SHN26070679933",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0105",
+   "date": "2026-07-06",
+   "description": "LUONG NHAN VIEN T07 - PHAM THI MAI",
+   "counterparty": "PHAM THI MAI",
+   "debit": 5900000.0,
+   "credit": 0.0,
+   "balance_after": 232068800.0,
+   "page": 3,
+   "bbox": [
+    706,
+    60,
+    724,
+    940
+   ],
+   "ref": "SHN26070629621",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0106",
+   "date": "2026-07-06",
+   "description": "LUONG NHAN VIEN T07 - VO THI LAN",
+   "counterparty": "VO THI LAN",
+   "debit": 5400000.0,
+   "credit": 0.0,
+   "balance_after": 226668800.0,
+   "page": 3,
+   "bbox": [
+    724,
+    60,
+    742,
+    940
+   ],
+   "ref": "SHN26070683242",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0107",
+   "date": "2026-07-06",
+   "description": "NCC SUA DUONG - CONG TY TNHH THUC PHAM MIE",
+   "counterparty": "CONG TY TNHH THUC PHAM MIEN TRUNG",
+   "debit": 12789000.0,
+   "credit": 0.0,
+   "balance_after": 213879800.0,
+   "page": 3,
+   "bbox": [
+    742,
+    60,
+    761,
+    940
+   ],
+   "ref": "SHN26070632784",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0108",
+   "date": "2026-07-08",
+   "description": "VIETQR NHAN TIEN BAN HANG",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 13054000,
+   "balance_after": 226933800.0,
+   "page": 3,
+   "bbox": [
+    761,
+    60,
+    779,
+    940
+   ],
+   "ref": "SHN26070893309",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0109",
+   "date": "2026-07-08",
+   "description": "THANH TOAN QUANG CAO - META PLATFORMS IREL",
+   "counterparty": "META PLATFORMS IRELAND LTD",
+   "debit": 5953800.0,
+   "credit": 0.0,
+   "balance_after": 220980000.0,
+   "page": 3,
+   "bbox": [
+    779,
+    60,
+    798,
+    940
+   ],
+   "ref": "SHN26070891006",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0110",
+   "date": "2026-07-09",
+   "description": "GRAB PAYOUT GRABFOOD MERCHANT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 12423000,
+   "balance_after": 233403000.0,
+   "page": 3,
+   "bbox": [
+    798,
+    60,
+    816,
+    940
+   ],
+   "ref": "SHN26070941722",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0111",
+   "date": "2026-07-09",
+   "description": "MERCHANT SETTLEMENT POS THE",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 12711000,
+   "balance_after": 246114000.0,
+   "page": 3,
+   "bbox": [
+    816,
+    60,
+    834,
+    940
+   ],
+   "ref": "SHN26070950363",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0112",
+   "date": "2026-07-09",
+   "description": "NCC BANH TRAI CAY - CHO HAN HANG HOA",
+   "counterparty": "CHO HAN",
+   "debit": 17333000.0,
+   "credit": 0.0,
+   "balance_after": 228781000.0,
+   "page": 3,
+   "bbox": [
+    834,
+    60,
+    853,
+    940
+   ],
+   "ref": "SHN26070936469",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0113",
+   "date": "2026-07-10",
+   "description": "VIETQR NHAN TIEN BAN HANG",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 10626000,
+   "balance_after": 239407000.0,
+   "page": 3,
+   "bbox": [
+    853,
+    60,
+    871,
+    940
+   ],
+   "ref": "SHN26071064314",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0114",
+   "date": "2026-07-13",
+   "description": "NOP TIEN MAT TAI CN HAI CHAU",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 10079000,
+   "balance_after": 249486000.0,
+   "page": 3,
+   "bbox": [
+    871,
+    60,
+    890,
+    940
+   ],
+   "ref": "SHN26071326783",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0115",
+   "date": "2026-07-13",
+   "description": "VIETTEL INTERNET CAP QUANG",
+   "counterparty": "VIETTEL",
+   "debit": 495000.0,
+   "credit": 0.0,
+   "balance_after": 248991000.0,
+   "page": 3,
+   "bbox": [
+    890,
+    60,
+    908,
+    940
+   ],
+   "ref": "SHN26071372542",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0116",
+   "date": "2026-07-14",
+   "description": "VIETQR NHAN TIEN BAN HANG",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 12180000,
+   "balance_after": 261171000.0,
+   "page": 4,
+   "bbox": [
+    135,
+    60,
+    153,
+    940
+   ],
+   "ref": "SHN26071434209",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0117",
+   "date": "2026-07-14",
+   "description": "NCC LY NHUA BAO BI - CONG TY TNHH BAO BI SONG",
+   "counterparty": "CONG TY TNHH BAO BI SONG HAN",
+   "debit": 18196000.0,
+   "credit": 0.0,
+   "balance_after": 242975000.0,
+   "page": 4,
+   "bbox": [
+    153,
+    60,
+    172,
+    940
+   ],
+   "ref": "SHN26071405153",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0118",
+   "date": "2026-07-15",
+   "description": "MERCHANT SETTLEMENT POS THE",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 11501000,
+   "balance_after": 254476000.0,
+   "page": 4,
+   "bbox": [
+    172,
+    60,
+    190,
+    940
+   ],
+   "ref": "SHN26071513895",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0119",
+   "date": "2026-07-16",
+   "description": "VIETQR NHAN TIEN BAN HANG",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 13514000,
+   "balance_after": 267990000.0,
+   "page": 4,
+   "bbox": [
+    190,
+    60,
+    208,
+    940
+   ],
+   "ref": "SHN26071688342",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0120",
+   "date": "2026-07-16",
+   "description": "NCC CA PHE HAT - CONG TY TNHH CA PHE TAY NGU",
+   "counterparty": "CONG TY TNHH CA PHE TAY NGUYEN",
+   "debit": 12933000.0,
+   "credit": 0.0,
+   "balance_after": 255057000.0,
+   "page": 4,
+   "bbox": [
+    208,
+    60,
+    227,
+    940
+   ],
+   "ref": "SHN26071635047",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0121",
+   "date": "2026-07-20",
+   "description": "SHOPEE FOOD PAYOUT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 6825000,
+   "balance_after": 261882000.0,
+   "page": 4,
+   "bbox": [
+    227,
+    60,
+    245,
+    940
+   ],
+   "ref": "SHN26072055323",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0122",
+   "date": "2026-07-20",
+   "description": "CAP NUOC DA NANG TIEN NUOC",
+   "counterparty": "CTY CAP NUOC DA NANG",
+   "debit": 1725900.0,
+   "credit": 0.0,
+   "balance_after": 260156100.0,
+   "page": 4,
+   "bbox": [
+    245,
+    60,
+    264,
+    940
+   ],
+   "ref": "SHN26072047168",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0123",
+   "date": "2026-07-20",
+   "description": "EVNCPC DA NANG TIEN DIEN",
+   "counterparty": "EVN",
+   "debit": 8244800.0,
+   "credit": 0.0,
+   "balance_after": 251911300.0,
+   "page": 4,
+   "bbox": [
+    264,
+    60,
+    282,
+    940
+   ],
+   "ref": "SHN26072093734",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0124",
+   "date": "2026-07-20",
+   "description": "NOP THUE HO KINH DOANH QUY",
+   "counterparty": "KHO BAC NHA NUOC",
+   "debit": 17301200.0,
+   "credit": 0.0,
+   "balance_after": 234610100.0,
+   "page": 4,
+   "bbox": [
+    282,
+    60,
+    301,
+    940
+   ],
+   "ref": "SHN26072012071",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0125",
+   "date": "2026-07-21",
+   "description": "GRAB PAYOUT GRABFOOD MERCHANT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 15360000,
+   "balance_after": 249970100.0,
+   "page": 4,
+   "bbox": [
+    301,
+    60,
+    319,
+    940
+   ],
+   "ref": "SHN26072198177",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0126",
+   "date": "2026-07-21",
+   "description": "NOP TIEN MAT TAI CN HAI CHAU",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 6816000,
+   "balance_after": 256786100.0,
+   "page": 4,
+   "bbox": [
+    319,
+    60,
+    337,
+    940
+   ],
+   "ref": "SHN26072198595",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0127",
+   "date": "2026-07-21",
+   "description": "VIETQR NHAN TIEN BAN HANG",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 13494000,
+   "balance_after": 270280100.0,
+   "page": 4,
+   "bbox": [
+    337,
+    60,
+    356,
+    940
+   ],
+   "ref": "SHN26072111675",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0128",
+   "date": "2026-07-21",
+   "description": "NCC SUA DUONG - CONG TY TNHH THUC PHAM MIE",
+   "counterparty": "CONG TY TNHH THUC PHAM MIEN TRUNG",
+   "debit": 20807000.0,
+   "credit": 0.0,
+   "balance_after": 249473100.0,
+   "page": 4,
+   "bbox": [
+    356,
+    60,
+    374,
+    940
+   ],
+   "ref": "SHN26072168360",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0129",
+   "date": "2026-07-22",
+   "description": "MERCHANT SETTLEMENT POS THE",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 9719000,
+   "balance_after": 259192100.0,
+   "page": 4,
+   "bbox": [
+    374,
+    60,
+    393,
+    940
+   ],
+   "ref": "SHN26072298205",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0130",
+   "date": "2026-07-24",
+   "description": "NOP TIEN MAT TAI CN HAI CHAU",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 7538000,
+   "balance_after": 266730100.0,
+   "page": 4,
+   "bbox": [
+    393,
+    60,
+    411,
+    940
+   ],
+   "ref": "SHN26072410821",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0131",
+   "date": "2026-07-24",
+   "description": "VIETQR NHAN TIEN BAN HANG",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 9775000,
+   "balance_after": 276505100.0,
+   "page": 4,
+   "bbox": [
+    411,
+    60,
+    429,
+    940
+   ],
+   "ref": "SHN26072414434",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0132",
+   "date": "2026-07-25",
+   "description": "VIETQR NHAN TIEN BAN HANG",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 15018000,
+   "balance_after": 291523100.0,
+   "page": 4,
+   "bbox": [
+    429,
+    60,
+    448,
+    940
+   ],
+   "ref": "SHN26072522238",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0133",
+   "date": "2026-07-27",
+   "description": "NCC BANH TRAI CAY - CHO HAN HANG HOA",
+   "counterparty": "CHO HAN",
+   "debit": 19540000.0,
+   "credit": 0.0,
+   "balance_after": 271983100.0,
+   "page": 4,
+   "bbox": [
+    448,
+    60,
+    466,
+    940
+   ],
+   "ref": "SHN26072776484",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0134",
+   "date": "2026-07-29",
+   "description": "VIETQR NHAN TIEN BAN HANG",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 14171000,
+   "balance_after": 286154100.0,
+   "page": 4,
+   "bbox": [
+    466,
+    60,
+    485,
+    940
+   ],
+   "ref": "SHN26072905128",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0135",
+   "date": "2026-07-30",
+   "description": "GRAB PAYOUT GRABFOOD MERCHANT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 9431000,
+   "balance_after": 295585100.0,
+   "page": 4,
+   "bbox": [
+    485,
+    60,
+    503,
+    940
+   ],
+   "ref": "SHN26073049188",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0136",
+   "date": "2026-07-30",
+   "description": "NCC LY NHUA BAO BI - CONG TY TNHH BAO BI SONG",
+   "counterparty": "CONG TY TNHH BAO BI SONG HAN",
+   "debit": 15439000.0,
+   "credit": 0.0,
+   "balance_after": 280146100.0,
+   "page": 4,
+   "bbox": [
+    503,
+    60,
+    521,
+    940
+   ],
+   "ref": "SHN26073050401",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0137",
+   "date": "2026-07-31",
+   "description": "MERCHANT SETTLEMENT POS THE",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 14817000,
+   "balance_after": 294963100.0,
+   "page": 4,
+   "bbox": [
+    521,
+    60,
+    540,
+    940
+   ],
+   "ref": "SHN26073156694",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0138",
+   "date": "2026-08-02",
+   "description": "VIETQR NHAN TIEN BAN HANG",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 12927000,
+   "balance_after": 307890100.0,
+   "page": 4,
+   "bbox": [
+    540,
+    60,
+    558,
+    940
+   ],
+   "ref": "SHN26080207473",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0139",
+   "date": "2026-08-03",
+   "description": "GRAB PAYOUT GRABFOOD MERCHANT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 11357000,
+   "balance_after": 319247100.0,
+   "page": 4,
+   "bbox": [
+    558,
+    60,
+    577,
+    940
+   ],
+   "ref": "SHN26080335801",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0140",
+   "date": "2026-08-03",
+   "description": "MERCHANT SETTLEMENT POS THE",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 8669000,
+   "balance_after": 327916100.0,
+   "page": 4,
+   "bbox": [
+    577,
+    60,
+    595,
+    940
+   ],
+   "ref": "SHN26080339291",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0141",
+   "date": "2026-08-03",
+   "description": "TIEN THUE NHA T08/2026 - 112 VO NGUYEN GIAP",
+   "counterparty": "THUE NHA VO NGUYEN GIAP",
+   "debit": 35000000.0,
+   "credit": 0.0,
+   "balance_after": 292916100.0,
+   "page": 4,
+   "bbox": [
+    595,
+    60,
+    614,
+    940
+   ],
+   "ref": "SHN26080331141",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0142",
+   "date": "2026-08-03",
+   "description": "NCC CA PHE HAT - CONG TY TNHH CA PHE TAY NGU",
+   "counterparty": "CONG TY TNHH CA PHE TAY NGUYEN",
+   "debit": 20865000.0,
+   "credit": 0.0,
+   "balance_after": 272051100.0,
+   "page": 4,
+   "bbox": [
+    614,
+    60,
+    632,
+    940
+   ],
+   "ref": "SHN26080382764",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0143",
+   "date": "2026-08-05",
+   "description": "VIETQR NHAN TIEN BAN HANG",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 10826000,
+   "balance_after": 282877100.0,
+   "page": 4,
+   "bbox": [
+    632,
+    60,
+    650,
+    940
+   ],
+   "ref": "SHN26080559879",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0144",
+   "date": "2026-08-05",
+   "description": "LUONG NHAN VIEN T08 - BUI THI THU",
+   "counterparty": "BUI THI THU",
+   "debit": 4900000.0,
+   "credit": 0.0,
+   "balance_after": 277977100.0,
+   "page": 4,
+   "bbox": [
+    650,
+    60,
+    669,
+    940
+   ],
+   "ref": "SHN26080510190",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0145",
+   "date": "2026-08-05",
+   "description": "LUONG NHAN VIEN T08 - DANG MINH KHOA",
+   "counterparty": "DANG MINH KHOA",
+   "debit": 5300000.0,
+   "credit": 0.0,
+   "balance_after": 272677100.0,
+   "page": 4,
+   "bbox": [
+    669,
+    60,
+    687,
+    940
+   ],
+   "ref": "SHN26080584860",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0146",
+   "date": "2026-08-05",
+   "description": "LUONG NHAN VIEN T08 - HO VAN NAM",
+   "counterparty": "HO VAN NAM",
+   "debit": 5700000.0,
+   "credit": 0.0,
+   "balance_after": 266977100.0,
+   "page": 4,
+   "bbox": [
+    687,
+    60,
+    706,
+    940
+   ],
+   "ref": "SHN26080506937",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0147",
+   "date": "2026-08-05",
+   "description": "LUONG NHAN VIEN T08 - LE VAN TUAN",
+   "counterparty": "LE VAN TUAN",
+   "debit": 6200000.0,
+   "credit": 0.0,
+   "balance_after": 260777100.0,
+   "page": 4,
+   "bbox": [
+    706,
+    60,
+    724,
+    940
+   ],
+   "ref": "SHN26080517696",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0148",
+   "date": "2026-08-05",
+   "description": "LUONG NHAN VIEN T08 - NGUYEN THI HOA",
+   "counterparty": "NGUYEN THI HOA",
+   "debit": 6600000.0,
+   "credit": 0.0,
+   "balance_after": 254177100.0,
+   "page": 4,
+   "bbox": [
+    724,
+    60,
+    742,
+    940
+   ],
+   "ref": "SHN26080564566",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0149",
+   "date": "2026-08-05",
+   "description": "LUONG NHAN VIEN T08 - PHAM THI MAI",
+   "counterparty": "PHAM THI MAI",
+   "debit": 5900000.0,
+   "credit": 0.0,
+   "balance_after": 248277100.0,
+   "page": 4,
+   "bbox": [
+    742,
+    60,
+    761,
+    940
+   ],
+   "ref": "SHN26080541609",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0150",
+   "date": "2026-08-05",
+   "description": "LUONG NHAN VIEN T08 - VO THI LAN",
+   "counterparty": "VO THI LAN",
+   "debit": 5400000.0,
+   "credit": 0.0,
+   "balance_after": 242877100.0,
+   "page": 4,
+   "bbox": [
+    761,
+    60,
+    779,
+    940
+   ],
+   "ref": "SHN26080528273",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0151",
+   "date": "2026-08-05",
+   "description": "NCC THANH TOAN HANG - CONG TY TNHH THUC PH",
+   "counterparty": "CONG TY TNHH THUC PHAM MIEN TRUNG",
+   "debit": 7430000,
+   "credit": 0.0,
+   "balance_after": 235447100.0,
+   "page": 4,
+   "bbox": [
+    779,
+    60,
+    798,
+    940
+   ],
+   "ref": "SHN26080538050",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0152",
+   "date": "2026-08-06",
+   "description": "NCC SUA DUONG - CONG TY TNHH THUC PHAM MIE",
+   "counterparty": "CONG TY TNHH THUC PHAM MIEN TRUNG",
+   "debit": 14947000.0,
+   "credit": 0.0,
+   "balance_after": 220500100.0,
+   "page": 4,
+   "bbox": [
+    798,
+    60,
+    816,
+    940
+   ],
+   "ref": "SHN26080607483",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0153",
+   "date": "2026-08-07",
+   "description": "NOP TIEN MAT TAI CN HAI CHAU",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 9048000,
+   "balance_after": 229548100.0,
+   "page": 4,
+   "bbox": [
+    816,
+    60,
+    834,
+    940
+   ],
+   "ref": "SHN26080743054",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0154",
+   "date": "2026-08-07",
+   "description": "VIETQR NHAN TIEN BAN HANG",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 15047000,
+   "balance_after": 244595100.0,
+   "page": 4,
+   "bbox": [
+    834,
+    60,
+    853,
+    940
+   ],
+   "ref": "SHN26080770394",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0155",
+   "date": "2026-08-10",
+   "description": "NOP TIEN MAT TAI CN HAI CHAU",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 8204000,
+   "balance_after": 252799100.0,
+   "page": 4,
+   "bbox": [
+    853,
+    60,
+    871,
+    940
+   ],
+   "ref": "SHN26081032481",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0156",
+   "date": "2026-08-10",
+   "description": "THANH TOAN QUANG CAO - META PLATFORMS IREL",
+   "counterparty": "META PLATFORMS IRELAND LTD",
+   "debit": 5183700.0,
+   "credit": 0.0,
+   "balance_after": 247615400.0,
+   "page": 4,
+   "bbox": [
+    871,
+    60,
+    890,
+    940
+   ],
+   "ref": "SHN26081037281",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0157",
+   "date": "2026-08-10",
+   "description": "NCC BANH TRAI CAY - CHO HAN HANG HOA",
+   "counterparty": "CHO HAN",
+   "debit": 13376000.0,
+   "credit": 0.0,
+   "balance_after": 234239400.0,
+   "page": 4,
+   "bbox": [
+    890,
+    60,
+    908,
+    940
+   ],
+   "ref": "SHN26081088193",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0158",
+   "date": "2026-08-11",
+   "description": "GRAB PAYOUT GRABFOOD MERCHANT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 14070000,
+   "balance_after": 248309400.0,
+   "page": 5,
+   "bbox": [
+    135,
+    60,
+    153,
+    940
+   ],
+   "ref": "SHN26081194344",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0159",
+   "date": "2026-08-11",
+   "description": "SHOPEE FOOD PAYOUT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 9612000,
+   "balance_after": 257921400.0,
+   "page": 5,
+   "bbox": [
+    153,
+    60,
+    172,
+    940
+   ],
+   "ref": "SHN26081119018",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0160",
+   "date": "2026-08-12",
+   "description": "MERCHANT SETTLEMENT POS THE",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 11669000,
+   "balance_after": 269590400.0,
+   "page": 5,
+   "bbox": [
+    172,
+    60,
+    190,
+    940
+   ],
+   "ref": "SHN26081284923",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0161",
+   "date": "2026-08-12",
+   "description": "VIETQR NHAN TIEN BAN HANG",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 12671000,
+   "balance_after": 282261400.0,
+   "page": 5,
+   "bbox": [
+    190,
+    60,
+    208,
+    940
+   ],
+   "ref": "SHN26081284572",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0162",
+   "date": "2026-08-12",
+   "description": "VIETTEL INTERNET CAP QUANG",
+   "counterparty": "VIETTEL",
+   "debit": 495000.0,
+   "credit": 0.0,
+   "balance_after": 281766400.0,
+   "page": 5,
+   "bbox": [
+    208,
+    60,
+    227,
+    940
+   ],
+   "ref": "SHN26081292888",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0163",
+   "date": "2026-08-12",
+   "description": "NCC LY NHUA BAO BI - CONG TY TNHH BAO BI SONG",
+   "counterparty": "CONG TY TNHH BAO BI SONG HAN",
+   "debit": 12563000.0,
+   "credit": 0.0,
+   "balance_after": 269203400.0,
+   "page": 5,
+   "bbox": [
+    227,
+    60,
+    245,
+    940
+   ],
+   "ref": "SHN26081215442",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0164",
+   "date": "2026-08-14",
+   "description": "MERCHANT SETTLEMENT POS THE",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 10167000,
+   "balance_after": 279370400.0,
+   "page": 5,
+   "bbox": [
+    245,
+    60,
+    264,
+    940
+   ],
+   "ref": "SHN26081437755",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0165",
+   "date": "2026-08-14",
+   "description": "VIETQR NHAN TIEN BAN HANG",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 10157000,
+   "balance_after": 289527400.0,
+   "page": 5,
+   "bbox": [
+    264,
+    60,
+    282,
+    940
+   ],
+   "ref": "SHN26081432933",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0166",
+   "date": "2026-08-17",
+   "description": "GRAB PAYOUT GRABFOOD MERCHANT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 11053000,
+   "balance_after": 300580400.0,
+   "page": 5,
+   "bbox": [
+    282,
+    60,
+    301,
+    940
+   ],
+   "ref": "SHN26081752841",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0167",
+   "date": "2026-08-17",
+   "description": "VIETQR NHAN TIEN BAN HANG",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 15347000,
+   "balance_after": 315927400.0,
+   "page": 5,
+   "bbox": [
+    301,
+    60,
+    319,
+    940
+   ],
+   "ref": "SHN26081746747",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0168",
+   "date": "2026-08-18",
+   "description": "CAP NUOC DA NANG TIEN NUOC",
+   "counterparty": "CTY CAP NUOC DA NANG",
+   "debit": 1628400.0,
+   "credit": 0.0,
+   "balance_after": 314299000.0,
+   "page": 5,
+   "bbox": [
+    319,
+    60,
+    337,
+    940
+   ],
+   "ref": "SHN26081863323",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0169",
+   "date": "2026-08-18",
+   "description": "EVNCPC DA NANG TIEN DIEN",
+   "counterparty": "EVN",
+   "debit": 9286400.0,
+   "credit": 0.0,
+   "balance_after": 305012600.0,
+   "page": 5,
+   "bbox": [
+    337,
+    60,
+    356,
+    940
+   ],
+   "ref": "SHN26081895888",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0170",
+   "date": "2026-08-19",
+   "description": "VIETQR NHAN TIEN BAN HANG",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 13567000,
+   "balance_after": 318579600.0,
+   "page": 5,
+   "bbox": [
+    356,
+    60,
+    374,
+    940
+   ],
+   "ref": "SHN26081925499",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0171",
+   "date": "2026-08-19",
+   "description": "NCC CA PHE HAT - CONG TY TNHH CA PHE TAY NGU",
+   "counterparty": "CONG TY TNHH CA PHE TAY NGUYEN",
+   "debit": 15370000.0,
+   "credit": 0.0,
+   "balance_after": 303209600.0,
+   "page": 5,
+   "bbox": [
+    374,
+    60,
+    393,
+    940
+   ],
+   "ref": "SHN26081940178",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0172",
+   "date": "2026-08-20",
+   "description": "MERCHANT SETTLEMENT POS THE",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 13886000,
+   "balance_after": 317095600.0,
+   "page": 5,
+   "bbox": [
+    393,
+    60,
+    411,
+    940
+   ],
+   "ref": "SHN26082032955",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0173",
+   "date": "2026-08-20",
+   "description": "NCC SUA DUONG - CONG TY TNHH THUC PHAM MIE",
+   "counterparty": "CONG TY TNHH THUC PHAM MIEN TRUNG",
+   "debit": 17308000.0,
+   "credit": 0.0,
+   "balance_after": 299787600.0,
+   "page": 5,
+   "bbox": [
+    411,
+    60,
+    429,
+    940
+   ],
+   "ref": "SHN26082049680",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0174",
+   "date": "2026-08-21",
+   "description": "NOP TIEN MAT TAI CN HAI CHAU",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 7401000,
+   "balance_after": 307188600.0,
+   "page": 5,
+   "bbox": [
+    429,
+    60,
+    448,
+    940
+   ],
+   "ref": "SHN26082156815",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0175",
+   "date": "2026-08-23",
+   "description": "VIETQR NHAN TIEN BAN HANG",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 14225000,
+   "balance_after": 321413600.0,
+   "page": 5,
+   "bbox": [
+    448,
+    60,
+    466,
+    940
+   ],
+   "ref": "SHN26082339816",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0176",
+   "date": "2026-08-26",
+   "description": "VIETQR NHAN TIEN BAN HANG",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 12790000,
+   "balance_after": 334203600.0,
+   "page": 5,
+   "bbox": [
+    466,
+    60,
+    485,
+    940
+   ],
+   "ref": "SHN26082607280",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0177",
+   "date": "2026-08-26",
+   "description": "NCC BANH TRAI CAY - CHO HAN HANG HOA",
+   "counterparty": "CHO HAN",
+   "debit": 17388000.0,
+   "credit": 0.0,
+   "balance_after": 316815600.0,
+   "page": 5,
+   "bbox": [
+    485,
+    60,
+    503,
+    940
+   ],
+   "ref": "SHN26082609782",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0178",
+   "date": "2026-08-27",
+   "description": "GRAB PAYOUT GRABFOOD MERCHANT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 9991000,
+   "balance_after": 326806600.0,
+   "page": 5,
+   "bbox": [
+    503,
+    60,
+    521,
+    940
+   ],
+   "ref": "SHN26082735622",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0179",
+   "date": "2026-08-27",
+   "description": "NOP TIEN MAT TAI CN HAI CHAU",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 10200000,
+   "balance_after": 337006600.0,
+   "page": 5,
+   "bbox": [
+    521,
+    60,
+    540,
+    940
+   ],
+   "ref": "SHN26082722471",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0180",
+   "date": "2026-08-27",
+   "description": "SHOPEE FOOD PAYOUT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 7815000,
+   "balance_after": 344821600.0,
+   "page": 5,
+   "bbox": [
+    540,
+    60,
+    558,
+    940
+   ],
+   "ref": "SHN26082733375",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0181",
+   "date": "2026-08-27",
+   "description": "NCC LY NHUA BAO BI - CONG TY TNHH BAO BI SONG",
+   "counterparty": "CONG TY TNHH BAO BI SONG HAN",
+   "debit": 14357000.0,
+   "credit": 0.0,
+   "balance_after": 330464600.0,
+   "page": 5,
+   "bbox": [
+    558,
+    60,
+    577,
+    940
+   ],
+   "ref": "SHN26082750093",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0182",
+   "date": "2026-08-30",
+   "description": "VIETQR NHAN TIEN BAN HANG",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 16047000,
+   "balance_after": 346511600.0,
+   "page": 5,
+   "bbox": [
+    577,
+    60,
+    595,
+    940
+   ],
+   "ref": "SHN26083071800",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0183",
+   "date": "2026-08-31",
+   "description": "MERCHANT SETTLEMENT POS THE",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 13698000,
+   "balance_after": 360209600.0,
+   "page": 5,
+   "bbox": [
+    595,
+    60,
+    614,
+    940
+   ],
+   "ref": "SHN26083107242",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0184",
+   "date": "2026-09-01",
+   "description": "MERCHANT SETTLEMENT POS THE",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 11075000,
+   "balance_after": 371284600.0,
+   "page": 5,
+   "bbox": [
+    614,
+    60,
+    632,
+    940
+   ],
+   "ref": "SHN26090132300",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0185",
+   "date": "2026-09-01",
+   "description": "TIEN THUE NHA T09/2026 - 112 VO NGUYEN GIAP",
+   "counterparty": "THUE NHA VO NGUYEN GIAP",
+   "debit": 35000000.0,
+   "credit": 0.0,
+   "balance_after": 336284600.0,
+   "page": 5,
+   "bbox": [
+    632,
+    60,
+    650,
+    940
+   ],
+   "ref": "SHN26090175270",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0186",
+   "date": "2026-09-02",
+   "description": "NOP TIEN MAT TAI CN HAI CHAU",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 8299000,
+   "balance_after": 344583600.0,
+   "page": 5,
+   "bbox": [
+    650,
+    60,
+    669,
+    940
+   ],
+   "ref": "SHN26090254492",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0187",
+   "date": "2026-09-02",
+   "description": "SHOPEE FOOD PAYOUT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 8257000,
+   "balance_after": 352840600.0,
+   "page": 5,
+   "bbox": [
+    669,
+    60,
+    687,
+    940
+   ],
+   "ref": "SHN26090286844",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0188",
+   "date": "2026-09-02",
+   "description": "NCC CA PHE HAT - CONG TY TNHH CA PHE TAY NGU",
+   "counterparty": "CONG TY TNHH CA PHE TAY NGUYEN",
+   "debit": 17862000.0,
+   "credit": 0.0,
+   "balance_after": 334978600.0,
+   "page": 5,
+   "bbox": [
+    687,
+    60,
+    706,
+    940
+   ],
+   "ref": "SHN26090202030",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0189",
+   "date": "2026-09-03",
+   "description": "GRAB PAYOUT GRABFOOD MERCHANT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 13564000,
+   "balance_after": 348542600.0,
+   "page": 5,
+   "bbox": [
+    706,
+    60,
+    724,
+    940
+   ],
+   "ref": "SHN26090309752",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0190",
+   "date": "2026-09-03",
+   "description": "VIETQR NHAN TIEN BAN HANG",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 10802000,
+   "balance_after": 359344600.0,
+   "page": 5,
+   "bbox": [
+    724,
+    60,
+    742,
+    940
+   ],
+   "ref": "SHN26090318477",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0191",
+   "date": "2026-09-04",
+   "description": "VIETQR NHAN TIEN BAN HANG",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 10690000,
+   "balance_after": 370034600.0,
+   "page": 5,
+   "bbox": [
+    742,
+    60,
+    761,
+    940
+   ],
+   "ref": "SHN26090496938",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0192",
+   "date": "2026-09-07",
+   "description": "LUONG NHAN VIEN T09 - BUI THI THU",
+   "counterparty": "BUI THI THU",
+   "debit": 4900000.0,
+   "credit": 0.0,
+   "balance_after": 365134600.0,
+   "page": 5,
+   "bbox": [
+    761,
+    60,
+    779,
+    940
+   ],
+   "ref": "SHN26090746849",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0193",
+   "date": "2026-09-07",
+   "description": "LUONG NHAN VIEN T09 - DANG MINH KHOA",
+   "counterparty": "DANG MINH KHOA",
+   "debit": 5300000.0,
+   "credit": 0.0,
+   "balance_after": 359834600.0,
+   "page": 5,
+   "bbox": [
+    779,
+    60,
+    798,
+    940
+   ],
+   "ref": "SHN26090700863",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0194",
+   "date": "2026-09-07",
+   "description": "LUONG NHAN VIEN T09 - HO VAN NAM",
+   "counterparty": "HO VAN NAM",
+   "debit": 5700000.0,
+   "credit": 0.0,
+   "balance_after": 354134600.0,
+   "page": 5,
+   "bbox": [
+    798,
+    60,
+    816,
+    940
+   ],
+   "ref": "SHN26090753198",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0195",
+   "date": "2026-09-07",
+   "description": "LUONG NHAN VIEN T09 - LE VAN TUAN",
+   "counterparty": "LE VAN TUAN",
+   "debit": 6200000.0,
+   "credit": 0.0,
+   "balance_after": 347934600.0,
+   "page": 5,
+   "bbox": [
+    816,
+    60,
+    834,
+    940
+   ],
+   "ref": "SHN26090733711",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0196",
+   "date": "2026-09-07",
+   "description": "LUONG NHAN VIEN T09 - NGUYEN THI HOA",
+   "counterparty": "NGUYEN THI HOA",
+   "debit": 6600000.0,
+   "credit": 0.0,
+   "balance_after": 341334600.0,
+   "page": 5,
+   "bbox": [
+    834,
+    60,
+    853,
+    940
+   ],
+   "ref": "SHN26090704462",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0197",
+   "date": "2026-09-07",
+   "description": "LUONG NHAN VIEN T09 - PHAM THI MAI",
+   "counterparty": "PHAM THI MAI",
+   "debit": 5900000.0,
+   "credit": 0.0,
+   "balance_after": 335434600.0,
+   "page": 5,
+   "bbox": [
+    853,
+    60,
+    871,
+    940
+   ],
+   "ref": "SHN26090729791",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0198",
+   "date": "2026-09-07",
+   "description": "LUONG NHAN VIEN T09 - VO THI LAN",
+   "counterparty": "VO THI LAN",
+   "debit": 5400000.0,
+   "credit": 0.0,
+   "balance_after": 330034600.0,
+   "page": 5,
+   "bbox": [
+    871,
+    60,
+    890,
+    940
+   ],
+   "ref": "SHN26090751351",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0199",
+   "date": "2026-09-07",
+   "description": "NCC SUA DUONG - CONG TY TNHH THUC PHAM MIE",
+   "counterparty": "CONG TY TNHH THUC PHAM MIEN TRUNG",
+   "debit": 11334000.0,
+   "credit": 0.0,
+   "balance_after": 318700600.0,
+   "page": 5,
+   "bbox": [
+    890,
+    60,
+    908,
+    940
+   ],
+   "ref": "SHN26090733899",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0200",
+   "date": "2026-09-08",
+   "description": "GRAB PAYOUT GRABFOOD MERCHANT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 9171000,
+   "balance_after": 327871600.0,
+   "page": 6,
+   "bbox": [
+    135,
+    60,
+    153,
+    940
+   ],
+   "ref": "SHN26090864337",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0201",
+   "date": "2026-09-08",
+   "description": "MERCHANT SETTLEMENT POS THE",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 12216000,
+   "balance_after": 340087600.0,
+   "page": 6,
+   "bbox": [
+    153,
+    60,
+    172,
+    940
+   ],
+   "ref": "SHN26090844095",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0202",
+   "date": "2026-09-08",
+   "description": "VIETQR NHAN TIEN BAN HANG",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 10999000,
+   "balance_after": 351086600.0,
+   "page": 6,
+   "bbox": [
+    172,
+    60,
+    190,
+    940
+   ],
+   "ref": "SHN26090839796",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0203",
+   "date": "2026-09-08",
+   "description": "THANH TOAN QUANG CAO - META PLATFORMS IREL",
+   "counterparty": "META PLATFORMS IRELAND LTD",
+   "debit": 6367000.0,
+   "credit": 0.0,
+   "balance_after": 344719600.0,
+   "page": 6,
+   "bbox": [
+    190,
+    60,
+    208,
+    940
+   ],
+   "ref": "SHN26090892594",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0204",
+   "date": "2026-09-09",
+   "description": "NOP TIEN MAT TAI CN HAI CHAU",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 6793000,
+   "balance_after": 351512600.0,
+   "page": 6,
+   "bbox": [
+    208,
+    60,
+    227,
+    940
+   ],
+   "ref": "SHN26090993904",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0205",
+   "date": "2026-09-10",
+   "description": "NCC BANH TRAI CAY - CHO HAN HANG HOA",
+   "counterparty": "CHO HAN",
+   "debit": 12637000.0,
+   "credit": 0.0,
+   "balance_after": 338875600.0,
+   "page": 6,
+   "bbox": [
+    227,
+    60,
+    245,
+    940
+   ],
+   "ref": "SHN26091064917",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0206",
+   "date": "2026-09-12",
+   "description": "VIETQR NHAN TIEN BAN HANG",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 12054000,
+   "balance_after": 350929600.0,
+   "page": 6,
+   "bbox": [
+    245,
+    60,
+    264,
+    940
+   ],
+   "ref": "SHN26091255688",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0207",
+   "date": "2026-09-14",
+   "description": "VIETTEL INTERNET CAP QUANG",
+   "counterparty": "VIETTEL",
+   "debit": 495000.0,
+   "credit": 0.0,
+   "balance_after": 350434600.0,
+   "page": 6,
+   "bbox": [
+    264,
+    60,
+    282,
+    940
+   ],
+   "ref": "SHN26091421429",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0208",
+   "date": "2026-09-14",
+   "description": "NCC LY NHUA BAO BI - CONG TY TNHH BAO BI SONG",
+   "counterparty": "CONG TY TNHH BAO BI SONG HAN",
+   "debit": 13913000.0,
+   "credit": 0.0,
+   "balance_after": 336521600.0,
+   "page": 6,
+   "bbox": [
+    282,
+    60,
+    301,
+    940
+   ],
+   "ref": "SHN26091486219",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0209",
+   "date": "2026-09-15",
+   "description": "VIETQR NHAN TIEN BAN HANG",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 11127000,
+   "balance_after": 347648600.0,
+   "page": 6,
+   "bbox": [
+    301,
+    60,
+    319,
+    940
+   ],
+   "ref": "SHN26091563550",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0210",
+   "date": "2026-09-16",
+   "description": "MERCHANT SETTLEMENT POS THE",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 8622000,
+   "balance_after": 356270600.0,
+   "page": 6,
+   "bbox": [
+    319,
+    60,
+    337,
+    940
+   ],
+   "ref": "SHN26091644392",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0211",
+   "date": "2026-09-16",
+   "description": "VIETQR NHAN TIEN BAN HANG",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 14953000,
+   "balance_after": 371223600.0,
+   "page": 6,
+   "bbox": [
+    337,
+    60,
+    356,
+    940
+   ],
+   "ref": "SHN26091642615",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0212",
+   "date": "2026-09-17",
+   "description": "GRAB PAYOUT GRABFOOD MERCHANT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 7913000,
+   "balance_after": 379136600.0,
+   "page": 6,
+   "bbox": [
+    356,
+    60,
+    374,
+    940
+   ],
+   "ref": "SHN26091729344",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0213",
+   "date": "2026-09-17",
+   "description": "SHOPEE FOOD PAYOUT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 7253000,
+   "balance_after": 386389600.0,
+   "page": 6,
+   "bbox": [
+    374,
+    60,
+    393,
+    940
+   ],
+   "ref": "SHN26091744375",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0214",
+   "date": "2026-09-17",
+   "description": "NCC CA PHE HAT - CONG TY TNHH CA PHE TAY NGU",
+   "counterparty": "CONG TY TNHH CA PHE TAY NGUYEN",
+   "debit": 11532000.0,
+   "credit": 0.0,
+   "balance_after": 374857600.0,
+   "page": 6,
+   "bbox": [
+    393,
+    60,
+    411,
+    940
+   ],
+   "ref": "SHN26091738462",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0215",
+   "date": "2026-09-18",
+   "description": "CAP NUOC DA NANG TIEN NUOC",
+   "counterparty": "CTY CAP NUOC DA NANG",
+   "debit": 1685200.0,
+   "credit": 0.0,
+   "balance_after": 373172400.0,
+   "page": 6,
+   "bbox": [
+    411,
+    60,
+    429,
+    940
+   ],
+   "ref": "SHN26091832105",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0216",
+   "date": "2026-09-18",
+   "description": "EVNCPC DA NANG TIEN DIEN",
+   "counterparty": "EVN",
+   "debit": 8557900.0,
+   "credit": 0.0,
+   "balance_after": 364614500.0,
+   "page": 6,
+   "bbox": [
+    429,
+    60,
+    448,
+    940
+   ],
+   "ref": "SHN26091806770",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0217",
+   "date": "2026-09-18",
+   "description": "NCC SUA DUONG - CONG TY TNHH THUC PHAM MIE",
+   "counterparty": "CONG TY TNHH THUC PHAM MIEN TRUNG",
+   "debit": 12518000.0,
+   "credit": 0.0,
+   "balance_after": 352096500.0,
+   "page": 6,
+   "bbox": [
+    448,
+    60,
+    466,
+    940
+   ],
+   "ref": "SHN26091872859",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0218",
+   "date": "2026-09-19",
+   "description": "NOP TIEN MAT TAI CN HAI CHAU",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 7471000,
+   "balance_after": 359567500.0,
+   "page": 6,
+   "bbox": [
+    466,
+    60,
+    485,
+    940
+   ],
+   "ref": "SHN26091907499",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0219",
+   "date": "2026-09-19",
+   "description": "VIETQR NHAN TIEN BAN HANG",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 9812000,
+   "balance_after": 369379500.0,
+   "page": 6,
+   "bbox": [
+    485,
+    60,
+    503,
+    940
+   ],
+   "ref": "SHN26091973220",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0220",
+   "date": "2026-09-21",
+   "description": "MERCHANT SETTLEMENT POS THE",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 9100000,
+   "balance_after": 378479500.0,
+   "page": 6,
+   "bbox": [
+    503,
+    60,
+    521,
+    940
+   ],
+   "ref": "SHN26092120378",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0221",
+   "date": "2026-09-22",
+   "description": "VIETQR NHAN TIEN BAN HANG",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 15341000,
+   "balance_after": 393820500.0,
+   "page": 6,
+   "bbox": [
+    521,
+    60,
+    540,
+    940
+   ],
+   "ref": "SHN26092251768",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0222",
+   "date": "2026-09-23",
+   "description": "NOP TIEN MAT TAI CN HAI CHAU",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 8457000,
+   "balance_after": 402277500.0,
+   "page": 6,
+   "bbox": [
+    540,
+    60,
+    558,
+    940
+   ],
+   "ref": "SHN26092363598",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0223",
+   "date": "2026-09-25",
+   "description": "MERCHANT SETTLEMENT POS THE",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 10686000,
+   "balance_after": 412963500.0,
+   "page": 6,
+   "bbox": [
+    558,
+    60,
+    577,
+    940
+   ],
+   "ref": "SHN26092553083",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0224",
+   "date": "2026-09-25",
+   "description": "NCC BANH TRAI CAY - CHO HAN HANG HOA",
+   "counterparty": "CHO HAN",
+   "debit": 18697000.0,
+   "credit": 0.0,
+   "balance_after": 394266500.0,
+   "page": 6,
+   "bbox": [
+    577,
+    60,
+    595,
+    940
+   ],
+   "ref": "SHN26092547687",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0225",
+   "date": "2026-09-26",
+   "description": "VIETQR NHAN TIEN BAN HANG",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 13307000,
+   "balance_after": 407573500.0,
+   "page": 6,
+   "bbox": [
+    595,
+    60,
+    614,
+    940
+   ],
+   "ref": "SHN26092623161",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0226",
+   "date": "2026-09-28",
+   "description": "GRAB PAYOUT GRABFOOD MERCHANT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 10711000,
+   "balance_after": 418284500.0,
+   "page": 6,
+   "bbox": [
+    614,
+    60,
+    632,
+    940
+   ],
+   "ref": "SHN26092898889",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0227",
+   "date": "2026-09-28",
+   "description": "NCC LY NHUA BAO BI - CONG TY TNHH BAO BI SONG",
+   "counterparty": "CONG TY TNHH BAO BI SONG HAN",
+   "debit": 20415000.0,
+   "credit": 0.0,
+   "balance_after": 397869500.0,
+   "page": 6,
+   "bbox": [
+    632,
+    60,
+    650,
+    940
+   ],
+   "ref": "SHN26092819648",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0228",
+   "date": "2026-09-30",
+   "description": "VIETQR NHAN TIEN BAN HANG",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 9823000,
+   "balance_after": 407692500.0,
+   "page": 6,
+   "bbox": [
+    650,
+    60,
+    669,
+    940
+   ],
+   "ref": "SHN26093032954",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0229",
+   "date": "2026-10-01",
+   "description": "TIEN THUE NHA T10/2026 - 112 VO NGUYEN GIAP",
+   "counterparty": "THUE NHA VO NGUYEN GIAP",
+   "debit": 35000000.0,
+   "credit": 0.0,
+   "balance_after": 372692500.0,
+   "page": 6,
+   "bbox": [
+    669,
+    60,
+    687,
+    940
+   ],
+   "ref": "SHN26100120738",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0230",
+   "date": "2026-10-02",
+   "description": "VIETQR NHAN TIEN BAN HANG",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 12724000,
+   "balance_after": 385416500.0,
+   "page": 6,
+   "bbox": [
+    687,
+    60,
+    706,
+    940
+   ],
+   "ref": "SHN26100222681",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0231",
+   "date": "2026-10-02",
+   "description": "NCC CA PHE HAT - CONG TY TNHH CA PHE TAY NGU",
+   "counterparty": "CONG TY TNHH CA PHE TAY NGUYEN",
+   "debit": 14293000.0,
+   "credit": 0.0,
+   "balance_after": 371123500.0,
+   "page": 6,
+   "bbox": [
+    706,
+    60,
+    724,
+    940
+   ],
+   "ref": "SHN26100289634",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0232",
+   "date": "2026-10-04",
+   "description": "VIETQR NHAN TIEN BAN HANG",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 10590000,
+   "balance_after": 381713500.0,
+   "page": 6,
+   "bbox": [
+    724,
+    60,
+    742,
+    940
+   ],
+   "ref": "SHN26100412519",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0233",
+   "date": "2026-10-05",
+   "description": "GRAB PAYOUT GRABFOOD MERCHANT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 10332000,
+   "balance_after": 392045500.0,
+   "page": 6,
+   "bbox": [
+    742,
+    60,
+    761,
+    940
+   ],
+   "ref": "SHN26100594729",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0234",
+   "date": "2026-10-05",
+   "description": "NOP TIEN MAT TAI CN HAI CHAU",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 9001000,
+   "balance_after": 401046500.0,
+   "page": 6,
+   "bbox": [
+    761,
+    60,
+    779,
+    940
+   ],
+   "ref": "SHN26100574550",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0235",
+   "date": "2026-10-05",
+   "description": "LUONG NHAN VIEN T10 - BUI THI THU",
+   "counterparty": "BUI THI THU",
+   "debit": 4900000.0,
+   "credit": 0.0,
+   "balance_after": 396146500.0,
+   "page": 6,
+   "bbox": [
+    779,
+    60,
+    798,
+    940
+   ],
+   "ref": "SHN26100545850",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0236",
+   "date": "2026-10-05",
+   "description": "LUONG NHAN VIEN T10 - DANG MINH KHOA",
+   "counterparty": "DANG MINH KHOA",
+   "debit": 5300000.0,
+   "credit": 0.0,
+   "balance_after": 390846500.0,
+   "page": 6,
+   "bbox": [
+    798,
+    60,
+    816,
+    940
+   ],
+   "ref": "SHN26100589049",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0237",
+   "date": "2026-10-05",
+   "description": "LUONG NHAN VIEN T10 - HO VAN NAM",
+   "counterparty": "HO VAN NAM",
+   "debit": 5700000.0,
+   "credit": 0.0,
+   "balance_after": 385146500.0,
+   "page": 6,
+   "bbox": [
+    816,
+    60,
+    834,
+    940
+   ],
+   "ref": "SHN26100538048",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0238",
+   "date": "2026-10-05",
+   "description": "LUONG NHAN VIEN T10 - LE VAN TUAN",
+   "counterparty": "LE VAN TUAN",
+   "debit": 6200000.0,
+   "credit": 0.0,
+   "balance_after": 378946500.0,
+   "page": 6,
+   "bbox": [
+    834,
+    60,
+    853,
+    940
+   ],
+   "ref": "SHN26100529483",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0239",
+   "date": "2026-10-05",
+   "description": "LUONG NHAN VIEN T10 - NGUYEN THI HOA",
+   "counterparty": "NGUYEN THI HOA",
+   "debit": 6600000.0,
+   "credit": 0.0,
+   "balance_after": 372346500.0,
+   "page": 6,
+   "bbox": [
+    853,
+    60,
+    871,
+    940
+   ],
+   "ref": "SHN26100562848",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0240",
+   "date": "2026-10-05",
+   "description": "LUONG NHAN VIEN T10 - PHAM THI MAI",
+   "counterparty": "PHAM THI MAI",
+   "debit": 5900000.0,
+   "credit": 0.0,
+   "balance_after": 366446500.0,
+   "page": 6,
+   "bbox": [
+    871,
+    60,
+    890,
+    940
+   ],
+   "ref": "SHN26100514819",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0241",
+   "date": "2026-10-05",
+   "description": "LUONG NHAN VIEN T10 - VO THI LAN",
+   "counterparty": "VO THI LAN",
+   "debit": 5400000.0,
+   "credit": 0.0,
+   "balance_after": 361046500.0,
+   "page": 6,
+   "bbox": [
+    890,
+    60,
+    908,
+    940
+   ],
+   "ref": "SHN26100580532",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0242",
+   "date": "2026-10-06",
+   "description": "MERCHANT SETTLEMENT POS THE",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 13033000,
+   "balance_after": 374079500.0,
+   "page": 7,
+   "bbox": [
+    135,
+    60,
+    153,
+    940
+   ],
+   "ref": "SHN26100650077",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0243",
+   "date": "2026-10-06",
+   "description": "NCC SUA DUONG - CONG TY TNHH THUC PHAM MIE",
+   "counterparty": "CONG TY TNHH THUC PHAM MIEN TRUNG",
+   "debit": 12692000.0,
+   "credit": 0.0,
+   "balance_after": 361387500.0,
+   "page": 7,
+   "bbox": [
+    153,
+    60,
+    172,
+    940
+   ],
+   "ref": "SHN26100619445",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0244",
+   "date": "2026-10-07",
+   "description": "SHOPEE FOOD PAYOUT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 7146000,
+   "balance_after": 368533500.0,
+   "page": 7,
+   "bbox": [
+    172,
+    60,
+    190,
+    940
+   ],
+   "ref": "SHN26100776214",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0245",
+   "date": "2026-10-08",
+   "description": "MERCHANT SETTLEMENT POS THE",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 12774000,
+   "balance_after": 381307500.0,
+   "page": 7,
+   "bbox": [
+    190,
+    60,
+    208,
+    940
+   ],
+   "ref": "SHN26100872800",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0246",
+   "date": "2026-10-08",
+   "description": "THANH TOAN QUANG CAO - META PLATFORMS IREL",
+   "counterparty": "META PLATFORMS IRELAND LTD",
+   "debit": 4972700.0,
+   "credit": 0.0,
+   "balance_after": 376334800.0,
+   "page": 7,
+   "bbox": [
+    208,
+    60,
+    227,
+    940
+   ],
+   "ref": "SHN26100875502",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0247",
+   "date": "2026-10-09",
+   "description": "VIETQR NHAN TIEN BAN HANG",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 10388000,
+   "balance_after": 386722800.0,
+   "page": 7,
+   "bbox": [
+    227,
+    60,
+    245,
+    940
+   ],
+   "ref": "SHN26100956787",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0248",
+   "date": "2026-10-10",
+   "description": "VIETQR NHAN TIEN BAN HANG",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 12202000,
+   "balance_after": 398924800.0,
+   "page": 7,
+   "bbox": [
+    245,
+    60,
+    264,
+    940
+   ],
+   "ref": "SHN26101077240",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0249",
+   "date": "2026-10-12",
+   "description": "VIETTEL INTERNET CAP QUANG",
+   "counterparty": "VIETTEL",
+   "debit": 495000.0,
+   "credit": 0.0,
+   "balance_after": 398429800.0,
+   "page": 7,
+   "bbox": [
+    264,
+    60,
+    282,
+    940
+   ],
+   "ref": "SHN26101230929",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0250",
+   "date": "2026-10-12",
+   "description": "NCC BANH TRAI CAY - CHO HAN HANG HOA",
+   "counterparty": "CHO HAN",
+   "debit": 10706000.0,
+   "credit": 0.0,
+   "balance_after": 387723800.0,
+   "page": 7,
+   "bbox": [
+    282,
+    60,
+    301,
+    940
+   ],
+   "ref": "SHN26101279536",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0251",
+   "date": "2026-10-13",
+   "description": "GRAB PAYOUT GRABFOOD MERCHANT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 10410000,
+   "balance_after": 398133800.0,
+   "page": 7,
+   "bbox": [
+    301,
+    60,
+    319,
+    940
+   ],
+   "ref": "SHN26101382737",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0252",
+   "date": "2026-10-14",
+   "description": "NOP TIEN MAT TAI CN HAI CHAU",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 6079000,
+   "balance_after": 404212800.0,
+   "page": 7,
+   "bbox": [
+    319,
+    60,
+    337,
+    940
+   ],
+   "ref": "SHN26101485537",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0253",
+   "date": "2026-10-14",
+   "description": "VIETQR NHAN TIEN BAN HANG",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 10570000,
+   "balance_after": 414782800.0,
+   "page": 7,
+   "bbox": [
+    337,
+    60,
+    356,
+    940
+   ],
+   "ref": "SHN26101454321",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0254",
+   "date": "2026-10-14",
+   "description": "NCC LY NHUA BAO BI - CONG TY TNHH BAO BI SONG",
+   "counterparty": "CONG TY TNHH BAO BI SONG HAN",
+   "debit": 16506000.0,
+   "credit": 0.0,
+   "balance_after": 398276800.0,
+   "page": 7,
+   "bbox": [
+    356,
+    60,
+    374,
+    940
+   ],
+   "ref": "SHN26101424461",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0255",
+   "date": "2026-10-15",
+   "description": "MERCHANT SETTLEMENT POS THE",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 8472000,
+   "balance_after": 406748800.0,
+   "page": 7,
+   "bbox": [
+    374,
+    60,
+    393,
+    940
+   ],
+   "ref": "SHN26101506634",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0256",
+   "date": "2026-10-17",
+   "description": "VIETQR NHAN TIEN BAN HANG",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 11533000,
+   "balance_after": 418281800.0,
+   "page": 7,
+   "bbox": [
+    393,
+    60,
+    411,
+    940
+   ],
+   "ref": "SHN26101723950",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0257",
+   "date": "2026-10-19",
+   "description": "VIETQR NHAN TIEN BAN HANG",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 14464000,
+   "balance_after": 432745800.0,
+   "page": 7,
+   "bbox": [
+    411,
+    60,
+    429,
+    940
+   ],
+   "ref": "SHN26101974239",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0258",
+   "date": "2026-10-19",
+   "description": "CAP NUOC DA NANG TIEN NUOC",
+   "counterparty": "CTY CAP NUOC DA NANG",
+   "debit": 1644600.0,
+   "credit": 0.0,
+   "balance_after": 431101200.0,
+   "page": 7,
+   "bbox": [
+    429,
+    60,
+    448,
+    940
+   ],
+   "ref": "SHN26101910209",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0259",
+   "date": "2026-10-19",
+   "description": "EVNCPC DA NANG TIEN DIEN",
+   "counterparty": "EVN",
+   "debit": 9227900.0,
+   "credit": 0.0,
+   "balance_after": 421873300.0,
+   "page": 7,
+   "bbox": [
+    448,
+    60,
+    466,
+    940
+   ],
+   "ref": "SHN26101982550",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0260",
+   "date": "2026-10-19",
+   "description": "NCC CA PHE HAT - CONG TY TNHH CA PHE TAY NGU",
+   "counterparty": "CONG TY TNHH CA PHE TAY NGUYEN",
+   "debit": 16358000.0,
+   "credit": 0.0,
+   "balance_after": 405515300.0,
+   "page": 7,
+   "bbox": [
+    466,
+    60,
+    485,
+    940
+   ],
+   "ref": "SHN26101907922",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0261",
+   "date": "2026-10-20",
+   "description": "GRAB PAYOUT GRABFOOD MERCHANT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 10167000,
+   "balance_after": 415682300.0,
+   "page": 7,
+   "bbox": [
+    485,
+    60,
+    503,
+    940
+   ],
+   "ref": "SHN26102085350",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0262",
+   "date": "2026-10-20",
+   "description": "MERCHANT SETTLEMENT POS THE",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 7644000,
+   "balance_after": 423326300.0,
+   "page": 7,
+   "bbox": [
+    503,
+    60,
+    521,
+    940
+   ],
+   "ref": "SHN26102039949",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0263",
+   "date": "2026-10-20",
+   "description": "NOP THUE HO KINH DOANH QUY",
+   "counterparty": "KHO BAC NHA NUOC",
+   "debit": 15189400.0,
+   "credit": 0.0,
+   "balance_after": 408136900.0,
+   "page": 7,
+   "bbox": [
+    521,
+    60,
+    540,
+    940
+   ],
+   "ref": "SHN26102085435",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0264",
+   "date": "2026-10-22",
+   "description": "NCC SUA DUONG - CONG TY TNHH THUC PHAM MIE",
+   "counterparty": "CONG TY TNHH THUC PHAM MIEN TRUNG",
+   "debit": 13273000.0,
+   "credit": 0.0,
+   "balance_after": 394863900.0,
+   "page": 7,
+   "bbox": [
+    540,
+    60,
+    558,
+    940
+   ],
+   "ref": "SHN26102218498",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0265",
+   "date": "2026-10-23",
+   "description": "NOP TIEN MAT TAI CN HAI CHAU",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 7983000,
+   "balance_after": 402846900.0,
+   "page": 7,
+   "bbox": [
+    558,
+    60,
+    577,
+    940
+   ],
+   "ref": "SHN26102351612",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0266",
+   "date": "2026-10-23",
+   "description": "VIETQR NHAN TIEN BAN HANG",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 11234000,
+   "balance_after": 414080900.0,
+   "page": 7,
+   "bbox": [
+    577,
+    60,
+    595,
+    940
+   ],
+   "ref": "SHN26102371671",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0267",
+   "date": "2026-10-25",
+   "description": "VIETQR NHAN TIEN BAN HANG",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 11149000,
+   "balance_after": 425229900.0,
+   "page": 7,
+   "bbox": [
+    595,
+    60,
+    614,
+    940
+   ],
+   "ref": "SHN26102570390",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0268",
+   "date": "2026-10-27",
+   "description": "GRAB PAYOUT GRABFOOD MERCHANT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 9596000,
+   "balance_after": 434825900.0,
+   "page": 7,
+   "bbox": [
+    614,
+    60,
+    632,
+    940
+   ],
+   "ref": "SHN26102710773",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0269",
+   "date": "2026-10-27",
+   "description": "SHOPEE FOOD PAYOUT",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 8043000,
+   "balance_after": 442868900.0,
+   "page": 7,
+   "bbox": [
+    632,
+    60,
+    650,
+    940
+   ],
+   "ref": "SHN26102740666",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0270",
+   "date": "2026-10-27",
+   "description": "NCC BANH TRAI CAY - CHO HAN HANG HOA",
+   "counterparty": "CHO HAN",
+   "debit": 15237000.0,
+   "credit": 0.0,
+   "balance_after": 427631900.0,
+   "page": 7,
+   "bbox": [
+    650,
+    60,
+    669,
+    940
+   ],
+   "ref": "SHN26102736709",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0271",
+   "date": "2026-10-30",
+   "description": "MERCHANT SETTLEMENT POS THE",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 8708000,
+   "balance_after": 436339900.0,
+   "page": 7,
+   "bbox": [
+    669,
+    60,
+    687,
+    940
+   ],
+   "ref": "SHN26103027483",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0272",
+   "date": "2026-10-30",
+   "description": "VIETQR NHAN TIEN BAN HANG",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 11598000,
+   "balance_after": 447937900.0,
+   "page": 7,
+   "bbox": [
+    687,
+    60,
+    706,
+    940
+   ],
+   "ref": "SHN26103033421",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0273",
+   "date": "2026-10-30",
+   "description": "NCC LY NHUA BAO BI - CONG TY TNHH BAO BI SONG",
+   "counterparty": "CONG TY TNHH BAO BI SONG HAN",
+   "debit": 17387000.0,
+   "credit": 0.0,
+   "balance_after": 430550900.0,
+   "page": 7,
+   "bbox": [
+    706,
+    60,
+    724,
+    940
+   ],
+   "ref": "SHN26103056962",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0274",
+   "date": "2026-10-31",
+   "description": "NOP TIEN MAT TAI CN HAI CHAU",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 7316000,
+   "balance_after": 437866900.0,
+   "page": 7,
+   "bbox": [
+    724,
+    60,
+    742,
+    940
+   ],
+   "ref": "SHN26103192819",
+   "trap_ids": []
+  }
+ ]
+}

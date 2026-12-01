@@ -1,0 +1,114 @@
+[
+ {
+  "filename": "receipt_01.jpg",
+  "merchant": "PUREGOLD PRICE CLUB",
+  "date": "2026-06-22",
+  "receipt_number": "PU-8151",
+  "currency": "PHP",
+  "total": 9180.0,
+  "direction": "purchase",
+  "handwritten": false,
+  "paid_by_bank_transfer": true,
+  "items": [
+   {
+    "description": "Rice 25kg sack x2",
+    "amount": 2700.0
+   },
+   {
+    "description": "Canned sardines (100) x2",
+    "amount": 3780.0
+   },
+   {
+    "description": "Instant noodles (case of 72) x2",
+    "amount": 1440.0
+   },
+   {
+    "description": "Cooking oil 1L x12 x1",
+    "amount": 1260.0
+   }
+  ],
+  "total_bbox": [
+   691,
+   94,
+   734,
+   900
+  ],
+  "image_size": [
+   710,
+   928
+  ],
+  "trap_ids": []
+ },
+ {
+  "filename": "receipt_02.jpg",
+  "merchant": "SAN ROQUE TRADING",
+  "date": "2026-08-03",
+  "receipt_number": "SA-7088",
+  "currency": "PHP",
+  "total": 5060.0,
+  "direction": "purchase",
+  "handwritten": false,
+  "paid_by_bank_transfer": true,
+  "items": [
+   {
+    "description": "Coffee 3-in-1 (box 50) x1",
+    "amount": 380.0
+   },
+   {
+    "description": "Laundry soap bar (case) x3",
+    "amount": 2520.0
+   },
+   {
+    "description": "Shampoo sachet (box 144) x3",
+    "amount": 2160.0
+   }
+  ],
+  "total_bbox": [
+   654,
+   116,
+   718,
+   901
+  ],
+  "image_size": [
+   730,
+   876
+  ],
+  "trap_ids": []
+ },
+ {
+  "filename": "receipt_03.jpg",
+  "merchant": "COCA-COLA BEVERAGES PH",
+  "date": "2026-09-29",
+  "receipt_number": "CO-7420",
+  "currency": "PHP",
+  "total": 6140.0,
+  "direction": "purchase",
+  "handwritten": false,
+  "paid_by_bank_transfer": false,
+  "items": [
+   {
+    "description": "Coke 1.5L (case 12) x3",
+    "amount": 2340.0
+   },
+   {
+    "description": "Sprite 1.5L (case 12) x3",
+    "amount": 2280.0
+   },
+   {
+    "description": "Royal 1.5L (case 12) x2",
+    "amount": 1520.0
+   }
+  ],
+  "total_bbox": [
+   668,
+   96,
+   712,
+   907
+  ],
+  "image_size": [
+   706,
+   858
+  ],
+  "trap_ids": []
+ }
+]

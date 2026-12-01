@@ -1,0 +1,26 @@
+{
+ "market": "SG",
+ "record_type": "GST-free sole proprietor: income and revenue reported to IRAS (Form B, YA2026 estimate)",
+ "business_name": "Kopi & Crumb Bakehouse",
+ "registration_id": "UEN 53418827K",
+ "registered_since": "2021-08-16",
+ "currency": "SGD",
+ "periods": [
+  {
+   "period_start": "2026-04-01",
+   "period_end": "2026-06-30",
+   "declared_revenue": 120124.02,
+   "filed_on": "2026-07-20",
+   "reference": "IRAS-FB-Q2-2026-D0412"
+  },
+  {
+   "period_start": "2026-07-01",
+   "period_end": "2026-09-30",
+   "declared_revenue": 125318.03,
+   "filed_on": "2026-10-20",
+   "reference": "IRAS-FB-Q3-2026-D0587"
+  }
+ ],
+ "declared_staff": 3,
+ "note": "SYNTHETIC demo record. Consistent with the bank statement."
+}

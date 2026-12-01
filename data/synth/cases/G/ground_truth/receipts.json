@@ -1,0 +1,110 @@
+[
+ {
+  "filename": "receipt_01.jpg",
+  "merchant": "CONG TY TNHH CA PHE TAY NGUYEN",
+  "date": "2026-06-08",
+  "receipt_number": "CO-8891",
+  "currency": "VND",
+  "total": 4900000,
+  "direction": "purchase",
+  "handwritten": false,
+  "paid_by_bank_transfer": true,
+  "items": [
+   {
+    "description": "Ca phe Robusta rang xay 5kg x2",
+    "amount": 2300000
+   },
+   {
+    "description": "Ca phe Arabica rang 2kg x2",
+    "amount": 1960000
+   },
+   {
+    "description": "Ca phe Culi 2kg x1",
+    "amount": 640000
+   }
+  ],
+  "total_bbox": [
+   664,
+   95,
+   714,
+   899
+  ],
+  "image_size": [
+   712,
+   862
+  ],
+  "trap_ids": []
+ },
+ {
+  "filename": "receipt_02.jpg",
+  "merchant": "CONG TY TNHH THUC PHAM MIEN TRUNG",
+  "date": "2026-08-05",
+  "receipt_number": "CO-9437",
+  "currency": "VND",
+  "total": 7430000,
+  "direction": "purchase",
+  "handwritten": false,
+  "paid_by_bank_transfer": true,
+  "items": [
+   {
+    "description": "Sua dac Ong Tho (thung 48) x2",
+    "amount": 2640000
+   },
+   {
+    "description": "Sua tuoi 1L (thung 12) x4",
+    "amount": 1640000
+   },
+   {
+    "description": "Duong cat 50kg x3",
+    "amount": 3150000
+   }
+  ],
+  "total_bbox": [
+   666,
+   93,
+   713,
+   902
+  ],
+  "image_size": [
+   708,
+   860
+  ],
+  "trap_ids": []
+ },
+ {
+  "filename": "receipt_03.jpg",
+  "merchant": "CHO HAN HANG HOA",
+  "date": "2026-09-15",
+  "receipt_number": "CH-4514",
+  "currency": "VND",
+  "total": 2295000,
+  "direction": "purchase",
+  "handwritten": false,
+  "paid_by_bank_transfer": false,
+  "items": [
+   {
+    "description": "Cam sanh 10kg x2",
+    "amount": 520000
+   },
+   {
+    "description": "Chanh day 5kg x5",
+    "amount": 875000
+   },
+   {
+    "description": "Dua tuoi 30 trai x3",
+    "amount": 900000
+   }
+  ],
+  "total_bbox": [
+   654,
+   116,
+   718,
+   901
+  ],
+  "image_size": [
+   730,
+   876
+  ],
+  "trap_ids": []
+ }
+]

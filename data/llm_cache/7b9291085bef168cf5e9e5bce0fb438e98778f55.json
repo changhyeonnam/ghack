@@ -1,0 +1,152 @@
+{
+ "text": "{\n  \"merchant\": \"SENG HUAT PACKAGING\",\n  \"date\": \"2026-09-25\",\n  \"receipt_number\": \"SE-9552\",\n  \"currency\": \"SGD\",\n  \"total\": {\n    \"value\": 664.0,\n    \"source\": {\n      \"doc_id\": \"D04\",\n      \"page\": 1,\n      \"bbox\": {\n        \"ymin\": 665,\n        \"xmin\": 725,\n        \"ymax\": 690,\n        \"xmax\": 892\n      },\n      \"snippet\": \"SGD 664.00\"\n    }\n  },\n  \"items\": [\n    {\n      \"description\": \"Paper bag kraft (500) 5 x 38.00\",\n      \"amount\": 190.0,\n      \"source\": {\n        \"doc_id\": \"D04\",\n        \"page\": 1,\n        \"bbox\": {\n          \"ymin\": 397,\n          \"xmin\": 110,\n          \"ymax\": 464,\n          \"xmax\": 888\n        },\n        \"snippet\": \"Paper bag kraft (500)\\n 5 x 38.00 190.00\"\n      }\n    },\n    {\n      \"description\": \"Cake box 8in (100) 7 x 54.00\",\n      \"amount\": 378.0,\n      \"source\": {\n        \"doc_id\": \"D04\",\n        \"page\": 1,\n        \"bbox\": {\n          \"ymin\": 477,\n          \"xmin\": 111,\n          \"ymax\": 542,\n          \"xmax\": 888\n        },\n        \"snippet\": \"Cake box 8in (100)\\n 7 x 54.00 378.00\"\n      }\n    },\n    {\n      \"description\": \"Coffee cup 12oz (1000) 1 x 96.00\",\n      \"amount\": 96.0,\n      \"source\": {\n        \"doc_id\": \"D04\",\n        \"page\": 1,\n        \"bbox\": {\n          \"ymin\": 554,\n          \"xmin\": 113,\n          \"ymax\": 622,\n          \"xmax\": 889\n        },\n        \"snippet\": \"Coffee cup 12oz (1000)\\n 1 x 96.00 96.00\"\n      }\n    }\n  ],\n  \"payment_method\": \"cash\",\n  \"direction\": \"purchase\",\n  \"handwritten\": false\n}",
+ "parsed": {
+  "merchant": "SENG HUAT PACKAGING",
+  "date": "2026-09-25",
+  "receipt_number": "SE-9552",
+  "currency": "SGD",
+  "total": {
+   "value": 664.0,
+   "source": {
+    "doc_id": "D04",
+    "page": 1,
+    "bbox": {
+     "ymin": 665,
+     "xmin": 725,
+     "ymax": 690,
+     "xmax": 892
+    },
+    "snippet": "SGD 664.00"
+   }
+  },
+  "items": [
+   {
+    "description": "Paper bag kraft (500) 5 x 38.00",
+    "amount": 190.0,
+    "source": {
+     "doc_id": "D04",
+     "page": 1,
+     "bbox": {
+      "ymin": 397,
+      "xmin": 110,
+      "ymax": 464,
+      "xmax": 888
+     },
+     "snippet": "Paper bag kraft (500)\n 5 x 38.00 190.00"
+    }
+   },
+   {
+    "description": "Cake box 8in (100) 7 x 54.00",
+    "amount": 378.0,
+    "source": {
+     "doc_id": "D04",
+     "page": 1,
+     "bbox": {
+      "ymin": 477,
+      "xmin": 111,
+      "ymax": 542,
+      "xmax": 888
+     },
+     "snippet": "Cake box 8in (100)\n 7 x 54.00 378.00"
+    }
+   },
+   {
+    "description": "Coffee cup 12oz (1000) 1 x 96.00",
+    "amount": 96.0,
+    "source": {
+     "doc_id": "D04",
+     "page": 1,
+     "bbox": {
+      "ymin": 554,
+      "xmin": 113,
+      "ymax": 622,
+      "xmax": 889
+     },
+     "snippet": "Coffee cup 12oz (1000)\n 1 x 96.00 96.00"
+    }
+   }
+  ],
+  "payment_method": "cash",
+  "direction": "purchase",
+  "handwritten": false
+ },
+ "state": {
+  "output": {
+   "merchant": "SENG HUAT PACKAGING",
+   "date": "2026-09-25",
+   "receipt_number": "SE-9552",
+   "currency": "SGD",
+   "total": {
+    "value": 664.0,
+    "source": {
+     "doc_id": "D04",
+     "page": 1,
+     "bbox": {
+      "ymin": 665,
+      "xmin": 725,
+      "ymax": 690,
+      "xmax": 892
+     },
+     "snippet": "SGD 664.00"
+    }
+   },
+   "items": [
+    {
+     "description": "Paper bag kraft (500) 5 x 38.00",
+     "amount": 190.0,
+     "source": {
+      "doc_id": "D04",
+      "page": 1,
+      "bbox": {
+       "ymin": 397,
+       "xmin": 110,
+       "ymax": 464,
+       "xmax": 888
+      },
+      "snippet": "Paper bag kraft (500)\n 5 x 38.00 190.00"
+     }
+    },
+    {
+     "description": "Cake box 8in (100) 7 x 54.00",
+     "amount": 378.0,
+     "source": {
+      "doc_id": "D04",
+      "page": 1,
+      "bbox": {
+       "ymin": 477,
+       "xmin": 111,
+       "ymax": 542,
+       "xmax": 888
+      },
+      "snippet": "Cake box 8in (100)\n 7 x 54.00 378.00"
+     }
+    },
+    {
+     "description": "Coffee cup 12oz (1000) 1 x 96.00",
+     "amount": 96.0,
+     "source": {
+      "doc_id": "D04",
+      "page": 1,
+      "bbox": {
+       "ymin": 554,
+       "xmin": 113,
+       "ymax": 622,
+       "xmax": 889
+      },
+      "snippet": "Coffee cup 12oz (1000)\n 1 x 96.00 96.00"
+     }
+    }
+   ],
+   "payment_method": "cash",
+   "direction": "purchase",
+   "handwritten": false
+  }
+ },
+ "input_tokens": 1931,
+ "output_tokens": 666,
+ "thinking_tokens": 0,
+ "model": "gemini-3.8-flash",
+ "prompt_version": "extractor-v1.1",
+ "agent": "extractor:receipt",
+ "cached_at": "2026-12-01T13:13:45+00:00"
+}

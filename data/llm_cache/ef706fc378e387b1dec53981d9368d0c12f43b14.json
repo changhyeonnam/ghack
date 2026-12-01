@@ -1,0 +1,234 @@
+{
+ "text": "{\n  \"headline\": \"Ca phe Gio Bien demonstrates consistent operational cash flow and strong liquidity across six months of bank records, but the requested loan exceeds standard short-term capacity.\",\n  \"sections\": [\n    {\n      \"heading\": \"Business overview\",\n      \"paragraphs\": [\n        \"Ca phe Gio Bien is a small coffee shop in Vietnam offering coffee, smoothies, and baked goods. Premises photographs taken on site show operational facilities, branded signage, counter equipment, a customer seating bar, and an active point-of-sale QR code display.\",\n        \"Bank records from Ngan Hang So Song Han cover an active period spanning May through October of twenty twenty-six under the applicant's name, confirming active day-to-day trade alongside supplier invoices and marketplace receipts.\"\n      ],\n      \"figure_ids\": [\n        \"DOC.D01.opening_balance\",\n        \"DOC.D01.closing_balance\"\n      ]\n    },\n    {\n      \"heading\": \"Cash flow\",\n      \"paragraphs\": [\n        \"Across the observed statement period, the business generated average monthly business inflow of {fig:CF.avg_monthly_business_inflow} against average monthly outflow of {fig:CF.avg_monthly_outflow}, producing average monthly net cash of {fig:CF.avg_monthly_net}.\",\n        \"Monthly net cash remained positive in every single month, starting at {fig:CF.m.2026-05.net} in May, peaking at {fig:CF.m.2026-08.net} in August, and closing at {fig:CF.m.2026-10.net} in October. Account liquidity grew steadily from an opening balance of {fig:DOC.D01.opening_balance} to an ending balance of {fig:DOC.D01.closing_balance}.\"\n      ],\n      \"figure_ids\": [\n        \"CF.avg_monthly_business_inflow\",\n        \"CF.avg_monthly_outflow\",\n        \"CF.avg_monthly_net\",\n        \"CF.m.2026-05.net\",\n        \"CF.m.2026-08.net\",\n        \"CF.m.2026-10.net\",\n        \"DOC.D01.opening_balance\",\n        \"DOC.D01.closing_balance\"\n      ]\n    },\n    {\n      \"heading\": \"Revenue quality and concentration\",\n      \"paragraphs\": [\n        \"Cash inflows are highly diversified across numerous consumer retail receipts, including substantial platform payouts totaling {fig:CF.platform_payout_total} and routine cash deposits totaling {fig:CF.cash_deposit_total}. Revenue stability is exceptionally high, reflected by an inflow coefficient of variation of {fig:CF.inflow_volatility_cv}.\",\n        \"Receipts from retail QR transfers and food delivery disbursements appear consistently throughout each month without artificial month-end spikes. There is no evidence of circular round-trips or self-transfers artificially inflating receipts.\"\n      ],\n      \"figure_ids\": [\n        \"CF.platform_payout_total\",\n        \"CF.cash_deposit_total\",\n        \"CF.inflow_volatility_cv\"\n      ]\n    },\n    {\n      \"heading\": \"Obligations and leverage\",\n      \"paragraphs\": [\n        \"Fixed operating obligations are clearly structured. The business pays regular monthly premises rent of {fig:TX.T0002} at the beginning of each month, documented in entries such as {fig:TX.T0048} and {fig:TX.T0229}.\",\n        \"Payroll obligations are disbursed consistently around the fifth day of each month to recurring staff members, such as {fig:CF.recurring.1.amount} to Nguyen Thi Hoa across {fig:CF.recurring.1.occurrences} disbursements and {fig:CF.recurring.2.amount} to Le Van Tuan. No debt service transfers to financial institutions or predatory lenders are evident.\"\n      ],\n      \"figure_ids\": [\n        \"TX.T0002\",\n        \"TX.T0048\",\n        \"TX.T0229\",\n        \"CF.recurring.1.amount\",\n        \"CF.recurring.1.occurrences\",\n        \"CF.recurring.2.amount\"\n      ]\n    },\n    {\n      \"heading\": \"Document quality and coverage\",\n      \"paragraphs\": [\n        \"The submission includes complete six-month bank statements with zero missing months. Supplier invoices substantiate inventory purchases, such as coffee bean procurement of {fig:DOC.D02.total} and food supply purchases of {fig:DOC.D03.total}.\",\n        \"Two balance breaks were flagged in the automated extraction of the bank statement, which warrant routine verification against physical statement line totals, though transaction continuity and closing figures remain coherent.\"\n      ],\n      \"figure_ids\": [\n        \"CF.months_covered\",\n        \"CF.months_missing_count\",\n        \"DOC.D02.total\",\n        \"DOC.D03.total\"\n      ]\n    },\n    {\n      \"heading\": \"Recommendation\",\n      \"paragraphs\": [\n        \"The applicant demonstrates genuine business activity, sound operating margins, and regular cash accumulation. However, the requested loan amount of {fig:APP.requested_amount} exceeds the standard illustrative short-term capacity of {fig:CF.suggested_capacity}, representing a request-to-capacity multiple of {fig:CF.request_to_capacity}.\",\n        \"Approval is recommended with conditions: either sizing the loan within evidenced repayment capacity or establishing a structured amortizing schedule backed by demonstrated operating surplus.\"\n      ],\n      \"figure_ids\": [\n        \"APP.requested_amount\",\n        \"CF.suggested_capacity\",\n        \"CF.request_to_capacity\"\n      ]\n    }\n  ],\n  \"key_figure_ids\": [\n    \"CF.avg_monthly_business_inflow\",\n    \"CF.avg_monthly_net\",\n    \"DOC.D01.closing_balance\",\n    \"APP.requested_amount\",\n    \"CF.suggested_capacity\",\n    \"CF.request_to_capacity\"\n  ],\n  \"strengths\": [\n    \"Consistently positive net cash flow generated across all observed months.\",\n    \"Healthy closing bank balance providing meaningful immediate liquidity reserve.\",\n    \"Granular, stable retail customer inflows via point-of-sale QR and delivery platforms.\",\n    \"Transparent fixed overheads including documented monthly rent and routine staff payroll.\"\n  ],\n  \"concerns\": [\n    \"Requested loan amount is more than double the standard uncollateralized illustrative capacity.\",\n    \"Minor automated statement balance breaks requiring administrative verification.\",\n    \"Slight downward monthly revenue drift across the six-month observation window.\"\n  ],\n  \"recommendation\": \"approve_with_conditions\",\n  \"conditions\": [\n    \"Reduce principal loan amount to align within evidenced capacity or secure additional personal guarantee.\",\n    \"Verify bank statement line integrity regarding the automated balance break flags.\",\n    \"Establish automated direct debit repayment scheduled immediately following peak monthly net cash accumulation.\"\n  ],\n  \"rationale\": \"Ca phe Gio Bien is a verifiable, profitable micro-enterprise with strong reserve liquidity and steady customer demand. While the business cannot comfortably service the full requested facility on a short-term basis without over-leveraging its monthly net surplus, it easily supports a right-sized working capital facility.\"\n}",
+ "parsed": {
+  "headline": "Ca phe Gio Bien demonstrates consistent operational cash flow and strong liquidity across six months of bank records, but the requested loan exceeds standard short-term capacity.",
+  "sections": [
+   {
+    "heading": "Business overview",
+    "paragraphs": [
+     "Ca phe Gio Bien is a small coffee shop in Vietnam offering coffee, smoothies, and baked goods. Premises photographs taken on site show operational facilities, branded signage, counter equipment, a customer seating bar, and an active point-of-sale QR code display.",
+     "Bank records from Ngan Hang So Song Han cover an active period spanning May through October of twenty twenty-six under the applicant's name, confirming active day-to-day trade alongside supplier invoices and marketplace receipts."
+    ],
+    "figure_ids": [
+     "DOC.D01.opening_balance",
+     "DOC.D01.closing_balance"
+    ]
+   },
+   {
+    "heading": "Cash flow",
+    "paragraphs": [
+     "Across the observed statement period, the business generated average monthly business inflow of {fig:CF.avg_monthly_business_inflow} against average monthly outflow of {fig:CF.avg_monthly_outflow}, producing average monthly net cash of {fig:CF.avg_monthly_net}.",
+     "Monthly net cash remained positive in every single month, starting at {fig:CF.m.2026-05.net} in May, peaking at {fig:CF.m.2026-08.net} in August, and closing at {fig:CF.m.2026-10.net} in October. Account liquidity grew steadily from an opening balance of {fig:DOC.D01.opening_balance} to an ending balance of {fig:DOC.D01.closing_balance}."
+    ],
+    "figure_ids": [
+     "CF.avg_monthly_business_inflow",
+     "CF.avg_monthly_outflow",
+     "CF.avg_monthly_net",
+     "CF.m.2026-05.net",
+     "CF.m.2026-08.net",
+     "CF.m.2026-10.net",
+     "DOC.D01.opening_balance",
+     "DOC.D01.closing_balance"
+    ]
+   },
+   {
+    "heading": "Revenue quality and concentration",
+    "paragraphs": [
+     "Cash inflows are highly diversified across numerous consumer retail receipts, including substantial platform payouts totaling {fig:CF.platform_payout_total} and routine cash deposits totaling {fig:CF.cash_deposit_total}. Revenue stability is exceptionally high, reflected by an inflow coefficient of variation of {fig:CF.inflow_volatility_cv}.",
+     "Receipts from retail QR transfers and food delivery disbursements appear consistently throughout each month without artificial month-end spikes. There is no evidence of circular round-trips or self-transfers artificially inflating receipts."
+    ],
+    "figure_ids": [
+     "CF.platform_payout_total",
+     "CF.cash_deposit_total",
+     "CF.inflow_volatility_cv"
+    ]
+   },
+   {
+    "heading": "Obligations and leverage",
+    "paragraphs": [
+     "Fixed operating obligations are clearly structured. The business pays regular monthly premises rent of {fig:TX.T0002} at the beginning of each month, documented in entries such as {fig:TX.T0048} and {fig:TX.T0229}.",
+     "Payroll obligations are disbursed consistently around the fifth day of each month to recurring staff members, such as {fig:CF.recurring.1.amount} to Nguyen Thi Hoa across {fig:CF.recurring.1.occurrences} disbursements and {fig:CF.recurring.2.amount} to Le Van Tuan. No debt service transfers to financial institutions or predatory lenders are evident."
+    ],
+    "figure_ids": [
+     "TX.T0002",
+     "TX.T0048",
+     "TX.T0229",
+     "CF.recurring.1.amount",
+     "CF.recurring.1.occurrences",
+     "CF.recurring.2.amount"
+    ]
+   },
+   {
+    "heading": "Document quality and coverage",
+    "paragraphs": [
+     "The submission includes complete six-month bank statements with zero missing months. Supplier invoices substantiate inventory purchases, such as coffee bean procurement of {fig:DOC.D02.total} and food supply purchases of {fig:DOC.D03.total}.",
+     "Two balance breaks were flagged in the automated extraction of the bank statement, which warrant routine verification against physical statement line totals, though transaction continuity and closing figures remain coherent."
+    ],
+    "figure_ids": [
+     "CF.months_covered",
+     "CF.months_missing_count",
+     "DOC.D02.total",
+     "DOC.D03.total"
+    ]
+   },
+   {
+    "heading": "Recommendation",
+    "paragraphs": [
+     "The applicant demonstrates genuine business activity, sound operating margins, and regular cash accumulation. However, the requested loan amount of {fig:APP.requested_amount} exceeds the standard illustrative short-term capacity of {fig:CF.suggested_capacity}, representing a request-to-capacity multiple of {fig:CF.request_to_capacity}.",
+     "Approval is recommended with conditions: either sizing the loan within evidenced repayment capacity or establishing a structured amortizing schedule backed by demonstrated operating surplus."
+    ],
+    "figure_ids": [
+     "APP.requested_amount",
+     "CF.suggested_capacity",
+     "CF.request_to_capacity"
+    ]
+   }
+  ],
+  "key_figure_ids": [
+   "CF.avg_monthly_business_inflow",
+   "CF.avg_monthly_net",
+   "DOC.D01.closing_balance",
+   "APP.requested_amount",
+   "CF.suggested_capacity",
+   "CF.request_to_capacity"
+  ],
+  "strengths": [
+   "Consistently positive net cash flow generated across all observed months.",
+   "Healthy closing bank balance providing meaningful immediate liquidity reserve.",
+   "Granular, stable retail customer inflows via point-of-sale QR and delivery platforms.",
+   "Transparent fixed overheads including documented monthly rent and routine staff payroll."
+  ],
+  "concerns": [
+   "Requested loan amount is more than double the standard uncollateralized illustrative capacity.",
+   "Minor automated statement balance breaks requiring administrative verification.",
+   "Slight downward monthly revenue drift across the six-month observation window."
+  ],
+  "recommendation": "approve_with_conditions",
+  "conditions": [
+   "Reduce principal loan amount to align within evidenced capacity or secure additional personal guarantee.",
+   "Verify bank statement line integrity regarding the automated balance break flags.",
+   "Establish automated direct debit repayment scheduled immediately following peak monthly net cash accumulation."
+  ],
+  "rationale": "Ca phe Gio Bien is a verifiable, profitable micro-enterprise with strong reserve liquidity and steady customer demand. While the business cannot comfortably service the full requested facility on a short-term basis without over-leveraging its monthly net surplus, it easily supports a right-sized working capital facility."
+ },
+ "state": {
+  "output": {
+   "headline": "Ca phe Gio Bien demonstrates consistent operational cash flow and strong liquidity across six months of bank records, but the requested loan exceeds standard short-term capacity.",
+   "sections": [
+    {
+     "heading": "Business overview",
+     "paragraphs": [
+      "Ca phe Gio Bien is a small coffee shop in Vietnam offering coffee, smoothies, and baked goods. Premises photographs taken on site show operational facilities, branded signage, counter equipment, a customer seating bar, and an active point-of-sale QR code display.",
+      "Bank records from Ngan Hang So Song Han cover an active period spanning May through October of twenty twenty-six under the applicant's name, confirming active day-to-day trade alongside supplier invoices and marketplace receipts."
+     ],
+     "figure_ids": [
+      "DOC.D01.opening_balance",
+      "DOC.D01.closing_balance"
+     ]
+    },
+    {
+     "heading": "Cash flow",
+     "paragraphs": [
+      "Across the observed statement period, the business generated average monthly business inflow of {fig:CF.avg_monthly_business_inflow} against average monthly outflow of {fig:CF.avg_monthly_outflow}, producing average monthly net cash of {fig:CF.avg_monthly_net}.",
+      "Monthly net cash remained positive in every single month, starting at {fig:CF.m.2026-05.net} in May, peaking at {fig:CF.m.2026-08.net} in August, and closing at {fig:CF.m.2026-10.net} in October. Account liquidity grew steadily from an opening balance of {fig:DOC.D01.opening_balance} to an ending balance of {fig:DOC.D01.closing_balance}."
+     ],
+     "figure_ids": [
+      "CF.avg_monthly_business_inflow",
+      "CF.avg_monthly_outflow",
+      "CF.avg_monthly_net",
+      "CF.m.2026-05.net",
+      "CF.m.2026-08.net",
+      "CF.m.2026-10.net",
+      "DOC.D01.opening_balance",
+      "DOC.D01.closing_balance"
+     ]
+    },
+    {
+     "heading": "Revenue quality and concentration",
+     "paragraphs": [
+      "Cash inflows are highly diversified across numerous consumer retail receipts, including substantial platform payouts totaling {fig:CF.platform_payout_total} and routine cash deposits totaling {fig:CF.cash_deposit_total}. Revenue stability is exceptionally high, reflected by an inflow coefficient of variation of {fig:CF.inflow_volatility_cv}.",
+      "Receipts from retail QR transfers and food delivery disbursements appear consistently throughout each month without artificial month-end spikes. There is no evidence of circular round-trips or self-transfers artificially inflating receipts."
+     ],
+     "figure_ids": [
+      "CF.platform_payout_total",
+      "CF.cash_deposit_total",
+      "CF.inflow_volatility_cv"
+     ]
+    },
+    {
+     "heading": "Obligations and leverage",
+     "paragraphs": [
+      "Fixed operating obligations are clearly structured. The business pays regular monthly premises rent of {fig:TX.T0002} at the beginning of each month, documented in entries such as {fig:TX.T0048} and {fig:TX.T0229}.",
+      "Payroll obligations are disbursed consistently around the fifth day of each month to recurring staff members, such as {fig:CF.recurring.1.amount} to Nguyen Thi Hoa across {fig:CF.recurring.1.occurrences} disbursements and {fig:CF.recurring.2.amount} to Le Van Tuan. No debt service transfers to financial institutions or predatory lenders are evident."
+     ],
+     "figure_ids": [
+      "TX.T0002",
+      "TX.T0048",
+      "TX.T0229",
+      "CF.recurring.1.amount",
+      "CF.recurring.1.occurrences",
+      "CF.recurring.2.amount"
+     ]
+    },
+    {
+     "heading": "Document quality and coverage",
+     "paragraphs": [
+      "The submission includes complete six-month bank statements with zero missing months. Supplier invoices substantiate inventory purchases, such as coffee bean procurement of {fig:DOC.D02.total} and food supply purchases of {fig:DOC.D03.total}.",
+      "Two balance breaks were flagged in the automated extraction of the bank statement, which warrant routine verification against physical statement line totals, though transaction continuity and closing figures remain coherent."
+     ],
+     "figure_ids": [
+      "CF.months_covered",
+      "CF.months_missing_count",
+      "DOC.D02.total",
+      "DOC.D03.total"
+     ]
+    },
+    {
+     "heading": "Recommendation",
+     "paragraphs": [
+      "The applicant demonstrates genuine business activity, sound operating margins, and regular cash accumulation. However, the requested loan amount of {fig:APP.requested_amount} exceeds the standard illustrative short-term capacity of {fig:CF.suggested_capacity}, representing a request-to-capacity multiple of {fig:CF.request_to_capacity}.",
+      "Approval is recommended with conditions: either sizing the loan within evidenced repayment capacity or establishing a structured amortizing schedule backed by demonstrated operating surplus."
+     ],
+     "figure_ids": [
+      "APP.requested_amount",
+      "CF.suggested_capacity",
+      "CF.request_to_capacity"
+     ]
+    }
+   ],
+   "key_figure_ids": [
+    "CF.avg_monthly_business_inflow",
+    "CF.avg_monthly_net",
+    "DOC.D01.closing_balance",
+    "APP.requested_amount",
+    "CF.suggested_capacity",
+    "CF.request_to_capacity"
+   ],
+   "strengths": [
+    "Consistently positive net cash flow generated across all observed months.",
+    "Healthy closing bank balance providing meaningful immediate liquidity reserve.",
+    "Granular, stable retail customer inflows via point-of-sale QR and delivery platforms.",
+    "Transparent fixed overheads including documented monthly rent and routine staff payroll."
+   ],
+   "concerns": [
+    "Requested loan amount is more than double the standard uncollateralized illustrative capacity.",
+    "Minor automated statement balance breaks requiring administrative verification.",
+    "Slight downward monthly revenue drift across the six-month observation window."
+   ],
+   "recommendation": "approve_with_conditions",
+   "conditions": [
+    "Reduce principal loan amount to align within evidenced capacity or secure additional personal guarantee.",
+    "Verify bank statement line integrity regarding the automated balance break flags.",
+    "Establish automated direct debit repayment scheduled immediately following peak monthly net cash accumulation."
+   ],
+   "rationale": "Ca phe Gio Bien is a verifiable, profitable micro-enterprise with strong reserve liquidity and steady customer demand. While the business cannot comfortably service the full requested facility on a short-term basis without over-leveraging its monthly net surplus, it easily supports a right-sized working capital facility."
+  }
+ },
+ "input_tokens": 8603,
+ "output_tokens": 1677,
+ "thinking_tokens": 0,
+ "model": "gemini-3.8-flash",
+ "prompt_version": "analyst-v1.4",
+ "agent": "analyst",
+ "cached_at": "2026-12-01T13:22:47+00:00"
+}

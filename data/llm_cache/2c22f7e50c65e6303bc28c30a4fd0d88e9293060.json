@@ -1,0 +1,182 @@
+{
+ "text": "{\n  \"documents\": [\n    {\n      \"doc_id\": \"D01\",\n      \"doc_type\": \"bank_statement\",\n      \"language\": \"en\",\n      \"currency\": \"SGD\",\n      \"quality_flags\": [\n        \"synthetic_watermark\"\n      ],\n      \"confidence\": 0.98,\n      \"summary\": \"Straits Harbour Bank statement of account for Kopi & Crumb Bakehouse covering May to October 2026.\"\n    },\n    {\n      \"doc_id\": \"D02\",\n      \"doc_type\": \"receipt\",\n      \"language\": \"en\",\n      \"currency\": \"SGD\",\n      \"quality_flags\": [\n        \"synthetic_watermark\"\n      ],\n      \"confidence\": 0.98,\n      \"summary\": \"Invoice/receipt from Prima Flour Trading Pte Ltd billed to Kopi & Crumb Bakehouse for flour, sugar, and butter totaling SGD 1,076.10.\"\n    },\n    {\n      \"doc_id\": \"D03\",\n      \"doc_type\": \"receipt\",\n      \"language\": \"en\",\n      \"currency\": \"SGD\",\n      \"quality_flags\": [\n        \"synthetic_watermark\"\n      ],\n      \"confidence\": 0.98,\n      \"summary\": \"Invoice/receipt from Dairy Farmers Supply Pte Ltd billed to Kopi & Crumb Bakehouse for dairy supplies totaling SGD 231.80.\"\n    },\n    {\n      \"doc_id\": \"D04\",\n      \"doc_type\": \"receipt\",\n      \"language\": \"en\",\n      \"currency\": \"SGD\",\n      \"quality_flags\": [\n        \"synthetic_watermark\"\n      ],\n      \"confidence\": 0.98,\n      \"summary\": \"Invoice/receipt from Seng Huat Packaging billed to Kopi & Crumb Bakehouse for packaging materials totaling SGD 664.00.\"\n    },\n    {\n      \"doc_id\": \"D05\",\n      \"doc_type\": \"premises_photo\",\n      \"language\": \"en\",\n      \"currency\": null,\n      \"quality_flags\": [\n        \"synthetic_watermark\"\n      ],\n      \"confidence\": 0.95,\n      \"summary\": \"Exterior storefront illustration or rendering of Kopi & Crumb Bakehouse.\"\n    },\n    {\n      \"doc_id\": \"D06\",\n      \"doc_type\": \"premises_photo\",\n      \"language\": \"en\",\n      \"currency\": null,\n      \"quality_flags\": [\n        \"synthetic_watermark\"\n      ],\n      \"confidence\": 0.95,\n      \"summary\": \"Interior view illustration of Kopi & Crumb shop counter with display shelves and PayNow/SGQR code.\"\n    }\n  ],\n  \"business_name_candidates\": [\n    \"Kopi & Crumb Bakehouse\",\n    \"Kopi & Crumb\",\n    \"Prima Flour Trading Pte Ltd\",\n    \"Dairy Farmers Supply Pte Ltd\",\n    \"Seng Huat Packaging\",\n    \"Straits Harbour Bank\"\n  ],\n  \"location_candidates\": [\n    \"Tampines Central\",\n    \"Tampines St 81\",\n    \"Blk 3015 Bedok North Ave 4 #01-12\",\n    \"21 Senoko Loop\",\n    \"Blk 18 Woodlands Industrial Park\"\n  ],\n  \"notes\": \"All documents carry synthetic demo watermarks and appear to be synthetically generated illustrative records.\"\n}",
+ "parsed": {
+  "documents": [
+   {
+    "doc_id": "D01",
+    "doc_type": "bank_statement",
+    "language": "en",
+    "currency": "SGD",
+    "quality_flags": [
+     "synthetic_watermark"
+    ],
+    "confidence": 0.98,
+    "summary": "Straits Harbour Bank statement of account for Kopi & Crumb Bakehouse covering May to October 2026."
+   },
+   {
+    "doc_id": "D02",
+    "doc_type": "receipt",
+    "language": "en",
+    "currency": "SGD",
+    "quality_flags": [
+     "synthetic_watermark"
+    ],
+    "confidence": 0.98,
+    "summary": "Invoice/receipt from Prima Flour Trading Pte Ltd billed to Kopi & Crumb Bakehouse for flour, sugar, and butter totaling SGD 1,076.10."
+   },
+   {
+    "doc_id": "D03",
+    "doc_type": "receipt",
+    "language": "en",
+    "currency": "SGD",
+    "quality_flags": [
+     "synthetic_watermark"
+    ],
+    "confidence": 0.98,
+    "summary": "Invoice/receipt from Dairy Farmers Supply Pte Ltd billed to Kopi & Crumb Bakehouse for dairy supplies totaling SGD 231.80."
+   },
+   {
+    "doc_id": "D04",
+    "doc_type": "receipt",
+    "language": "en",
+    "currency": "SGD",
+    "quality_flags": [
+     "synthetic_watermark"
+    ],
+    "confidence": 0.98,
+    "summary": "Invoice/receipt from Seng Huat Packaging billed to Kopi & Crumb Bakehouse for packaging materials totaling SGD 664.00."
+   },
+   {
+    "doc_id": "D05",
+    "doc_type": "premises_photo",
+    "language": "en",
+    "currency": null,
+    "quality_flags": [
+     "synthetic_watermark"
+    ],
+    "confidence": 0.95,
+    "summary": "Exterior storefront illustration or rendering of Kopi & Crumb Bakehouse."
+   },
+   {
+    "doc_id": "D06",
+    "doc_type": "premises_photo",
+    "language": "en",
+    "currency": null,
+    "quality_flags": [
+     "synthetic_watermark"
+    ],
+    "confidence": 0.95,
+    "summary": "Interior view illustration of Kopi & Crumb shop counter with display shelves and PayNow/SGQR code."
+   }
+  ],
+  "business_name_candidates": [
+   "Kopi & Crumb Bakehouse",
+   "Kopi & Crumb",
+   "Prima Flour Trading Pte Ltd",
+   "Dairy Farmers Supply Pte Ltd",
+   "Seng Huat Packaging",
+   "Straits Harbour Bank"
+  ],
+  "location_candidates": [
+   "Tampines Central",
+   "Tampines St 81",
+   "Blk 3015 Bedok North Ave 4 #01-12",
+   "21 Senoko Loop",
+   "Blk 18 Woodlands Industrial Park"
+  ],
+  "notes": "All documents carry synthetic demo watermarks and appear to be synthetically generated illustrative records."
+ },
+ "state": {
+  "output": {
+   "documents": [
+    {
+     "doc_id": "D01",
+     "doc_type": "bank_statement",
+     "language": "en",
+     "currency": "SGD",
+     "quality_flags": [
+      "synthetic_watermark"
+     ],
+     "confidence": 0.98,
+     "summary": "Straits Harbour Bank statement of account for Kopi & Crumb Bakehouse covering May to October 2026."
+    },
+    {
+     "doc_id": "D02",
+     "doc_type": "receipt",
+     "language": "en",
+     "currency": "SGD",
+     "quality_flags": [
+      "synthetic_watermark"
+     ],
+     "confidence": 0.98,
+     "summary": "Invoice/receipt from Prima Flour Trading Pte Ltd billed to Kopi & Crumb Bakehouse for flour, sugar, and butter totaling SGD 1,076.10."
+    },
+    {
+     "doc_id": "D03",
+     "doc_type": "receipt",
+     "language": "en",
+     "currency": "SGD",
+     "quality_flags": [
+      "synthetic_watermark"
+     ],
+     "confidence": 0.98,
+     "summary": "Invoice/receipt from Dairy Farmers Supply Pte Ltd billed to Kopi & Crumb Bakehouse for dairy supplies totaling SGD 231.80."
+    },
+    {
+     "doc_id": "D04",
+     "doc_type": "receipt",
+     "language": "en",
+     "currency": "SGD",
+     "quality_flags": [
+      "synthetic_watermark"
+     ],
+     "confidence": 0.98,
+     "summary": "Invoice/receipt from Seng Huat Packaging billed to Kopi & Crumb Bakehouse for packaging materials totaling SGD 664.00."
+    },
+    {
+     "doc_id": "D05",
+     "doc_type": "premises_photo",
+     "language": "en",
+     "quality_flags": [
+      "synthetic_watermark"
+     ],
+     "confidence": 0.95,
+     "summary": "Exterior storefront illustration or rendering of Kopi & Crumb Bakehouse."
+    },
+    {
+     "doc_id": "D06",
+     "doc_type": "premises_photo",
+     "language": "en",
+     "quality_flags": [
+      "synthetic_watermark"
+     ],
+     "confidence": 0.95,
+     "summary": "Interior view illustration of Kopi & Crumb shop counter with display shelves and PayNow/SGQR code."
+    }
+   ],
+   "business_name_candidates": [
+    "Kopi & Crumb Bakehouse",
+    "Kopi & Crumb",
+    "Prima Flour Trading Pte Ltd",
+    "Dairy Farmers Supply Pte Ltd",
+    "Seng Huat Packaging",
+    "Straits Harbour Bank"
+   ],
+   "location_candidates": [
+    "Tampines Central",
+    "Tampines St 81",
+    "Blk 3015 Bedok North Ave 4 #01-12",
+    "21 Senoko Loop",
+    "Blk 18 Woodlands Industrial Park"
+   ],
+   "notes": "All documents carry synthetic demo watermarks and appear to be synthetically generated illustrative records."
+  }
+ },
+ "input_tokens": 4272,
+ "output_tokens": 820,
+ "thinking_tokens": 0,
+ "model": "gemini-3.8-flash",
+ "prompt_version": "intake-v1.0",
+ "agent": "intake",
+ "cached_at": "2026-12-01T13:13:30+00:00"
+}

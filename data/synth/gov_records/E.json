@@ -1,0 +1,26 @@
+{
+ "market": "KR",
+ "record_type": "부가가치세 신고 (매출 과세표준)",
+ "business_name": "온기식당",
+ "registration_id": "사업자등록번호 214-08-63519",
+ "registered_since": "2023-03-02",
+ "currency": "KRW",
+ "periods": [
+  {
+   "period_start": "2026-01-01",
+   "period_end": "2026-06-30",
+   "declared_revenue": 219423000.0,
+   "filed_on": "2026-07-24",
+   "reference": "HT-VAT-2026-1-55281"
+  },
+  {
+   "period_start": "2026-07-01",
+   "period_end": "2026-09-30",
+   "declared_revenue": 117242000.0,
+   "filed_on": "2026-10-23",
+   "reference": "HT-VAT-2026-2P-55302"
+  }
+ ],
+ "declared_staff": 3,
+ "note": "SYNTHETIC demo record. Consistent with the bank statement."
+}

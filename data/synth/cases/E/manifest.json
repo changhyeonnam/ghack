@@ -1,0 +1,94 @@
+{
+ "case_id": "E",
+ "name": "온기식당 (Ongi Sikdang)",
+ "business_name": "온기식당",
+ "sector": "restaurant",
+ "country": "KR",
+ "city": "Seoul (Mapo-gu)",
+ "language": "ko",
+ "currency": "KRW",
+ "requested_amount": 30000000,
+ "expected_outcome": "approve",
+ "account_holder": "박서연",
+ "bank_name": "한빛디지털은행 (synthetic)",
+ "application_date": "2026-11-10",
+ "registered_since": "2023-03-02",
+ "notes": "Strong control case: card-acquirer and delivery-app settlements, ~25% cash margin, no borrowing.",
+ "documents": [
+  {
+   "filename": "거래내역_2026-05_2026-10.pdf",
+   "doc_type": "bank_statement",
+   "pages": 7,
+   "ground_truth": "ground_truth/bank_statement.json",
+   "description": "6-month bank statement, May-Oct 2026"
+  },
+  {
+   "filename": "receipt_01.jpg",
+   "doc_type": "receipt",
+   "pages": 1,
+   "ground_truth": "ground_truth/receipts.json",
+   "description": "supplier invoice - (주)한빛푸드"
+  },
+  {
+   "filename": "receipt_02.jpg",
+   "doc_type": "receipt",
+   "pages": 1,
+   "ground_truth": "ground_truth/receipts.json",
+   "description": "supplier invoice - 망원청과"
+  },
+  {
+   "filename": "receipt_03.jpg",
+   "doc_type": "receipt",
+   "pages": 1,
+   "ground_truth": "ground_truth/receipts.json",
+   "description": "supplier invoice - (주)그린팩"
+  },
+  {
+   "filename": "premises_01.jpg",
+   "doc_type": "premises_photo",
+   "pages": 1,
+   "ground_truth": null,
+   "description": "storefront"
+  },
+  {
+   "filename": "premises_02.jpg",
+   "doc_type": "premises_photo",
+   "pages": 1,
+   "ground_truth": null,
+   "description": "interior"
+  },
+  {
+   "filename": "사업자등록증.pdf",
+   "doc_type": "other",
+   "declared_kind": "business_registration",
+   "pages": 1,
+   "ground_truth": null,
+   "description": "사업자등록증 (business registration certificate)",
+   "supporting": true
+  },
+  {
+   "filename": "부가가치세_과세표준증명.pdf",
+   "doc_type": "other",
+   "declared_kind": "tax_assessment",
+   "pages": 1,
+   "ground_truth": null,
+   "description": "부가가치세 과세표준증명 (VAT tax base certificate)",
+   "supporting": true
+  },
+  {
+   "filename": "납세증명서.pdf",
+   "doc_type": "other",
+   "declared_kind": "tax_clearance",
+   "pages": 1,
+   "ground_truth": null,
+   "description": "납세증명서 (tax payment certificate)",
+   "supporting": true
+  }
+ ],
+ "traps": [],
+ "generated_with": {
+  "generator": "data/synth/gen_extra.py",
+  "seed": 11,
+  "synthetic": true
+ }
+}

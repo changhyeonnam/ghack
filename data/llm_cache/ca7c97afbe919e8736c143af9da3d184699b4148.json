@@ -1,0 +1,152 @@
+{
+ "text": "{\n  \"merchant\": \"GROSIR PLASTIK SURYA\",\n  \"date\": \"2026-08-26\",\n  \"receipt_number\": \"GR-3743\",\n  \"currency\": \"IDR\",\n  \"total\": {\n    \"value\": 1398000,\n    \"source\": {\n      \"doc_id\": \"D03\",\n      \"page\": 1,\n      \"bbox\": {\n        \"ymin\": 673,\n        \"xmin\": 690,\n        \"ymax\": 699,\n        \"xmax\": 887\n      },\n      \"snippet\": \"IDR 1.398.000\"\n    }\n  },\n  \"items\": [\n    {\n      \"description\": \"Plastik laundry 40x60 (1 bal) 6 x 185.000\",\n      \"amount\": 1110000,\n      \"source\": {\n        \"doc_id\": \"D03\",\n        \"page\": 1,\n        \"bbox\": {\n          \"ymin\": 393,\n          \"xmin\": 110,\n          \"ymax\": 462,\n          \"xmax\": 889\n        },\n        \"snippet\": \"Plastik laundry 40x60 (1 bal)\\n6 x 185.000 1.110.000\"\n      }\n    },\n    {\n      \"description\": \"Hanger plastik (1 lusin) 3 x 36.000\",\n      \"amount\": 108000,\n      \"source\": {\n        \"doc_id\": \"D03\",\n        \"page\": 1,\n        \"bbox\": {\n          \"ymin\": 470,\n          \"xmin\": 110,\n          \"ymax\": 539,\n          \"xmax\": 889\n        },\n        \"snippet\": \"Hanger plastik (1 lusin)\\n3 x 36.000 108.000\"\n      }\n    },\n    {\n      \"description\": \"Label nota (10 pak) 4 x 45.000\",\n      \"amount\": 180000,\n      \"source\": {\n        \"doc_id\": \"D03\",\n        \"page\": 1,\n        \"bbox\": {\n          \"ymin\": 548,\n          \"xmin\": 110,\n          \"ymax\": 619,\n          \"xmax\": 889\n        },\n        \"snippet\": \"Label nota (10 pak)\\n4 x 45.000 180.000\"\n      }\n    }\n  ],\n  \"payment_method\": \"TRANSFER BANK\",\n  \"direction\": \"purchase\",\n  \"handwritten\": false\n}",
+ "parsed": {
+  "merchant": "GROSIR PLASTIK SURYA",
+  "date": "2026-08-26",
+  "receipt_number": "GR-3743",
+  "currency": "IDR",
+  "total": {
+   "value": 1398000.0,
+   "source": {
+    "doc_id": "D03",
+    "page": 1,
+    "bbox": {
+     "ymin": 673,
+     "xmin": 690,
+     "ymax": 699,
+     "xmax": 887
+    },
+    "snippet": "IDR 1.398.000"
+   }
+  },
+  "items": [
+   {
+    "description": "Plastik laundry 40x60 (1 bal) 6 x 185.000",
+    "amount": 1110000.0,
+    "source": {
+     "doc_id": "D03",
+     "page": 1,
+     "bbox": {
+      "ymin": 393,
+      "xmin": 110,
+      "ymax": 462,
+      "xmax": 889
+     },
+     "snippet": "Plastik laundry 40x60 (1 bal)\n6 x 185.000 1.110.000"
+    }
+   },
+   {
+    "description": "Hanger plastik (1 lusin) 3 x 36.000",
+    "amount": 108000.0,
+    "source": {
+     "doc_id": "D03",
+     "page": 1,
+     "bbox": {
+      "ymin": 470,
+      "xmin": 110,
+      "ymax": 539,
+      "xmax": 889
+     },
+     "snippet": "Hanger plastik (1 lusin)\n3 x 36.000 108.000"
+    }
+   },
+   {
+    "description": "Label nota (10 pak) 4 x 45.000",
+    "amount": 180000.0,
+    "source": {
+     "doc_id": "D03",
+     "page": 1,
+     "bbox": {
+      "ymin": 548,
+      "xmin": 110,
+      "ymax": 619,
+      "xmax": 889
+     },
+     "snippet": "Label nota (10 pak)\n4 x 45.000 180.000"
+    }
+   }
+  ],
+  "payment_method": "TRANSFER BANK",
+  "direction": "purchase",
+  "handwritten": false
+ },
+ "state": {
+  "output": {
+   "merchant": "GROSIR PLASTIK SURYA",
+   "date": "2026-08-26",
+   "receipt_number": "GR-3743",
+   "currency": "IDR",
+   "total": {
+    "value": 1398000.0,
+    "source": {
+     "doc_id": "D03",
+     "page": 1,
+     "bbox": {
+      "ymin": 673,
+      "xmin": 690,
+      "ymax": 699,
+      "xmax": 887
+     },
+     "snippet": "IDR 1.398.000"
+    }
+   },
+   "items": [
+    {
+     "description": "Plastik laundry 40x60 (1 bal) 6 x 185.000",
+     "amount": 1110000.0,
+     "source": {
+      "doc_id": "D03",
+      "page": 1,
+      "bbox": {
+       "ymin": 393,
+       "xmin": 110,
+       "ymax": 462,
+       "xmax": 889
+      },
+      "snippet": "Plastik laundry 40x60 (1 bal)\n6 x 185.000 1.110.000"
+     }
+    },
+    {
+     "description": "Hanger plastik (1 lusin) 3 x 36.000",
+     "amount": 108000.0,
+     "source": {
+      "doc_id": "D03",
+      "page": 1,
+      "bbox": {
+       "ymin": 470,
+       "xmin": 110,
+       "ymax": 539,
+       "xmax": 889
+      },
+      "snippet": "Hanger plastik (1 lusin)\n3 x 36.000 108.000"
+     }
+    },
+    {
+     "description": "Label nota (10 pak) 4 x 45.000",
+     "amount": 180000.0,
+     "source": {
+      "doc_id": "D03",
+      "page": 1,
+      "bbox": {
+       "ymin": 548,
+       "xmin": 110,
+       "ymax": 619,
+       "xmax": 889
+      },
+      "snippet": "Label nota (10 pak)\n4 x 45.000 180.000"
+     }
+    }
+   ],
+   "payment_method": "TRANSFER BANK",
+   "direction": "purchase",
+   "handwritten": false
+  }
+ },
+ "input_tokens": 1955,
+ "output_tokens": 690,
+ "thinking_tokens": 0,
+ "model": "gemini-3.8-flash",
+ "prompt_version": "extractor-v1.1",
+ "agent": "extractor:receipt",
+ "cached_at": "2026-12-01T13:18:33+00:00"
+}

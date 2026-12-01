@@ -1,0 +1,118 @@
+[
+ {
+  "filename": "receipt_01.jpg",
+  "merchant": "PRIMA FLOUR TRADING PTE LTD",
+  "date": "2026-06-29",
+  "receipt_number": "PR-8369",
+  "currency": "SGD",
+  "total": 1076.1,
+  "direction": "purchase",
+  "handwritten": false,
+  "paid_by_bank_transfer": true,
+  "items": [
+   {
+    "description": "Bread flour 25kg x5",
+    "amount": 192.5
+   },
+   {
+    "description": "Cake flour 25kg x6",
+    "amount": 246.0
+   },
+   {
+    "description": "Caster sugar 25kg x7",
+    "amount": 327.6
+   },
+   {
+    "description": "Butter unsalted 5kg x5",
+    "amount": 310.0
+   }
+  ],
+  "total_bbox": [
+   684,
+   111,
+   737,
+   904
+  ],
+  "image_size": [
+   722,
+   936
+  ],
+  "trap_ids": []
+ },
+ {
+  "filename": "receipt_02.jpg",
+  "merchant": "DAIRY FARMERS SUPPLY PTE LTD",
+  "date": "2026-07-17",
+  "receipt_number": "DA-8683",
+  "currency": "SGD",
+  "total": 231.8,
+  "direction": "purchase",
+  "handwritten": false,
+  "paid_by_bank_transfer": true,
+  "items": [
+   {
+    "description": "Fresh milk 2L x4",
+    "amount": 18.4
+   },
+   {
+    "description": "Whipping cream 1L x7",
+    "amount": 68.6
+   },
+   {
+    "description": "Cream cheese 2kg x3",
+    "amount": 82.5
+   },
+   {
+    "description": "Eggs 30s tray x7",
+    "amount": 62.3
+   }
+  ],
+  "total_bbox": [
+   692,
+   98,
+   734,
+   906
+  ],
+  "image_size": [
+   708,
+   926
+  ],
+  "trap_ids": []
+ },
+ {
+  "filename": "receipt_03.jpg",
+  "merchant": "SENG HUAT PACKAGING",
+  "date": "2026-09-25",
+  "receipt_number": "SE-9552",
+  "currency": "SGD",
+  "total": 664.0,
+  "direction": "purchase",
+  "handwritten": false,
+  "paid_by_bank_transfer": false,
+  "items": [
+   {
+    "description": "Paper bag kraft (500) x5",
+    "amount": 190.0
+   },
+   {
+    "description": "Cake box 8in (100) x7",
+    "amount": 378.0
+   },
+   {
+    "description": "Coffee cup 12oz (1000) x1",
+    "amount": 96.0
+   }
+  ],
+  "total_bbox": [
+   663,
+   105,
+   715,
+   904
+  ],
+  "image_size": [
+   716,
+   864
+  ],
+  "trap_ids": []
+ }
+]

@@ -46,6 +46,46 @@
     "T20"
    ],
    "manifest": "C/manifest.json"
+  },
+  {
+   "case_id": "D",
+   "name": "Kopi & Crumb Bakehouse",
+   "expected_outcome": "approve",
+   "documents": 10,
+   "traps": [],
+   "manifest": "D/manifest.json"
+  },
+  {
+   "case_id": "E",
+   "name": "온기식당 (Ongi Sikdang)",
+   "expected_outcome": "approve",
+   "documents": 9,
+   "traps": [],
+   "manifest": "E/manifest.json"
+  },
+  {
+   "case_id": "F",
+   "name": "Laundry Kilat Bersih",
+   "expected_outcome": "approve_with_conditions",
+   "documents": 8,
+   "traps": [],
+   "manifest": "F/manifest.json"
+  },
+  {
+   "case_id": "G",
+   "name": "Gio Bien Coffee",
+   "expected_outcome": "approve",
+   "documents": 8,
+   "traps": [],
+   "manifest": "G/manifest.json"
+  },
+  {
+   "case_id": "H",
+   "name": "Aling Nena's Sari-Sari Store",
+   "expected_outcome": "approve_with_conditions",
+   "documents": 9,
+   "traps": [],
+   "manifest": "H/manifest.json"
   }
  ],
  "traps_file": "../traps.json",

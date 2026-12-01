@@ -1,0 +1,122 @@
+{
+ "text": "{\n  \"merchant\": \"AGEN GAS PERTAMINA\",\n  \"date\": \"2026-09-25\",\n  \"receipt_number\": \"AG-6095\",\n  \"currency\": \"IDR\",\n  \"total\": {\n    \"value\": 3440000.0,\n    \"source\": {\n      \"doc_id\": \"D04\",\n      \"page\": 1,\n      \"bbox\": {\n        \"ymin\": 643,\n        \"xmin\": 692,\n        \"ymax\": 673,\n        \"xmax\": 894\n      },\n      \"snippet\": \"IDR 3.440.000\"\n    }\n  },\n  \"items\": [\n    {\n      \"description\": \"LPG 12kg (8 x 215.000)\",\n      \"amount\": 1720000.0,\n      \"source\": {\n        \"doc_id\": \"D04\",\n        \"page\": 1,\n        \"bbox\": {\n          \"ymin\": 425,\n          \"xmin\": 104,\n          \"ymax\": 501,\n          \"xmax\": 894\n        },\n        \"snippet\": \"LPG 12kg\\n 8 x 215.000 1.720.000\"\n      }\n    },\n    {\n      \"description\": \"LPG 50kg (2 x 860.000)\",\n      \"amount\": 1720000.0,\n      \"source\": {\n        \"doc_id\": \"D04\",\n        \"page\": 1,\n        \"bbox\": {\n          \"ymin\": 512,\n          \"xmin\": 104,\n          \"ymax\": 586,\n          \"xmax\": 894\n        },\n        \"snippet\": \"LPG 50kg\\n 2 x 860.000 1.720.000\"\n      }\n    }\n  ],\n  \"payment_method\": \"TUNAI\",\n  \"direction\": \"purchase\",\n  \"handwritten\": false\n}",
+ "parsed": {
+  "merchant": "AGEN GAS PERTAMINA",
+  "date": "2026-09-25",
+  "receipt_number": "AG-6095",
+  "currency": "IDR",
+  "total": {
+   "value": 3440000.0,
+   "source": {
+    "doc_id": "D04",
+    "page": 1,
+    "bbox": {
+     "ymin": 643,
+     "xmin": 692,
+     "ymax": 673,
+     "xmax": 894
+    },
+    "snippet": "IDR 3.440.000"
+   }
+  },
+  "items": [
+   {
+    "description": "LPG 12kg (8 x 215.000)",
+    "amount": 1720000.0,
+    "source": {
+     "doc_id": "D04",
+     "page": 1,
+     "bbox": {
+      "ymin": 425,
+      "xmin": 104,
+      "ymax": 501,
+      "xmax": 894
+     },
+     "snippet": "LPG 12kg\n 8 x 215.000 1.720.000"
+    }
+   },
+   {
+    "description": "LPG 50kg (2 x 860.000)",
+    "amount": 1720000.0,
+    "source": {
+     "doc_id": "D04",
+     "page": 1,
+     "bbox": {
+      "ymin": 512,
+      "xmin": 104,
+      "ymax": 586,
+      "xmax": 894
+     },
+     "snippet": "LPG 50kg\n 2 x 860.000 1.720.000"
+    }
+   }
+  ],
+  "payment_method": "TUNAI",
+  "direction": "purchase",
+  "handwritten": false
+ },
+ "state": {
+  "output": {
+   "merchant": "AGEN GAS PERTAMINA",
+   "date": "2026-09-25",
+   "receipt_number": "AG-6095",
+   "currency": "IDR",
+   "total": {
+    "value": 3440000.0,
+    "source": {
+     "doc_id": "D04",
+     "page": 1,
+     "bbox": {
+      "ymin": 643,
+      "xmin": 692,
+      "ymax": 673,
+      "xmax": 894
+     },
+     "snippet": "IDR 3.440.000"
+    }
+   },
+   "items": [
+    {
+     "description": "LPG 12kg (8 x 215.000)",
+     "amount": 1720000.0,
+     "source": {
+      "doc_id": "D04",
+      "page": 1,
+      "bbox": {
+       "ymin": 425,
+       "xmin": 104,
+       "ymax": 501,
+       "xmax": 894
+      },
+      "snippet": "LPG 12kg\n 8 x 215.000 1.720.000"
+     }
+    },
+    {
+     "description": "LPG 50kg (2 x 860.000)",
+     "amount": 1720000.0,
+     "source": {
+      "doc_id": "D04",
+      "page": 1,
+      "bbox": {
+       "ymin": 512,
+       "xmin": 104,
+       "ymax": 586,
+       "xmax": 894
+      },
+      "snippet": "LPG 50kg\n 2 x 860.000 1.720.000"
+     }
+    }
+   ],
+   "payment_method": "TUNAI",
+   "direction": "purchase",
+   "handwritten": false
+  }
+ },
+ "input_tokens": 1959,
+ "output_tokens": 530,
+ "thinking_tokens": 0,
+ "model": "gemini-3.8-flash",
+ "prompt_version": "extractor-v1.1",
+ "agent": "extractor:receipt",
+ "cached_at": "2026-12-01T13:18:46+00:00"
+}
