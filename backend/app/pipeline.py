@@ -516,6 +516,7 @@ class Pipeline:
                 p = Path(m["_dir"]) / "docs" / d["filename"]
                 if p.exists():
                     self.add_document(case, d["filename"], p.read_bytes())
+            self.ensure_privacy(case)  # masked from the first view; scans are stored by content, so copies are cheap
             self.repo.save_case(case)
             created.append(case.id)
         return created

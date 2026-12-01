@@ -450,6 +450,9 @@ async def upload_documents(case_id: str, request: Request, files: list[UploadFil
     for i, f in enumerate(files):
         data = await f.read()
         p.add_document(case, f.filename or "upload", data, declared_kind=declared[i] if i < len(declared) else None)
+    # Sensitive Data Protection runs at upload: the page is masked before anyone (or any model) views it
+    import asyncio
+    await asyncio.to_thread(p.ensure_privacy, case)
     for st in case.stages:  # new evidence invalidates the pipeline
         st.status = "pending"
     p.repo.save_case(case)
