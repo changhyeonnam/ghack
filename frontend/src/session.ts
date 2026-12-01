@@ -15,6 +15,7 @@ export interface AuthConfig {
   project: string | null
   api_key: string | null
   demo_login: boolean
+  email_login?: boolean
   lenders: Record<string, string>
   roles: Role[]
 }

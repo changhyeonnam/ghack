@@ -100,6 +100,8 @@ class Settings(BaseSettings):
     auth_mode: Literal["workspace", "identity_platform"] = "workspace"
     identity_api_key: Optional[str] = None  # web API key of the Identity Platform project (public by design)
     demo_login_enabled: bool = True  # one-click demo identities (custom tokens) for judges
+    # Email/password accounts; turn on only once the Email provider is enabled in Identity Platform.
+    email_login_enabled: bool = False
     media_token_ttl_s: int = 3600
 
     # --- markets / compliance ----------------------------------------------

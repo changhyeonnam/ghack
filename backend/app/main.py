@@ -297,7 +297,7 @@ def health(s: Settings = Depends(settings_dep), p: Pipeline = Depends(pipe)):
 def auth_config(s: Settings = Depends(settings_dep)):
     return {"mode": s.auth_mode, "project": s.gcp_project if s.auth_mode == "identity_platform" else None,
             "api_key": s.identity_api_key if s.auth_mode == "identity_platform" else None,
-            "demo_login": s.demo_login_enabled, "lenders": auth.DEMO_LENDERS, "roles": ["owner", "underwriter", "lender_admin"]}
+            "demo_login": s.demo_login_enabled, "email_login": s.email_login_enabled, "lenders": auth.DEMO_LENDERS, "roles": ["owner", "underwriter", "lender_admin"]}
 
 
 @app.post("/api/auth/demo-login")

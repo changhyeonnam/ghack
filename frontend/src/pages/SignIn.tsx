@@ -17,7 +17,7 @@ type Side = 'owner' | 'lender'
 export default function SignIn() {
   const cfg = authConfig()
   const workspace = !cfg || cfg.mode === 'workspace'
-  const accounts = !workspace && !!cfg?.api_key
+  const accounts = !workspace && !!cfg?.api_key && !!cfg?.email_login
   const navigate = useNavigate()
   const [theme, toggleTheme] = useTheme()
   const [side, setSide] = useState<Side>('owner')
@@ -205,7 +205,7 @@ export default function SignIn() {
               {busy === 'form' ? <Spinner small /> : null}
               {signUp && side === 'owner' ? 'Create account' : 'Sign in'}
             </button>
-            {!accounts ? <p className="auth-off">Accounts are switched off in this local build. Use the demo account below.</p> : null}
+            {!accounts ? <p className="auth-off">Email accounts are not open in this demo. Use the demo account below.</p> : null}
             {accounts && side === 'owner' ? (
               <button type="button" className="auth-link" onClick={() => setSignUp((v) => !v)}>
                 {signUp ? 'I already have an account' : 'New here? Create an owner account'}
