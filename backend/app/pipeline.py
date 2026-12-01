@@ -186,7 +186,7 @@ class Pipeline:
         # Content-addressed: identical files (every browser's copy of a demo case) share one stored blob, and the page
         # count / perceptual hashes are computed once per process.
         path = f"docs/{sha}/{Path(filename).name}"
-        pages, hashes = _doc_facts(sha, data, mime)
+        pages, hashes = self._doc_facts_stored(sha, data, mime)
         if pages > self.settings.max_pages_per_document:
             raise PipelineError(f"{filename} has {pages} pages; the limit is {self.settings.max_pages_per_document}")
         if not self.repo.has_blob(path):
@@ -197,6 +197,21 @@ class Pipeline:
         case.status = "documents_uploaded" if case.status == "draft" else case.status
         case.updated_at = utcnow_iso()
         return meta
+
+    def _doc_facts_stored(self, sha: str, data: bytes, mime: str) -> tuple[int, tuple[str, ...]]:
+        """Page count and perceptual hashes, stored by content so a cold instance does not re-render every demo page
+        (seeding the demo copies on a fresh Cloud Run instance took ~50 s without this)."""
+        key = f"facts/{sha}.json"
+        raw = self.repo.get_blob(key)
+        if raw:
+            try:
+                d = json.loads(raw)
+                return int(d["pages"]), tuple(d["hashes"])
+            except (ValueError, KeyError):
+                pass
+        pages, hashes = _doc_facts(sha, data, mime)
+        self.repo.put_blob(key, json.dumps({"pages": pages, "hashes": list(hashes)}).encode(), "application/json")
+        return pages, hashes
 
     def remove_document(self, case: Case, doc_id: str) -> None:
         case.documents = [d for d in case.documents if d.doc_id != doc_id]
@@ -455,7 +470,8 @@ class Pipeline:
     def own_cases(self, workspace: Optional[str]) -> list[Case]:
         return [c for c in self.repo.list_cases() if c.workspace == workspace]
 
-    def seed_demo_cases(self, force: bool = False, workspace: Optional[str] = None, owner_uid: Optional[str] = None) -> list[str]:
+    def seed_demo_cases(self, force: bool = False, workspace: Optional[str] = None, owner_uid: Optional[str] = None,
+                        lender: str = "bank-a") -> list[str]:
         """Demo cases per workspace, so one judge signing case B does not lock it for the next. LLM cache keys do not
         include the case id, so a workspace's copies replay the cached run at no Gemini cost."""
         self.ground_truth().refresh()
@@ -471,7 +487,9 @@ class Pipeline:
                         pass
             self.repo.save_global("past_case_index", {"items": past})
         created: list[str] = []
-        existing = {next((t for t in c.tags if t.startswith("synthetic:")), None): c for c in self.own_cases(workspace) if c.is_demo}
+        # one set per browser and lender tenant: Bank B must not be handed Bank A's copies it is not allowed to read
+        existing = {next((t for t in c.tags if t.startswith("synthetic:")), None): c for c in self.own_cases(workspace)
+                    if c.is_demo and (c.lender or "bank-a") == lender}
         for sid, m in manifests.items():
             tag = f"synthetic:{sid}"
             if tag in existing and not force:
@@ -481,7 +499,7 @@ class Pipeline:
                 self.repo.delete_case(existing[tag].id)
             lang = str(m.get("language", "en")).replace("+", "/").split("/")[0].strip() or "en"
             body = CaseCreate(name=m["name"], business_name=m["business_name"], sector=m.get("sector", ""), country=m.get("country", ""), language=lang,
-                              currency=m.get("currency", "USD"), requested_amount=m.get("requested_amount"), lender="bank-a",
+                              currency=m.get("currency", "USD"), requested_amount=m.get("requested_amount"), lender=lender,
                               consent_purposes=["assessment", "credit_bureau"])
             case = self.create_case(body, is_demo=True, tags=["synthetic", tag], expected=m.get("expected_outcome"), workspace=workspace,
                                     owner_uid=owner_uid)

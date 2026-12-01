@@ -761,7 +761,8 @@ def seed(force: bool = False, x_admin_token: Optional[str] = Header(default=None
         raise HTTPException(403, "admin token required")
     if who.mode == "identity_platform" and who.workspace is None:
         raise HTTPException(403, "demo cases are for demo identities")
-    return {"cases": p.seed_demo_cases(force=force, workspace=who.workspace,
+    lender = who.lender if who.is_lender_staff and who.lender else "bank-a"
+    return {"cases": p.seed_demo_cases(force=force, workspace=who.workspace, lender=lender,
                                        owner_uid=auth.demo_uid("owner", None, who.workspace) if who.mode == "identity_platform" and who.workspace else None)}
 
 

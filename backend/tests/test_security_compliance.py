@@ -342,3 +342,13 @@ def test_singapore_paynow_and_seasonal_note():
     assert any(f.reason == "self_transfer" for f in cf.flagged)
     ctx = market_context([ex], cf, pack)
     assert any("Chinese New Year 2026" in n for n in ctx["notes"])
+
+
+def test_each_lender_tenant_gets_its_own_demo_copies(client):  # noqa: F811
+    a = {"X-LedgerLens-Workspace": "tenant-ws-000001", "X-LedgerLens-Lender": "bank-a"}
+    b = {"X-LedgerLens-Workspace": "tenant-ws-000001", "X-LedgerLens-Lender": "bank-b"}
+    ca = client.post("/api/demo/seed", headers=a).json()["cases"]
+    cb = client.post("/api/demo/seed", headers=b).json()["cases"]
+    assert len(ca) == 3 and len(cb) == 3 and not set(ca) & set(cb)
+    assert set(client.post("/api/demo/seed", headers=b).json()["cases"]) == set(cb)
+    assert {client.get(f"/api/cases/{i}", headers=b).json()["lender"] for i in cb} == {"bank-b"}
