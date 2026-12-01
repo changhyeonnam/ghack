@@ -7,6 +7,7 @@ the source references of the rows it was computed from. The Analyst may only cit
 from __future__ import annotations
 
 import re
+from dataclasses import dataclass
 import statistics
 import unicodedata
 from collections import defaultdict
@@ -39,11 +40,48 @@ def _norm(s: Optional[str]) -> str:
         return ""
     s = unicodedata.normalize("NFKD", s)
     s = "".join(ch for ch in s if not unicodedata.combining(ch))
-    return re.sub(r"\s+", " ", s.upper()).strip()
+    # NFKD splits Hangul syllables into jamo; recompose so Korean names and keywords survive tokenising
+    return re.sub(r"\s+", " ", unicodedata.normalize("NFC", s).upper()).strip()
+
+
+_HANGUL = re.compile(r"[\uAC00-\uD7A3]")
 
 
 def _tokens(s: Optional[str]) -> set[str]:
-    return {t for t in re.split(r"[^A-Z0-9]+", _norm(s)) if len(t) >= 3 and t not in STOP_TOKENS}
+    # Latin tokens need 3+ characters; Korean names are usually 2-3 syllables ("김민수", "이준")
+    return {t for t in re.split(r"[^A-Z0-9\uAC00-\uD7A3]+", _norm(s))
+            if (len(t) >= 2 if _HANGUL.search(t) else len(t) >= 3) and t not in STOP_TOKENS}
+
+
+@dataclass
+class MarketPatterns:
+    """Market-specific statement vocabulary from the rule pack; extends (never replaces) the built-in patterns."""
+
+    platform: Optional[re.Pattern] = None
+    sales_settlement: Optional[re.Pattern] = None
+    cash_deposit: Optional[re.Pattern] = None
+    transfer: Optional[re.Pattern] = None
+    lender: Optional[re.Pattern] = None
+    non_person: Optional[re.Pattern] = None
+
+    @classmethod
+    def from_lists(cls, d: dict[str, list[str]]) -> "MarketPatterns":
+        def comp(words: list[str]) -> Optional[re.Pattern]:
+            parts = []
+            for w in words:
+                n = re.escape(_norm(w))
+                # ASCII terms must stand alone ("CK", "KT", "FAST"); Korean terms match inside compounds ("배민정산")
+                parts.append(n if _HANGUL.search(w) else rf"(?<![A-Z0-9]){n}(?![A-Z0-9])")
+            return re.compile("|".join(parts)) if parts else None
+        return cls(**{k: comp(d.get(k, [])) for k in ("platform", "sales_settlement", "cash_deposit", "transfer", "lender", "non_person")})
+
+    def hit(self, kind: str, text: str) -> bool:
+        rx = getattr(self, kind)
+        return bool(rx and rx.search(_norm(text)))
+
+
+def _is(kind: str, base: Optional[re.Pattern], text: str, mp: Optional[MarketPatterns]) -> bool:
+    return bool(base and base.search(text)) or bool(mp and mp.hit(kind, text))
 
 
 def _month(d: str) -> str:
@@ -135,7 +173,7 @@ def recompute_balances(extractions: Iterable[DocumentExtraction], tolerance_rati
 # ---------------------------------------------------------------------------
 # Classification
 # ---------------------------------------------------------------------------
-def classify_rows(rows: list[Row], holder_names: list[str]) -> None:
+def classify_rows(rows: list[Row], holder_names: list[str], mp: Optional[MarketPatterns] = None) -> None:
     # A self-transfer needs every name token of one holder ("NGUYEN THI LINH"), not just a shared family name:
     # "NGUYEN THI HOA" is a different person.
     holder_sets = [t for t in (_tokens(n) for n in holder_names) if t]
@@ -143,16 +181,16 @@ def classify_rows(rows: list[Row], holder_names: list[str]) -> None:
     by_cp_amount: dict[tuple[str, float], list[Row]] = defaultdict(list)
     for r in rows:
         text = f"{r.tx.description} {r.tx.counterparty or ''}"
-        if PLATFORM_RE.search(text) and (PAYOUT_RE.search(text) or r.tx.credit > 0):
+        if _is("platform", PLATFORM_RE, text, mp) and (PAYOUT_RE.search(text) or r.tx.credit > 0):
             if r.tx.credit > 0:
                 r.tags.add("platform_payout")
-        if CASH_DEPOSIT_RE.search(text) and r.tx.credit > 0:
+        if _is("cash_deposit", CASH_DEPOSIT_RE, text, mp) and r.tx.credit > 0:
             r.tags.add("cash_deposit")
-        if SALES_SETTLEMENT_RE.search(text) and r.tx.credit > 0:
+        if _is("sales_settlement", SALES_SETTLEMENT_RE, text, mp) and r.tx.credit > 0:
             r.tags.add("sales_settlement")
-        if LENDER_RE.search(text) and r.tx.debit > 0:
+        if _is("lender", LENDER_RE, text, mp) and r.tx.debit > 0:
             r.tags.add("lender")
-        cp_tokens = _tokens(r.tx.counterparty) or (_tokens(text) if TRANSFER_WORDS_RE.search(text) else set())
+        cp_tokens = _tokens(r.tx.counterparty) or (_tokens(text) if _is("transfer", TRANSFER_WORDS_RE, text, mp) else set())
         if r.tx.credit > 0 and any(hs <= cp_tokens for hs in holder_sets):
             r.tags.add("self_transfer")
         key_cp = " ".join(sorted(cp_tokens)) if cp_tokens else _norm(r.tx.description)
@@ -180,7 +218,7 @@ def classify_rows(rows: list[Row], holder_names: list[str]) -> None:
                 r.tags.add("large_one_off")
 
 
-def detect_recurring(rows: list[Row]) -> list[RecurringTransfer]:
+def detect_recurring(rows: list[Row], mp: Optional[MarketPatterns] = None) -> list[RecurringTransfer]:
     groups: dict[tuple[str, float], list[Row]] = defaultdict(list)
     for r in rows:
         if r.tx.debit <= 0 or not r.d:
@@ -204,8 +242,9 @@ def detect_recurring(rows: list[Row]) -> list[RecurringTransfer]:
         if not (monthly or weekly):
             continue
         text = " ".join(f"{r.tx.description} {r.tx.counterparty or ''}" for r in grp[:3])
-        is_lender = bool(LENDER_RE.search(text))
-        person_like = bool(re.search(r"\b(TRANSFER TO|CHUYEN DEN|TRF KE|GCASH TRANSFER TO)\b", text, re.I)) and not re.search(
+        is_lender = _is("lender", LENDER_RE, text, mp)
+        person_like = (bool(re.search(r"\b(TRANSFER TO|CHUYEN DEN|TRF KE|GCASH TRANSFER TO)\b", text, re.I)) or bool(mp and mp.hit("transfer", text))) \
+            and not (mp and mp.hit("non_person", text)) and not re.search(
             r"(PLN|PDAM|LISTRIK|ELECTRIC|WATER|INTERNET|TELKOM|SEWA|RENT|THUE|UPAH|GAJI|SALARY|LUONG|MERALCO|MAYNILAD|GLOBE|SMART|PLDT|WIFI|VIETTEL|FPT|EVN|SUPPLIER|GROSIR)", text, re.I)
         likely = is_lender or (weekly and person_like)
         label = grp[0].tx.counterparty or grp[0].tx.description
@@ -266,10 +305,11 @@ def ledger_summary_pages(extractions: Iterable[DocumentExtraction], tolerance: f
 
 
 def compute_cashflow(extractions: list[DocumentExtraction], currency: str, holder_names: list[str],
-                     requested_amount: Optional[float] = None) -> CashflowSummary:
+                     requested_amount: Optional[float] = None, patterns: Optional[dict[str, list[str]]] = None) -> CashflowSummary:
+    mp = MarketPatterns.from_lists(patterns) if patterns else None
     rows = flatten_transactions(extractions)
-    classify_rows(rows, holder_names)
-    recurring = detect_recurring(rows)
+    classify_rows(rows, holder_names, mp)
+    recurring = detect_recurring(rows, mp)
     balance_checks = recompute_balances(extractions)
 
     # period from statements

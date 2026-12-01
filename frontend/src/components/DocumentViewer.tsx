@@ -11,6 +11,9 @@ export function DocumentViewer() {
   const viewer = useViewer()
   const { documents, selection, caseId } = viewer
   const [zoom, setZoom] = useState<Zoom>('fit')
+  // Pages are shown with personal data blacked out; the original is one click away for the applicant and the lender
+  // (every original view is written to the audit trail).
+  const [view, setView] = useState<'redacted' | 'original'>('redacted')
   // Load state is derived from which src finished loading, so a cached image whose `load` event fires before any
   // effect runs can never be reset back to "loading".
   const [loadedSrc, setLoadedSrc] = useState<string | null>(null)
@@ -22,7 +25,9 @@ export function DocumentViewer() {
   const page = selection?.page ?? 1
   const pages = doc?.pages ?? 1
 
-  const src = doc ? documentPageUrl(caseId, doc.doc_id, page, zoom === 'actual' ? 2 : 1) : null
+  const src = doc ? documentPageUrl(caseId, doc.doc_id, page, zoom === 'actual' ? 2 : 1, view) : null
+  const masked = doc?.privacy ? doc.privacy.boxes.filter((b) => b.page === page).length : 0
+  const maskedTotal = doc?.privacy?.boxes.length ?? 0
 
   const imgState: 'loading' | 'ok' | 'error' = src && loadedSrc === src ? 'ok' : src && errorSrc === src ? 'error' : 'loading'
   const imgRef = (el: HTMLImageElement | null) => {
@@ -128,8 +133,22 @@ export function DocumentViewer() {
               100%
             </button>
           </div>
+          {doc && maskedTotal > 0 ? (
+            <div className="segmented segmented-sm" role="group" aria-label="Personal data">
+              <button
+                className={`segment${view === 'redacted' ? ' active' : ''}`}
+                onClick={() => setView('redacted')}
+                title={`${masked} region${masked === 1 ? '' : 's'} masked on this page by Sensitive Data Protection`}
+              >
+                <Icon name="eye-off" size={12} /> Masked{masked ? ` ${masked}` : ''}
+              </button>
+              <button className={`segment${view === 'original' ? ' active' : ''}`} onClick={() => setView('original')} title="Show the original page (audited)">
+                Original
+              </button>
+            </div>
+          ) : null}
           {doc ? (
-            <a className="icon-btn tip tip-left" data-tip="Open original file" href={documentFileUrl(caseId, doc.doc_id)} target="_blank" rel="noreferrer" aria-label="Open original file">
+            <a className="icon-btn tip tip-left" data-tip="Open original file (audited)" href={documentFileUrl(caseId, doc.doc_id)} target="_blank" rel="noreferrer" aria-label="Open original file">
               <Icon name="external" />
             </a>
           ) : null}
@@ -230,7 +249,7 @@ export function DocumentViewer() {
                 aria-label={`Page ${p}${hasRef ? ', has evidence' : ''}`}
                 aria-current={p === page ? 'page' : undefined}
               >
-                <img src={documentPageUrl(caseId, doc.doc_id, p, 1)} alt="" loading="lazy" draggable={false} />
+                <img src={documentPageUrl(caseId, doc.doc_id, p, 1, view)} alt="" loading="lazy" draggable={false} />
                 <span className="thumb-num mono">{p}</span>
                 {hasRef ? <span className="thumb-ref" aria-hidden="true" /> : null}
               </button>

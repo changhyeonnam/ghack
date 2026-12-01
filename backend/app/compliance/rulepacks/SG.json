@@ -1,0 +1,369 @@
+{
+  "market": "SG",
+  "name": "Singapore",
+  "version": "2026.11.1",
+  "effective_from": "2026-11-01",
+  "currency": "SGD",
+  "languages": [
+    "en",
+    "zh",
+    "ms",
+    "ta"
+  ],
+  "locale": {
+    "thousands": ",",
+    "decimal": ".",
+    "date_order": "DMY",
+    "minor_units": 2,
+    "currency_symbols": [
+      "S$",
+      "SGD",
+      "$"
+    ]
+  },
+  "sources": [
+    {
+      "party": "government",
+      "title": "Enterprise Singapore - Enterprise Financing Scheme (EFS) SME Working Capital Loan eligibility",
+      "url": "https://www.enterprisesg.gov.sg/financial-support/enterprise-financing-scheme---sme-working-capital"
+    },
+    {
+      "party": "government",
+      "title": "ACRA - Unique Entity Number (UEN) and BizFile+",
+      "url": "https://www.uen.gov.sg/"
+    },
+    {
+      "party": "government",
+      "title": "IRAS - Notice of Assessment (NOA)",
+      "url": "https://www.iras.gov.sg/"
+    },
+    {
+      "party": "lender",
+      "title": "DBS / OCBC / UOB published SME loan document checklists",
+      "url": "https://www.dbs.com.sg/sme/business-banking/loans"
+    },
+    {
+      "party": "regulator",
+      "title": "PDPC - Personal Data Protection Act 2012 and Advisory Guidelines on NRIC numbers",
+      "url": "https://www.pdpc.gov.sg/"
+    },
+    {
+      "party": "regulator",
+      "title": "MAS - Technology Risk Management Guidelines; FEAT principles",
+      "url": "https://www.mas.gov.sg/"
+    }
+  ],
+  "requirements": [
+    {
+      "id": "SG-GOV-01",
+      "party": "government",
+      "title": "Registered with ACRA and holds a UEN",
+      "detail": "ACRA BizFile+ business profile (or UEN certificate) for the applicant entity.",
+      "check": "document",
+      "params": {
+        "kinds": [
+          "business_registration"
+        ]
+      },
+      "severity": "blocking",
+      "owner_hint": "Download your BizFile+ business profile from ACRA and upload the PDF."
+    },
+    {
+      "id": "SG-GOV-02",
+      "party": "government",
+      "title": "EFS: at least 30% local shareholding",
+      "detail": "Enterprise Singapore EFS criterion: Singapore citizens or permanent residents hold at least 30% of the group's shares. Shown on the ACRA business profile.",
+      "check": "attestation",
+      "params": {
+        "evidence_kinds": [
+          "business_registration"
+        ]
+      },
+      "severity": "blocking",
+      "applies_to": [
+        "efs"
+      ],
+      "owner_hint": "The shareholder section of your ACRA business profile shows this."
+    },
+    {
+      "id": "SG-GOV-03",
+      "party": "government",
+      "title": "EFS: group revenue up to S$100m or no more than 200 employees",
+      "detail": "Enterprise Singapore EFS size test, applied at group level.",
+      "check": "attestation",
+      "params": {
+        "evidence_kinds": [
+          "financial_statement",
+          "tax_assessment"
+        ]
+      },
+      "severity": "blocking",
+      "applies_to": [
+        "efs"
+      ],
+      "owner_hint": "Your latest financial statements or NOA show group revenue."
+    },
+    {
+      "id": "SG-GOV-04",
+      "party": "government",
+      "title": "Latest Notice of Assessment (IRAS)",
+      "detail": "Latest NOA for the company (and directors, where the lender asks).",
+      "check": "document",
+      "params": {
+        "kinds": [
+          "tax_assessment"
+        ]
+      },
+      "severity": "required",
+      "owner_hint": "Download the NOA from myTax Portal."
+    },
+    {
+      "id": "SG-LND-01",
+      "party": "lender",
+      "title": "Latest 6 months of bank statements",
+      "detail": "Consecutive months, the most recent ending no more than 45 days before the application.",
+      "check": "statement_months",
+      "params": {
+        "min_months": 6,
+        "max_age_days": 45
+      },
+      "severity": "blocking",
+      "owner_hint": "Export the last 6 months from your business banking app as PDF."
+    },
+    {
+      "id": "SG-LND-02",
+      "party": "lender",
+      "title": "2 years of financial statements",
+      "detail": "Audited statements for companies that require an audit; otherwise management accounts.",
+      "check": "document_count",
+      "params": {
+        "kinds": [
+          "financial_statement"
+        ],
+        "min_count": 2
+      },
+      "severity": "required",
+      "owner_hint": "Upload the last two years of financial statements."
+    },
+    {
+      "id": "SG-LND-03",
+      "party": "lender",
+      "title": "Minimum operating history",
+      "detail": "Months of trading evidenced by documents. Each bank sets its own minimum in its credit policy.",
+      "check": "operating_history",
+      "params": {
+        "min_months": 12
+      },
+      "severity": "required",
+      "owner_hint": "Older statements or the ACRA registration date prove how long you have traded."
+    },
+    {
+      "id": "SG-LND-04",
+      "party": "lender",
+      "title": "Consent for credit bureau check",
+      "detail": "Consent to obtain a Credit Bureau Singapore report for the business and guarantors.",
+      "check": "consent",
+      "params": {
+        "purpose": "credit_bureau"
+      },
+      "severity": "required"
+    },
+    {
+      "id": "SG-BIZ-01",
+      "party": "business",
+      "title": "Marketplace and payment-gateway payouts reconcile to bank credits",
+      "detail": "Shopee, Lazada, Grab and payment-gateway settlements must match credits on the statement; otherwise the same sale can be counted twice.",
+      "check": "reconciliation",
+      "params": {
+        "kind": "payout"
+      },
+      "severity": "advisory"
+    },
+    {
+      "id": "SG-BIZ-02",
+      "party": "business",
+      "title": "PayNow and cash receipts traceable to deposits",
+      "detail": "Cash sales recorded in ledgers or receipts should appear as deposits.",
+      "check": "reconciliation",
+      "params": {
+        "kind": "cash"
+      },
+      "severity": "advisory"
+    }
+  ],
+  "reconciliation": {
+    "marketplaces": [
+      "Shopee",
+      "Lazada",
+      "Grab",
+      "Foodpanda",
+      "Amazon"
+    ],
+    "ewallets": [
+      "PayNow",
+      "GrabPay",
+      "ShopeePay",
+      "PayLah!"
+    ],
+    "cash_on_delivery": false
+  },
+  "evidence_kinds": {
+    "business_registration": [
+      "acra",
+      "bizfile",
+      "business profile",
+      "unique entity number",
+      "uen",
+      "certificate of incorporation"
+    ],
+    "tax_assessment": [
+      "notice of assessment",
+      "iras",
+      "noa",
+      "year of assessment"
+    ],
+    "financial_statement": [
+      "financial statements",
+      "statement of financial position",
+      "balance sheet",
+      "profit and loss",
+      "income statement",
+      "management accounts"
+    ],
+    "tax_registration": [
+      "gst registration",
+      "gst reg"
+    ]
+  },
+  "privacy": {
+    "law": "Personal Data Protection Act 2012 (PDPA)",
+    "regulator": "Personal Data Protection Commission (PDPC)",
+    "sector_rules": [
+      "MAS Technology Risk Management Guidelines",
+      "MAS Notice 626 record keeping",
+      "MAS FEAT principles for AI in financial services"
+    ],
+    "consent_text": "I consent to LedgerLens and the lender collecting, using and disclosing the personal data in these documents to assess my business financing application, as described in the PDPA notice. I can withdraw consent at any time.",
+    "consent_purposes": [
+      "assessment",
+      "credit_bureau"
+    ],
+    "breach_notification": "Notify PDPC within 3 calendar days of assessing that a breach is notifiable.",
+    "cross_border": "Transfer Limitation Obligation: overseas processors must provide comparable protection (contract or binding corporate rules).",
+    "identifiers_redact": [
+      "SINGAPORE_NATIONAL_REGISTRATION_ID_NUMBER",
+      "SINGAPORE_PASSPORT",
+      "BANK_ACCOUNT",
+      "PHONE_NUMBER",
+      "EMAIL_ADDRESS",
+      "CREDIT_CARD_NUMBER"
+    ],
+    "identifiers_keep": [
+      "UEN"
+    ],
+    "identifier_note": "PDPC NRIC guidelines: full NRIC numbers are masked everywhere except where the law requires them. UEN is a public business identifier and stays visible.",
+    "retention": {
+      "declined_days": 180,
+      "withdrawn_days": 30,
+      "approved_days": 1825,
+      "basis": "PDPA Retention Limitation Obligation; MAS Notice 626 keeps customer records 5 years after the relationship ends."
+    },
+    "letter_notice": {
+      "en": "You may ask the lender which factors led to this decision and request access to or correction of your personal data under the PDPA. If you are not satisfied, you may contact the PDPC (www.pdpc.gov.sg)."
+    }
+  },
+  "statement_patterns": {
+    "platform": [
+      "SHOPEE",
+      "LAZADA",
+      "GRAB",
+      "FOODPANDA",
+      "DELIVEROO",
+      "AMAZON",
+      "QOO10",
+      "CAROUSELL",
+      "TIKTOK SHOP"
+    ],
+    "sales_settlement": [
+      "NETS",
+      "SGQR",
+      "PAYNOW QR",
+      "STRIPE",
+      "ADYEN",
+      "2C2P",
+      "HITPAY",
+      "CARD SETTLEMENT",
+      "MERCHANT SETTLEMENT",
+      "VISA SETTLEMENT",
+      "MASTERCARD SETTLEMENT"
+    ],
+    "cash_deposit": [
+      "CASH DEPOSIT",
+      "CDM",
+      "QUICK CHEQUE DEPOSIT",
+      "CHEQUE DEPOSIT"
+    ],
+    "transfer": [
+      "PAYNOW",
+      "FAST",
+      "GIRO",
+      "IBG",
+      "MEPS",
+      "FUND TRANSFER",
+      "FUNDS TRANSFER"
+    ],
+    "lender": [
+      "LOAN REPAYMENT",
+      "LOAN INSTALMENT",
+      "FUNDING SOCIETIES",
+      "VALIANT",
+      "ATOME",
+      "HOOLAH",
+      "PAYLATER",
+      "MONEYLENDER",
+      "TERM LOAN",
+      "HIRE PURCHASE",
+      "CREDIT CARD PAYMENT"
+    ],
+    "non_person": [
+      "SP SERVICES",
+      "SP GROUP",
+      "SINGTEL",
+      "STARHUB",
+      "M1",
+      "IRAS",
+      "CPF",
+      "RENT",
+      "SALARY",
+      "PAYROLL",
+      "GST"
+    ]
+  },
+  "seasonal_peaks": [
+    {
+      "name": "Chinese New Year 2026",
+      "start": "2026-01-26",
+      "end": "2026-02-20"
+    },
+    {
+      "name": "Hari Raya Puasa 2026",
+      "start": "2026-03-01",
+      "end": "2026-03-22"
+    },
+    {
+      "name": "Year-end (11.11 / 12.12 / Christmas) 2025",
+      "start": "2025-11-05",
+      "end": "2025-12-31"
+    },
+    {
+      "name": "Year-end (11.11 / 12.12 / Christmas) 2026",
+      "start": "2026-11-05",
+      "end": "2026-12-31"
+    },
+    {
+      "name": "Chinese New Year 2027",
+      "start": "2027-01-15",
+      "end": "2027-02-10"
+    }
+  ]
+}

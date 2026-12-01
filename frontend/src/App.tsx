@@ -1,4 +1,8 @@
+import { useEffect, useState } from 'react'
 import { Link, Navigate, Route, Routes } from 'react-router-dom'
+import { getAuthConfig } from './api'
+import { setAuthConfig, signedIn, useSession } from './session'
+import SignIn from './pages/SignIn'
 import { EmptyState } from './components/Badges'
 import { TopBar } from './components/Shell'
 import CaseList from './pages/CaseList'
@@ -6,6 +10,22 @@ import NewCase from './pages/NewCase'
 import Workbench from './pages/Workbench'
 
 export default function App() {
+  const [ready, setReady] = useState(false)
+  useSession() // re-render on sign-in / sign-out / portal switch
+  useEffect(() => {
+    getAuthConfig()
+      .then(setAuthConfig)
+      .catch(() => undefined) // older API without /api/auth/config: workspace mode
+      .finally(() => setReady(true))
+  }, [])
+  if (!ready) return <div className="app" />
+  if (!signedIn()) {
+    return (
+      <div className="app">
+        <SignIn />
+      </div>
+    )
+  }
   return (
     <div className="app">
       <TopBar />

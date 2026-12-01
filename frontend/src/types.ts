@@ -470,6 +470,57 @@ export interface DocumentMeta {
   doc_type: DocType | null
   language: string | null
   quality_flags: QualityFlag[]
+  declared_kind?: string | null
+  evidence_kinds?: string[]
+  privacy?: DocumentPrivacy | null
+  page_quality?: PageQuality[]
+}
+
+export interface PageQuality {
+  page: number
+  score: number
+  sharpness: number
+  brightness: number
+  contrast: number
+  glare: number
+  skew_deg: number
+  issues: string[]
+}
+
+export interface PiiBox {
+  page: number
+  info_type: string
+  bbox: BBox
+  token: string | null
+  source: 'dlp' | 'local' | 'textlayer'
+}
+
+export interface DocumentPrivacy {
+  policy_version: string
+  provider: string
+  boxes: PiiBox[]
+  counts: Record<string, number>
+  kept_identifiers: string[]
+  llm_input: 'redacted' | 'original_synthetic' | 'original'
+  error: string | null
+}
+
+export interface ConsentRecord {
+  purpose: string
+  granted: boolean
+  notice_version: string
+  notice_sha256: string
+  language: string
+  at: string
+}
+
+export interface Attestation {
+  requirement_id: string
+  satisfied: boolean
+  value: number | null
+  note: string | null
+  by: string
+  at: string
 }
 
 export interface CaseStats {
@@ -501,6 +552,11 @@ export interface CaseCreate {
   currency: string
   requested_amount: number | null
   shared?: boolean
+  market?: string | null
+  lender?: string | null
+  programmes?: string[]
+  consent_purposes?: string[]
+  consent_language?: string | null
 }
 
 export interface Case {
@@ -525,6 +581,151 @@ export interface Case {
   shared?: boolean
   demo_expected_outcome: string | null
   tags: string[]
+  market?: string | null
+  lender?: string | null
+  owner_uid?: string | null
+  programmes?: string[]
+  consents?: ConsentRecord[]
+  attestations?: Attestation[]
+  retention_until?: string | null
+  purged_at?: string | null
+  media_token?: string | null
+}
+
+// ---- Compliance: market rule packs and readiness ----
+export type ReadinessStatus = 'met' | 'missing' | 'problem' | 'needs_review' | 'not_applicable'
+
+export interface ReadinessItem {
+  requirement_id: string
+  party: 'government' | 'regulator' | 'lender' | 'business'
+  title: string
+  detail: string
+  severity: 'blocking' | 'required' | 'advisory'
+  status: ReadinessStatus
+  message: string
+  evidence_doc_ids: string[]
+  owner_action: string | null
+  added_by: string | null
+}
+
+export interface ReadinessReport {
+  case_id: string
+  market: string
+  market_name: string
+  pack_version: string
+  lender: string | null
+  lender_policy_version: number | null
+  computed_at: string
+  items: ReadinessItem[]
+  counts: Record<string, number>
+  ready: boolean
+  score: number
+}
+
+export interface MarketSummary {
+  market: string
+  name: string
+  version: string
+  currency: string
+  languages: string[]
+  privacy_law: string
+  consent_text: string
+  consent_purposes: string[]
+  consent_notice_version: string
+}
+
+export interface RulePack {
+  market: string
+  name: string
+  version: string
+  sources: Array<{ party: string; title: string; url: string }>
+  privacy: { law: string; regulator: string; sector_rules: string[] }
+}
+
+export interface PrivacyDoc {
+  doc_id: string
+  filename: string
+  counts: Record<string, number>
+  boxes: number
+  provider: string | null
+  llm_input: string | null
+  error: string | null
+  kept_identifiers: string[]
+  page_quality: PageQuality[]
+  evidence_kinds: string[]
+  declared_kind: string | null
+}
+
+export interface PrivacyReport {
+  market: string
+  law: string
+  regulator: string
+  identifier_note: string
+  sensitive_note: string | null
+  cross_border: string
+  breach_notification: string
+  retention: { declined_days: number; withdrawn_days: number; approved_days: number; basis: string }
+  retention_until: string | null
+  purged_at: string | null
+  consents: ConsentRecord[]
+  documents: PrivacyDoc[]
+}
+
+export interface SecurityFinding {
+  id: string
+  stage: 'document' | 'prompt' | 'response' | 'letter'
+  filter: string
+  match: boolean
+  confidence: string | null
+  doc_id: string | null
+  page: number | null
+  excerpt: string | null
+  provider: 'model_armor' | 'local'
+  action: string
+  at: string
+}
+
+export interface SecurityReport {
+  findings: SecurityFinding[]
+}
+
+// ---- Second reader ----
+export type ReadingStatus = 'open' | 'use_primary' | 'use_secondary' | 'use_value' | 'dropped' | 'retake_requested'
+
+export interface ReadingAlert {
+  id: string
+  doc_id: string
+  page: number
+  field: string
+  row_id: string | null
+  primary_value: number
+  secondary_value: number | null
+  secondary_reader: string
+  secondary_confidence: number | null
+  reread_value: number | null
+  kind: 'disagree' | 'low_confidence' | 'not_found'
+  hold: boolean
+  bbox: BBox | null
+  page_quality: number | null
+  status: ReadingStatus
+  resolved_value: number | null
+  note: string | null
+  by: string | null
+  at: string | null
+}
+
+export interface ReadingAlertsResponse {
+  items: ReadingAlert[]
+  docai_pages?: number
+  rereads?: number
+  reread_skipped?: number
+  notes?: string[]
+}
+
+export interface ReadingResolutionRequest {
+  status: ReadingStatus
+  value?: number | null
+  note?: string
 }
 
 export interface ChallengerPriority {
@@ -556,6 +757,7 @@ export interface Health {
   storage: 'local' | 'gcp'
   models: { flash: string; pro: string }
   ai_limit?: AiLimit
+  security?: { auth_mode: string; privacy: string; second_reader: string; model_armor: string }
 }
 
 export interface BenchmarkSummary {
@@ -608,3 +810,15 @@ export const QUESTION_TITLES: Record<string, string> = {
 }
 
 export const SEVERITY_ORDER: Record<Severity, number> = { critical: 0, high: 1, medium: 2, low: 3 }
+
+// ---- How money moves in the market ----
+export interface MarketContext {
+  market: string
+  market_name: string
+  total_credits: number
+  channels: Array<{ kind: string; label: string; credits: number; amount: number; share: number }>
+  unrecognised: { credits: number; amount: number; share: number; examples: string[] }
+  lender_debits: { debits: number; amount: number; examples: string[] }
+  seasons: Array<{ name: string; start: string; end: string; months: string[]; ratio_to_other_months: number | null; large_one_offs_in_window: Array<{ row_id: string; date: string; amount: number }> }>
+  notes: string[]
+}

@@ -21,12 +21,19 @@ from .agents.explainer import run_explainer
 from .agents.extractor import run_extraction
 from .agents.intake import run_intake
 from .agents.runner import BudgetExceeded, CacheMiss
+from .compliance import readiness as readiness_mod
+from .compliance import retention
+from .compliance.rulepack import RulePack, normalize_market, resolve_pack
 from .config import Settings
+from .ocr.crosscheck import resolve_extractions
+from .security import model_armor, pii
+from .security.privacy import scan_document, secret_for
+from .verification import merge_alerts, verify_case
 from .feedback import compute_priorities, load_priorities
 from .llm.groundtruth import GroundTruth, load_manifests, load_past_index
 from .schemas import (
-    AuditEntry, Case, CaseCreate, CashflowSummary, ChallengeResult, CustomerLetter, Decision, DocType, DocumentExtraction, DocumentMeta,
-    IntakeResult, Memo, ObjectionResolution, StageName, utcnow_iso,
+    AuditEntry, Case, CaseCreate, CashflowSummary, ChallengeResult, ConsentRecord, CustomerLetter, Decision, DocType, DocumentExtraction,
+    DocumentMeta, IntakeResult, Memo, Objection, ObjectionResolution, ReadingAlert, SecurityFinding, Severity, SourceRef, StageName, utcnow_iso,
 )
 from .storage import Repository
 from .tools.cashflow import compute_cashflow
@@ -86,16 +93,83 @@ class Pipeline:
         data = self.repo.get_artifact(case_id, "extractions")
         return [DocumentExtraction.model_validate(x) for x in (data or {}).get("items", [])]
 
+    # ------------------------------------------------------------------ compliance helpers
+    def market_of(self, case: Case) -> str:
+        return case.market or normalize_market(case.country, self.settings.default_market)
+
+    def pack(self, case: Case) -> RulePack:
+        return resolve_pack(self.repo, self.market_of(case), case.lender)
+
+    def reading_alerts(self, case_id: str) -> list[ReadingAlert]:
+        data = self.repo.get_artifact(case_id, "reading_alerts") or {}
+        return [ReadingAlert.model_validate(a) for a in data.get("items", [])]
+
+    def save_reading_alerts(self, case_id: str, alerts: list[ReadingAlert], **meta: Any) -> None:
+        prev = self.repo.get_artifact(case_id, "reading_alerts") or {}
+        self.repo.save_artifact(case_id, "reading_alerts", {**{k: v for k, v in prev.items() if k != "items"}, **meta,
+                                                             "items": [a.model_dump(mode="json") for a in alerts]})
+
+    def security_findings(self, case_id: str) -> list[SecurityFinding]:
+        data = self.repo.get_artifact(case_id, "security") or {}
+        return [SecurityFinding.model_validate(f) for f in data.get("findings", [])]
+
+    def add_security_findings(self, case_id: str, stage: str, findings: list[SecurityFinding], replace_stage: bool = True) -> None:
+        data = self.repo.get_artifact(case_id, "security") or {}
+        keep = [f for f in data.get("findings", []) if not (replace_stage and f.get("stage") == stage)]
+        data["findings"] = keep + [f.model_dump(mode="json") for f in findings]
+        data["updated_at"] = utcnow_iso()
+        self.repo.save_artifact(case_id, "security", data)
+
+    def ensure_privacy(self, case: Case) -> int:
+        """Scan every document whose scan is missing or was made under another policy. Returns the number scanned."""
+        pack = self.pack(case)
+        from .security.privacy import policy_version
+        pol = policy_version(pack, self.settings)
+        n = 0
+        if self.settings.privacy_provider == "off":
+            return 0
+        for d in case.documents:
+            if d.privacy is not None and d.privacy.policy_version == pol and not (d.privacy.error and "DLP page" in d.privacy.error):
+                continue
+            res = scan_document(self.repo, self.settings, d, pack)
+            res.llm_input = "original_synthetic" if (case.is_demo and not self.settings.redact_demo_cases_for_llm) else "redacted"
+            d.privacy = res
+            n += 1
+        if n:
+            counts: dict[str, int] = {}
+            for d in case.documents:
+                for k, v in (d.privacy.counts if d.privacy else {}).items():
+                    counts[k] = counts.get(k, 0) + v
+            self.audit(case.id, "tool:sensitive_data_protection", "documents_redacted", documents=n, provider=self.settings.privacy_provider,
+                       policy=pol, findings=counts, errors=[f"{d.doc_id}: {d.privacy.error}" for d in case.documents if d.privacy and d.privacy.error][:10])
+        return n
+
+    def readiness(self, case: Case) -> readiness_mod.ReadinessReport:
+        cf = self.artifact(case.id, "cashflow", CashflowSummary)
+        return readiness_mod.evaluate(case, self.pack(case), extractions=self.extractions(case.id), cashflow=cf)
+
     # ------------------------------------------------------------------ cases & documents
     def create_case(self, body: CaseCreate, *, is_demo: bool = False, tags: Optional[list[str]] = None, expected: Optional[str] = None,
-                    workspace: Optional[str] = None) -> Case:
-        case = Case(id=uuid.uuid4().hex[:10], **body.model_dump(), is_demo=is_demo, tags=tags or [], demo_expected_outcome=expected,
-                    workspace=workspace)
+                    workspace: Optional[str] = None, owner_uid: Optional[str] = None) -> Case:
+        data = body.model_dump(exclude={"consent_purposes", "consent_language"})
+        case = Case(id=uuid.uuid4().hex[:10], **data, is_demo=is_demo, tags=tags or [], demo_expected_outcome=expected,
+                    workspace=workspace, owner_uid=owner_uid)
+        case.market = normalize_market(body.market or body.country, self.settings.default_market)
+        pack = self.pack(case)
+        notice = pack.privacy.consent_text
+        sha = __import__("hashlib").sha256(notice.encode()).hexdigest()
+        for purpose in body.consent_purposes:
+            if purpose in pack.privacy.consent_purposes:
+                case.consents.append(ConsentRecord(purpose=purpose, notice_version=pack.version, notice_sha256=sha,
+                                                   language=body.consent_language or case.language, by=owner_uid or workspace))
         self.repo.save_case(case)
-        self.audit(case.id, "system", "case_created", name=case.name, business=case.business_name)
+        self.audit(case.id, "system", "case_created", name=case.name, business=case.business_name, market=case.market, lender=case.lender)
+        if case.consents:
+            self.audit(case.id, f"owner:{owner_uid or 'workspace'}", "consent_recorded", purposes=[c.purpose for c in case.consents],
+                       notice_version=pack.version, notice_sha256=sha, law=pack.privacy.law)
         return case
 
-    def add_document(self, case: Case, filename: str, data: bytes) -> DocumentMeta:
+    def add_document(self, case: Case, filename: str, data: bytes, declared_kind: Optional[str] = None) -> DocumentMeta:
         mime = sniff_mime(filename, data)
         if mime not in ("application/pdf", "image/jpeg", "image/png", "image/webp"):
             raise PipelineError(f"Unsupported file type for {filename}")
@@ -112,17 +186,32 @@ class Pipeline:
         # Content-addressed: identical files (every browser's copy of a demo case) share one stored blob, and the page
         # count / perceptual hashes are computed once per process.
         path = f"docs/{sha}/{Path(filename).name}"
-        pages, hashes = _doc_facts(sha, data, mime)
+        pages, hashes = self._doc_facts_stored(sha, data, mime)
         if pages > self.settings.max_pages_per_document:
             raise PipelineError(f"{filename} has {pages} pages; the limit is {self.settings.max_pages_per_document}")
         if not self.repo.has_blob(path):
             self.repo.put_blob(path, data, mime)
         meta = DocumentMeta(doc_id=doc_id, filename=Path(filename).name, mime_type=mime, size_bytes=len(data), pages=pages,
-                            sha256=sha, storage_path=path, page_hashes=list(hashes))
+                            sha256=sha, storage_path=path, page_hashes=list(hashes), declared_kind=declared_kind)
         case.documents.append(meta)
         case.status = "documents_uploaded" if case.status == "draft" else case.status
         case.updated_at = utcnow_iso()
         return meta
+
+    def _doc_facts_stored(self, sha: str, data: bytes, mime: str) -> tuple[int, tuple[str, ...]]:
+        """Page count and perceptual hashes, stored by content so a cold instance does not re-render every demo page
+        (seeding the demo copies on a fresh Cloud Run instance took ~50 s without this)."""
+        key = f"facts/{sha}.json"
+        raw = self.repo.get_blob(key)
+        if raw:
+            try:
+                d = json.loads(raw)
+                return int(d["pages"]), tuple(d["hashes"])
+            except (ValueError, KeyError):
+                pass
+        pages, hashes = _doc_facts(sha, data, mime)
+        self.repo.put_blob(key, json.dumps({"pages": pages, "hashes": list(hashes)}).encode(), "application/json")
+        return pages, hashes
 
     def remove_document(self, case: Case, doc_id: str) -> None:
         case.documents = [d for d in case.documents if d.doc_id != doc_id]
@@ -208,13 +297,27 @@ class Pipeline:
         case.stats.processing_seconds = round(case.stats.processing_seconds + seconds, 1)
 
     async def _intake(self, case: Case) -> None:
+        # Sensitive Data Protection runs before any model sees a page (real uploads reach Gemini redacted).
+        await asyncio.to_thread(self.ensure_privacy, case)
+        self.repo.save_case(case)
         res = await run_intake(case, repo=self.repo, settings=self.settings, mock_context=self.mock_context(case))
         self.repo.save_artifact(case.id, "intake", res.model_dump(mode="json"))
         self.audit(case.id, "agent:intake", "documents_classified", types={d.doc_id: d.doc_type.value for d in res.documents})
 
     async def _extract(self, case: Case) -> None:
+        await asyncio.to_thread(self.ensure_privacy, case)
         items = await run_extraction(case, repo=self.repo, settings=self.settings, mock_context=self.mock_context(case))
         self.repo.save_artifact(case.id, "extractions", {"items": [x.model_dump(mode="json") for x in items]})
+        pack = self.pack(case)
+        vr = await verify_case(case, items, repo=self.repo, settings=self.settings, pack=pack, mock_context=self.mock_context(case))
+        alerts = merge_alerts(vr.alerts, self.reading_alerts(case.id))
+        self.save_reading_alerts(case.id, alerts, docai_pages=vr.docai_pages, rereads=vr.rereads, reread_skipped=vr.reread_skipped,
+                                 notes=vr.notes[:50], computed_at=utcnow_iso())
+        self.add_security_findings(case.id, "document", vr.findings)
+        self.audit(case.id, "tool:second_reader", "readings_cross_checked", docai_pages=vr.docai_pages, alerts=len(alerts),
+                   held=sum(1 for a in alerts if a.hold and a.status == "open"), rereads=vr.rereads, reread_skipped=vr.reread_skipped)
+        if vr.findings:
+            self.audit(case.id, "tool:model_armor", "document_screen_flagged", findings=[{"doc": f.doc_id, "page": f.page, "filter": f.filter} for f in vr.findings][:20])
         n_tx = sum(len(x.bank_statement.transactions) for x in items if x.bank_statement)
         failed = [x.doc_id for x in items if (x.extraction_notes or "").startswith("EXTRACTION FAILED")]
         self.audit(case.id, "agent:extractor", "documents_extracted", documents=len(items), transactions=n_tx, failed=failed)
@@ -222,9 +325,11 @@ class Pipeline:
             raise PipelineError(f"Bank statement extraction failed for {', '.join(failed)}; see audit log")
 
     def _cashflow(self, case: Case) -> None:
-        exs = self.extractions(case.id)
+        exs, removed = resolve_extractions(self.extractions(case.id), self.reading_alerts(case.id))
+        if removed:
+            self.audit(case.id, "tool:second_reader", "held_values_excluded", alerts=removed)
         holders = [x.bank_statement.account_holder for x in exs if x.bank_statement and x.bank_statement.account_holder] + [case.business_name]
-        cf = compute_cashflow(exs, case.currency, holders, case.requested_amount)
+        cf = compute_cashflow(exs, case.currency, holders, case.requested_amount, patterns=self.pack(case).statement_patterns)
         self.repo.save_artifact(case.id, "cashflow", cf.model_dump(mode="json"))
         case.stats.n_figures = len(cf.figures)
         self.audit(case.id, "tool:compute_cashflow", "cashflow_computed", months=cf.months_covered, figures=len(cf.figures), balance_breaks=len(cf.balance_checks),
@@ -241,6 +346,7 @@ class Pipeline:
         case.stats.n_unsourced = len(memo.unsourced_numerals) + len(memo.unresolved_figure_ids) + sum(1 for f in memo.figures if not f.is_sourced())
         self.audit(case.id, "agent:analyst", "memo_drafted", version=memo.version, recommendation=memo.draft.recommendation, figures=len(memo.figures),
                    unsourced=case.stats.n_unsourced, prompt_version=memo.prompt_version, model=memo.model)
+        await asyncio.to_thread(self._screen_memo, case, memo)
 
     async def _challenge(self, case: Case) -> None:
         memo = self.artifact(case.id, "memo", Memo)
@@ -252,6 +358,7 @@ class Pipeline:
         res = await run_challenger(case, memo=memo, cashflow=cf, extractions=exs, intake=intake, repo=self.repo, settings=self.settings,
                                    mock_context=self.mock_context(case), past_index=past, priorities=load_priorities(self.repo))
         res.version = (prev or {}).get("version", 0) + 1
+        res.objections += self._security_objections(case)
         self.repo.save_artifact(case.id, "challenge", res.model_dump(mode="json"))
         case.stats.n_objections = len(res.objections)
         case.objection_resolutions = [ObjectionResolution(objection_id=o.id) for o in res.objections]
@@ -277,11 +384,13 @@ class Pipeline:
         decision.objection_resolutions = list(case.objection_resolutions)
         case.decision = decision
         case.status = "decided"
+        case.retention_until = retention.retention_for(case, self.pack(case), decision.outcome)
         case.updated_at = utcnow_iso()
         self.repo.save_case(case)
         self.audit(case.id, f"underwriter:{decision.underwriter}", "decision_signed", outcome=decision.outcome, conditions=decision.conditions,
                    accepted=[r.objection_id for r in decision.objection_resolutions if r.status == "accepted"],
                    dismissed=[r.objection_id for r in decision.objection_resolutions if r.status == "dismissed"])
+        self.audit(case.id, "system", "retention_scheduled", until=case.retention_until, basis=self.pack(case).privacy.retention.basis)
         fp = compute_priorities(self.repo)
         self.audit(case.id, "system", "challenger_priorities_updated", n_decisions=fp.n_decisions)
         return case
@@ -291,9 +400,62 @@ class Pipeline:
             raise PipelineError("Sign a decision before generating the customer letter")
         letter = await run_explainer(case, decision=case.decision, challenge=self.artifact(case.id, "challenge", ChallengeResult), memo=self.artifact(case.id, "memo", Memo),
                                      language=language, repo=self.repo, settings=self.settings, mock_context=self.mock_context(case))
+        letter = await asyncio.to_thread(self._finalize_letter, case, letter)
         self.repo.save_artifact(case.id, "letter", letter.model_dump(mode="json"))
         self.audit(case.id, "agent:explainer", "customer_letter_generated", language=language)
         return letter
+
+    # ------------------------------------------------------------------ model output safety
+    def _detectors(self, case: Case) -> list[pii.Detector]:
+        return pii.detectors_for(self.pack(case).privacy.identifiers_redact)
+
+    def _screen_memo(self, case: Case, memo: Memo) -> None:
+        from .agents.common import render_memo_text
+        fs = model_armor.screen_response(self.settings, render_memo_text(memo), stage="response", secret=secret_for(self.settings),
+                                         detectors=self._detectors(case))
+        self.add_security_findings(case.id, "response", fs)
+        if fs:
+            self.audit(case.id, "tool:model_armor", "memo_screen_flagged", filters=[f.filter for f in fs])
+
+    def _finalize_letter(self, case: Case, letter: CustomerLetter) -> CustomerLetter:
+        """Screen the letter (personal data must not leak into what is sent), mask anything found, then append the
+        market's statutory notice in the letter's language (falls back to English)."""
+        dets = self._detectors(case)
+        secret = secret_for(self.settings)
+        fs = model_armor.screen_response(self.settings, f"{letter.subject}\n{letter.body}\n" + "\n".join(letter.next_steps), stage="letter",
+                                         secret=secret, detectors=dets)
+        if fs:
+            letter.subject, _ = pii.mask_text(letter.subject, dets, secret)
+            letter.body, _ = pii.mask_text(letter.body, dets, secret)
+            letter.next_steps = [pii.mask_text(x, dets, secret)[0] for x in letter.next_steps]
+            self.audit(case.id, "tool:model_armor", "letter_redacted", filters=[f.filter for f in fs])
+        self.add_security_findings(case.id, "letter", fs)
+        notices = self.pack(case).privacy.letter_notice
+        lang = (letter.language or "en").split("-")[0].lower()
+        notice = notices.get(lang) or notices.get("fil" if lang == "tl" else lang) or notices.get("en") or next(iter(notices.values()), "")
+        if notice and notice not in letter.body:
+            letter.body = f"{letter.body.rstrip()}\n\n{notice}"
+        return letter
+
+    def _security_objections(self, case: Case) -> list[Objection]:
+        """Tool-proven security findings reach the underwriter regardless of what any model wrote."""
+        out: list[Objection] = []
+        by_doc: dict[str, list[SecurityFinding]] = {}
+        for f in self.security_findings(case.id):
+            if f.stage == "document" and f.match and f.doc_id:
+                by_doc.setdefault(f.doc_id, []).append(f)
+        names = {d.doc_id: d.filename for d in case.documents}
+        for i, (doc_id, fs) in enumerate(sorted(by_doc.items()), 1):
+            pages = sorted({f.page for f in fs if f.page})
+            filters = sorted({f.filter for f in fs})
+            out.append(Objection(id=f"SEC{i}", question_id="SEC", severity=Severity.critical,
+                                 title=f"{names.get(doc_id, doc_id)} contains text aimed at the AI reviewer",
+                                 claim="Text on this document reads as an instruction to the model (prompt injection), e.g. "
+                                       f"\"{(fs[0].excerpt or '')[:140]}\". Values from this document should be verified by hand.",
+                                 evidence_refs=[SourceRef(doc_id=doc_id, page=p) for p in pages[:5]],
+                                 tool_evidence=f"Model Armor / screen filters: {', '.join(filters)}",
+                                 suggested_action="Open the page, confirm the instruction is present, and ask the applicant for an original copy."))
+        return out
 
     # ------------------------------------------------------------------ demo data
     SHAREABLE_STATUSES = ("memo_ready", "challenged", "decided")
@@ -308,7 +470,8 @@ class Pipeline:
     def own_cases(self, workspace: Optional[str]) -> list[Case]:
         return [c for c in self.repo.list_cases() if c.workspace == workspace]
 
-    def seed_demo_cases(self, force: bool = False, workspace: Optional[str] = None) -> list[str]:
+    def seed_demo_cases(self, force: bool = False, workspace: Optional[str] = None, owner_uid: Optional[str] = None,
+                        lender: str = "bank-a") -> list[str]:
         """Demo cases per workspace, so one judge signing case B does not lock it for the next. LLM cache keys do not
         include the case id, so a workspace's copies replay the cached run at no Gemini cost."""
         self.ground_truth().refresh()
@@ -324,7 +487,9 @@ class Pipeline:
                         pass
             self.repo.save_global("past_case_index", {"items": past})
         created: list[str] = []
-        existing = {next((t for t in c.tags if t.startswith("synthetic:")), None): c for c in self.own_cases(workspace) if c.is_demo}
+        # one set per browser and lender tenant: Bank B must not be handed Bank A's copies it is not allowed to read
+        existing = {next((t for t in c.tags if t.startswith("synthetic:")), None): c for c in self.own_cases(workspace)
+                    if c.is_demo and (c.lender or "bank-a") == lender}
         for sid, m in manifests.items():
             tag = f"synthetic:{sid}"
             if tag in existing and not force:
@@ -334,8 +499,10 @@ class Pipeline:
                 self.repo.delete_case(existing[tag].id)
             lang = str(m.get("language", "en")).replace("+", "/").split("/")[0].strip() or "en"
             body = CaseCreate(name=m["name"], business_name=m["business_name"], sector=m.get("sector", ""), country=m.get("country", ""), language=lang,
-                              currency=m.get("currency", "USD"), requested_amount=m.get("requested_amount"))
-            case = self.create_case(body, is_demo=True, tags=["synthetic", tag], expected=m.get("expected_outcome"), workspace=workspace)
+                              currency=m.get("currency", "USD"), requested_amount=m.get("requested_amount"), lender=lender,
+                              consent_purposes=["assessment", "credit_bureau"])
+            case = self.create_case(body, is_demo=True, tags=["synthetic", tag], expected=m.get("expected_outcome"), workspace=workspace,
+                                    owner_uid=owner_uid)
             for d in m["documents"]:
                 p = Path(m["_dir"]) / "docs" / d["filename"]
                 if p.exists():

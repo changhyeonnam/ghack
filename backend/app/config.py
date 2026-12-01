@@ -69,6 +69,43 @@ class Settings(BaseSettings):
     # Off by default: each browser seeds its own demo copies on demand, so a cold start does not wait on seeding.
     demo_seed_on_startup: bool = False
 
+    # --- privacy: Sensitive Data Protection (DLP) ---------------------------
+    # off: no scanning. local: regex detectors only (offline, tests). gcp: Cloud DLP image inspection + local rules.
+    privacy_provider: Literal["off", "local", "gcp"] = "local"
+    dlp_location: str = "asia-southeast1"
+    # Real uploads always reach Gemini and Document AI redacted. Demo cases are synthetic (no real person behind any
+    # number) and their recorded Gemini replay was made on the original pages, so by default they are scanned and shown
+    # redacted in the UI, but the models get the original pages. Set True to send redacted pages for demo cases too.
+    redact_demo_cases_for_llm: bool = False
+    # Secret for stable account tokens (HMAC). Set from Secret Manager in production.
+    token_secret: Optional[str] = None
+
+    # --- second reader: Document AI ----------------------------------------
+    # off: only the PDF text layer cross-checks born-digital statements. gcp: Document AI OCR reads every image page.
+    docai_provider: Literal["off", "gcp"] = "off"
+    docai_location: str = "us"
+    docai_processor_id: Optional[str] = None
+    docai_min_confidence: float = 0.80
+    quality_threshold: float = 0.55  # page quality score below this => hard page (high-resolution re-read)
+    reread_on_disagreement: bool = True
+
+    # --- model safety: Model Armor -------------------------------------------
+    model_armor_provider: Literal["off", "local", "gcp"] = "local"
+    model_armor_location: str = "asia-southeast1"
+    model_armor_template: str = "ledgerlens-default"
+
+    # --- identity: Identity Platform ------------------------------------------
+    # workspace: per-browser workspace header (public demo, no login). identity_platform: Firebase/Identity Platform
+    # ID token with custom claims {role, lender}; the API checks both on every request.
+    auth_mode: Literal["workspace", "identity_platform"] = "workspace"
+    identity_api_key: Optional[str] = None  # web API key of the Identity Platform project (public by design)
+    demo_login_enabled: bool = True  # one-click demo identities (custom tokens) for judges
+    media_token_ttl_s: int = 3600
+
+    # --- markets / compliance ----------------------------------------------
+    default_market: str = "SG"
+    rate_limit_per_minute: int = 30  # live-AI and upload requests per client per minute
+
     # --- api ---------------------------------------------------------------
     cors_origins: list[str] = ["*"]
     static_dir: Optional[Path] = None  # built frontend (dist) to serve at /

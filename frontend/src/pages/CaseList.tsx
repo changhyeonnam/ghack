@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useState } from 'react'
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { errorMessage, getChallenge, isSharedFromOthers, listCases, optional, seedDemo } from '../api'
 import { EmptyState, RecommendationBadge, Skeleton, Spinner, StageDots, StatusBadge, recommendationLabel } from '../components/Badges'
@@ -33,11 +33,14 @@ export default function CaseList() {
   const toast = useToast()
   const navigate = useNavigate()
 
+  const autoSeeded = useRef(false)
   const refresh = useCallback(async () => {
     try {
       let list = await listCases()
       // First visit from this browser: prepare its own copy of the three demo cases so there is something to open.
-      if (!list.some((c) => c.is_demo && c.workspace === 'you')) {
+      // Only once per page load: if the copies are still not visible (e.g. another tenant), never loop.
+      if (!autoSeeded.current && !list.some((c) => c.is_demo && c.workspace === 'you')) {
+        autoSeeded.current = true
         await seedDemo()
         list = await listCases()
       }

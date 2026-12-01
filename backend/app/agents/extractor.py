@@ -103,14 +103,17 @@ def _dedupe_row_ids(parsed: dict[str, Any], key: str, prefix: str) -> None:
         r["row_id"] = rid
 
 
-async def extract_document(case: Case, doc: DocumentMeta, *, repo: Repository, settings: Settings, mock_context: dict[str, Any]) -> DocumentExtraction:
+async def extract_document(case: Case, doc: DocumentMeta, *, repo: Repository, settings: Settings, mock_context: dict[str, Any],
+                           hard: bool = False) -> DocumentExtraction:
+    """hard=True is the re-read of a page the two readers disagreed on: high media resolution and medium thinking."""
     dtype = doc.doc_type or DocType.other
     if dtype not in SPECS:
         return DocumentExtraction(doc_id=doc.doc_id, doc_type=dtype, extraction_notes="No extractor for this document type.")
     instruction, schema, field = SPECS[dtype]
     model = settings.model_pro if dtype in (DocType.bank_statement, DocType.handwritten_ledger) else settings.model_flash
+    over = dict(media_resolution="high", thinking_level="medium") if hard else {}
     spec = AgentSpec(name=f"extractor:{dtype.value}", instruction=instruction, prompt_version=prompts.PROMPT_VERSIONS["extractor"], model=model,
-                     output_schema=schema, description=f"Extracts {dtype.value} documents")
+                     output_schema=schema, description=f"Extracts {dtype.value} documents", **over)
     head = [types.Part.from_text(text=case_facts(case))]
     all_pages = page_parts(repo, case, doc, settings)  # [label, image] per page
     ctx = {**mock_context, "doc": doc.model_dump(mode="json"), "doc_type": dtype.value}
@@ -119,7 +122,7 @@ async def extract_document(case: Case, doc: DocumentMeta, *, repo: Repository, s
         # runs past the timeout. Pages are short, cache independently and fail independently.
         page_spec = AgentSpec(name=f"extractor:{dtype.value}:page", instruction=prompts.EXTRACTOR_BANK_PAGE,
                               prompt_version=prompts.PROMPT_VERSIONS["extractor_page"], model=model, output_schema=BankStatementPage,
-                              description="Extracts one bank statement page")
+                              description="Extracts one bank statement page", **over)
 
         async def one_page(p: int) -> dict[str, Any]:
             parts = head + [types.Part.from_text(text=f"Document {doc.doc_id} ({doc.filename}), bank statement, page {p} of {doc.pages}. "

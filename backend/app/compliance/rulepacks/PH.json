@@ -1,0 +1,323 @@
+{
+  "market": "PH",
+  "name": "Philippines",
+  "version": "2026.11.1",
+  "effective_from": "2026-11-01",
+  "currency": "PHP",
+  "languages": [
+    "tl",
+    "fil",
+    "en"
+  ],
+  "locale": {
+    "thousands": ",",
+    "decimal": ".",
+    "date_order": "MDY",
+    "minor_units": 2,
+    "currency_symbols": [
+      "₱",
+      "PHP",
+      "Php",
+      "P"
+    ]
+  },
+  "sources": [
+    {
+      "party": "government",
+      "title": "DTI Business Name Registration (sole proprietors); SEC registration (corporations)",
+      "url": "https://bnrs.dti.gov.ph/"
+    },
+    {
+      "party": "government",
+      "title": "BIR Certificate of Registration (Form 2303); annual ITR (BIR Form 1701/1701A/1702)",
+      "url": "https://www.bir.gov.ph/"
+    },
+    {
+      "party": "government",
+      "title": "RA 9501 Magna Carta for MSMEs; RA 9178 Barangay Micro Business Enterprises (BMBE) Act",
+      "url": "https://www.dti.gov.ph/"
+    },
+    {
+      "party": "regulator",
+      "title": "BSP Manual of Regulations for Banks; Credit Information Corporation (RA 9510)",
+      "url": "https://www.bsp.gov.ph/"
+    },
+    {
+      "party": "regulator",
+      "title": "RA 10173 Data Privacy Act of 2012; NPC Circulars",
+      "url": "https://privacy.gov.ph/"
+    }
+  ],
+  "requirements": [
+    {
+      "id": "PH-GOV-01",
+      "party": "government",
+      "title": "DTI business name (or SEC / CDA registration)",
+      "detail": "DTI Certificate of Business Name Registration for sole proprietors; SEC certificate for corporations and partnerships.",
+      "check": "document",
+      "params": {
+        "kinds": [
+          "business_registration"
+        ]
+      },
+      "severity": "blocking",
+      "owner_hint": "Upload your DTI certificate (or SEC certificate)."
+    },
+    {
+      "id": "PH-GOV-02",
+      "party": "government",
+      "title": "Mayor's / business permit for the current year",
+      "detail": "LGU business permit; barangay clearance where the lender asks for it.",
+      "check": "document",
+      "params": {
+        "kinds": [
+          "business_permit"
+        ]
+      },
+      "severity": "required",
+      "owner_hint": "Upload this year's Mayor's Permit."
+    },
+    {
+      "id": "PH-GOV-03",
+      "party": "government",
+      "title": "BIR Certificate of Registration (Form 2303) and latest ITR",
+      "detail": "COR 2303 and the latest annual income tax return with BIR or eFPS/eBIRForms filing proof.",
+      "check": "document",
+      "params": {
+        "kinds": [
+          "tax_registration",
+          "tax_assessment"
+        ]
+      },
+      "severity": "required",
+      "owner_hint": "Upload BIR Form 2303 and your latest ITR (1701/1701A/1702)."
+    },
+    {
+      "id": "PH-LND-01",
+      "party": "lender",
+      "title": "Latest 6 months of bank statements",
+      "detail": "Consecutive months, the most recent ending no more than 45 days before the application.",
+      "check": "statement_months",
+      "params": {
+        "min_months": 6,
+        "max_age_days": 45
+      },
+      "severity": "blocking",
+      "owner_hint": "Download the last 6 months of statements from your bank app (PDF)."
+    },
+    {
+      "id": "PH-LND-02",
+      "party": "lender",
+      "title": "Consent to CIC credit report",
+      "detail": "Consent to obtain the Credit Information Corporation report.",
+      "check": "consent",
+      "params": {
+        "purpose": "credit_bureau"
+      },
+      "severity": "required"
+    },
+    {
+      "id": "PH-LND-03",
+      "party": "lender",
+      "title": "Minimum operating history",
+      "detail": "Months of trading evidenced by documents; set by each lender's credit policy.",
+      "check": "operating_history",
+      "params": {
+        "min_months": 12
+      },
+      "severity": "required"
+    },
+    {
+      "id": "PH-BIZ-01",
+      "party": "business",
+      "title": "GCash / Maya and marketplace settlements reconcile to bank credits",
+      "detail": "E-wallet cash-outs and Lazada/Shopee payouts should match bank credits and not be counted twice.",
+      "check": "reconciliation",
+      "params": {
+        "kind": "payout"
+      },
+      "severity": "advisory"
+    },
+    {
+      "id": "PH-BIZ-02",
+      "party": "business",
+      "title": "Cash sales in the ledger (talaan) traceable to deposits",
+      "detail": "Workshop and sari-sari store cash is often deposited weekly; ledger income should be compared with cash deposits for the same months.",
+      "check": "reconciliation",
+      "params": {
+        "kind": "cash"
+      },
+      "severity": "advisory"
+    }
+  ],
+  "reconciliation": {
+    "marketplaces": [
+      "Lazada",
+      "Shopee",
+      "TikTok Shop",
+      "GrabFood",
+      "foodpanda"
+    ],
+    "ewallets": [
+      "GCash",
+      "Maya",
+      "ShopeePay",
+      "GrabPay"
+    ],
+    "cash_on_delivery": true
+  },
+  "evidence_kinds": {
+    "business_registration": [
+      "department of trade and industry",
+      "business name registration",
+      "dti",
+      "securities and exchange commission",
+      "certificate of incorporation",
+      "cooperative development authority",
+      "bmbe"
+    ],
+    "business_permit": [
+      "mayor's permit",
+      "mayors permit",
+      "business permit",
+      "barangay clearance",
+      "barangay business clearance"
+    ],
+    "tax_registration": [
+      "certificate of registration",
+      "bir form 2303",
+      "form 2303",
+      "tin"
+    ],
+    "tax_assessment": [
+      "income tax return",
+      "bir form 1701",
+      "bir form 1702",
+      "1701a",
+      "efps",
+      "ebirforms"
+    ],
+    "financial_statement": [
+      "audited financial statements",
+      "balance sheet",
+      "statement of financial position",
+      "income statement"
+    ]
+  },
+  "privacy": {
+    "law": "Republic Act 10173 - Data Privacy Act of 2012",
+    "regulator": "National Privacy Commission (NPC)",
+    "sector_rules": [
+      "BSP Circular 982 on IT risk management",
+      "BSP Circular 1160 on financial consumer protection"
+    ],
+    "consent_text": "I consent to the collection and processing of my personal and sensitive personal information in these documents to evaluate my loan application, in accordance with the Data Privacy Act of 2012.",
+    "consent_purposes": [
+      "assessment",
+      "credit_bureau"
+    ],
+    "breach_notification": "Notify the NPC and affected data subjects within 72 hours of knowledge of a personal data breach.",
+    "cross_border": "The personal information controller remains accountable for data transferred to processors abroad.",
+    "sensitive_note": "Government-issued identifiers (TIN, SSS, PhilSys) are sensitive personal information under RA 10173.",
+    "identifiers_redact": [
+      "PH_PHILSYS",
+      "PH_TIN",
+      "PH_SSS",
+      "BANK_ACCOUNT",
+      "PHONE_NUMBER",
+      "EMAIL_ADDRESS",
+      "CREDIT_CARD_NUMBER"
+    ],
+    "identifiers_keep": [],
+    "identifier_note": "TIN, SSS and PhilSys numbers are sensitive personal information and are masked. Dates on Philippine documents are usually month-first (MM/DD/YYYY).",
+    "retention": {
+      "declined_days": 90,
+      "withdrawn_days": 30,
+      "approved_days": 1825,
+      "basis": "DPA Sec. 11(e): keep only as long as necessary; bank record retention per BSP rules."
+    },
+    "letter_notice": {
+      "en": "You may ask the lender to explain this decision. Under the Data Privacy Act of 2012 you may access and correct your personal data and file a complaint with the National Privacy Commission (privacy.gov.ph).",
+      "tl": "Maaari ninyong hilingin sa nagpapautang na ipaliwanag ang desisyong ito. Sa ilalim ng Data Privacy Act of 2012, may karapatan kayong makita at itama ang inyong personal na datos at magreklamo sa National Privacy Commission (privacy.gov.ph)."
+    }
+  },
+  "statement_patterns": {
+    "platform": [
+      "GRABFOOD",
+      "FOODPANDA",
+      "TIKTOK SHOP",
+      "SHOPEE",
+      "LAZADA"
+    ],
+    "sales_settlement": [
+      "GCASH",
+      "MAYA",
+      "PAYMAYA",
+      "SHOPEEPAY",
+      "GRABPAY",
+      "QR PH",
+      "QRPH",
+      "POS SETTLEMENT",
+      "CARD SETTLEMENT"
+    ],
+    "cash_deposit": [
+      "CASH DEPOSIT",
+      "CASH DEP",
+      "OTC DEPOSIT",
+      "CDM"
+    ],
+    "transfer": [
+      "INSTAPAY",
+      "PESONET",
+      "FUND TRANSFER",
+      "IBFT",
+      "TRANSFER"
+    ],
+    "lender": [
+      "HOME CREDIT",
+      "BILLEASE",
+      "CASHALO",
+      "TALA",
+      "JUANHAND",
+      "DIGIDO",
+      "SB CORP",
+      "CARD INC",
+      "ASA PHILIPPINES",
+      "LOAN PAYMENT",
+      "AMORTIZATION",
+      "AMORTISATION"
+    ],
+    "non_person": [
+      "MERALCO",
+      "MAYNILAD",
+      "MANILA WATER",
+      "PLDT",
+      "GLOBE",
+      "SMART",
+      "CONVERGE",
+      "BIR",
+      "SSS CONTRIBUTION",
+      "PHILHEALTH",
+      "PAG-IBIG CONTRIBUTION",
+      "RENT",
+      "PAYROLL"
+    ]
+  },
+  "seasonal_peaks": [
+    {
+      "name": "Christmas season 2025 (ber months peak)",
+      "start": "2025-12-01",
+      "end": "2026-01-06"
+    },
+    {
+      "name": "Back to school 2026",
+      "start": "2026-06-01",
+      "end": "2026-06-30"
+    },
+    {
+      "name": "Christmas season 2026 (ber months peak)",
+      "start": "2026-12-01",
+      "end": "2027-01-06"
+    }
+  ]
+}

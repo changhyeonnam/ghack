@@ -1,18 +1,46 @@
-import { useRef, useState, type DragEvent, type FormEvent } from 'react'
+import { useEffect, useRef, useState, type DragEvent, type FormEvent } from 'react'
 import { useNavigate } from 'react-router-dom'
-import { createCase, deleteDocument, documentPageUrl, errorMessage, uploadDocuments } from '../api'
+import { createCase, deleteDocument, documentPageUrl, errorMessage, getMarkets, uploadDocuments } from '../api'
+import { authConfig, isStaff, useSession } from '../session'
 import { DocIcon, Spinner } from '../components/Badges'
 import { Icon } from '../components/Icons'
 import { Crumbs } from '../components/Shell'
 import { useToast } from '../components/Toast'
 import { docTypeLabel, formatBytes } from '../format'
-import type { Case, CaseCreate, DocType } from '../types'
+import type { Case, CaseCreate, DocType, MarketSummary } from '../types'
 
 const COUNTRY_DEFAULTS: Record<string, { language: string; currency: string }> = {
   ID: { language: 'id', currency: 'IDR' },
   VN: { language: 'vi', currency: 'VND' },
   PH: { language: 'tl', currency: 'PHP' },
+  SG: { language: 'en', currency: 'SGD' },
+  KR: { language: 'ko', currency: 'KRW' },
 }
+
+// Government programmes whose eligibility rules live in the market rule pack.
+const PROGRAMMES: Record<string, Array<{ id: string; label: string }>> = {
+  SG: [{ id: 'efs', label: 'Enterprise Singapore EFS working capital loan' }],
+  ID: [{ id: 'kur', label: 'Kredit Usaha Rakyat (KUR)' }],
+  KR: [{ id: 'policy_fund', label: '소상공인 정책자금' }],
+}
+
+const PURPOSE_LABEL: Record<string, string> = {
+  assessment: 'Assess this application',
+  credit_bureau: 'Query the credit bureau',
+  cross_border_processing: 'Process on Google Cloud outside the country',
+}
+
+// Evidence the owner can declare at upload; detection from the page text also runs after intake.
+const DECLARABLE_KINDS: Array<{ id: string; label: string }> = [
+  { id: '', label: 'Detect automatically' },
+  { id: 'business_registration', label: 'Business registration' },
+  { id: 'business_permit', label: 'Business permit' },
+  { id: 'tax_registration', label: 'Tax registration' },
+  { id: 'tax_assessment', label: 'Tax return / assessment' },
+  { id: 'tax_clearance', label: 'Tax clearance' },
+  { id: 'financial_statement', label: 'Financial statements' },
+  { id: 'e_invoice', label: 'E-invoices' },
+]
 
 const ACCEPT = '.pdf,.jpg,.jpeg,.png,.webp,application/pdf,image/jpeg,image/png,image/webp'
 
@@ -42,7 +70,20 @@ export default function NewCase() {
     currency: 'IDR',
     requested_amount: null,
     shared: true,
+    lender: 'bank-a',
+    programmes: [],
+    consent_purposes: [],
   })
+  const sess = useSession()
+  const [markets, setMarkets] = useState<MarketSummary[]>([])
+  const [declare, setDeclare] = useState('')
+  useEffect(() => {
+    getMarkets()
+      .then(setMarkets)
+      .catch(() => setMarkets([]))
+  }, [])
+  const market = markets.find((m) => m.market === form.country) ?? null
+  const lenders = Object.entries(authConfig()?.lenders ?? { 'bank-a': 'Bank A (demo)', 'bank-b': 'Bank B (demo)' })
   const [creating, setCreating] = useState(false)
   const [created, setCreated] = useState<Case | null>(null)
   const [uploading, setUploading] = useState(false)
@@ -61,6 +102,8 @@ export default function NewCase() {
       country,
       language: d ? d.language : f.language,
       currency: d ? d.currency : f.currency,
+      programmes: [],
+      consent_purposes: [],
     }))
   }
 
@@ -70,6 +113,10 @@ export default function NewCase() {
       toast.error('Case name and business name are required')
       return
     }
+    if (market && !(form.consent_purposes ?? []).includes('assessment')) {
+      toast.error(`Consent to the assessment is required under ${market.privacy_law}`)
+      return
+    }
     setCreating(true)
     try {
       const c = await createCase({
@@ -77,6 +124,8 @@ export default function NewCase() {
         name: form.name.trim(),
         business_name: form.business_name.trim(),
         sector: form.sector.trim(),
+        market: market?.market ?? null,
+        consent_language: form.language,
       })
       setCreated(c)
       toast.success('Case created. Now add documents.')
@@ -92,7 +141,7 @@ export default function NewCase() {
     const list = Array.from(files)
     setUploading(true)
     try {
-      const c = await uploadDocuments(created.id, list)
+      const c = await uploadDocuments(created.id, list, list.map(() => declare || null))
       setCreated(c)
       toast.success(`Uploaded ${list.length} file${list.length === 1 ? '' : 's'}`)
     } catch (err) {
@@ -178,12 +227,14 @@ export default function NewCase() {
               <label className="field">
                 <span className="field-label">Country</span>
                 <select value={form.country} onChange={(e) => onCountryChange(e.target.value)}>
+                  <option value="SG">Singapore</option>
                   <option value="ID">Indonesia</option>
                   <option value="VN">Vietnam</option>
                   <option value="PH">Philippines</option>
+                  <option value="KR">Korea</option>
                   <option value="other">Other</option>
                 </select>
-                <span className="field-help">Sets the default document language and currency.</span>
+                <span className="field-help">Selects the market rule pack, privacy law and number format.</span>
               </label>
               <label className="field">
                 <span className="field-label">Document language</span>
@@ -191,6 +242,8 @@ export default function NewCase() {
                   <option value="id">Indonesian</option>
                   <option value="vi">Vietnamese</option>
                   <option value="tl">Filipino</option>
+                  <option value="ko">Korean</option>
+                  <option value="zh">Chinese</option>
                   <option value="en">English</option>
                 </select>
               </label>
@@ -200,6 +253,8 @@ export default function NewCase() {
                   <option value="IDR">IDR — Indonesian rupiah</option>
                   <option value="VND">VND — Vietnamese dong</option>
                   <option value="PHP">PHP — Philippine peso</option>
+                  <option value="SGD">SGD — Singapore dollar</option>
+                  <option value="KRW">KRW — Korean won</option>
                   <option value="USD">USD — US dollar</option>
                 </select>
               </label>
@@ -219,7 +274,59 @@ export default function NewCase() {
                   />
                 </div>
               </label>
+              {sess.mode === 'workspace' || !isStaff(sess) ? (
+                <label className="field">
+                  <span className="field-label">Apply to</span>
+                  <select value={form.lender ?? ''} onChange={(e) => update('lender', e.target.value)}>
+                    {lenders.map(([id, name]) => (
+                      <option key={id} value={id}>
+                        {name}
+                      </option>
+                    ))}
+                  </select>
+                  <span className="field-help">Each lender is a separate tenant with its own credit policy.</span>
+                </label>
+              ) : null}
+              {(PROGRAMMES[form.country] ?? []).map((p) => (
+                <label key={p.id} className="share-opt span-2">
+                  <input
+                    type="checkbox"
+                    checked={(form.programmes ?? []).includes(p.id)}
+                    onChange={(e) =>
+                      update('programmes', e.target.checked ? [...(form.programmes ?? []), p.id] : (form.programmes ?? []).filter((x) => x !== p.id))
+                    }
+                  />
+                  <span>Apply under {p.label} (adds its eligibility rules)</span>
+                </label>
+              ))}
             </fieldset>
+            {!created && market ? (
+              <div className="consent-box">
+                <div className="consent-head">
+                  <Icon name="shield-check" size={14} /> {market.privacy_law}
+                  <span className="muted small"> · notice v{market.consent_notice_version}</span>
+                </div>
+                <p className="consent-text">{market.consent_text}</p>
+                {market.consent_purposes.map((pur) => (
+                  <label key={pur} className="share-opt">
+                    <input
+                      type="checkbox"
+                      checked={(form.consent_purposes ?? []).includes(pur)}
+                      onChange={(e) =>
+                        update(
+                          'consent_purposes',
+                          e.target.checked ? [...(form.consent_purposes ?? []), pur] : (form.consent_purposes ?? []).filter((x) => x !== pur),
+                        )
+                      }
+                    />
+                    <span>
+                      {PURPOSE_LABEL[pur] ?? pur}
+                      {pur === 'assessment' ? ' (required)' : ''}
+                    </span>
+                  </label>
+                ))}
+              </div>
+            ) : null}
             {!created ? (
               <label className="share-opt">
                 <input type="checkbox" checked={form.shared ?? true} onChange={(e) => setForm((f) => ({ ...f, shared: e.target.checked }))} />
@@ -247,6 +354,19 @@ export default function NewCase() {
                 </span>
               ) : null}
             </div>
+            {created ? (
+              <label className="field declare-kind">
+                <span className="field-label">These files are</span>
+                <select value={declare} onChange={(e) => setDeclare(e.target.value)}>
+                  {DECLARABLE_KINDS.map((k) => (
+                    <option key={k.id} value={k.id}>
+                      {k.label}
+                    </option>
+                  ))}
+                </select>
+                <span className="field-help">Personal IDs, account and phone numbers are masked before any AI reads the page.</span>
+              </label>
+            ) : null}
             <div
               className={`dropzone${dragOver ? ' over' : ''}${uploading ? ' busy' : ''}`}
               onDragOver={(e) => {
