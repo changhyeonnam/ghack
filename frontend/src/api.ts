@@ -62,7 +62,26 @@ function newWorkspaceId(): string {
   return Array.from(bytes, (b) => b.toString(16).padStart(2, '0')).join('')
 }
 
+/** A shared demo link (`?demo=<id>`) puts every browser that opens it in the same demo workspace, so a presenter's
+ * pre-analysed cases appear on any device, private windows included. Returns true when the workspace changed. */
+export function adoptSharedWorkspace(): boolean {
+  const url = new URL(window.location.href)
+  const id = url.searchParams.get('demo')
+  if (id === null) return false
+  url.searchParams.delete('demo')
+  window.history.replaceState(null, '', url.pathname + url.search + url.hash)
+  if (!/^[A-Za-z0-9_-]{8,64}$/.test(id) || id === workspaceId()) return false
+  memoryWorkspace = id
+  try {
+    localStorage.setItem(WORKSPACE_KEY, id)
+  } catch {
+    // storage blocked: the in-memory id holds for this page load
+  }
+  return true
+}
+
 export function workspaceId(): string {
+  if (memoryWorkspace) return memoryWorkspace
   try {
     let id = localStorage.getItem(WORKSPACE_KEY)
     if (!id) {
