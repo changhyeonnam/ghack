@@ -352,3 +352,18 @@ def test_each_lender_tenant_gets_its_own_demo_copies(client):  # noqa: F811
     assert len(ca) == 3 and len(cb) == 3 and not set(ca) & set(cb)
     assert set(client.post("/api/demo/seed", headers=b).json()["cases"]) == set(cb)
     assert {client.get(f"/api/cases/{i}", headers=b).json()["lender"] for i in cb} == {"bank-b"}
+
+
+def test_legacy_demo_copies_without_lender_are_not_handed_to_signed_in_users(client):  # noqa: F811
+    from app.main import app
+    p = app.state.pipeline
+    ws = "legacy-ws-000001"
+    old = p.seed_demo_cases(workspace=ws)
+    for i in old:  # as created before identities existed
+        c = p.repo.get_case(i)
+        c.lender, c.owner_uid = None, None
+        p.repo.save_case(c)
+    new = p.seed_demo_cases(workspace=ws, lender="bank-a", owner_uid="demo-owner-x")
+    assert not set(new) & set(old)
+    assert all(p.repo.get_case(i).lender == "bank-a" and p.repo.get_case(i).owner_uid == "demo-owner-x" for i in new)
+    assert set(p.seed_demo_cases(workspace=ws, lender="bank-a", owner_uid="demo-owner-x")) == set(new)

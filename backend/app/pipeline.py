@@ -495,8 +495,10 @@ class Pipeline:
             self.repo.save_global("past_case_index", {"items": past})
         created: list[str] = []
         # one set per browser and lender tenant: Bank B must not be handed Bank A's copies it is not allowed to read
+        # Only copies the caller can open count as existing: copies made before identities existed (lender / owner
+        # unset) are invisible to a signed-in user, and handing them back left the portfolio empty.
         existing = {next((t for t in c.tags if t.startswith("synthetic:")), None): c for c in self.own_cases(workspace)
-                    if c.is_demo and (c.lender or "bank-a") == lender}
+                    if c.is_demo and c.lender == lender and (owner_uid is None or c.owner_uid == owner_uid)}
         for sid, m in manifests.items():
             tag = f"synthetic:{sid}"
             if tag in existing and not force:
