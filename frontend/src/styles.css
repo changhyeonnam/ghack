@@ -6332,3 +6332,7 @@ html[data-theme='dark'] {
   .auth-pitch { margin-top: 0; }
   .auth-facts > div { grid-template-columns: 130px minmax(0, 1fr); }
 }
+.tabs-more-btn { gap: 6px; color: var(--text-2); font-weight: 500; }
+.tabs-more-btn .icon { transition: transform var(--t); }
+.tabs-more-btn.active-more { color: var(--text); }
+.tabs-more-btn.active-more .icon { transform: rotate(180deg); }

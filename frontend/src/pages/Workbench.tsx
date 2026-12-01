@@ -80,8 +80,10 @@ function MoreTabs({ tabs, onPick }: { tabs: Array<{ id: Tab; label: string }>; o
   if (tabs.length === 0) return null
   return (
     <div className="tabs-more" ref={ref}>
-      <button type="button" className={`tab tabs-more-btn${open ? ' active-more' : ''}`} aria-haspopup="menu" aria-expanded={open} aria-label="More tabs" title="More tabs" onClick={() => setOpen((v) => !v)}>
-        <Icon name="more" />
+      <button type="button" className={`tab tabs-more-btn${open ? ' active-more' : ''}`} aria-haspopup="menu" aria-expanded={open} aria-label={`More tabs: ${tabs.map((t) => t.label).join(", ")}`} title={tabs.map((t) => t.label).join(", ")} onClick={() => setOpen((v) => !v)}>
+        More
+        <span className="tab-count">{tabs.length}</span>
+        <Icon name="chevron-down" size={14} />
       </button>
       {open ? (
         <div className="tabs-more-menu" role="menu">
