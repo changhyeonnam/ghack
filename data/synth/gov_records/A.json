@@ -1,0 +1,14 @@
+{
+  "market": "ID",
+  "record_type": "UMKM turnover reported under PP 55/2022 (final tax regime)",
+  "business_name": "Warung Ibu Sari",
+  "registration_id": "NIB 9120 3018 4472 1",
+  "registered_since": "2021-03-08",
+  "currency": "IDR",
+  "periods": [
+    {"period_start": "2026-01-01", "period_end": "2026-03-31", "declared_revenue": 96500000, "filed_on": "2026-04-14", "reference": "BPE-0326-55-0193"},
+    {"period_start": "2026-04-01", "period_end": "2026-06-30", "declared_revenue": 106800000, "filed_on": "2026-07-13", "reference": "BPE-0626-55-0207"}
+  ],
+  "declared_staff": 1,
+  "note": "SYNTHETIC demo record. Consistent with the bank statement (clean case)."
+}

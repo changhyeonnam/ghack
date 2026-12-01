@@ -813,6 +813,10 @@ export const QUESTION_TITLES: Record<string, string> = {
   Q10: 'End-of-month concentration',
   Q11: 'Entity name/address consistency',
   Q12: 'Language/currency vs location',
+  Q13: 'Sales vs government records',
+  Q14: 'Circular or mutual transactions',
+  Q15: 'Undisclosed private loans',
+  Q16: 'Cash outside the bank or the books',
   CUSTOM: 'Case-specific question',
 }
 
@@ -969,4 +973,54 @@ export interface Outlook {
   forecast_next_6m_total: number
   forecast_basis: string
   peers: PeerSummary | null
+}
+
+export interface DeclaredPeriod {
+  period_start: string
+  period_end: string
+  declared_revenue: number
+  filed_on: string | null
+  reference: string | null
+}
+export interface GovRecord {
+  market: string
+  authority: string
+  record_type: string
+  connector: 'demo' | 'live'
+  connector_note: string
+  business_name: string | null
+  registration_id: string | null
+  registered_since: string | null
+  currency: string
+  periods: DeclaredPeriod[]
+  declared_staff: number | null
+}
+export interface RedTeamSignal {
+  id: string
+  kind: 'GOV_GAP' | 'CIRCULAR' | 'INFORMAL' | 'OFF_BOOK'
+  question_id: string
+  severity: Severity
+  title: string
+  detail: string
+  amount: number | null
+  implied_annual_rate: number | null
+  counterparty: string | null
+  row_ids: string[]
+  evidence_refs: SourceRef[]
+  ask: string
+}
+export interface RedTeamReport {
+  case_id: string
+  currency: string
+  gov_record: GovRecord | null
+  triangulation: {
+    months: string[]
+    bank_business_inflow: number
+    declared_to_authority: number | null
+    ledger_or_marketplace: number | null
+    ratio_bank_to_declared: number | null
+  } | null
+  signals: RedTeamSignal[]
+  informal_debt_monthly: number
+  summary: string
 }

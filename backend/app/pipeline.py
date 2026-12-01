@@ -155,7 +155,48 @@ class Pipeline:
         cf = self.artifact(case.id, "cashflow", CashflowSummary)
         rd = self.readiness(case)
         ch = self.artifact(case.id, "challenge", ChallengeResult) if audience == "lender" else None
-        return credit_mod.assess(case, self.pack(case), cashflow=cf, readiness=rd, challenge=ch, audience=audience)  # type: ignore[arg-type]
+        rt = self.redteam(case, cf) if cf else None
+        return credit_mod.assess(case, self.pack(case), cashflow=cf, readiness=rd, challenge=ch, audience=audience, redteam=rt)  # type: ignore[arg-type]
+
+    def gov_record(self, case: Case) -> Optional["GovRecord"]:
+        from .integrity.gov_records import demo_record
+        synth = next((t.split(":", 1)[1] for t in case.tags if t.startswith("synthetic:")), None)
+        return demo_record(self.settings.synth_dir, synth, self.pack(case).market) if case.is_demo else None
+
+    def redteam(self, case: Case, cf: Optional[CashflowSummary] = None, exs: Optional[list] = None) -> "RedTeamReport":
+        from .integrity.redteam import check
+        cf = cf if cf is not None else self.artifact(case.id, "cashflow", CashflowSummary)
+        exs = exs if exs is not None else self.extractions(case.id)
+        names = [case.business_name] + [x.bank_statement.account_holder for x in exs if x.bank_statement and x.bank_statement.account_holder]
+        rep = check(case.id, case.currency, names, exs, cf, self.gov_record(case), self.other_applicants(case))
+        return rep
+
+    def other_applicants(self, case: Case, limit: int = 300) -> dict[str, list[str]]:
+        """Names of other applicants on the platform (business and account holder), excluding demo copies of the same
+        template and the case itself. Used to spot money moving between two applicants."""
+        out: dict[str, list[str]] = {}
+        tag = next((t for t in case.tags if t.startswith("synthetic:")), None)
+        for c in self.repo.list_cases():
+            if len(out) >= limit:
+                break
+            if c.id == case.id or (tag and tag in c.tags):
+                continue
+            out[c.id] = [c.business_name] if c.business_name else []
+        return out
+
+    def _redteam_objections(self, case: Case, cf: CashflowSummary, exs: list, start: int) -> list:
+        from .schemas import Objection, Severity
+        rep = self.redteam(case, cf, exs)
+        self.repo.save_artifact(case.id, "redteam", rep.model_dump(mode="json"))
+        objs = []
+        for i, s in enumerate(s for s in rep.signals if s.severity != "low"):
+            objs.append(Objection(id=f"O{start + i + 1:02d}", question_id=s.question_id, severity=Severity(s.severity), title=s.title, claim=s.detail,
+                                  evidence_refs=s.evidence_refs, tool_evidence=f"red-team check {s.kind}" + (f" · implied rate {s.implied_annual_rate:.0%}/yr" if s.implied_annual_rate else ""),
+                                  suggested_action=s.ask, financial_impact=s.amount))
+        if objs:
+            self.audit(case.id, "tool:redteam", "moral_hazard_checks", signals=[f"{s.kind}:{s.severity}" for s in rep.signals],
+                       gov_record=(rep.gov_record.connector if rep.gov_record else None))
+        return objs
 
     def outlook(self, case: Case) -> "outlook_mod.Outlook":
         from .compliance.market_context import market_context
@@ -408,6 +449,7 @@ class Pipeline:
                                    mock_context=self.mock_context(case), past_index=past, priorities=load_priorities(self.repo))
         res.version = (prev or {}).get("version", 0) + 1
         res.objections += self._security_objections(case)
+        res.objections += self._redteam_objections(case, cf, exs, start=len(res.objections))
         self.repo.save_artifact(case.id, "challenge", res.model_dump(mode="json"))
         case.stats.n_objections = len(res.objections)
         case.objection_resolutions = [ObjectionResolution(objection_id=o.id) for o in res.objections]

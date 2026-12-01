@@ -21,6 +21,9 @@ from ..schemas import CashflowSummary, ChallengeResult, Case, utcnow_iso
 from .readiness import ReadinessReport
 from .rulepack import CreditPolicy, RulePack
 
+if False:  # typing only
+    from ..integrity.redteam import RedTeamReport  # noqa: F401
+
 Grade = Literal["A", "B", "C", "D"]
 Audience = Literal["owner", "lender"]
 
@@ -168,7 +171,7 @@ def _open_objections(case: Case, ch: ChallengeResult) -> list:
 
 
 def assess(case: Case, pack: RulePack, *, cashflow: Optional[CashflowSummary], readiness: Optional[ReadinessReport],
-           challenge: Optional[ChallengeResult], audience: Audience) -> CreditAssessment:
+           challenge: Optional[ChallengeResult], audience: Audience, redteam: Optional["RedTeamReport"] = None) -> CreditAssessment:
     policy: CreditPolicy = pack.credit_policy or CreditPolicy(product_cap=0)
     base = dict(case_id=case.id, market=pack.market, market_name=pack.name, currency=pack.currency, audience=audience)
     gaps = _readiness_gaps(readiness, audience)
@@ -193,6 +196,14 @@ def assess(case: Case, pack: RulePack, *, cashflow: Optional[CashflowSummary], r
     outflow = cashflow.avg_monthly_outflow
     free_cash = inflow - outflow
     debt = monthly_debt_service(cashflow)
+    # Regular payments to individuals that look like private loans are existing debt too (they are already in outflow).
+    informal = redteam.informal_debt_monthly if redteam else 0.0
+    debt += informal
+    # When the tax filing declares much less than the bank shows, a cautious lender sizes on declared sales.
+    declared_monthly: Optional[float] = None
+    tri = redteam.triangulation if redteam else None
+    if tri and tri.declared_to_authority and tri.months and (tri.ratio_bank_to_declared or 0) >= 1.5:
+        declared_monthly = tri.declared_to_authority / len(tri.months)
     need_months = _required_months(pack)
 
     factors: list[Factor] = []
@@ -216,7 +227,8 @@ def assess(case: Case, pack: RulePack, *, cashflow: Optional[CashflowSummary], r
     burden = debt / inflow if inflow > 0 else 1.0
     factors.append(Factor(key="debt_burden", label="Existing debt repayments", weight=15, points=round(15 * _lerp(burden, 0.3, 0.0), 1),
                           value=round(burden, 4), unit="percent",
-                          detail=(f"Recurring loan-like repayments take {burden:.0%} of business inflow." if debt else
+                          detail=(f"Recurring loan-like repayments take {burden:.0%} of business inflow"
+                                  + (f", including about {informal:,.0f} a month of regular payments to individuals." if informal else ".") if debt else
                                   "No recurring loan-like repayments found in the statement."),
                           figure_ids=["CF.recurring_debt_service_monthly"] if debt else [],
                           tip="Disclose existing loans; settling small high-cost ones frees capacity." if debt else None))
@@ -255,6 +267,24 @@ def assess(case: Case, pack: RulePack, *, cashflow: Optional[CashflowSummary], r
         caps.append(Cap(reason="Required documents are missing", max_grade="C"))
     if free_cash <= 0:
         caps.append(Cap(reason="No monthly cash surplus", max_grade="D"))
+    if redteam:
+        for s in redteam.signals:
+            if s.kind == "GOV_GAP" and s.severity in ("high", "medium") and tri and (tri.ratio_bank_to_declared or 0) >= 1.5:
+                gaps.append(Gap(kind="data", severity="required", title="Your bank shows more sales than your tax filing",
+                                action=(f"Lenders size the loan on declared sales ({tri.declared_to_authority:,.0f} {pack.currency} for these months). "
+                                        "Amend the filing or explain which deposits are not sales.") if audience == "owner" else s.ask))
+                if audience == "lender":
+                    caps.append(Cap(reason="Sales exceed what was declared to the tax authority", max_grade="C"))
+            elif s.kind == "GOV_GAP" and s.severity == "high":
+                gaps.append(Gap(kind="data", severity="required", title="Declared sales are above what the bank shows", action=s.ask))
+                caps.append(Cap(reason="Declared sales not supported by the bank statement", max_grade="C"))
+            elif s.kind == "INFORMAL":
+                gaps.append(Gap(kind="data", severity="required", title="Disclose regular payments to individuals" if audience == "owner" else s.title,
+                                action="If these are loan repayments, list the lender, balance and instalment; lenders count them as debt."
+                                       if audience == "owner" else s.ask))
+            elif s.kind == "CIRCULAR" and audience == "lender":
+                gaps.append(Gap(kind="integrity", severity="blocking" if s.severity == "critical" else "required", title=s.title, action=s.ask))
+                caps.append(Cap(reason="Circular transactions inflate turnover", max_grade="D" if s.severity == "critical" else "C"))
     if cashflow.balance_checks:
         caps.append(Cap(reason="Running balance does not reconcile", max_grade="C"))
         gaps.append(Gap(kind="data", severity="required", title="Bank statement balance does not reconcile",
@@ -269,7 +299,7 @@ def assess(case: Case, pack: RulePack, *, cashflow: Optional[CashflowSummary], r
     # loan size
     max_instalment = max(0.0, free_cash) / policy.min_dscr if policy.min_dscr > 0 else 0.0
     by_cash = _annuity_pv(max_instalment, policy.annual_rate, policy.tenor_months)
-    by_rev = max(0.0, inflow) * 12 * policy.max_revenue_share
+    by_rev = max(0.0, min(inflow, declared_monthly) if declared_monthly is not None else inflow) * 12 * policy.max_revenue_share
     cap = policy.product_cap
     base_limit = min(by_cash, by_rev, cap) if cap > 0 else min(by_cash, by_rev)
     binding = "cash_coverage" if base_limit == by_cash else "revenue_share" if base_limit == by_rev else "product_cap"

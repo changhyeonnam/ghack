@@ -30,6 +30,7 @@ import type {
   ReadinessReport,
   RulePack,
   SecurityReport,
+  RedTeamReport,
 } from './types'
 import { idToken, session, signOut, type AuthConfig, type Role } from './session'
 
@@ -209,6 +210,7 @@ export const getAssessment = (caseId: string) =>
   request<CreditAssessment>(`/api/cases/${encodeURIComponent(caseId)}/assessment`)
 /** Money in/out mix, a six-month revenue projection and what similar businesses borrowed. */
 export const getOutlook = (caseId: string) => request<Outlook>(`/api/cases/${encodeURIComponent(caseId)}/outlook`)
+export const getRedTeam = (caseId: string) => request<RedTeamReport>(`/api/cases/${encodeURIComponent(caseId)}/redteam`)
 export const getMarketContext = (caseId: string) => request<MarketContext>(`/api/cases/${encodeURIComponent(caseId)}/market-context`)
 export const getMarkets = () => request<MarketSummary[]>('/api/markets')
 export const getRulePack = (market: string, lender?: string | null) =>

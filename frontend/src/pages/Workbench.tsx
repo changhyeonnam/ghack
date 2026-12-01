@@ -15,6 +15,7 @@ import {
   uploadDocuments,
 } from '../api'
 import { AssessmentView } from '../components/AssessmentView'
+import { RedTeamPanel } from '../components/RedTeamPanel'
 import { AuditView } from '../components/AuditView'
 import { MarketContextPanel, PrivacyView, ReadinessView, ReadingAlertsPanel } from '../components/ComplianceViews'
 import { EmptyState, Skeleton } from '../components/Badges'
@@ -580,6 +581,9 @@ export default function Workbench() {
                   outlook={outlook}
                   period={cashflow ? `${cashflow.months_covered} months` : 'in the statement period'}
                 />
+              ) : null}
+              {tab === 'assessment' && stageDone(kase, 'cashflow') ? (
+                <RedTeamPanel caseId={kase.id} refreshKey={assessment?.computed_at ?? kase.updated_at} />
               ) : null}
               {tab === 'decision' ? (
                 <>

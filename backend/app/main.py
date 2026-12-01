@@ -622,6 +622,15 @@ def get_assessment(case_id: str, p: Pipeline = Depends(pipe), who: Principal = D
     return p.assessment(case, "owner" if who.role == "owner" else "lender").model_dump(mode="json")
 
 
+@app.get("/api/cases/{case_id}/redteam")
+def get_redteam(case_id: str, p: Pipeline = Depends(pipe), who: Principal = Depends(principal_dep)):
+    """Moral-hazard checks: declared vs observed sales, circular flows, undisclosed private loans, off-book cash."""
+    case = readable_case(p, case_id, who)
+    if who.role == "owner":
+        raise HTTPException(403, "available to lender staff")
+    return p.redteam(case).model_dump(mode="json")
+
+
 @app.get("/api/cases/{case_id}/outlook")
 def get_outlook(case_id: str, p: Pipeline = Depends(pipe), who: Principal = Depends(principal_dep)):
     """Owner dashboard data: inflow and outflow mix, a 6-month revenue projection and what similar businesses borrowed."""

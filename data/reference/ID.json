@@ -1,0 +1,427 @@
+{
+  "market": "ID",
+  "compiled": "2026-12-01",
+  "items": [
+    {
+      "key": "price.retail.jakarta.beras_medium",
+      "value": 14118,
+      "unit": "IDR/kg",
+      "as_of": "2026-04-28",
+      "source_title": "Harga Pangan Hari Ini (28/4) di DKI Jakarta: Harga Beras, Minyak dan Cabai Merah Naik (Databoks, citing SP2KP Kemendag)",
+      "source_url": "https://databoks.katadata.co.id/datapublish/2026/04/28/harga-pangan-hari-ini-284-di-dki-jakarta-harga-beras-minyak-dan-cabai-merah-naik",
+      "note": "DKI Jakarta retail average (SP2KP, Ministry of Trade). Above the zone-1 HET of 13,500."
+    },
+    {
+      "key": "price.retail.jakarta.beras_premium",
+      "value": 16314,
+      "unit": "IDR/kg",
+      "as_of": "2026-04-28",
+      "source_title": "Harga Pangan Hari Ini (28/4) di DKI Jakarta (Databoks, citing SP2KP Kemendag)",
+      "source_url": "https://databoks.katadata.co.id/datapublish/2026/04/28/harga-pangan-hari-ini-284-di-dki-jakarta-harga-beras-minyak-dan-cabai-merah-naik",
+      "note": "DKI Jakarta retail average."
+    },
+    {
+      "key": "price.het.beras_medium.zone1",
+      "value": 13500,
+      "unit": "IDR/kg",
+      "as_of": "2025-08-22",
+      "source_title": "Bapanas resmi naikkan HET beras medium jadi Rp13.500/kg (Jawa Pos)",
+      "source_url": "https://www.jawapos.com/bisnis/2508270441/bapanas-resmi-naikkan-het-beras-medium-jadi-rp-13500kg",
+      "note": "Regulated retail ceiling, Kepbadan Bapanas No. 299/2025; zone 1 covers Java (incl. Jakarta), up from 12,500. Still in force in 2026 per later reporting; zone 2 = 14,000, zone 3 = 15,500."
+    },
+    {
+      "key": "price.retail.jakarta.minyakita",
+      "value": 15788,
+      "unit": "IDR/liter",
+      "as_of": "2026-04-28",
+      "source_title": "Harga Pangan Hari Ini (28/4) di DKI Jakarta (Databoks, citing SP2KP Kemendag)",
+      "source_url": "https://databoks.katadata.co.id/datapublish/2026/04/28/harga-pangan-hari-ini-284-di-dki-jakarta-harga-beras-minyak-dan-cabai-merah-naik",
+      "note": "DKI Jakarta retail average for the government Minyakita brand; slightly above HET 15,700."
+    },
+    {
+      "key": "price.het.minyakita",
+      "value": 15700,
+      "unit": "IDR/liter",
+      "as_of": "2026-06 (unchanged since Aug 2024)",
+      "source_title": "Mendag Tegaskan HET Minyakita Tetap Rp15.700 (Bisnis.com) / Kemendag menetapkan HET Minyakita Rp15.700 (Antara)",
+      "source_url": "https://makassar.antaranews.com/berita/553303/kemendag-menetapkan-het-minyakita-sebesar-rp15700-per-liter",
+      "note": "National HET. Bisnis.com (12 Jun 2026) page returned 403 when opened; value consistent across search results and the Jakarta SP2KP price level. Treat as national regulated ceiling."
+    },
+    {
+      "key": "price.retail.jakarta.minyak_goreng_curah",
+      "value": 21525,
+      "unit": "IDR/liter",
+      "as_of": "2026-04-28",
+      "source_title": "Harga Pangan Hari Ini (28/4) di DKI Jakarta (Databoks, citing SP2KP Kemendag)",
+      "source_url": "https://databoks.katadata.co.id/datapublish/2026/04/28/harga-pangan-hari-ini-284-di-dki-jakarta-harga-beras-minyak-dan-cabai-merah-naik",
+      "note": "DKI Jakarta retail, bulk palm cooking oil."
+    },
+    {
+      "key": "price.retail.jakarta.minyak_goreng_kemasan_premium",
+      "value": 22333,
+      "unit": "IDR/liter",
+      "as_of": "2026-04-28",
+      "source_title": "Harga Pangan Hari Ini (28/4) di DKI Jakarta (Databoks, citing SP2KP Kemendag)",
+      "source_url": "https://databoks.katadata.co.id/datapublish/2026/04/28/harga-pangan-hari-ini-284-di-dki-jakarta-harga-beras-minyak-dan-cabai-merah-naik",
+      "note": "DKI Jakarta retail, premium packaged cooking oil."
+    },
+    {
+      "key": "price.retail.jakarta.gula_pasir_curah",
+      "value": 18563,
+      "unit": "IDR/kg",
+      "as_of": "2026-04-28",
+      "source_title": "Harga Pangan Hari Ini (28/4) di DKI Jakarta (Databoks, citing SP2KP Kemendag)",
+      "source_url": "https://databoks.katadata.co.id/datapublish/2026/04/28/harga-pangan-hari-ini-284-di-dki-jakarta-harga-beras-minyak-dan-cabai-merah-naik",
+      "note": "DKI Jakarta retail, bulk granulated sugar."
+    },
+    {
+      "key": "price.retail.jakarta.telur_ayam_ras",
+      "value": 29833,
+      "unit": "IDR/kg",
+      "as_of": "2026-04-28",
+      "source_title": "Harga Pangan Hari Ini (28/4) di DKI Jakarta (Databoks, citing SP2KP Kemendag)",
+      "source_url": "https://databoks.katadata.co.id/datapublish/2026/04/28/harga-pangan-hari-ini-284-di-dki-jakarta-harga-beras-minyak-dan-cabai-merah-naik",
+      "note": "DKI Jakarta retail, broiler-hen eggs."
+    },
+    {
+      "key": "price.retail.jakarta.tepung_terigu",
+      "value": 12083,
+      "unit": "IDR/kg",
+      "as_of": "2026-04-28",
+      "source_title": "Harga Pangan Hari Ini (28/4) di DKI Jakarta (Databoks, citing SP2KP Kemendag)",
+      "source_url": "https://databoks.katadata.co.id/datapublish/2026/04/28/harga-pangan-hari-ini-284-di-dki-jakarta-harga-beras-minyak-dan-cabai-merah-naik",
+      "note": "DKI Jakarta retail wheat flour."
+    },
+    {
+      "key": "price.retail.national.pihps_2026_06_25",
+      "value": {"beras_medium_I": 16300, "beras_medium_II": 16100, "gula_pasir_premium": 20300, "gula_pasir_lokal": 19100, "minyak_goreng_curah": 20700, "minyak_goreng_kemasan_1": 24200, "telur_ayam_ras": 29750},
+      "unit": "IDR/kg",
+      "as_of": "2026-06-25",
+      "source_title": "Update Harga Pangan 25 Juni 2026 (Kompas TV, citing PIHPS Bank Indonesia)",
+      "source_url": "https://www.kompas.tv/ekonomi/676989/update-harga-pangan-25-juni-2026-kelompok-cabai-kompak-turun-beras-dan-gula-stabil?page=all",
+      "note": "National average of traditional markets (PIHPS), not Jakarta. PIHPS 'medium' rice reads higher than SP2KP/Bapanas medium; use for end-of-period cross-check only."
+    },
+    {
+      "key": "price.retail.national.bapanas_2026_05_29",
+      "value": {"beras_medium": 13456, "telur_ayam_ras": 29469},
+      "unit": "IDR/kg",
+      "as_of": "2026-05-29",
+      "source_title": "Harga pangan awal Juni 2026 (Kontan, citing Bapanas monitoring)",
+      "source_url": "https://nasional.kontan.co.id/news/harga-pangan-awal-juni-2026-harga-cabai-masih-mahal-dan-harga-ayam-naik-tajam",
+      "note": "National average from Badan Pangan Nasional monitoring, as quoted by Kontan."
+    },
+    {
+      "key": "price.indomie_goreng.per_5pcs_indomaret",
+      "value": 16000,
+      "unit": "IDR per 5-pack (approx. 3,200 per pcs)",
+      "as_of": "2026-10-03",
+      "source_title": "Promo JSM Indomaret 2-4 Oktober 2026 (Kontan MomsMoney)",
+      "source_url": "https://momsmoney.kontan.co.id/news/promo-jsm-indomaret-2-4-oktober-2026-indomie-goreng-aceh-beli-5-diskon",
+      "note": "'Harga normal Rp16.000' next to a promo of Rp14.400 / 5 pcs; article does not state the unit explicitly, so the 5-pack reading is an inference. Minimarket price; warung retail is typically Rp3,500-4,000 per pcs (Mojok opinion pieces, not authoritative)."
+    },
+    {
+      "key": "price.het.lpg_3kg.jakarta_pangkalan",
+      "value": 16000,
+      "unit": "IDR/tabung (3 kg)",
+      "as_of": "2025-02 (Pergub DKI No. 4/2015; no later change found)",
+      "source_title": "HET Gas LPG 3 Kg di Jakarta Direncanakan Naik (Merdeka.com)",
+      "source_url": "https://www.merdeka.com/jakarta/read/7960961/harga-eceran-tertinggi-gas-lpg-3-kg-di-jakarta-direncanakan-naik-menyesuaikan-het-di-wilayah-penyangga",
+      "note": "Jakarta mainland pangkalan HET (Kep. Seribu 18,500-19,500). A raise to match buffer areas was proposed in Feb 2025; no confirmation of a change found."
+    },
+    {
+      "key": "price.lpg_3kg.subpangkalan",
+      "value": 19000,
+      "unit": "IDR/tabung (3 kg)",
+      "as_of": "2025-02-08",
+      "source_title": "Jangan Lupa, Beli Elpiji 3 Kg di Subpangkalan Harus Tunjukkan KTP (DDTCNews)",
+      "source_url": "https://news.ddtc.co.id/berita/nasional/1808720/jangan-lupa-beli-elpiji-3-kg-di-subpangkalan-harus-tunjukkan-ktp",
+      "note": "Consumer price via sub-pangkalan (former pengecer); article does not say it is Jakarta-only. Useful as a warung resale price."
+    },
+    {
+      "key": "price.air_galon.jakarta",
+      "value": {"aqua_19l": 23000, "le_minerale_19l": "22000-23000", "depot_isi_ulang": 10000},
+      "unit": "IDR/galon",
+      "as_of": "2026-04-27",
+      "source_title": "Jangan Kaget! Harga Air Galon Tiba-Tiba Naik Rp1.000, Ada Apa? (CNBC Indonesia)",
+      "source_url": "https://www.cnbcindonesia.com/news/20260428151251-4-730609/jangan-kaget-harga-air-galon-tiba-tiba-naik-rp1000-ada-apa",
+      "note": "Seller quotes in Setiabudi, South Jakarta (Aqua up from 22,000). Anecdotal, not an official price list."
+    },
+    {
+      "key": "price.rokok.hje_policy_2026",
+      "value": "No increase in cigarette excise (CHT) or HJE in 2026",
+      "unit": "policy",
+      "as_of": "2025-10-13",
+      "source_title": "Menkeu Purbaya: harga jual eceran rokok pada 2026 tidak naik (Kontan)",
+      "source_url": "https://nasional.kontan.co.id/news/menkeu-purbaya-harga-jual-eceran-rokok-pada-2026-tidak-naik",
+      "note": "Implies 2026 shelf prices roughly equal to 2025 levels (last HJE increase 1 Jan 2025). No credible 2026 per-pack price found; see gaps."
+    },
+    {
+      "key": "warung.daily_turnover_range",
+      "value": "500000-1500000",
+      "unit": "IDR/day",
+      "as_of": "2026-11-11",
+      "source_title": "Estimasi Modal Usaha Sembako dan Strategi Mengelolanya (Cermati)",
+      "source_url": "https://www.cermati.com/artikel/modal-usaha-sembako",
+      "note": "Practitioner estimate (fintech blog), not a statistical survey. Depends on neighbourhood density and product mix."
+    },
+    {
+      "key": "warung.gross_margin.average",
+      "value": "10-15",
+      "unit": "% of selling price",
+      "as_of": "2026-11-11",
+      "source_title": "Estimasi Modal Usaha Sembako dan Strategi Mengelolanya (Cermati)",
+      "source_url": "https://www.cermati.com/artikel/modal-usaha-sembako",
+      "note": "Blended gross margin before rent/utilities. Staples (rice, oil) 7-10%; snacks, spices, cold drinks 15-25%. Practitioner estimate."
+    },
+    {
+      "key": "qris.mdr.umi.le_500k",
+      "value": 0,
+      "unit": "% MDR",
+      "as_of": "effective 2024-12-01; reaffirmed for 2026-10-01 policy",
+      "source_title": "MDR QRIS (Bank Indonesia, Cerita BI) / Mulai 1 Desember 2024, transaksi QRIS maksimal Rp500.000 bebas biaya di pedagang kecil (Pasardana)",
+      "source_url": "https://www.bi.go.id/id/publikasi/ruang-media/cerita-bi/Pages/mdr-QRIS.aspx",
+      "note": "Usaha Mikro (UMI) merchants: 0% for transactions <= Rp500,000 since 1 Dec 2024 (previously <= Rp100,000). Applies throughout Jan-Jun 2026. MDR is borne by merchant, may not be passed to customer."
+    },
+    {
+      "key": "qris.mdr.umi.gt_500k",
+      "value": 0.3,
+      "unit": "% MDR",
+      "as_of": "2026 (BI page; BCA tariff page updated 2026-10-01)",
+      "source_title": "MDR QRIS (Bank Indonesia) / QRIS Bisnis (BCA)",
+      "source_url": "https://www.bca.co.id/id/bisnis/produk/penerimaan-bisnis/QRIS-bisnis",
+      "note": "UMI transactions above Rp500,000."
+    },
+    {
+      "key": "qris.mdr.uke_ume_ube",
+      "value": {"le_100k": 0, "gt_100k": 0.7},
+      "unit": "% MDR",
+      "as_of": "BI policy effective 2026-10-01",
+      "source_title": "MDR QRIS (Bank Indonesia, Cerita BI)",
+      "source_url": "https://www.bi.go.id/id/publikasi/ruang-media/cerita-bi/Pages/mdr-QRIS.aspx",
+      "note": "Small/medium/large merchants. The 0% <= Rp100,000 tier for these categories starts 1 Oct 2026, i.e. after the Jan-Jun 2026 statement period; a micro warung is UMI anyway."
+    },
+    {
+      "key": "qris.settlement.net_formula",
+      "value": "net = gross - (gross x MDR)",
+      "unit": "formula",
+      "as_of": "2026-10-01 (page update)",
+      "source_title": "QRIS Bisnis (BCA)",
+      "source_url": "https://www.bca.co.id/id/bisnis/produk/penerimaan-bisnis/QRIS-bisnis",
+      "note": "Net amount is credited to the merchant settlement account. For a UMI warung with tickets <= Rp500k, net = gross. Settlement is typically a daily batched credit (BRI H+1 per search snippets; not verified on an opened page)."
+    },
+    {
+      "key": "pln.tariff.r1_900va_subsidi",
+      "value": 605,
+      "unit": "IDR/kWh",
+      "as_of": "2026-03 (Q1-Q2 2026 unchanged)",
+      "source_title": "Berapa Tarif Listrik PLN per 1 Maret 2026? (Metro TV)",
+      "source_url": "https://www.metrotvnews.com/read/NgxCa8R2-berapa-tarif-listrik-pln-per-1-maret-2026-cek-daftarnya-untuk-semua-golongan",
+      "note": "Subsidised household 900 VA (targeted poor households). National tariff, Permen ESDM 7/2024."
+    },
+    {
+      "key": "pln.tariff.r1_900va_rtm",
+      "value": 1352,
+      "unit": "IDR/kWh",
+      "as_of": "2026 Q1 (unchanged through 2026)",
+      "source_title": "Daftar Tarif Listrik Pelanggan PLN per kWh Berlaku 11 Maret 2026 (CNBC Indonesia)",
+      "source_url": "https://www.cnbcindonesia.com/news/20260311080148-4-717880/daftar-tarif-listrik-pelanggan-pln-per-kwh-berlaku-11-maret-2026",
+      "note": "Non-subsidised household 900 VA (RTM). National."
+    },
+    {
+      "key": "pln.tariff.r1_1300va",
+      "value": 1444.70,
+      "unit": "IDR/kWh",
+      "as_of": "2026 Q1 (unchanged through 2026)",
+      "source_title": "Berapa Tarif Listrik PLN per 1 Maret 2026? (Metro TV) / CNBC Indonesia 11 Maret 2026",
+      "source_url": "https://www.metrotvnews.com/read/NgxCa8R2-berapa-tarif-listrik-pln-per-1-maret-2026-cek-daftarnya-untuk-semua-golongan",
+      "note": "Household 1,300 VA and 2,200 VA. A home-based warung commonly sits on an R-1 meter."
+    },
+    {
+      "key": "pln.tariff.b2_6600va_200kva",
+      "value": 1444.70,
+      "unit": "IDR/kWh",
+      "as_of": "2026 Q1 (unchanged through 2026)",
+      "source_title": "Berapa Tarif Listrik PLN per 1 Maret 2026? (Metro TV)",
+      "source_url": "https://www.metrotvnews.com/read/NgxCa8R2-berapa-tarif-listrik-pln-per-1-maret-2026-cek-daftarnya-untuk-semua-golongan",
+      "note": "Business B-2 (6,600 VA-200 kVA). B-1 (small business, 450-5,500 VA, subsidised group) not published in 2026 tariff lists found; see gaps."
+    },
+    {
+      "key": "pam_jaya.tariff.niaga_range",
+      "value": {"min": 4900, "max": 21500},
+      "unit": "IDR/m3",
+      "as_of": "2025-05-02 (Kepgub DKI 730/2024, effective 2025-01-01)",
+      "source_title": "PAM Jaya Pasang Tarif Air Terjangkau Rp1.000 per Meter Kubik (CNBC Indonesia)",
+      "source_url": "https://www.cnbcindonesia.com/news/20250502131201-4-630428/pam-jaya-pasang-tarif-air-terjangkau-rp-1000-per-meter-kubik",
+      "note": "Commercial (niaga, Kelompok 3) lowest-highest progressive rates in Jakarta. Block boundaries per group not given."
+    },
+    {
+      "key": "pam_jaya.tariff.rumah_tangga_range",
+      "value": {"min": 1000, "max": 17500},
+      "unit": "IDR/m3",
+      "as_of": "2025-05-02",
+      "source_title": "PAM Jaya Pasang Tarif Air Terjangkau Rp1.000 per Meter Kubik (CNBC Indonesia)",
+      "source_url": "https://www.cnbcindonesia.com/news/20250502131201-4-630428/pam-jaya-pasang-tarif-air-terjangkau-rp-1000-per-meter-kubik",
+      "note": "Household (Kelompok 2) range. Kartu Air Sehat: 2A1 flat 1,000/m3; 2A2 flat 3,550/m3 for first 20 m3 (Okezone, 26 Dec 2024)."
+    },
+    {
+      "key": "wage.ump.dki_jakarta.2026",
+      "value": 5729876,
+      "unit": "IDR/month",
+      "as_of": "effective 2026-01-01 (announced 2025-12-24)",
+      "source_title": "Daftar lengkap UMP 2026 di seluruh provinsi, DKI Jakarta tertinggi dengan Rp5.729.876 (Kompas TV)",
+      "source_url": "https://www.kompas.tv/info-publik/639870/daftar-lengkap-ump-2026-di-seluruh-provinsi-dki-jakarta-tertinggi-dengan-rp5-729-876",
+      "note": "+6.17% vs 2025; Kepgub DKI 1142/2025 under PP 49/2025. Applies to formal employees; family-run warung helpers are typically paid below this."
+    },
+    {
+      "key": "rent.kiosk.jakarta_timur.listing_range",
+      "value": "2000000-5000000",
+      "unit": "IDR/month",
+      "as_of": "2026 (listing search, accessed 2026-12-01)",
+      "source_title": "Disewakan ruko/kios Jakarta Timur (Trovit listing aggregator)",
+      "source_url": "https://rumah.trovit.co.id/disewakan-ruko-kios-jakarta-timur",
+      "note": "Small mall/market kiosks 6-15 m2 listed at Rp22-60 juta/year (approx. 1.8-5 juta/month). Derived from search snippets of listings; aggregator pages were not fully opened (rumah123 returned 403). Low confidence."
+    },
+    {
+      "key": "rent.kiosk.pasar_pramuka.pre_revitalisation",
+      "value": 5000000,
+      "unit": "IDR/year",
+      "as_of": "2025-11-16",
+      "source_title": "Pedagang Pasar Pramuka bisa bernapas lega... usai tarif sewa kios turun (Akurat)",
+      "source_url": "https://www.akurat.co/daerah/819940/pedagang-pasar-pramuka-bisa-bernapas-lega-aktivitas-normal-usai-tarif-sewa-kios-turun",
+      "note": "Perumda Pasar Jaya kiosk (Pasar Pramuka) before revitalisation, about Rp5 juta/year (~417k/month). New 20-year usage right was Rp425 juta before a cut of up to 54% (Nov 2025). Shows pasar kiosks can be far cheaper than private listings."
+    },
+    {
+      "key": "kur.2026.super_mikro",
+      "value": {"rate_pct_eff_pa": 3, "max_plafon_idr": 10000000},
+      "unit": "% effective p.a. / IDR",
+      "as_of": "2026-01 (Permenko Perekonomian 1/2026)",
+      "source_title": "Pemerintah gelontorkan penyaluran kredit program Rp332 triliun pada 2026 (Kontan) / Intip bunga KUR BRI 2026 (Metro TV)",
+      "source_url": "https://nasional.kontan.co.id/news/pemerintah-gelontorkan-penyaluran-kredit-program-rp-332-triliun-pada-2026",
+      "note": "New in 2026: Super Mikro rate set at 3% effective p.a. (was 6% in 2025 per general reporting)."
+    },
+    {
+      "key": "kur.2026.mikro",
+      "value": {"rate_pct_eff_pa": 6, "min_plafon_idr": 10000000, "max_plafon_idr": 100000000},
+      "unit": "% effective p.a. / IDR",
+      "as_of": "2026-03-28",
+      "source_title": "Intip Bunga KUR BRI 2026 dan Simulasi Angsuran Plafon hingga Rp100 Juta (Metro TV)",
+      "source_url": "https://www.metrotvnews.com/read/NA0Crzao-intip-bunga-kur-bri-2026-dan-simulasi-angsuran-plafon-hingga-rp100-juta",
+      "note": "KUR Mikro > Rp10 juta up to Rp100 juta, 6% for first loan (repeat-borrower step-up to 7-9% reported by some outlets, disputed). No additional collateral up to Rp100 juta (Investortrust, 3 Aug 2026). 2026 change: frequency limits removed for production/export sectors (Kontan, 27 Jan 2026)."
+    },
+    {
+      "key": "kur.2026.kecil",
+      "value": {"rate_pct_eff_pa": "6-9", "min_plafon_idr": 100000000, "max_plafon_idr": 500000000},
+      "unit": "% effective p.a. / IDR",
+      "as_of": "2026-03-28",
+      "source_title": "Intip Bunga KUR BRI 2026 (Metro TV)",
+      "source_url": "https://www.metrotvnews.com/read/NA0Crzao-intip-bunga-kur-bri-2026-dan-simulasi-angsuran-plafon-hingga-rp100-juta",
+      "note": "KUR Kecil; Kontan reports 6% base for Mikro and Kecil."
+    },
+    {
+      "key": "calendar.ramadan_1447.start",
+      "value": "2026-02-19",
+      "unit": "date",
+      "as_of": "2026-02-17 (sidang isbat)",
+      "source_title": "Hasil sidang isbat: pemerintah tetapkan 1 Ramadan 2026 pada Kamis 19 Februari (Kompas TV)",
+      "source_url": "https://www.kompas.tv/nasional/651294/hasil-sidang-isbat-pemerintah-tetapkan-1-ramadan-2026-pada-kamis-19-februari",
+      "note": "Government (Kemenag) date. Muhammadiyah started 18 Feb 2026."
+    },
+    {
+      "key": "calendar.idul_fitri_1447",
+      "value": "2026-03-21",
+      "unit": "date",
+      "as_of": "2026-03-19 (sidang isbat)",
+      "source_title": "Pemerintah resmi tetapkan Hari Raya Idul Fitri jatuh pada Sabtu 21 Maret 2026 (Antara)",
+      "source_url": "https://megapolitan.antaranews.com/berita/515206/pemerintah-resmi-tetapkan-hari-raya-idul-fitri-jatuh-pada-sabtu-21-maret-2026",
+      "note": "1 Syawal 1447 H, government. Muhammadiyah: 20 Mar 2026."
+    },
+    {
+      "key": "calendar.lebaran_2026.holidays",
+      "value": {"libur_nasional": ["2026-03-21", "2026-03-22"], "cuti_bersama": ["2026-03-20", "2026-03-23", "2026-03-24"]},
+      "unit": "dates",
+      "as_of": "2025-09-19 (SKB signed)",
+      "source_title": "Inilah SKB 3 Menteri Libur Nasional dan Cuti Bersama 2026 (Setneg)",
+      "source_url": "https://www.setneg.go.id/baca/index/inilah_skb_3_menteri_libur_nasional_dan_cuti_bersama_2026",
+      "note": "SKB No. 1497/2025, 2/2025, 5/2025. Nyepi 19 Mar 2026 also a holiday, so 18-24 Mar is a long break; Jakarta warung often closes or slows during mudik."
+    },
+    {
+      "key": "seasonality.retail_sales.2026_02_mtm",
+      "value": 4.1,
+      "unit": "% month-on-month (real sales index)",
+      "as_of": "2026-02",
+      "source_title": "Survei Penjualan Eceran Maret 2026 press release (Bank Indonesia)",
+      "source_url": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_287426.aspx",
+      "note": "National, all retail; Feb yoy +6.5%. Ramadan started 19 Feb."
+    },
+    {
+      "key": "seasonality.retail_sales.2026_03_mtm",
+      "value": 10.3,
+      "unit": "% month-on-month (real sales index)",
+      "as_of": "2026-03 (released 2026-05-12)",
+      "source_title": "Survei Penjualan Eceran April 2026 press release (Bank Indonesia)",
+      "source_url": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2810326.aspx",
+      "note": "National, all retail; IPR 256.7. Food, beverages and tobacco among drivers (no group % published in release)."
+    },
+    {
+      "key": "seasonality.retail_sales.2026_04_mtm_forecast",
+      "value": -10.0,
+      "unit": "% month-on-month (real sales index, forecast)",
+      "as_of": "2026-04 (released 2026-05-12)",
+      "source_title": "Survei Penjualan Eceran April 2026 press release (Bank Indonesia)",
+      "source_url": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2810326.aspx",
+      "note": "Post-Lebaran normalisation; IPR forecast 231.0. Suggested synthetic shape: Feb +4%, Mar +10%, Apr -10% vs prior month."
+    },
+    {
+      "key": "bank_statement.bca.description_strings",
+      "value": ["TRSF E-BANKING CR", "TRSF E-BANKING DB", "SWITCHING CR", "SWITCHING DB", "TRANSFER   DR <bank code>", "TARIKAN ATM <dd/mm>", "SETORAN VIA CDM", "BIAYA ADM", "BYR VIA E-BANKING", "TANGGAL :<dd/mm>", "<mmdd>/FTSCY/WS95051"],
+      "unit": "string patterns",
+      "as_of": "2016-2023 samples",
+      "source_title": "kadekjayak/bca-parser README (Packagist) and Arya.ai Indonesia bank statement analysis sample report",
+      "source_url": "https://packagist.org/packages/kadekjayak/bca-parser",
+      "note": "Real BCA mutation description tokens (no account data). Multi-line descriptions; second line often carries date 'mm/dd' or 'TANGGAL :dd/mm', a reference like '0205/FTSCY/WS95051', then counterparty name. Debit/credit flagged as DB/CR. Second source: https://api.arya.ai/downloadables/bsa/bsa_indonesia/bsa_indonesia_pdf_output.pdf"
+    },
+    {
+      "key": "bank_statement.bri.export_formats",
+      "value": "BRImo: Mutasi > e-Statement, choose month, PDF or CSV; delivered to registered email or in-app",
+      "unit": "format",
+      "as_of": "search snippet, 2024-2025",
+      "source_title": "Cara cetak rekening koran BRI (Fortune IDN) - search snippet only",
+      "source_url": "https://www.fortuneidn.com/finance/cara-cetak-rekening-koran-bri-mudah-tanpa-repot-00-4vfn9-31ycqc",
+      "note": "Not opened; low confidence. BRI developer docs (account statement API) render client-side and returned empty."
+    },
+    {
+      "key": "format.nib",
+      "value": "13 digits, numeric (e.g. 9120XXXXXXXXX)",
+      "unit": "format",
+      "as_of": "2026-01-21",
+      "source_title": "Apa Itu NIB? Ini Penjelasan Lengkapnya dan Cara Membuatnya (Metro TV)",
+      "source_url": "https://www.metrotvnews.com/read/b3JC5vxY-apa-itu-nib-ini-penjelasan-lengkapnya-dan-cara-membuatnya",
+      "note": "Nomor Induk Berusaha issued via OSS (risk-based OSS, PP 5/2021). Only digit count verified; the internal prefix structure is not documented in the sources opened, so generate random 13-digit values."
+    },
+    {
+      "key": "format.npwp",
+      "value": "Resident individual: NPWP = 16-digit NIK. Others (entities, non-residents, government): 16 digits = '0' + old 15-digit NPWP. Branch/business location: NITKU 22 digits = 16-digit NPWP + 6-digit sequence.",
+      "unit": "format",
+      "as_of": "PMK 112/2022; full use from 2024-07-01 (PMK 136/2023, PER-06/PJ/2024)",
+      "source_title": "Resmi Diluncurkan, Ini Format Baru NPWP (Setkab) / Apa beda NIK sebagai NPWP, NPWP 16 digit dan NITKU (DDTCNews)",
+      "source_url": "https://setkab.go.id/resmi-diluncurkan-ini-format-baru-npwp/",
+      "note": "Old 15-digit display format was 99.999.999.9-999.999. A sole-proprietor warung owner would use her NIK as NPWP. Second source: https://news.ddtc.co.id/literasi/kamus/1803684/apa-beda-nik-sebagai-npwp-npwp-16-digit-dan-nitku"
+    }
+  ],
+  "gaps": [
+    "Wholesale (grosir / pedagang besar) prices for staples in Jakarta: Panel Harga Bapanas refused connection and PIHPS wholesale series was not reachable; no opened source gives 2026 wholesale prices. Synthetic data must derive grosir cost from retail minus the 7-10% staples margin (Cermati) rather than a sourced wholesale figure.",
+    "Indomie goreng per dus (40 pcs) wholesale price: only undated marketplace listings found (approx. Rp118k-155k); no credible 2026 source.",
+    "Indomie goreng per pcs at warung in 2026: only opinion pieces (Mojok) citing Rp3,500-4,000; no official survey.",
+    "Cigarette pack prices 2026 (Sampoerna Mild 16, Gudang Garam Surya 12): only a 2023 Indomaret list (Mojok: A Mild 16 Rp32,000; Surya 12 Rp24,400) and marketplace listings (A Mild 16 approx. Rp38,500-39,000, klikindomaret page returned 403). HJE was raised 1 Jan 2025 and frozen for 2026, so 2026 prices likely sit near the 2025 level, but no verified figure.",
+    "Air mineral galon refill price is anecdotal (CNBC seller quotes), not an official list.",
+    "PLN B-1 (small business 450-5,500 VA, subsidised group) tariff per kWh for 2026: not listed in 2026 tariff articles opened; older figures (e.g. 2011 block rates) not current.",
+    "PAM Jaya full block-by-block tariff table (Kepgub DKI 730/2024): the JDIH PDF fetched was Pergub 37/2024 (methodology only); only lowest/highest rates per group are sourced.",
+    "Kiosk rent: no official Perumda Pasar Jaya monthly rent schedule; private listing range is from aggregator search snippets (rumah123 returned 403).",
+    "Warung economics from a statistical source (BPS, World Bank) not found; only practitioner estimates (Cermati) and single-case academic studies.",
+    "Lebaran sales uplift specifically for food retail / warung: BI releases give only all-retail mtm changes; food-group percentages not published in the releases opened.",
+    "Exact column layout of BCA / BRI / Mandiri / SeaBank PDF e-statements (e.g. BCA 'TANGGAL | KETERANGAN | CBG | MUTASI | SALDO') could not be verified from an opened official page; description tokens above come from parser samples.",
+    "Exact QRIS settlement line wording on BRI/Mandiri/SeaBank mutations (e.g. 'QRIS ... SETTLEMENT') not verified on any opened page.",
+    "Mandiri and SeaBank / digital-bank mutation description strings: not found.",
+    "KUR repeat-borrower rate step-up (7/8/9%) for trade sector in 2026 is reported inconsistently; not verified against Permenko 1/2026 text (ekon.go.id failed TLS)."
+  ]
+}
