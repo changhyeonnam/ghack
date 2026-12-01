@@ -2,6 +2,7 @@ import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { Link, NavLink, useNavigate } from 'react-router-dom'
 import { AI_LIMIT_EVENT, getHealth } from '../api'
 import { authConfig, isStaff, setDemoRole, switchRole, useSession } from '../session'
+import { MARKETS, setMarket, useMarket, type MarketCode } from '../market'
 import { modelDisplayName } from '../format'
 import type { Health } from '../types'
 import { Icon, LensMark } from './Icons'
@@ -12,6 +13,7 @@ export function TopBar() {
   const [theme, toggleTheme] = useTheme()
   const [health, setHealth] = useState<Health | null | 'error'>(null)
   const staff = isStaff(useSession())
+  const navigate = useNavigate()
 
   useEffect(() => {
     let cancelled = false
@@ -34,10 +36,11 @@ export function TopBar() {
     <>
     <header className="topbar">
       <div className="topbar-inner">
-        <Link to="/" className="wordmark" aria-label="LedgerLens home">
+        <button type="button" className="wordmark wordmark-btn" aria-label="LedgerLens home: choose business owner or lender"
+          title="Home: choose business owner or lender" onClick={() => { switchRole(); navigate('/') }}>
           <LensMark />
           <span>LedgerLens</span>
-        </Link>
+        </button>
         <nav className="topnav" aria-label="Primary">
           <NavLink to="/" end className={({ isActive }) => `topnav-link${isActive ? ' active' : ''}`}>
             {staff ? 'Portfolio' : 'My applications'}
@@ -47,6 +50,7 @@ export function TopBar() {
           </NavLink>
         </nav>
         <div className="topbar-right">
+          <MarketPicker />
           <EnvPill health={health} />
           <button
             type="button"
@@ -218,5 +222,23 @@ export function Crumbs({ items }: { items: Crumb[] }) {
         ))}
       </ol>
     </nav>
+  )
+}
+
+
+/** Country the user is looking at: filters the case lists and is the default country for a new application. */
+function MarketPicker() {
+  const m = useMarket()
+  return (
+    <label className="market-picker tip tip-left" data-tip="Country rules and cases to show">
+      <select value={m} onChange={(e) => setMarket(e.target.value as MarketCode)} aria-label="Country">
+        {MARKETS.map((x) => (
+          <option key={x.code} value={x.code}>
+            {x.flag} {x.name}
+          </option>
+        ))}
+      </select>
+      <Icon name="chevron-down" size={14} />
+    </label>
   )
 }

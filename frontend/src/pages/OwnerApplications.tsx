@@ -1,4 +1,5 @@
 // Owner portal home: the owner's applications as cards, each with where it stands and an indicative grade and limit.
+import { inMarket, useMarket } from '../market'
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { errorMessage, getAssessment, isSharedFromOthers, listCases, optional, seedDemo } from '../api'
@@ -92,7 +93,11 @@ export default function OwnerApplications() {
     }
   }
 
-  const sorted = useMemo(() => [...(cases ?? [])].sort((a, b) => (a.updated_at < b.updated_at ? 1 : -1)), [cases])
+  const market = useMarket()
+  const sorted = useMemo(
+    () => (cases ?? []).filter((c) => inMarket(c, market)).sort((a, b) => (a.updated_at < b.updated_at ? 1 : -1)),
+    [cases, market],
+  )
 
   return (
     <div className="page">
@@ -166,7 +171,7 @@ export default function OwnerApplications() {
       ) : (
         <div className="app-cards">
           {sorted.map((c) => (
-            <AppCard key={c.id} c={c} info={statuses[c.id]} onOpen={() => navigate(`/cases/${c.id}`)} />
+            <AppCard key={c.id} c={c} info={statuses[c.id]} onOpen={(analyse) => navigate(`/cases/${c.id}${analyse ? "?analyse=1" : ""}`)} />
           ))}
           <button type="button" className="app-card app-card-new" onClick={() => navigate('/cases/new')}>
             <span className="app-card-new-icon" aria-hidden="true">
@@ -181,9 +186,10 @@ export default function OwnerApplications() {
   )
 }
 
-function AppCard({ c, info, onOpen }: { c: Case; info: StatusInfo | null | undefined; onOpen: () => void }) {
+function AppCard({ c, info, onOpen }: { c: Case; info: StatusInfo | null | undefined; onOpen: (analyse: boolean) => void }) {
   const grade = c.stats.owner_grade ?? null
   const limit = c.stats.owner_max_loan
+  const analysed = c.stages.some((s) => s.name === 'cashflow' && s.status === 'done')
   return (
     <article className="app-card">
       <div className="app-card-head">
@@ -206,22 +212,38 @@ function AppCard({ c, info, onOpen }: { c: Case; info: StatusInfo | null | undef
           </span>
         ) : null}
       </div>
-      <div className="app-card-body">
-        <GradeBadge grade={grade} size="md" />
-        <div className="app-card-limit">
-          <span className="muted small">Indicative limit</span>
-          <span className="mono app-card-amount">
-            {limit ? formatCompact(limit, c.currency) : grade ? <span className="muted">Not eligible yet</span> : <span className="muted">After analysis</span>}
-          </span>
+      {analysed ? (
+        <div className="app-card-body">
+          <GradeBadge grade={grade} size="md" />
+          <div className="app-card-limit">
+            <span className="muted small">Indicative limit</span>
+            <span className="mono app-card-amount">
+              {limit ? formatCompact(limit, c.currency) : <span className="muted">Not eligible yet</span>}
+            </span>
+          </div>
         </div>
-      </div>
+      ) : (
+        <div className="app-card-body app-card-todo">
+          <Icon name="spark" />
+          <div className="app-card-limit">
+            <strong>Not analysed yet</strong>
+            <span className="muted small">We read your documents and estimate your grade and loan limit in about a minute.</span>
+          </div>
+        </div>
+      )}
       <div className="app-card-foot">
         <span className="muted small">
           {c.documents.length} document{c.documents.length === 1 ? '' : 's'} · updated {formatRelative(c.updated_at)}
         </span>
-        <button className="btn btn-primary btn-sm" onClick={onOpen}>
-          Continue <Icon name="chevron-right" />
-        </button>
+        {analysed ? (
+          <button className="btn btn-secondary btn-sm" onClick={() => onOpen(false)}>
+            Open <Icon name="chevron-right" />
+          </button>
+        ) : (
+          <button className="btn btn-primary btn-sm" onClick={() => onOpen(true)} disabled={c.documents.length === 0}>
+            Analyse my documents <Icon name="chevron-right" />
+          </button>
+        )}
       </div>
     </article>
   )

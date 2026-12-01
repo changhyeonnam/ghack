@@ -1,3 +1,4 @@
+import { inMarket, useMarket } from '../market'
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { errorMessage, getChallenge, isSharedFromOthers, listCases, optional, seedDemo } from '../api'
@@ -33,6 +34,7 @@ export default function CaseList() {
 }
 
 function Portfolio() {
+  const market = useMarket()
   const [cases, setCases] = useState<Case[] | null>(null)
   const [loading, setLoading] = useState(true)
   const [seeding, setSeeding] = useState(false)
@@ -127,7 +129,7 @@ function Portfolio() {
   }, [cases])
 
   const visible = useMemo(() => {
-    const list = cases ?? []
+    const list = (cases ?? []).filter((c) => inMarket(c, market))
     const q = query.trim().toLowerCase()
     return list
       .filter((c) => {
@@ -143,7 +145,7 @@ function Portfolio() {
         )
       })
       .sort((a, b) => (a.updated_at < b.updated_at ? 1 : -1))
-  }, [cases, filter, query])
+  }, [cases, filter, query, market])
 
   const counts = useMemo(() => {
     const list = cases ?? []

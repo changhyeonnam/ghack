@@ -376,6 +376,11 @@ def list_cases(p: Pipeline = Depends(pipe), who: Principal = Depends(principal_d
         cases = p.list_cases(who.workspace)
     else:
         cases = [c for c in p.repo.list_cases() if can_read(c, who)]
+    for c in cases:  # one-time backfill for cases analysed before the credit pre-assessment existed
+        if c.stats.owner_grade is None and c.stage(StageName.cashflow).status == "done":
+            p.refresh_credit(c)
+            if c.stats.owner_grade is not None:
+                p.repo.save_case(c)
     return [_out(c, who, s) for c in cases]
 
 

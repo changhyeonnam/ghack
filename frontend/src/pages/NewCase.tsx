@@ -1,3 +1,4 @@
+import { useMarket } from '../market'
 import { useEffect, useRef, useState, type DragEvent, type FormEvent } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { createCase, deleteDocument, documentPageUrl, errorMessage, getMarkets, uploadDocuments } from '../api'
@@ -61,13 +62,15 @@ const CHECKLIST: ChecklistItem[] = [
 export default function NewCase() {
   const navigate = useNavigate()
   const toast = useToast()
+  const picked = useMarket()
+  const startCountry = COUNTRY_DEFAULTS[picked] ? picked : 'ID'
   const [form, setForm] = useState<CaseCreate>({
     name: '',
     business_name: '',
     sector: '',
-    country: 'ID',
-    language: 'id',
-    currency: 'IDR',
+    country: startCountry,
+    language: COUNTRY_DEFAULTS[startCountry]!.language,
+    currency: COUNTRY_DEFAULTS[startCountry]!.currency,
     requested_amount: null,
     shared: true,
     lender: 'bank-a',

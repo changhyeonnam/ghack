@@ -9,7 +9,7 @@ import type { Case, CashflowSummary, CreditAssessment, Outlook } from '../types'
 import { CapsNote, FactorBars, GapGroups, GradeBadge, RequestedVsLimit } from './AssessmentView'
 import { DocIcon, EmptyState, Skeleton, Spinner } from './Badges'
 import { BarChart } from './CashflowView'
-import { ForecastChart, MoneyMix, OutlookSkeleton, PeersCard } from './OutlookCharts'
+import { MoneyPie, OutlookSkeleton, PeersCard } from './OutlookCharts'
 import { Icon } from './Icons'
 
 const OWNER_STAGE_LABEL: Record<string, string> = {
@@ -567,26 +567,12 @@ function OutlookSections({ outlook, period, ownLimit }: { outlook: Outlook; peri
       {hasMix ? (
         <section className="panel">
           <div className="panel-head">
-            <h3 className="panel-title">Where your money comes from and where it goes</h3>
-            <span className="muted small">From your bank statements · hover a slice for the amount</span>
+            <h3 className="panel-title">Your money at a glance</h3>
           </div>
-          <MoneyMix outlook={outlook} period={period} />
+          <MoneyPie outlook={outlook} period={period} />
         </section>
       ) : null}
 
-      {outlook.forecast.length > 0 ? (
-        <section className="panel">
-          <div className="panel-head">
-            <h3 className="panel-title">Expected revenue (next 6 months)</h3>
-          </div>
-          <div className="fc-headline">
-            <span className="fc-total mono">≈ {formatCompact(outlook.forecast_next_6m_total, cur)}</span>
-            <span className="muted">expected in the next 6 months</span>
-          </div>
-          <ForecastChart points={outlook.forecast} currency={cur} />
-          {outlook.forecast_basis ? <p className="muted small fc-basis">{outlook.forecast_basis}</p> : null}
-        </section>
-      ) : null}
 
       <section className="panel">
         <div className="panel-head">

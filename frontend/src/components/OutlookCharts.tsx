@@ -49,12 +49,14 @@ export function Donut({
   currency,
   period,
   ariaLabel,
+  big = false,
 }: {
   title: string
   slices: MixSlice[]
   currency: string
   period: string
   ariaLabel: string
+  big?: boolean
 }) {
   const [hover, setHover] = useState<number | null>(null)
   const total = slices.reduce((a, s) => a + s.amount, 0)
@@ -68,8 +70,8 @@ export function Donut({
   const active = hover !== null ? slices[hover] : null
 
   return (
-    <div className="donut-block">
-      <h4 className="donut-title">{title}</h4>
+    <div className={`donut-block${big ? ' is-big' : ''}`}>
+      {title ? <h4 className="donut-title">{title}</h4> : null}
       {slices.length === 0 || total <= 0 ? (
         <p className="muted small">Nothing to show for this period.</p>
       ) : (
@@ -137,6 +139,61 @@ export function MoneyMix({ outlook, period }: { outlook: Outlook; period: string
       </div>
       {hasOwn ? <p className="muted small donut-note">Own-account and returned transfers are not counted as sales.</p> : null}
     </>
+  )
+}
+
+/** One large pie: money in or money out (toggle), with the two numbers an owner reads first. */
+export function MoneyPie({ outlook, period }: { outlook: Outlook; period: string }) {
+  const [side, setSide] = useState<'in' | 'out'>('in')
+  const slices = side === 'in' ? outlook.inflow_mix : outlook.outflow_mix
+  const cur = outlook.currency
+  const total = slices.reduce((a, s) => a + s.amount, 0)
+  const notSales = outlook.inflow_mix.filter((s) => s.key === 'own_or_returned').reduce((a, s) => a + s.amount, 0)
+  const loans = outlook.outflow_mix.filter((s) => s.key === 'loan_repayments').reduce((a, s) => a + s.amount, 0)
+  const top = slices[0]
+  return (
+    <div className="money-pie">
+      <div className="money-pie-head">
+        <div className="segmented" role="tablist" aria-label="Money in or out">
+          <button role="tab" aria-selected={side === 'in'} className={`segment${side === 'in' ? ' active' : ''}`} onClick={() => setSide('in')}>
+            Money in
+          </button>
+          <button role="tab" aria-selected={side === 'out'} className={`segment${side === 'out' ? ' active' : ''}`} onClick={() => setSide('out')}>
+            Money out
+          </button>
+        </div>
+        <span className="muted small">From your bank statements · {period}</span>
+      </div>
+      <Donut big title="" slices={slices} currency={cur} period={period} ariaLabel={side === 'in' ? 'Money in by source' : 'Money out by kind'} />
+      <div className="money-pie-facts">
+        <div className="mp-fact">
+          <span className="mp-fact-label">{side === 'in' ? 'Total money in' : 'Total money out'}</span>
+          <span className="mp-fact-value mono">{formatCurrency(total, cur)}</span>
+        </div>
+        {top ? (
+          <div className="mp-fact">
+            <span className="mp-fact-label">{side === 'in' ? 'Largest source' : 'Largest spend'}</span>
+            <span className="mp-fact-value">
+              {top.label} <span className="mono muted">{pct(top.share)}</span>
+            </span>
+          </div>
+        ) : null}
+        {side === 'in' && notSales > 0 ? (
+          <div className="mp-fact is-muted">
+            <span className="mp-fact-label">Not counted as sales</span>
+            <span className="mp-fact-value mono">{formatCurrency(notSales, cur)}</span>
+            <span className="muted small">Transfers from your own accounts or money sent back. Lenders exclude them.</span>
+          </div>
+        ) : null}
+        {side === 'out' && loans > 0 ? (
+          <div className="mp-fact is-warn">
+            <span className="mp-fact-label">Existing loan repayments</span>
+            <span className="mp-fact-value mono">{formatCurrency(loans, cur)}</span>
+            <span className="muted small">Lenders count these against how much more you can borrow. Disclose them.</span>
+          </div>
+        ) : null}
+      </div>
+    </div>
   )
 }
 
