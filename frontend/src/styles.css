@@ -6336,3 +6336,5 @@ html[data-theme='dark'] {
 .tabs-more-btn .icon { transition: transform var(--t); }
 .tabs-more-btn.active-more { color: var(--text); }
 .tabs-more-btn.active-more .icon { transform: rotate(180deg); }
+.owner-tabs .owner-add-docs { margin-left: auto; align-self: center; flex: none; }
+.readiness-action { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }

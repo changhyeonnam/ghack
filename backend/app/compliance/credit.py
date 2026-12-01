@@ -74,6 +74,7 @@ class Gap(BaseModel):
     title: str
     action: str
     requirement_id: Optional[str] = None
+    upload_kind: Optional[str] = None
 
 
 StatusKey = Literal["needs_documents", "processing", "missing_items", "ready_to_apply", "under_review", "decided"]
@@ -336,7 +337,7 @@ def _readiness_gaps(readiness: Optional[ReadinessReport], audience: Audience) ->
             kind = "consent" if "consent" in it.requirement_id.lower() else "document"
             sev = it.severity if it.severity in ("blocking", "required", "advisory") else "required"
             out.append(Gap(kind=kind, severity=sev, title=it.title, requirement_id=it.requirement_id,
-                           action=it.owner_action or it.message))
+                           action=it.owner_action or it.message, upload_kind=it.upload_kind if kind == "document" else None))
         elif it.status == "needs_review" and audience == "lender":
             out.append(Gap(kind="review", severity="advisory", title=it.title, requirement_id=it.requirement_id, action=it.message))
     order = {"blocking": 0, "required": 1, "advisory": 2}

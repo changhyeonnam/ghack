@@ -451,11 +451,16 @@ async def upload_documents(case_id: str, request: Request, files: list[UploadFil
             declared = [k if isinstance(k, str) and _KIND_RE.match(k) else None for k in json.loads(kinds)]
         except (ValueError, TypeError):
             raise HTTPException(400, "kinds must be a JSON list of evidence kinds")
+    added = []
     for i, f in enumerate(files):
         data = await f.read()
-        p.add_document(case, f.filename or "upload", data, declared_kind=declared[i] if i < len(declared) else None)
-    for st in case.stages:  # new evidence invalidates the pipeline
-        st.status = "pending"
+        added.append(p.add_document(case, f.filename or "upload", data, declared_kind=declared[i] if i < len(declared) else None))
+    if all(d.supporting for d in added):
+        # Registration and tax certificates only feed the checklist: the analysis stands, the grade and limit update now.
+        p.refresh_credit(case)
+    else:
+        for st in case.stages:  # new evidence for the models invalidates the pipeline
+            st.status = "pending"
     p.repo.save_case(case)
     p.audit(case.id, who.actor if who.mode != "workspace" else "system", "documents_uploaded", files=[f.filename for f in files])
     return _out(case, who, s)

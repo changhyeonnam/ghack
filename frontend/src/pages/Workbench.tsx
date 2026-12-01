@@ -405,16 +405,30 @@ export default function Workbench() {
     if (kase.documents.length > 0) void onAnalyse()
   }, [staff, kase, params, setParams, onAnalyse])
 
-  const onUpload = async (files: File[]) => {
+  const onUpload = async (files: File[], kind?: string | null) => {
     setUploading(true)
     try {
-      setKase(await uploadDocuments(id, files))
-      toast.success(`Uploaded ${files.length} file${files.length === 1 ? '' : 's'}`)
+      const c = await uploadDocuments(id, files, kind ? files.map(() => kind) : undefined)
+      setKase(c)
+      const certs = kind ? c.documents.slice(-files.length).every((d) => d.supporting) : false
+      toast.success(
+        certs
+          ? `Added ${files.length} file${files.length === 1 ? '' : 's'}. Your checklist, grade and limit are updated.`
+          : `Uploaded ${files.length} file${files.length === 1 ? '' : 's'}. Analyse again to include ${files.length === 1 ? 'it' : 'them'} in your numbers.`,
+      )
     } catch (e) {
       toast.error(`Upload failed: ${errorMessage(e)}`)
     } finally {
       setUploading(false)
     }
+  }
+
+  // Owner uploads from any tab; `kind` tells the API which checklist item the file answers.
+  const ownerInput = useRef<HTMLInputElement>(null)
+  const ownerKind = useRef<string | null>(null)
+  const pickOwnerUpload = (kind: string | null) => {
+    ownerKind.current = kind
+    ownerInput.current?.click()
   }
 
   const onResolve = async (objectionId: string, status: ResolutionStatus) => {
@@ -529,6 +543,22 @@ export default function Workbench() {
                 {t.id === 'overview' && assessment?.grade ? <span className="tab-count">{assessment.grade}</span> : null}
               </button>
             ))}
+            {!isSharedFromOthers(kase) && kase.status !== 'decided' ? (
+              <button type="button" className="btn btn-secondary btn-sm owner-add-docs" disabled={uploading} onClick={() => pickOwnerUpload(null)}>
+                <Icon name="upload" size={14} /> Add documents
+              </button>
+            ) : null}
+            <input
+              ref={ownerInput}
+              type="file"
+              multiple
+              hidden
+              accept=".pdf,.jpg,.jpeg,.png,.webp"
+              onChange={(e) => {
+                if (e.target.files && e.target.files.length > 0) void onUpload(Array.from(e.target.files), ownerKind.current)
+                e.target.value = ''
+              }}
+            />
           </nav>
           {overview ? (
             <div className="owner-page">
@@ -543,7 +573,7 @@ export default function Workbench() {
                 runStartedAt={runStartedAt}
                 runError={runError}
                 onAnalyse={() => void onAnalyse()}
-                onUpload={(files) => void onUpload(files)}
+                onUpload={(files, kind) => void onUpload(files, kind)}
                 uploading={uploading}
                 readOnly={isSharedFromOthers(kase)}
                 outlook={outlook}
@@ -558,7 +588,9 @@ export default function Workbench() {
                   {tab === 'cashflow' ? (
                     <CashflowView cashflow={cashflow} cashflowDone={stageDone(kase, 'cashflow')} loading={artifactLoading.cashflow} />
                   ) : null}
-                  {tab === 'readiness' ? <ReadinessView kase={kase} onCaseUpdate={setKase} /> : null}
+                  {tab === 'readiness' ? (
+                    <ReadinessView kase={kase} onCaseUpdate={setKase} onUpload={isSharedFromOthers(kase) ? undefined : pickOwnerUpload} uploading={uploading} />
+                  ) : null}
                   {tab === 'privacy' ? <PrivacyView kase={kase} /> : null}
                 </div>
               </main>

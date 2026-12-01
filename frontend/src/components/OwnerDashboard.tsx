@@ -33,7 +33,7 @@ interface Props {
   runStartedAt: number | null
   runError: string | null
   onAnalyse: () => void
-  onUpload: (files: File[]) => void
+  onUpload: (files: File[], kind?: string | null) => void
   uploading: boolean
   readOnly: boolean
 }
@@ -67,7 +67,11 @@ export function OwnerDashboard({
 }: Props) {
   const fileInput = useRef<HTMLInputElement>(null)
   const gapsRef = useRef<HTMLElement>(null)
-  const pickFiles = () => fileInput.current?.click()
+  const pendingKind = useRef<string | null>(null)
+  const pickFiles = (kind: string | null = null) => {
+    pendingKind.current = kind
+    fileInput.current?.click()
+  }
 
   const stageRunning = kase.stages.some((s) => OWNER_STAGES.includes(s.name) && s.status === 'running')
   const busy = analysing || stageRunning
@@ -75,7 +79,7 @@ export function OwnerDashboard({
   const failed = kase.stages.find((s) => OWNER_STAGES.includes(s.name) && s.status === 'failed')
   // Documents added after the last reading are not in the numbers yet.
   const intakeAt = kase.stages.find((s) => s.name === 'intake')?.finished_at ?? null
-  const newDocs = ownerDone && intakeAt ? kase.documents.filter((d) => d.uploaded_at > intakeAt).length : 0
+  const newDocs = ownerDone && intakeAt ? kase.documents.filter((d) => d.uploaded_at > intakeAt && !d.supporting).length : 0
 
   // Without an assessment yet (older API or first load), derive the status from the case.
   const status = a?.status ?? (kase.documents.length === 0 ? 'needs_documents' : 'processing')
@@ -111,7 +115,7 @@ export function OwnerDashboard({
           </div>
           <div className="status-actions">
             {!readOnly && status !== 'needs_documents' && status !== 'decided' ? (
-              <button type="button" className="btn btn-ghost btn-sm" onClick={pickFiles} disabled={uploading || busy}>
+              <button type="button" className="btn btn-ghost btn-sm" onClick={() => pickFiles()} disabled={uploading || busy}>
                 {uploading ? <Spinner small /> : <Icon name="plus" />} Add documents
               </button>
             ) : null}
@@ -120,7 +124,7 @@ export function OwnerDashboard({
               busy={busy}
               uploading={uploading}
               readOnly={readOnly}
-              onUpload={pickFiles}
+              onUpload={() => pickFiles()}
               onAnalyse={onAnalyse}
               onGaps={() => gapsRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' })}
             />
@@ -159,7 +163,7 @@ export function OwnerDashboard({
         hidden
         accept=".pdf,.jpg,.jpeg,.png,.webp"
         onChange={(e) => {
-          if (e.target.files && e.target.files.length > 0) onUpload(Array.from(e.target.files))
+          if (e.target.files && e.target.files.length > 0) onUpload(Array.from(e.target.files), pendingKind.current)
           e.target.value = ''
         }}
       />
@@ -186,7 +190,7 @@ export function OwnerDashboard({
             }
             action={
               readOnly ? undefined : kase.documents.length === 0 ? (
-                <button className="btn btn-primary" onClick={pickFiles} disabled={uploading}>
+                <button className="btn btn-primary" onClick={() => pickFiles()} disabled={uploading}>
                   {uploading ? <Spinner small /> : <Icon name="upload" />} Upload documents
                 </button>
               ) : !busy && !ownerDone ? (
@@ -235,7 +239,7 @@ export function OwnerDashboard({
               {a.gaps.length === 0 ? 'Nothing missing' : `${a.gaps.length} item${a.gaps.length === 1 ? '' : 's'}`}
             </span>
           </div>
-          {a.gaps.length > 0 ? <GapGroups gaps={a.gaps} onUpload={readOnly ? undefined : pickFiles} uploading={uploading || busy} /> : null}
+          {a.gaps.length > 0 ? <GapGroups gaps={a.gaps} onUpload={readOnly ? undefined : (k) => pickFiles(k)} uploading={uploading || busy} /> : null}
           {a.next_grade ? (
             <div className="callout callout-action next-grade">
               <Icon name="spark" size={14} />
@@ -300,7 +304,7 @@ export function OwnerDashboard({
             Your documents <span className="chip mono">{kase.documents.length}</span>
           </h3>
           {!readOnly ? (
-            <button type="button" className="btn btn-secondary btn-sm" onClick={pickFiles} disabled={uploading || busy || status === 'decided'}>
+            <button type="button" className="btn btn-secondary btn-sm" onClick={() => pickFiles()} disabled={uploading || busy || status === 'decided'}>
               {uploading ? <Spinner small /> : <Icon name="upload" />} Upload
             </button>
           ) : null}

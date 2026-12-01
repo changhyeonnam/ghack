@@ -167,7 +167,7 @@ const GAP_ICON: Record<AssessmentGap['kind'], 'file' | 'alert' | 'shield-check' 
 }
 
 /** Gaps grouped by severity. Document gaps get an Upload button when `onUpload` is given. */
-export function GapGroups({ gaps, onUpload, uploading }: { gaps: AssessmentGap[]; onUpload?: () => void; uploading?: boolean }) {
+export function GapGroups({ gaps, onUpload, uploading }: { gaps: AssessmentGap[]; onUpload?: (kind: string | null) => void; uploading?: boolean }) {
   const order: GapSeverity[] = ['blocking', 'required', 'advisory']
   return (
     <div className="gap-groups">
@@ -193,7 +193,7 @@ export function GapGroups({ gaps, onUpload, uploading }: { gaps: AssessmentGap[]
                     <div className="gap-action">{g.action}</div>
                   </div>
                   {onUpload && g.kind === 'document' ? (
-                    <button type="button" className="btn btn-secondary btn-sm gap-upload" onClick={onUpload} disabled={uploading}>
+                    <button type="button" className="btn btn-secondary btn-sm gap-upload" onClick={() => onUpload(g.upload_kind ?? null)} disabled={uploading}>
                       <Icon name="upload" /> Upload
                     </button>
                   ) : g.requirement_id ? (

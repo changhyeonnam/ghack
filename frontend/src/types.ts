@@ -471,6 +471,7 @@ export interface DocumentMeta {
   language: string | null
   quality_flags: QualityFlag[]
   declared_kind?: string | null
+  supporting?: boolean
   evidence_kinds?: string[]
   privacy?: DocumentPrivacy | null
   page_quality?: PageQuality[]
@@ -613,6 +614,7 @@ export interface ReadinessItem {
   evidence_doc_ids: string[]
   owner_action: string | null
   added_by: string | null
+  upload_kind?: string | null
 }
 
 export interface ReadinessReport {
@@ -894,6 +896,7 @@ export interface AssessmentGap {
   title: string
   action: string
   requirement_id: string | null
+  upload_kind?: string | null
 }
 
 export interface CreditAssessment {

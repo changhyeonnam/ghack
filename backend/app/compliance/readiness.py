@@ -48,6 +48,8 @@ class ReadinessItem(BaseModel):
     evidence_doc_ids: list[str] = Field(default_factory=list)
     owner_action: Optional[str] = None
     added_by: Optional[str] = None
+    upload_kind: Optional[str] = Field(default=None, description="Evidence kind an upload for this item should be declared as; "
+                                                                 "bank_statement means the file is read by the models.")
 
 
 class ReadinessReport(BaseModel):
@@ -134,7 +136,10 @@ def evaluate(case: Case, pack: RulePack, *, extractions: list[DocumentExtraction
 
 def _evaluate_one(r: Requirement, progs: set[str], docs_of: Any, consents: set[str], attest: dict[str, Any],
                   extractions: list[DocumentExtraction], cashflow: Optional[CashflowSummary], case: Case, today: date) -> ReadinessItem:
-    base = dict(requirement_id=r.id, party=r.party, title=r.title, detail=r.detail, severity=r.severity, added_by=r.added_by)
+    upload_kind = (list(r.params.get("kinds") or [None])[0] if r.check in ("document", "document_count")
+                   else "bank_statement" if r.check == "statement_months" else None)
+    base = dict(requirement_id=r.id, party=r.party, title=r.title, detail=r.detail, severity=r.severity, added_by=r.added_by,
+                upload_kind=upload_kind)
     if r.applies_to and not (set(r.applies_to) & progs):
         return ReadinessItem(**base, status="not_applicable", message=f"Applies only to: {', '.join(r.applies_to)}.")
     p = r.params
