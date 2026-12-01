@@ -62,6 +62,8 @@ class Pipeline:
         self.settings = settings
         self._locks: dict[str, asyncio.Lock] = {}
         self._gt: Optional[GroundTruth] = None
+        self._facts: dict[str, tuple[int, tuple[str, ...]]] = {}
+        self._stored: set[str] = set()
 
     # ------------------------------------------------------------------ utils
     def lock(self, case_id: str) -> asyncio.Lock:
@@ -189,8 +191,9 @@ class Pipeline:
         pages, hashes = self._doc_facts_stored(sha, data, mime)
         if pages > self.settings.max_pages_per_document:
             raise PipelineError(f"{filename} has {pages} pages; the limit is {self.settings.max_pages_per_document}")
-        if not self.repo.has_blob(path):
+        if path not in self._stored and not self.repo.has_blob(path):  # every demo copy shares one stored blob
             self.repo.put_blob(path, data, mime)
+        self._stored.add(path)
         meta = DocumentMeta(doc_id=doc_id, filename=Path(filename).name, mime_type=mime, size_bytes=len(data), pages=pages,
                             sha256=sha, storage_path=path, page_hashes=list(hashes), declared_kind=declared_kind)
         case.documents.append(meta)
@@ -201,16 +204,20 @@ class Pipeline:
     def _doc_facts_stored(self, sha: str, data: bytes, mime: str) -> tuple[int, tuple[str, ...]]:
         """Page count and perceptual hashes, stored by content so a cold instance does not re-render every demo page
         (seeding the demo copies on a fresh Cloud Run instance took ~50 s without this)."""
+        if sha in self._facts:
+            return self._facts[sha]
         key = f"facts/{sha}.json"
         raw = self.repo.get_blob(key)
         if raw:
             try:
                 d = json.loads(raw)
-                return int(d["pages"]), tuple(d["hashes"])
+                self._facts[sha] = (int(d["pages"]), tuple(d["hashes"]))
+                return self._facts[sha]
             except (ValueError, KeyError):
                 pass
         pages, hashes = _doc_facts(sha, data, mime)
         self.repo.put_blob(key, json.dumps({"pages": pages, "hashes": list(hashes)}).encode(), "application/json")
+        self._facts[sha] = (pages, hashes)
         return pages, hashes
 
     def remove_document(self, case: Case, doc_id: str) -> None:
@@ -488,8 +495,10 @@ class Pipeline:
             self.repo.save_global("past_case_index", {"items": past})
         created: list[str] = []
         # one set per browser and lender tenant: Bank B must not be handed Bank A's copies it is not allowed to read
+        # Only copies the caller can open count as existing: copies made before identities existed (lender / owner
+        # unset) are invisible to a signed-in user, and handing them back left the portfolio empty.
         existing = {next((t for t in c.tags if t.startswith("synthetic:")), None): c for c in self.own_cases(workspace)
-                    if c.is_demo and (c.lender or "bank-a") == lender}
+                    if c.is_demo and c.lender == lender and (owner_uid is None or c.owner_uid == owner_uid)}
         for sid, m in manifests.items():
             tag = f"synthetic:{sid}"
             if tag in existing and not force:
@@ -507,6 +516,7 @@ class Pipeline:
                 p = Path(m["_dir"]) / "docs" / d["filename"]
                 if p.exists():
                     self.add_document(case, d["filename"], p.read_bytes())
+            self.ensure_privacy(case)  # masked from the first view; scans are stored by content, so copies are cheap
             self.repo.save_case(case)
             created.append(case.id)
         return created

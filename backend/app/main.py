@@ -407,6 +407,7 @@ def delete_case(case_id: str, p: Pipeline = Depends(pipe), who: Principal = Depe
     if case.status == "decided" and who.mode == "identity_platform":
         raise HTTPException(409, "decided cases follow the retention schedule")
     retention.purge_case(p.repo, case, p.repo.list_cases())
+    p._stored.clear()  # purged blobs must be re-uploaded if the same file comes back
     p.repo.delete_case(case_id)
     return {"deleted": True}
 
@@ -449,6 +450,9 @@ async def upload_documents(case_id: str, request: Request, files: list[UploadFil
     for i, f in enumerate(files):
         data = await f.read()
         p.add_document(case, f.filename or "upload", data, declared_kind=declared[i] if i < len(declared) else None)
+    # Sensitive Data Protection runs at upload: the page is masked before anyone (or any model) views it
+    import asyncio
+    await asyncio.to_thread(p.ensure_privacy, case)
     for st in case.stages:  # new evidence invalidates the pipeline
         st.status = "pending"
     p.repo.save_case(case)
@@ -727,6 +731,7 @@ def purge(dry_run: bool = True, p: Pipeline = Depends(pipe), who: Optional[Princ
     for c in due:
         out.append(retention.purge_case(p.repo, c, cases))
         p.audit(c.id, "system", "retention_purged", until=c.retention_until)
+    p._stored.clear()
     return {"dry_run": False, "purged": out}
 
 

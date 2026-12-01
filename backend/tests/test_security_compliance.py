@@ -352,3 +352,33 @@ def test_each_lender_tenant_gets_its_own_demo_copies(client):  # noqa: F811
     assert len(ca) == 3 and len(cb) == 3 and not set(ca) & set(cb)
     assert set(client.post("/api/demo/seed", headers=b).json()["cases"]) == set(cb)
     assert {client.get(f"/api/cases/{i}", headers=b).json()["lender"] for i in cb} == {"bank-b"}
+
+
+def test_legacy_demo_copies_without_lender_are_not_handed_to_signed_in_users(client):  # noqa: F811
+    from app.main import app
+    p = app.state.pipeline
+    ws = "legacy-ws-000001"
+    old = p.seed_demo_cases(workspace=ws)
+    for i in old:  # as created before identities existed
+        c = p.repo.get_case(i)
+        c.lender, c.owner_uid = None, None
+        p.repo.save_case(c)
+    new = p.seed_demo_cases(workspace=ws, lender="bank-a", owner_uid="demo-owner-x")
+    assert not set(new) & set(old)
+    assert all(p.repo.get_case(i).lender == "bank-a" and p.repo.get_case(i).owner_uid == "demo-owner-x" for i in new)
+    assert set(p.seed_demo_cases(workspace=ws, lender="bank-a", owner_uid="demo-owner-x")) == set(new)
+
+
+def test_documents_are_masked_at_upload_before_any_stage_runs(client):  # noqa: F811
+    ws = {"X-LedgerLens-Workspace": "upload-ws-000001"}
+    cid = client.post("/api/cases", json={"name": "x", "business_name": "Shop", "currency": "VND", "country": "VN"}, headers=ws).json()["id"]
+    pdf = (SYNTH / "B" / "docs" / "bank_statement_2025-12_2026-05.pdf").read_bytes()
+    case = client.post(f"/api/cases/{cid}/documents", files={"files": ("s.pdf", pdf, "application/pdf")}, headers=ws).json()
+    assert all(s["status"] == "pending" for s in case["stages"])
+    assert case["documents"][0]["privacy"]["counts"].get("BANK_ACCOUNT")
+    red = client.get(f"/api/cases/{cid}/documents/D01/pages/1", headers=ws).content
+    orig = client.get(f"/api/cases/{cid}/documents/D01/pages/1?view=original", headers=ws).content
+    assert red != orig
+    seeded = client.post("/api/demo/seed", headers=ws).json()["cases"]
+    demo = client.get(f"/api/cases/{seeded[0]}", headers=ws).json()
+    assert all(d["privacy"] is not None for d in demo["documents"])
