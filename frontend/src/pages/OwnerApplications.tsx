@@ -1,5 +1,6 @@
 // Owner portal home: the owner's applications as cards, each with where it stands and an indicative grade and limit.
 import { inMarket, useMarket } from '../market'
+import { OtherMarkets } from '../components/OtherMarkets'
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { errorMessage, getAssessment, isSharedFromOthers, listCases, optional, seedDemo } from '../api'
@@ -118,6 +119,7 @@ export default function OwnerApplications() {
         </div>
       </header>
 
+      {cases ? <OtherMarkets cases={cases} market={market} /> : null}
       {loading ? (
         <div className="app-cards" aria-busy="true">
           {Array.from({ length: 3 }, (_, i) => (

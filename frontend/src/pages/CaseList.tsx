@@ -1,4 +1,5 @@
 import { inMarket, useMarket } from '../market'
+import { OtherMarkets } from '../components/OtherMarkets'
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { errorMessage, getChallenge, isSharedFromOthers, listCases, optional, seedDemo } from '../api'
@@ -112,7 +113,7 @@ function Portfolio() {
   }
 
   const kpis = useMemo(() => {
-    const list = cases ?? []
+    const list = (cases ?? []).filter((c) => inMarket(c, market))
     let openObjections = 0
     let unsourced = 0
     for (const c of list) {
@@ -126,7 +127,7 @@ function Portfolio() {
       openObjections,
       unsourced,
     }
-  }, [cases])
+  }, [cases, market])
 
   const visible = useMemo(() => {
     const list = (cases ?? []).filter((c) => inMarket(c, market))
@@ -148,14 +149,14 @@ function Portfolio() {
   }, [cases, filter, query, market])
 
   const counts = useMemo(() => {
-    const list = cases ?? []
+    const list = (cases ?? []).filter((c) => inMarket(c, market))
     return {
       all: list.length,
       review: list.filter((c) => REVIEW_STATUSES.includes(c.status)).length,
       challenged: list.filter((c) => c.status === 'challenged').length,
       decided: list.filter((c) => c.status === 'decided').length,
     }
-  }, [cases])
+  }, [cases, market])
 
   const hasCases = !!cases && cases.length > 0
 
@@ -181,6 +182,7 @@ function Portfolio() {
         </div>
       </header>
 
+      {cases ? <OtherMarkets cases={cases} market={market} /> : null}
       <section className="kpi-row" aria-label="Portfolio summary">
         <KpiTile label="Cases in review" value={kpis.inReview} loading={loading} icon="eye" />
         <KpiTile label="Decided" value={kpis.decided} loading={loading} icon="pen" />

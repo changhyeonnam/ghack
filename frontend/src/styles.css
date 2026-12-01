@@ -6171,3 +6171,9 @@ html[data-theme='dark'] {
 
 .topnav-link, .env-pill, .market-picker { white-space: nowrap; }
 @media (max-width: 1000px) { .topbar .env-pill { display: none; } }
+
+.other-markets { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0 0 var(--s-3); padding: 10px 14px;
+  border: 1px solid var(--border); border-radius: 8px; background: var(--accent-soft); color: var(--text); font-size: 13px; }
+.other-market-btn { display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px; border-radius: 999px; cursor: pointer;
+  border: 1px solid var(--border-strong); background: var(--surface); color: var(--text); font: inherit; }
+.other-market-btn:hover { border-color: var(--accent); }
