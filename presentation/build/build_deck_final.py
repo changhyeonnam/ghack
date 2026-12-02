@@ -1163,8 +1163,7 @@ set_heading(s, "Submission links")
 links = [
     ("GitHub repository", REPO_URL, "README: what it does, architecture, how to run locally without a key, synthetic data generator."),
     ("Demo video (3–4 min)", VIDEO_URL, "The full lender flow: registration, run, evidence, grade and limit, Challenger, government-record checks, decision."),
-    ("Live app (Cloud Run)", APP_URL, "Sign in with a demo account: Business owner, or Lender staff → Bank A / Bank B. Demo cases load on first sign-in."),
-    ("Pre-analysed team workspace", TEAM_DEMO_URL, "Opens the same workspace on any browser with all 8 files already analysed."),
+    ("Live app (Cloud Run)", TEAM_DEMO_URL, "Sign in with a demo account: Business owner, or Lender staff → Bank A / Bank B. All 8 demo files open already analysed."),
 ]
 y = 1.15
 for t, url, note in links:
