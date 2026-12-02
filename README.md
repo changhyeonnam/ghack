@@ -2,8 +2,8 @@
 
 **The first credit memo with a clickable source for every number and a second AI that challenges it before a human signs.**
 
-**Live app:** https://ledgerlens-api-629502893425.asia-southeast1.run.app (one-click demo sign-in as a business owner or a Bank A / Bank B underwriter; the three demo cases load automatically)
-· **Demo video:** https://www.youtube.com/watch?v=MBwsG0QQAUM
+**Live app:** https://ledgerlens-api-629502893425.asia-southeast1.run.app (one-click demo sign-in as a business owner or a Bank A / Bank B underwriter; eight demo businesses in five markets load automatically). Pre-analysed workspace on any browser: https://ledgerlens-api-629502893425.asia-southeast1.run.app/?demo=13d6d3666bfbf070afd18ac8
+· **Demo video:** https://youtu.be/NFn8UyNZV2E
 
 LedgerLens is a team of loan-underwriting agents for thin-file micro and small businesses in Southeast Asia. It reads
 the unstructured records these businesses already have (mobile-banking statement PDFs, Shopee seller-dashboard
@@ -13,6 +13,17 @@ that challenges the memo using deterministic tools. A human underwriter accepts 
 signs the decision. That decision shapes the Challenger's priorities. AI Builder Cup 2026, BFSI track.
 
 > Humans decide. AI shows its work.
+
+**Why.** In Southeast Asia, micro, small and medium businesses are 97% of firms (ADB, 2020) but receive 16.6% of bank lending by value (ADB Asia SME Monitor 2025). The gap is verification cost: these owners have statements, dashboards and receipts but no audited accounts, a loan officer needs 2–8 hours per file to read them (Bain, 2021), and a small loan cannot carry that, so banks in some emerging markets ask for collateral worth 1–3× the loan (BIS Bulletin No 99) or decline. LedgerLens lowers the cost of verifying the records the owner already has.
+
+### End to end, as a lender sees it
+
+1. **Registration (owner portal).** The owner picks a country and lender, consents per purpose under that country's privacy law (PDPA, Decree 13, UU PDP, RA 10173, PIPA), and uploads what they keep. Before applying they see an indicative limit, what similar businesses were lent (a synthetic cohort in the demo), their own cash flow, and the country checklist with what is still missing.
+2. **Run.** The underwriter's portfolio spans SG, VN, ID, PH and KR. One click runs Intake → Extract → Cash flow → Analyze → Challenge.
+3. **Evidence.** Every memo number opens the statement rows it came from (718 figures across the 8 demo files, 0 unsourced).
+4. **Grade and limit under policy.** Grade A–D from 6 factors plus caps; limit = min(cash coverage at the market's minimum DSCR, revenue share, product cap). 43 versioned country requirements; each lender can override rate, tenor and cap.
+5. **Challenge.** 12 credit questions plus 4 checks of the owner's own figures against government records (sales vs the tax filing, circular money, undisclosed private loans, cash outside the books), each objection with evidence and a suggested action.
+6. **Decide.** The underwriter rules on objections, picks an outcome with conditions and signs; the audit trail keeps every stage, model, prompt version and cost. Roles: owner, underwriter, lender admin; one Identity Platform tenant per lender.
 
 ## Demo
 
@@ -26,7 +37,7 @@ Full-resolution recording: [docs/media/ledgerlens_demo.mp4](docs/media/ledgerlen
 | ![Evidence](docs/media/04_evidence_highlight.png) Click a figure: the statement page opens with the source rows highlighted | ![Objections](docs/media/05_objections.png) Challenger objections with tool evidence and accept / dismiss actions |
 | ![Decision](docs/media/08_decision_form.png) Underwriter decision with conditions and a warning for unresolved critical objections | ![Letter](docs/media/09_signed_decision_letter.png) Signed decision and plain-language customer letter |
 
-More: [objection evidence](docs/media/07_objection_evidence.png) · [audit trail](docs/media/10_audit_trail.png) · [workbench before run](docs/media/02_workbench_before_run.png) · [pitch deck (PDF)](presentation/LedgerLens_AI_Builder_Cup_Submission.pdf)
+More: [objection evidence](docs/media/07_objection_evidence.png) · [audit trail](docs/media/10_audit_trail.png) · [workbench before run](docs/media/02_workbench_before_run.png) · [Grand Finale deck (PDF)](presentation/LedgerLens_Grand_Finale.pdf) · [prototype-round deck (PDF)](presentation/LedgerLens_AI_Builder_Cup_Submission.pdf)
 
 ## What makes it different
 
@@ -36,7 +47,7 @@ More: [objection evidence](docs/media/07_objection_evidence.png) · [audit trail
 | **Text-layer cross-check** | Born-digital statement PDFs have a text layer. We never extract from it (layouts vary), but use it to check values at no cost: every amount the model reads must occur verbatim on the page it cited, and the bounding box must cover those words. Match rates are stored with the extraction. A mismatch becomes a Challenger objection. |
 | **Challenger agent** | A separate ADK agent that never sees the Analyst's prompt. A set of deterministic checks runs first (balance continuity, perceptual-hash image reuse including past cases, period cross-checks, self-transfer / round-trip / recurring-debt detectors, entity and currency consistency, unsourced-number scan); the agent then investigates 12 fixed questions with tools and writes severity-ranked objections. Findings proven by tools always appear. |
 | **Decisions become data** | Each accept/dismiss decision and the signed outcome are stored with a full audit log (every agent call includes its model and prompt version). Acceptance rates per question re-weight the Challenger on the next case. |
-| **Benchmark against a single prompt** | 3 synthetic businesses with 20 planted traps (`data/synth/traps.json`). The baseline uses one "read everything and write a memo" prompt on the same documents. See `benchmark/results/REPORT.md`. |
+| **Benchmark against a single prompt** | 3 synthetic businesses, 43 documents. The baseline uses one "read everything and write a memo" prompt on the same documents; we compare traceability, extraction coverage, time and cost. See `benchmark/results/REPORT.md`. |
 
 ## Security, privacy and market rules
 
@@ -71,7 +82,7 @@ Pipeline: `upload → intake → extract → cashflow (Python) → analyze → c
 ```
 backend/        FastAPI + ADK agents (app/agents), deterministic tools (app/tools), storage (local JSON or Firestore+GCS)
 frontend/       React workbench: memo viewer with clickable figures, document viewer with bbox highlights, objection cards, decision panel, audit
-data/synth/     Synthetic dataset generator, 3 cases, traps.json answer key (no real data; every file watermarked SYNTHETIC)
+data/synth/     Synthetic dataset generator, 8 demo businesses in 5 markets, traps.json answer key (no real data; every file watermarked SYNTHETIC)
 benchmark/      run_benchmark.py (LedgerLens vs single-prompt baseline), results/
 deploy/         deploy.sh for Cloud Run (+ Firebase Hosting), launch config
 docs/API.md     REST contract
@@ -153,20 +164,18 @@ LEDGERLENS_STORAGE=gcp GOOGLE_CLOUD_PROJECT=$PROJECT_ID LEDGERLENS_GCS_BUCKET=$P
 
 No real customer data is used anywhere. The three businesses, their statements, dashboards, receipts, ledgers and
 premises images are generated by `data/synth/generate.py`; every page carries a visible "SYNTHETIC · FOR DEMO" watermark.
-The 20 traps come from real underwriting checklists (double counting, round-tripping, document reuse, period and balance
-inconsistencies, hidden debt). LedgerLens does not produce a credit score and does not price loans; it organizes evidence
-for a human decision.
+The planted issues come from real underwriting checklists (double counting, round-tripping, document reuse, period and balance
+inconsistencies, hidden debt) and serve as regression tests (`data/synth/traps.json`). LedgerLens computes an indicative grade and limit under each lender's
+policy, but it does not decide: a person at the lender does.
 
 ## Benchmark
 
 Live Gemini runs on `gemini-3.8-flash` (2026-10-15, re-run of the analyst, Challenger and baseline on 2026-10-16):
-3 synthetic businesses, 43 documents, 20 planted traps (`data/synth/traps.json`). The baseline is one "read everything
-and write a memo" prompt on the same documents and model. Scoring is strict: an objection counts for a trap only if it
-includes the trap's identifying amount or document, and each objection counts for at most one trap.
+3 synthetic businesses, 43 documents. The baseline is one "read everything and write a memo" prompt on the same documents
+and model.
 
 | Metric | LedgerLens | Single-prompt baseline |
 |---|---|---|
-| Trap recall | **18/20** (95% Wilson CI 0.70-0.97) | 3/20 |
 | Unsourced numbers in the memo | **0** | 62 |
 | Objections on the clean case A | 0 | - |
 | Statement rows extracted | 481/481 (100%)* | - |
@@ -177,8 +186,7 @@ includes the trap's identifying amount or document, and each objection counts fo
 \* On clean, born-digital synthetic PDFs; accuracy will be lower on real scans.
 
 Recommendations: case C returned `request_more_documents` (matches expected); case A returned `approve_with_conditions`
-(expected `approve`); case B returned `request_more_documents` (expected `approve_with_conditions`). Missed traps: dashboard
-gross vs payout (T02) and COD revenue vs cash deposits (T03).
+(expected `approve`); case B returned `request_more_documents` (expected `approve_with_conditions`).
 
 With n = 3 synthetic businesses, the results are indicative, not a validation. A checkout without an API key and the public demo replay
 this recorded live Gemini run; only the customer letter calls Gemini live. Details: `benchmark/results/REPORT.md` (a
