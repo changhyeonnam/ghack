@@ -1,0 +1,139 @@
+{
+ "text": "{\n  \"signage_text\": \"KOPI & CRUMB\",\n  \"business_type_guess\": \"bakery and cafe / retail shop\",\n  \"apparent_size\": \"small\",\n  \"inventory_level\": \"moderate\",\n  \"observations\": [\n    {\n      \"text\": \"Signage clearly displaying 'KOPI & CRUMB' mounted above shelves.\",\n      \"source\": {\n        \"doc_id\": \"D06\",\n        \"page\": 1,\n        \"bbox\": {\n          \"ymin\": 42,\n          \"xmin\": 331,\n          \"ymax\": 113,\n          \"xmax\": 670\n        },\n        \"snippet\": \"KOPI & CRUMB\"\n      }\n    },\n    {\n      \"text\": \"Shelving unit filled with colorful rectangular items/stock.\",\n      \"source\": {\n        \"doc_id\": \"D06\",\n        \"page\": 1,\n        \"bbox\": {\n          \"ymin\": 149,\n          \"xmin\": 43,\n          \"ymax\": 601,\n          \"xmax\": 958\n        },\n        \"snippet\": null\n      }\n    },\n    {\n      \"text\": \"Front service counter with PayNow / SGQR payment QR code visible.\",\n      \"source\": {\n        \"doc_id\": \"D06\",\n        \"page\": 1,\n        \"bbox\": {\n          \"ymin\": 560,\n          \"xmin\": 640,\n          \"ymax\": 670,\n          \"xmax\": 757\n        },\n        \"snippet\": \"PayNow / SGQR\"\n      }\n    },\n    {\n      \"text\": \"Synthetic demonstration image watermark in bottom right corner.\",\n      \"source\": {\n        \"doc_id\": \"D06\",\n        \"page\": 1,\n        \"bbox\": {\n          \"ymin\": 957,\n          \"xmin\": 791,\n          \"ymax\": 996,\n          \"xmax\": 997\n        },\n        \"snippet\": \"SYNTHETIC · FOR DEMO\"\n      }\n    }\n  ]\n}",
+ "parsed": {
+  "signage_text": "KOPI & CRUMB",
+  "business_type_guess": "bakery and cafe / retail shop",
+  "apparent_size": "small",
+  "inventory_level": "moderate",
+  "observations": [
+   {
+    "text": "Signage clearly displaying 'KOPI & CRUMB' mounted above shelves.",
+    "source": {
+     "doc_id": "D06",
+     "page": 1,
+     "bbox": {
+      "ymin": 42,
+      "xmin": 331,
+      "ymax": 113,
+      "xmax": 670
+     },
+     "snippet": "KOPI & CRUMB"
+    }
+   },
+   {
+    "text": "Shelving unit filled with colorful rectangular items/stock.",
+    "source": {
+     "doc_id": "D06",
+     "page": 1,
+     "bbox": {
+      "ymin": 149,
+      "xmin": 43,
+      "ymax": 601,
+      "xmax": 958
+     },
+     "snippet": null
+    }
+   },
+   {
+    "text": "Front service counter with PayNow / SGQR payment QR code visible.",
+    "source": {
+     "doc_id": "D06",
+     "page": 1,
+     "bbox": {
+      "ymin": 560,
+      "xmin": 640,
+      "ymax": 670,
+      "xmax": 757
+     },
+     "snippet": "PayNow / SGQR"
+    }
+   },
+   {
+    "text": "Synthetic demonstration image watermark in bottom right corner.",
+    "source": {
+     "doc_id": "D06",
+     "page": 1,
+     "bbox": {
+      "ymin": 957,
+      "xmin": 791,
+      "ymax": 996,
+      "xmax": 997
+     },
+     "snippet": "SYNTHETIC · FOR DEMO"
+    }
+   }
+  ]
+ },
+ "state": {
+  "output": {
+   "signage_text": "KOPI & CRUMB",
+   "business_type_guess": "bakery and cafe / retail shop",
+   "apparent_size": "small",
+   "inventory_level": "moderate",
+   "observations": [
+    {
+     "text": "Signage clearly displaying 'KOPI & CRUMB' mounted above shelves.",
+     "source": {
+      "doc_id": "D06",
+      "page": 1,
+      "bbox": {
+       "ymin": 42,
+       "xmin": 331,
+       "ymax": 113,
+       "xmax": 670
+      },
+      "snippet": "KOPI & CRUMB"
+     }
+    },
+    {
+     "text": "Shelving unit filled with colorful rectangular items/stock.",
+     "source": {
+      "doc_id": "D06",
+      "page": 1,
+      "bbox": {
+       "ymin": 149,
+       "xmin": 43,
+       "ymax": 601,
+       "xmax": 958
+      }
+     }
+    },
+    {
+     "text": "Front service counter with PayNow / SGQR payment QR code visible.",
+     "source": {
+      "doc_id": "D06",
+      "page": 1,
+      "bbox": {
+       "ymin": 560,
+       "xmin": 640,
+       "ymax": 670,
+       "xmax": 757
+      },
+      "snippet": "PayNow / SGQR"
+     }
+    },
+    {
+     "text": "Synthetic demonstration image watermark in bottom right corner.",
+     "source": {
+      "doc_id": "D06",
+      "page": 1,
+      "bbox": {
+       "ymin": 957,
+       "xmin": 791,
+       "ymax": 996,
+       "xmax": 997
+      },
+      "snippet": "SYNTHETIC · FOR DEMO"
+     }
+    }
+   ]
+  }
+ },
+ "input_tokens": 1487,
+ "output_tokens": 512,
+ "thinking_tokens": 0,
+ "model": "gemini-3.8-flash",
+ "prompt_version": "extractor-v1.1",
+ "agent": "extractor:premises_photo",
+ "cached_at": "2026-12-01T13:13:50+00:00"
+}

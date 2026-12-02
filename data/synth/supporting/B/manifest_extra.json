@@ -1,0 +1,25 @@
+{
+ "case_id": "B",
+ "application_date": null,
+ "documents": [
+  {
+   "filename": "giay_chung_nhan_dang_ky_ho_kinh_doanh.pdf",
+   "doc_type": "other",
+   "declared_kind": "business_registration",
+   "pages": 1,
+   "ground_truth": null,
+   "description": "Giấy chứng nhận đăng ký hộ kinh doanh",
+   "supporting": true
+  },
+  {
+   "filename": "thong_bao_ma_so_thue.pdf",
+   "doc_type": "other",
+   "declared_kind": "tax_registration",
+   "pages": 1,
+   "ground_truth": null,
+   "description": "Thông báo mã số thuế",
+   "supporting": true
+  }
+ ],
+ "note": "Registration and tax documents for the original demo case, kept outside cases/ so the recorded model responses for that case stay valid. Not sent to the extractor."
+}

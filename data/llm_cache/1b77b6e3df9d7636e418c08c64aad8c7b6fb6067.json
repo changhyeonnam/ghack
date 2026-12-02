@@ -1,0 +1,182 @@
+{
+ "text": "{\n  \"merchant\": \"DAIRY FARMERS SUPPLY PTE LTD\",\n  \"date\": \"2026-07-17\",\n  \"receipt_number\": \"DA-8683\",\n  \"currency\": \"SGD\",\n  \"total\": {\n    \"value\": 231.8,\n    \"source\": {\n      \"doc_id\": \"D03\",\n      \"page\": 1,\n      \"bbox\": {\n        \"ymin\": 694,\n        \"xmin\": 725,\n        \"ymax\": 717,\n        \"xmax\": 894\n      },\n      \"snippet\": \"SGD 231.80\"\n    }\n  },\n  \"items\": [\n    {\n      \"description\": \"Fresh milk 2L (4 x 4.60)\",\n      \"amount\": 18.4,\n      \"source\": {\n        \"doc_id\": \"D03\",\n        \"page\": 1,\n        \"bbox\": {\n          \"ymin\": 401,\n          \"xmin\": 818,\n          \"ymax\": 421,\n          \"xmax\": 892\n        },\n        \"snippet\": \"18.40\"\n      }\n    },\n    {\n      \"description\": \"Whipping cream 1L (7 x 9.80)\",\n      \"amount\": 68.6,\n      \"source\": {\n        \"doc_id\": \"D03\",\n        \"page\": 1,\n        \"bbox\": {\n          \"ymin\": 474,\n          \"xmin\": 816,\n          \"ymax\": 494,\n          \"xmax\": 892\n        },\n        \"snippet\": \"68.60\"\n      }\n    },\n    {\n      \"description\": \"Cream cheese 2kg (3 x 27.50)\",\n      \"amount\": 82.5,\n      \"source\": {\n        \"doc_id\": \"D03\",\n        \"page\": 1,\n        \"bbox\": {\n          \"ymin\": 548,\n          \"xmin\": 818,\n          \"ymax\": 568,\n          \"xmax\": 892\n        },\n        \"snippet\": \"82.50\"\n      }\n    },\n    {\n      \"description\": \"Eggs 30s tray (7 x 8.90)\",\n      \"amount\": 62.3,\n      \"source\": {\n        \"doc_id\": \"D03\",\n        \"page\": 1,\n        \"bbox\": {\n          \"ymin\": 621,\n          \"xmin\": 818,\n          \"ymax\": 641,\n          \"xmax\": 893\n        },\n        \"snippet\": \"62.30\"\n      }\n    }\n  ],\n  \"payment_method\": \"FAST transfer\",\n  \"direction\": \"purchase\",\n  \"handwritten\": false\n}",
+ "parsed": {
+  "merchant": "DAIRY FARMERS SUPPLY PTE LTD",
+  "date": "2026-07-17",
+  "receipt_number": "DA-8683",
+  "currency": "SGD",
+  "total": {
+   "value": 231.8,
+   "source": {
+    "doc_id": "D03",
+    "page": 1,
+    "bbox": {
+     "ymin": 694,
+     "xmin": 725,
+     "ymax": 717,
+     "xmax": 894
+    },
+    "snippet": "SGD 231.80"
+   }
+  },
+  "items": [
+   {
+    "description": "Fresh milk 2L (4 x 4.60)",
+    "amount": 18.4,
+    "source": {
+     "doc_id": "D03",
+     "page": 1,
+     "bbox": {
+      "ymin": 401,
+      "xmin": 818,
+      "ymax": 421,
+      "xmax": 892
+     },
+     "snippet": "18.40"
+    }
+   },
+   {
+    "description": "Whipping cream 1L (7 x 9.80)",
+    "amount": 68.6,
+    "source": {
+     "doc_id": "D03",
+     "page": 1,
+     "bbox": {
+      "ymin": 474,
+      "xmin": 816,
+      "ymax": 494,
+      "xmax": 892
+     },
+     "snippet": "68.60"
+    }
+   },
+   {
+    "description": "Cream cheese 2kg (3 x 27.50)",
+    "amount": 82.5,
+    "source": {
+     "doc_id": "D03",
+     "page": 1,
+     "bbox": {
+      "ymin": 548,
+      "xmin": 818,
+      "ymax": 568,
+      "xmax": 892
+     },
+     "snippet": "82.50"
+    }
+   },
+   {
+    "description": "Eggs 30s tray (7 x 8.90)",
+    "amount": 62.3,
+    "source": {
+     "doc_id": "D03",
+     "page": 1,
+     "bbox": {
+      "ymin": 621,
+      "xmin": 818,
+      "ymax": 641,
+      "xmax": 893
+     },
+     "snippet": "62.30"
+    }
+   }
+  ],
+  "payment_method": "FAST transfer",
+  "direction": "purchase",
+  "handwritten": false
+ },
+ "state": {
+  "output": {
+   "merchant": "DAIRY FARMERS SUPPLY PTE LTD",
+   "date": "2026-07-17",
+   "receipt_number": "DA-8683",
+   "currency": "SGD",
+   "total": {
+    "value": 231.8,
+    "source": {
+     "doc_id": "D03",
+     "page": 1,
+     "bbox": {
+      "ymin": 694,
+      "xmin": 725,
+      "ymax": 717,
+      "xmax": 894
+     },
+     "snippet": "SGD 231.80"
+    }
+   },
+   "items": [
+    {
+     "description": "Fresh milk 2L (4 x 4.60)",
+     "amount": 18.4,
+     "source": {
+      "doc_id": "D03",
+      "page": 1,
+      "bbox": {
+       "ymin": 401,
+       "xmin": 818,
+       "ymax": 421,
+       "xmax": 892
+      },
+      "snippet": "18.40"
+     }
+    },
+    {
+     "description": "Whipping cream 1L (7 x 9.80)",
+     "amount": 68.6,
+     "source": {
+      "doc_id": "D03",
+      "page": 1,
+      "bbox": {
+       "ymin": 474,
+       "xmin": 816,
+       "ymax": 494,
+       "xmax": 892
+      },
+      "snippet": "68.60"
+     }
+    },
+    {
+     "description": "Cream cheese 2kg (3 x 27.50)",
+     "amount": 82.5,
+     "source": {
+      "doc_id": "D03",
+      "page": 1,
+      "bbox": {
+       "ymin": 548,
+       "xmin": 818,
+       "ymax": 568,
+       "xmax": 892
+      },
+      "snippet": "82.50"
+     }
+    },
+    {
+     "description": "Eggs 30s tray (7 x 8.90)",
+     "amount": 62.3,
+     "source": {
+      "doc_id": "D03",
+      "page": 1,
+      "bbox": {
+       "ymin": 621,
+       "xmin": 818,
+       "ymax": 641,
+       "xmax": 893
+      },
+      "snippet": "62.30"
+     }
+    }
+   ],
+   "payment_method": "FAST transfer",
+   "direction": "purchase",
+   "handwritten": false
+  }
+ },
+ "input_tokens": 1946,
+ "output_tokens": 712,
+ "thinking_tokens": 0,
+ "model": "gemini-3.8-flash",
+ "prompt_version": "extractor-v1.1",
+ "agent": "extractor:receipt",
+ "cached_at": "2026-12-01T13:13:39+00:00"
+}

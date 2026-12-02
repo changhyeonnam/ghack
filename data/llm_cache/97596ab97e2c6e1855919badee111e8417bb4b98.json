@@ -1,0 +1,178 @@
+{
+ "text": "{\n  \"documents\": [\n    {\n      \"doc_id\": \"D01\",\n      \"doc_type\": \"bank_statement\",\n      \"language\": \"ko\",\n      \"currency\": \"KRW\",\n      \"quality_flags\": [\"synthetic_watermark\"],\n      \"confidence\": 0.99,\n      \"summary\": \"Korean bank transaction statement from Hanbit Digital Bank for Park Seo-yeon.\"\n    },\n    {\n      \"doc_id\": \"D02\",\n      \"doc_type\": \"receipt\",\n      \"language\": \"ko\",\n      \"currency\": \"KRW\",\n      \"quality_flags\": [\"synthetic_watermark\"],\n      \"confidence\": 0.98,\n      \"summary\": \"Supply receipt/invoice from Hanbit Food Co., Ltd. issued to Ongi Restaurant for pork and rice supplies.\"\n    },\n    {\n      \"doc_id\": \"D03\",\n      \"doc_type\": \"receipt\",\n      \"language\": \"ko\",\n      \"currency\": \"KRW\",\n      \"quality_flags\": [\"synthetic_watermark\"],\n      \"confidence\": 0.98,\n      \"summary\": \"Produce transaction receipt from Mangwon Green Grocery issued to Ongi Restaurant for vegetables.\"\n    },\n    {\n      \"doc_id\": \"D04\",\n      \"doc_type\": \"receipt\",\n      \"language\": \"ko\",\n      \"currency\": \"KRW\",\n      \"quality_flags\": [\"synthetic_watermark\"],\n      \"confidence\": 0.98,\n      \"summary\": \"Purchase receipt from Green Pack Co., Ltd. issued to Ongi Restaurant for takeout food packaging.\"\n    },\n    {\n      \"doc_id\": \"D05\",\n      \"doc_type\": \"premises_photo\",\n      \"language\": \"ko\",\n      \"currency\": null,\n      \"quality_flags\": [\"synthetic_watermark\"],\n      \"confidence\": 0.95,\n      \"summary\": \"Exterior storefront illustration/photo of Ongi Restaurant.\"\n    },\n    {\n      \"doc_id\": \"D06\",\n      \"doc_type\": \"premises_photo\",\n      \"language\": \"ko\",\n      \"currency\": null,\n      \"quality_flags\": [\"synthetic_watermark\"],\n      \"confidence\": 0.95,\n      \"summary\": \"Interior view illustration/photo of the counter and shelves of Ongi Restaurant.\"\n    }\n  ],\n  \"business_name_candidates\": [\n    \"온기식당\",\n    \"한빛디지털은행\",\n    \"(주)한빛푸드\",\n    \"망원청과\",\n    \"(주)그린팩\"\n  ],\n  \"location_candidates\": [\n    \"마포지점\",\n    \"서울 마포구 성미산로 112\",\n    \"서울 마포구 망원로 61\",\n    \"경기 고양시 덕양구 화신로 22\"\n  ],\n  \"notes\": \"All documents are synthetically generated demo documents bearing synthetic watermarks.\"\n}",
+ "parsed": {
+  "documents": [
+   {
+    "doc_id": "D01",
+    "doc_type": "bank_statement",
+    "language": "ko",
+    "currency": "KRW",
+    "quality_flags": [
+     "synthetic_watermark"
+    ],
+    "confidence": 0.99,
+    "summary": "Korean bank transaction statement from Hanbit Digital Bank for Park Seo-yeon."
+   },
+   {
+    "doc_id": "D02",
+    "doc_type": "receipt",
+    "language": "ko",
+    "currency": "KRW",
+    "quality_flags": [
+     "synthetic_watermark"
+    ],
+    "confidence": 0.98,
+    "summary": "Supply receipt/invoice from Hanbit Food Co., Ltd. issued to Ongi Restaurant for pork and rice supplies."
+   },
+   {
+    "doc_id": "D03",
+    "doc_type": "receipt",
+    "language": "ko",
+    "currency": "KRW",
+    "quality_flags": [
+     "synthetic_watermark"
+    ],
+    "confidence": 0.98,
+    "summary": "Produce transaction receipt from Mangwon Green Grocery issued to Ongi Restaurant for vegetables."
+   },
+   {
+    "doc_id": "D04",
+    "doc_type": "receipt",
+    "language": "ko",
+    "currency": "KRW",
+    "quality_flags": [
+     "synthetic_watermark"
+    ],
+    "confidence": 0.98,
+    "summary": "Purchase receipt from Green Pack Co., Ltd. issued to Ongi Restaurant for takeout food packaging."
+   },
+   {
+    "doc_id": "D05",
+    "doc_type": "premises_photo",
+    "language": "ko",
+    "currency": null,
+    "quality_flags": [
+     "synthetic_watermark"
+    ],
+    "confidence": 0.95,
+    "summary": "Exterior storefront illustration/photo of Ongi Restaurant."
+   },
+   {
+    "doc_id": "D06",
+    "doc_type": "premises_photo",
+    "language": "ko",
+    "currency": null,
+    "quality_flags": [
+     "synthetic_watermark"
+    ],
+    "confidence": 0.95,
+    "summary": "Interior view illustration/photo of the counter and shelves of Ongi Restaurant."
+   }
+  ],
+  "business_name_candidates": [
+   "온기식당",
+   "한빛디지털은행",
+   "(주)한빛푸드",
+   "망원청과",
+   "(주)그린팩"
+  ],
+  "location_candidates": [
+   "마포지점",
+   "서울 마포구 성미산로 112",
+   "서울 마포구 망원로 61",
+   "경기 고양시 덕양구 화신로 22"
+  ],
+  "notes": "All documents are synthetically generated demo documents bearing synthetic watermarks."
+ },
+ "state": {
+  "output": {
+   "documents": [
+    {
+     "doc_id": "D01",
+     "doc_type": "bank_statement",
+     "language": "ko",
+     "currency": "KRW",
+     "quality_flags": [
+      "synthetic_watermark"
+     ],
+     "confidence": 0.99,
+     "summary": "Korean bank transaction statement from Hanbit Digital Bank for Park Seo-yeon."
+    },
+    {
+     "doc_id": "D02",
+     "doc_type": "receipt",
+     "language": "ko",
+     "currency": "KRW",
+     "quality_flags": [
+      "synthetic_watermark"
+     ],
+     "confidence": 0.98,
+     "summary": "Supply receipt/invoice from Hanbit Food Co., Ltd. issued to Ongi Restaurant for pork and rice supplies."
+    },
+    {
+     "doc_id": "D03",
+     "doc_type": "receipt",
+     "language": "ko",
+     "currency": "KRW",
+     "quality_flags": [
+      "synthetic_watermark"
+     ],
+     "confidence": 0.98,
+     "summary": "Produce transaction receipt from Mangwon Green Grocery issued to Ongi Restaurant for vegetables."
+    },
+    {
+     "doc_id": "D04",
+     "doc_type": "receipt",
+     "language": "ko",
+     "currency": "KRW",
+     "quality_flags": [
+      "synthetic_watermark"
+     ],
+     "confidence": 0.98,
+     "summary": "Purchase receipt from Green Pack Co., Ltd. issued to Ongi Restaurant for takeout food packaging."
+    },
+    {
+     "doc_id": "D05",
+     "doc_type": "premises_photo",
+     "language": "ko",
+     "quality_flags": [
+      "synthetic_watermark"
+     ],
+     "confidence": 0.95,
+     "summary": "Exterior storefront illustration/photo of Ongi Restaurant."
+    },
+    {
+     "doc_id": "D06",
+     "doc_type": "premises_photo",
+     "language": "ko",
+     "quality_flags": [
+      "synthetic_watermark"
+     ],
+     "confidence": 0.95,
+     "summary": "Interior view illustration/photo of the counter and shelves of Ongi Restaurant."
+    }
+   ],
+   "business_name_candidates": [
+    "온기식당",
+    "한빛디지털은행",
+    "(주)한빛푸드",
+    "망원청과",
+    "(주)그린팩"
+   ],
+   "location_candidates": [
+    "마포지점",
+    "서울 마포구 성미산로 112",
+    "서울 마포구 망원로 61",
+    "경기 고양시 덕양구 화신로 22"
+   ],
+   "notes": "All documents are synthetically generated demo documents bearing synthetic watermarks."
+  }
+ },
+ "input_tokens": 4294,
+ "output_tokens": 704,
+ "thinking_tokens": 0,
+ "model": "gemini-3.8-flash",
+ "prompt_version": "intake-v1.0",
+ "agent": "intake",
+ "cached_at": "2026-12-01T13:15:38+00:00"
+}

@@ -1,0 +1,139 @@
+{
+ "text": "{\"signage_text\":\"온기식당 가정식 백반 · 제육 · 된장찌개\",\"business_type_guess\":\"Korean restaurant / diner\",\"apparent_size\":\"small\",\"inventory_level\":\"unknown\",\"observations\":[{\"text\":\"Main signage displays the business name '온기식당'.\",\"source\":{\"doc_id\":\"D05\",\"page\":1,\"bbox\":{\"ymin\":207,\"xmin\":425,\"ymax\":261,\"xmax\":576},\"snippet\":\"온기식당\"}},{\"text\":\"Secondary signage indicates offerings: '가정식 백반 · 제육 · 된장찌개'.\",\"source\":{\"doc_id\":\"D05\",\"page\":1,\"bbox\":{\"ymin\":306,\"xmin\":395,\"ymax\":335,\"xmax\":605},\"snippet\":\"가정식 백반 · 제육 · 된장찌개\"}},{\"text\":\"Illustration/mockup showing restaurant interior with dining tables and lighting visible through large front windows.\",\"source\":{\"doc_id\":\"D05\",\"page\":1,\"bbox\":{\"ymin\":357,\"xmin\":165,\"ymax\":633,\"xmax\":838},\"snippet\":null}},{\"text\":\"The image appears to be a digital graphic illustration or synthetic rendering rather than a real photograph.\",\"source\":{\"doc_id\":\"D05\",\"page\":1,\"bbox\":{\"ymin\":966,\"xmin\":799,\"ymax\":990,\"xmax\":990},\"snippet\":\"SYNTHETIC · FOR DEMO\"}}]}",
+ "parsed": {
+  "signage_text": "온기식당 가정식 백반 · 제육 · 된장찌개",
+  "business_type_guess": "Korean restaurant / diner",
+  "apparent_size": "small",
+  "inventory_level": "unknown",
+  "observations": [
+   {
+    "text": "Main signage displays the business name '온기식당'.",
+    "source": {
+     "doc_id": "D05",
+     "page": 1,
+     "bbox": {
+      "ymin": 207,
+      "xmin": 425,
+      "ymax": 261,
+      "xmax": 576
+     },
+     "snippet": "온기식당"
+    }
+   },
+   {
+    "text": "Secondary signage indicates offerings: '가정식 백반 · 제육 · 된장찌개'.",
+    "source": {
+     "doc_id": "D05",
+     "page": 1,
+     "bbox": {
+      "ymin": 306,
+      "xmin": 395,
+      "ymax": 335,
+      "xmax": 605
+     },
+     "snippet": "가정식 백반 · 제육 · 된장찌개"
+    }
+   },
+   {
+    "text": "Illustration/mockup showing restaurant interior with dining tables and lighting visible through large front windows.",
+    "source": {
+     "doc_id": "D05",
+     "page": 1,
+     "bbox": {
+      "ymin": 357,
+      "xmin": 165,
+      "ymax": 633,
+      "xmax": 838
+     },
+     "snippet": null
+    }
+   },
+   {
+    "text": "The image appears to be a digital graphic illustration or synthetic rendering rather than a real photograph.",
+    "source": {
+     "doc_id": "D05",
+     "page": 1,
+     "bbox": {
+      "ymin": 966,
+      "xmin": 799,
+      "ymax": 990,
+      "xmax": 990
+     },
+     "snippet": "SYNTHETIC · FOR DEMO"
+    }
+   }
+  ]
+ },
+ "state": {
+  "output": {
+   "signage_text": "온기식당 가정식 백반 · 제육 · 된장찌개",
+   "business_type_guess": "Korean restaurant / diner",
+   "apparent_size": "small",
+   "inventory_level": "unknown",
+   "observations": [
+    {
+     "text": "Main signage displays the business name '온기식당'.",
+     "source": {
+      "doc_id": "D05",
+      "page": 1,
+      "bbox": {
+       "ymin": 207,
+       "xmin": 425,
+       "ymax": 261,
+       "xmax": 576
+      },
+      "snippet": "온기식당"
+     }
+    },
+    {
+     "text": "Secondary signage indicates offerings: '가정식 백반 · 제육 · 된장찌개'.",
+     "source": {
+      "doc_id": "D05",
+      "page": 1,
+      "bbox": {
+       "ymin": 306,
+       "xmin": 395,
+       "ymax": 335,
+       "xmax": 605
+      },
+      "snippet": "가정식 백반 · 제육 · 된장찌개"
+     }
+    },
+    {
+     "text": "Illustration/mockup showing restaurant interior with dining tables and lighting visible through large front windows.",
+     "source": {
+      "doc_id": "D05",
+      "page": 1,
+      "bbox": {
+       "ymin": 357,
+       "xmin": 165,
+       "ymax": 633,
+       "xmax": 838
+      }
+     }
+    },
+    {
+     "text": "The image appears to be a digital graphic illustration or synthetic rendering rather than a real photograph.",
+     "source": {
+      "doc_id": "D05",
+      "page": 1,
+      "bbox": {
+       "ymin": 966,
+       "xmin": 799,
+       "ymax": 990,
+       "xmax": 990
+      },
+      "snippet": "SYNTHETIC · FOR DEMO"
+     }
+    }
+   ]
+  }
+ },
+ "input_tokens": 1488,
+ "output_tokens": 331,
+ "thinking_tokens": 0,
+ "model": "gemini-3.8-flash",
+ "prompt_version": "extractor-v1.1",
+ "agent": "extractor:premises_photo",
+ "cached_at": "2026-12-01T13:15:51+00:00"
+}

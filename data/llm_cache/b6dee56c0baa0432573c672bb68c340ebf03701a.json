@@ -1,0 +1,1709 @@
+{
+ "text": "{\n  \"bank_name\": \"Straits Harbour Bank\",\n  \"account_holder\": \"KOPI & CRUMB BAKEHOUSE\",\n  \"account_number_masked\": \"601-****-882\",\n  \"address\": null,\n  \"currency\": \"SGD\",\n  \"period_start\": null,\n  \"period_end\": null,\n  \"opening_balance\": null,\n  \"closing_balance\": null,\n  \"transactions\": [\n    {\n      \"row_id\": \"T0001\",\n      \"date\": \"2026-07-27\",\n      \"description\": \"FAST TRF SUPPLIER - DAIRY FARMERS SUPPLY PTE\",\n      \"counterparty\": \"DAIRY FARMERS SUPPLY PTE\",\n      \"debit\": 1402.92,\n      \"credit\": 0,\n      \"balance_after\": 69598.29,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 4,\n        \"bbox\": {\n          \"ymin\": 139,\n          \"xmin\": 62,\n          \"ymax\": 150,\n          \"xmax\": 934\n        },\n        \"snippet\": \"27/07/2026 SH26072795372 FAST TRF SUPPLIER - DAIRY FARMERS SUPPLY PTE 1,402.92 69,598.29\"\n      }\n    },\n    {\n      \"row_id\": \"T0002\",\n      \"date\": \"2026-07-28\",\n      \"description\": \"NETS MERCHANT SETTLEMENT MID 4410337\",\n      \"counterparty\": \"NETS\",\n      \"debit\": 0,\n      \"credit\": 1841.96,\n      \"balance_after\": 71440.25,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 4,\n        \"bbox\": {\n          \"ymin\": 157,\n          \"xmin\": 62,\n          \"ymax\": 169,\n          \"xmax\": 934\n        },\n        \"snippet\": \"28/07/2026 SH26072885781 NETS MERCHANT SETTLEMENT MID 4410337 1,841.96 71,440.25\"\n      }\n    },\n    {\n      \"row_id\": \"T0003\",\n      \"date\": \"2026-07-28\",\n      \"description\": \"PAYNOW QR SGQR SALES SETTLEMENT\",\n      \"counterparty\": \"PAYNOW QR SGQR\",\n      \"debit\": 0,\n      \"credit\": 1565.88,\n      \"balance_after\": 73006.13,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 4,\n        \"bbox\": {\n          \"ymin\": 176,\n          \"xmin\": 62,\n          \"ymax\": 188,\n          \"xmax\": 934\n        },\n        \"snippet\": \"28/07/2026 SH26072859091 PAYNOW QR SGQR SALES SETTLEMENT 1,565.88 73,006.13\"\n      }\n    },\n    {\n      \"row_id\": \"T0004\",\n      \"date\": \"2026-07-28\",\n      \"description\": \"GIRO CPF CONTRIBUTION - SALARY\",\n      \"counterparty\": \"CPF\",\n      \"debit\": 2900.73,\n      \"credit\": 0,\n      \"balance_after\": 70105.40,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 4,\n        \"bbox\": {\n          \"ymin\": 195,\n          \"xmin\": 62,\n          \"ymax\": 207,\n          \"xmax\": 934\n        },\n        \"snippet\": \"28/07/2026 SH26072853215 GIRO CPF CONTRIBUTION - SALARY 2,900.73 70,105.40\"\n      }\n    },\n    {\n      \"row_id\": \"T0005\",\n      \"date\": \"2026-07-28\",\n      \"description\": \"FAST TRF SUPPLIER - KOPI ROASTERS SG PTE LTD\",\n      \"counterparty\": \"KOPI ROASTERS SG PTE LTD\",\n      \"debit\": 2204.66,\n      \"credit\": 0,\n      \"balance_after\": 67900.74,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 4,\n        \"bbox\": {\n          \"ymin\": 213,\n          \"xmin\": 62,\n          \"ymax\": 225,\n          \"xmax\": 934\n        },\n        \"snippet\": \"28/07/2026 SH26072802800 FAST TRF SUPPLIER - KOPI ROASTERS SG PTE LTD 2,204.66 67,900.74\"\n      }\n    },\n    {\n      \"row_id\": \"T0006\",\n      \"date\": \"2026-07-29\",\n      \"description\": \"NETS MERCHANT SETTLEMENT MID 4410532\",\n      \"counterparty\": \"NETS\",\n      \"debit\": 0,\n      \"credit\": 1982.54,\n      \"balance_after\": 69883.28,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 4,\n        \"bbox\": {\n          \"ymin\": 232,\n          \"xmin\": 62,\n          \"ymax\": 243,\n          \"xmax\": 934\n        },\n        \"snippet\": \"29/07/2026 SH26072939812 NETS MERCHANT SETTLEMENT MID 4410532 1,982.54 69,883.28\"\n      }\n    },\n    {\n      \"row_id\": \"T0007\",\n      \"date\": \"2026-07-30\",\n      \"description\": \"PAYNOW QR SGQR SALES SETTLEMENT\",\n      \"counterparty\": \"PAYNOW QR SGQR\",\n      \"debit\": 0,\n      \"credit\": 1240.51,\n      \"balance_after\": 71123.79,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 4,\n        \"bbox\": {\n          \"ymin\": 250,\n          \"xmin\": 62,\n          \"ymax\": 262,\n          \"xmax\": 934\n        },\n        \"snippet\": \"30/07/2026 SH26073028576 PAYNOW QR SGQR SALES SETTLEMENT 1,240.51 71,123.79\"\n      }\n    },\n    {\n      \"row_id\": \"T0008\",\n      \"date\": \"2026-08-02\",\n      \"description\": \"GRAB FOOD PAYOUT GF-690697\",\n      \"counterparty\": \"GRAB FOOD\",\n      \"debit\": 0,\n      \"credit\": 2175.79,\n      \"balance_after\": 73299.58,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 4,\n        \"bbox\": {\n          \"ymin\": 269,\n          \"xmin\": 62,\n          \"ymax\": 280,\n          \"xmax\": 934\n        },\n        \"snippet\": \"02/08/2026 SH26080210326 GRAB FOOD PAYOUT GF-690697 2,175.79 73,299.58\"\n      }\n    },\n    {\n      \"row_id\": \"T0009\",\n      \"date\": \"2026-08-03\",\n      \"description\": \"NETS MERCHANT SETTLEMENT MID 4410329\",\n      \"counterparty\": \"NETS\",\n      \"debit\": 0,\n      \"credit\": 1369.77,\n      \"balance_after\": 74669.35,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 4,\n        \"bbox\": {\n          \"ymin\": 287,\n          \"xmin\": 62,\n          \"ymax\": 299,\n          \"xmax\": 934\n        },\n        \"snippet\": \"03/08/2026 SH26080394467 NETS MERCHANT SETTLEMENT MID 4410329 1,369.77 74,669.35\"\n      }\n    },\n    {\n      \"row_id\": \"T0010\",\n      \"date\": \"2026-08-03\",\n      \"description\": \"GIRO RENT - TAMPINES ST 81 SHOP UNIT\",\n      \"counterparty\": null,\n      \"debit\": 6800.00,\n      \"credit\": 0,\n      \"balance_after\": 67869.35,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 4,\n        \"bbox\": {\n          \"ymin\": 305,\n          \"xmin\": 62,\n          \"ymax\": 317,\n          \"xmax\": 934\n        },\n        \"snippet\": \"03/08/2026 SH26080322432 GIRO RENT - TAMPINES ST 81 SHOP UNIT 6,800.00 67,869.35\"\n      }\n    },\n    {\n      \"row_id\": \"T0011\",\n      \"date\": \"2026-08-04\",\n      \"description\": \"CASH DEPOSIT CDM TAMPINES MRT\",\n      \"counterparty\": null,\n      \"debit\": 0,\n      \"credit\": 1765.12,\n      \"balance_after\": 69634.47,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 4,\n        \"bbox\": {\n          \"ymin\": 324,\n          \"xmin\": 62,\n          \"ymax\": 336,\n          \"xmax\": 934\n        },\n        \"snippet\": \"04/08/2026 SH26080416899 CASH DEPOSIT CDM TAMPINES MRT 1,765.12 69,634.47\"\n      }\n    },\n    {\n      \"row_id\": \"T0012\",\n      \"date\": \"2026-08-04\",\n      \"description\": \"PAYNOW QR SGQR SALES SETTLEMENT\",\n      \"counterparty\": \"PAYNOW QR SGQR\",\n      \"debit\": 0,\n      \"credit\": 1157.58,\n      \"balance_after\": 70792.05,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 4,\n        \"bbox\": {\n          \"ymin\": 343,\n          \"xmin\": 62,\n          \"ymax\": 354,\n          \"xmax\": 934\n        },\n        \"snippet\": \"04/08/2026 SH26080470442 PAYNOW QR SGQR SALES SETTLEMENT 1,157.58 70,792.05\"\n      }\n    },\n    {\n      \"row_id\": \"T0013\",\n      \"date\": \"2026-08-05\",\n      \"description\": \"NETS MERCHANT SETTLEMENT MID 4410204\",\n      \"counterparty\": \"NETS\",\n      \"debit\": 0,\n      \"credit\": 1641.46,\n      \"balance_after\": 72433.51,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 4,\n        \"bbox\": {\n          \"ymin\": 361,\n          \"xmin\": 62,\n          \"ymax\": 372,\n          \"xmax\": 934\n        },\n        \"snippet\": \"05/08/2026 SH26080543986 NETS MERCHANT SETTLEMENT MID 4410204 1,641.46 72,433.51\"\n      }\n    },\n    {\n      \"row_id\": \"T0014\",\n      \"date\": \"2026-08-05\",\n      \"description\": \"PAYNOW QR SGQR SALES SETTLEMENT\",\n      \"counterparty\": \"PAYNOW QR SGQR\",\n      \"debit\": 0,\n      \"credit\": 1567.70,\n      \"balance_after\": 74001.21,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 4,\n        \"bbox\": {\n          \"ymin\": 379,\n          \"xmin\": 62,\n          \"ymax\": 391,\n          \"xmax\": 934\n        },\n        \"snippet\": \"05/08/2026 SH26080568928 PAYNOW QR SGQR SALES SETTLEMENT 1,567.70 74,001.21\"\n      }\n    },\n    {\n      \"row_id\": \"T0015\",\n      \"date\": \"2026-08-05\",\n      \"description\": \"FAST TRF SUPPLIER - PRIMA FLOUR TRADING PTE L\",\n      \"counterparty\": \"PRIMA FLOUR TRADING PTE L\",\n      \"debit\": 1561.71,\n      \"credit\": 0,\n      \"balance_after\": 72439.50,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 4,\n        \"bbox\": {\n          \"ymin\": 397,\n          \"xmin\": 62,\n          \"ymax\": 409,\n          \"xmax\": 934\n        },\n        \"snippet\": \"05/08/2026 SH26080561447 FAST TRF SUPPLIER - PRIMA FLOUR TRADING PTE L 1,561.71 72,439.50\"\n      }\n    },\n    {\n      \"row_id\": \"T0016\",\n      \"date\": \"2026-08-06\",\n      \"description\": \"GIRO IRAS INCOME TAX\",\n      \"counterparty\": \"IRAS\",\n      \"debit\": 610.00,\n      \"credit\": 0,\n      \"balance_after\": 71829.50,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 4,\n        \"bbox\": {\n          \"ymin\": 416,\n          \"xmin\": 62,\n          \"ymax\": 427,\n          \"xmax\": 934\n        },\n        \"snippet\": \"06/08/2026 SH26080674346 GIRO IRAS INCOME TAX 610.00 71,829.50\"\n      }\n    },\n    {\n      \"row_id\": \"T0017\",\n      \"date\": \"2026-08-07\",\n      \"description\": \"NETS MERCHANT SETTLEMENT MID 4410562\",\n      \"counterparty\": \"NETS\",\n      \"debit\": 0,\n      \"credit\": 2083.97,\n      \"balance_after\": 73913.47,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 4,\n        \"bbox\": {\n          \"ymin\": 435,\n          \"xmin\": 62,\n          \"ymax\": 446,\n          \"xmax\": 934\n        },\n        \"snippet\": \"07/08/2026 SH26080765351 NETS MERCHANT SETTLEMENT MID 4410562 2,083.97 73,913.47\"\n      }\n    },\n    {\n      \"row_id\": \"T0018\",\n      \"date\": \"2026-08-07\",\n      \"description\": \"PAYNOW QR SGQR SALES SETTLEMENT\",\n      \"counterparty\": \"PAYNOW QR SGQR\",\n      \"debit\": 0,\n      \"credit\": 1335.12,\n      \"balance_after\": 75248.59,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 4,\n        \"bbox\": {\n          \"ymin\": 453,\n          \"xmin\": 62,\n          \"ymax\": 465,\n          \"xmax\": 934\n        },\n        \"snippet\": \"07/08/2026 SH26080740785 PAYNOW QR SGQR SALES SETTLEMENT 1,335.12 75,248.59\"\n      }\n    },\n    {\n      \"row_id\": \"T0019\",\n      \"date\": \"2026-08-07\",\n      \"description\": \"FAST TRF SUPPLIER - DAIRY FARMERS SUPPLY PTE\",\n      \"counterparty\": \"DAIRY FARMERS SUPPLY PTE\",\n      \"debit\": 1606.24,\n      \"credit\": 0,\n      \"balance_after\": 73642.35,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 4,\n        \"bbox\": {\n          \"ymin\": 472,\n          \"xmin\": 62,\n          \"ymax\": 483,\n          \"xmax\": 934\n        },\n        \"snippet\": \"07/08/2026 SH26080701375 FAST TRF SUPPLIER - DAIRY FARMERS SUPPLY PTE 1,606.24 73,642.35\"\n      }\n    },\n    {\n      \"row_id\": \"T0020\",\n      \"date\": \"2026-08-09\",\n      \"description\": \"CASH DEPOSIT CDM TAMPINES MRT\",\n      \"counterparty\": null,\n      \"debit\": 0,\n      \"credit\": 1666.39,\n      \"balance_after\": 75308.74,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 4,\n        \"bbox\": {\n          \"ymin\": 490,\n          \"xmin\": 62,\n          \"ymax\": 502,\n          \"xmax\": 934\n        },\n        \"snippet\": \"09/08/2026 SH26080990069 CASH DEPOSIT CDM TAMPINES MRT 1,666.39 75,308.74\"\n      }\n    },\n    {\n      \"row_id\": \"T0021\",\n      \"date\": \"2026-08-12\",\n      \"description\": \"GRAB FOOD PAYOUT GF-539542\",\n      \"counterparty\": \"GRAB FOOD\",\n      \"debit\": 0,\n      \"credit\": 1424.51,\n      \"balance_after\": 76733.25,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 4,\n        \"bbox\": {\n          \"ymin\": 508,\n          \"xmin\": 62,\n          \"ymax\": 520,\n          \"xmax\": 934\n        },\n        \"snippet\": \"12/08/2026 SH26081224161 GRAB FOOD PAYOUT GF-539542 1,424.51 76,733.25\"\n      }\n    },\n    {\n      \"row_id\": \"T0022\",\n      \"date\": \"2026-08-12\",\n      \"description\": \"GIRO SINGTEL BIZ FIBRE\",\n      \"counterparty\": \"SINGTEL\",\n      \"debit\": 158.60,\n      \"credit\": 0,\n      \"balance_after\": 76574.65,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 4,\n        \"bbox\": {\n          \"ymin\": 527,\n          \"xmin\": 62,\n          \"ymax\": 539,\n          \"xmax\": 934\n        },\n        \"snippet\": \"12/08/2026 SH26081285924 GIRO SINGTEL BIZ FIBRE 158.60 76,574.65\"\n      }\n    },\n    {\n      \"row_id\": \"T0023\",\n      \"date\": \"2026-08-13\",\n      \"description\": \"NETS MERCHANT SETTLEMENT MID 4410560\",\n      \"counterparty\": \"NETS\",\n      \"debit\": 0,\n      \"credit\": 1957.92,\n      \"balance_after\": 78532.57,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 4,\n        \"bbox\": {\n          \"ymin\": 545,\n          \"xmin\": 62,\n          \"ymax\": 557,\n          \"xmax\": 934\n        },\n        \"snippet\": \"13/08/2026 SH26081311589 NETS MERCHANT SETTLEMENT MID 4410560 1,957.92 78,532.57\"\n      }\n    },\n    {\n      \"row_id\": \"T0024\",\n      \"date\": \"2026-08-13\",\n      \"description\": \"PAYNOW QR SGQR SALES SETTLEMENT\",\n      \"counterparty\": \"PAYNOW QR SGQR\",\n      \"debit\": 0,\n      \"credit\": 1143.08,\n      \"balance_after\": 79675.65,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 4,\n        \"bbox\": {\n          \"ymin\": 564,\n          \"xmin\": 62,\n          \"ymax\": 576,\n          \"xmax\": 934\n        },\n        \"snippet\": \"13/08/2026 SH26081326169 PAYNOW QR SGQR SALES SETTLEMENT 1,143.08 79,675.65\"\n      }\n    },\n    {\n      \"row_id\": \"T0025\",\n      \"date\": \"2026-08-14\",\n      \"description\": \"NETS MERCHANT SETTLEMENT MID 4410830\",\n      \"counterparty\": \"NETS\",\n      \"debit\": 0,\n      \"credit\": 1627.02,\n      \"balance_after\": 81302.67,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 4,\n        \"bbox\": {\n          \"ymin\": 583,\n          \"xmin\": 62,\n          \"ymax\": 594,\n          \"xmax\": 934\n        },\n        \"snippet\": \"14/08/2026 SH26081496740 NETS MERCHANT SETTLEMENT MID 4410830 1,627.02 81,302.67\"\n      }\n    },\n    {\n      \"row_id\": \"T0026\",\n      \"date\": \"2026-08-14\",\n      \"description\": \"PAYNOW QR SGQR SALES SETTLEMENT\",\n      \"counterparty\": \"PAYNOW QR SGQR\",\n      \"debit\": 0,\n      \"credit\": 1275.59,\n      \"balance_after\": 82578.26,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 4,\n        \"bbox\": {\n          \"ymin\": 601,\n          \"xmin\": 62,\n          \"ymax\": 613,\n          \"xmax\": 934\n        },\n        \"snippet\": \"14/08/2026 SH26081464301 PAYNOW QR SGQR SALES SETTLEMENT 1,275.59 82,578.26\"\n      }\n    },\n    {\n      \"row_id\": \"T0027\",\n      \"date\": \"2026-08-14\",\n      \"description\": \"FAST TRF SUPPLIER - KOPI ROASTERS SG PTE LTD\",\n      \"counterparty\": \"KOPI ROASTERS SG PTE LTD\",\n      \"debit\": 2654.45,\n      \"credit\": 0,\n      \"balance_after\": 79923.81,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 4,\n        \"bbox\": {\n          \"ymin\": 619,\n          \"xmin\": 62,\n          \"ymax\": 631,\n          \"xmax\": 934\n        },\n        \"snippet\": \"14/08/2026 SH26081464167 FAST TRF SUPPLIER - KOPI ROASTERS SG PTE LTD 2,654.45 79,923.81\"\n      }\n    },\n    {\n      \"row_id\": \"T0028\",\n      \"date\": \"2026-08-16\",\n      \"description\": \"GRAB FOOD PAYOUT GF-129467\",\n      \"counterparty\": \"GRAB FOOD\",\n      \"debit\": 0,\n      \"credit\": 2463.16,\n      \"balance_after\": 82386.97,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 4,\n        \"bbox\": {\n          \"ymin\": 638,\n          \"xmin\": 62,\n          \"ymax\": 650,\n          \"xmax\": 934\n        },\n        \"snippet\": \"16/08/2026 SH26081609178 GRAB FOOD PAYOUT GF-129467 2,463.16 82,386.97\"\n      }\n    },\n    {\n      \"row_id\": \"T0029\",\n      \"date\": \"2026-08-18\",\n      \"description\": \"GIRO SP SERVICES LTD ELECTRICITY WATER\",\n      \"counterparty\": \"SP SERVICES LTD\",\n      \"debit\": 1032.97,\n      \"credit\": 0,\n      \"balance_after\": 81354.00,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 4,\n        \"bbox\": {\n          \"ymin\": 656,\n          \"xmin\": 62,\n          \"ymax\": 668,\n          \"xmax\": 934\n        },\n        \"snippet\": \"18/08/2026 SH26081857677 GIRO SP SERVICES LTD ELECTRICITY WATER 1,032.97 81,354.00\"\n      }\n    },\n    {\n      \"row_id\": \"T0030\",\n      \"date\": \"2026-08-20\",\n      \"description\": \"NETS MERCHANT SETTLEMENT MID 4410427\",\n      \"counterparty\": \"NETS\",\n      \"debit\": 0,\n      \"credit\": 1623.33,\n      \"balance_after\": 82977.33,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 4,\n        \"bbox\": {\n          \"ymin\": 675,\n          \"xmin\": 62,\n          \"ymax\": 686,\n          \"xmax\": 934\n        },\n        \"snippet\": \"20/08/2026 SH26082049066 NETS MERCHANT SETTLEMENT MID 4410427 1,623.33 82,977.33\"\n      }\n    },\n    {\n      \"row_id\": \"T0031\",\n      \"date\": \"2026-08-20\",\n      \"description\": \"PAYNOW QR SGQR SALES SETTLEMENT\",\n      \"counterparty\": \"PAYNOW QR SGQR\",\n      \"debit\": 0,\n      \"credit\": 911.19,\n      \"balance_after\": 83888.52,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 4,\n        \"bbox\": {\n          \"ymin\": 693,\n          \"xmin\": 62,\n          \"ymax\": 705,\n          \"xmax\": 934\n        },\n        \"snippet\": \"20/08/2026 SH26082060339 PAYNOW QR SGQR SALES SETTLEMENT 911.19 83,888.52\"\n      }\n    },\n    {\n      \"row_id\": \"T0032\",\n      \"date\": \"2026-08-20\",\n      \"description\": \"FAST TRF SUPPLIER - PRIMA FLOUR TRADING PTE L\",\n      \"counterparty\": \"PRIMA FLOUR TRADING PTE L\",\n      \"debit\": 1734.99,\n      \"credit\": 0,\n      \"balance_after\": 82153.53,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 4,\n        \"bbox\": {\n          \"ymin\": 711,\n          \"xmin\": 62,\n          \"ymax\": 723,\n          \"xmax\": 934\n        },\n        \"snippet\": \"20/08/2026 SH26082029311 FAST TRF SUPPLIER - PRIMA FLOUR TRADING PTE L 1,734.99 82,153.53\"\n      }\n    },\n    {\n      \"row_id\": \"T0033\",\n      \"date\": \"2026-08-21\",\n      \"description\": \"NETS MERCHANT SETTLEMENT MID 4410821\",\n      \"counterparty\": \"NETS\",\n      \"debit\": 0,\n      \"credit\": 1773.60,\n      \"balance_after\": 83927.13,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 4,\n        \"bbox\": {\n          \"ymin\": 730,\n          \"xmin\": 62,\n          \"ymax\": 742,\n          \"xmax\": 934\n        },\n        \"snippet\": \"21/08/2026 SH26082120123 NETS MERCHANT SETTLEMENT MID 4410821 1,773.60 83,927.13\"\n      }\n    },\n    {\n      \"row_id\": \"T0034\",\n      \"date\": \"2026-08-22\",\n      \"description\": \"CASH DEPOSIT CDM TAMPINES MRT\",\n      \"counterparty\": null,\n      \"debit\": 0,\n      \"credit\": 1947.20,\n      \"balance_after\": 85874.33,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 4,\n        \"bbox\": {\n          \"ymin\": 748,\n          \"xmin\": 62,\n          \"ymax\": 760,\n          \"xmax\": 934\n        },\n        \"snippet\": \"22/08/2026 SH26082203138 CASH DEPOSIT CDM TAMPINES MRT 1,947.20 85,874.33\"\n      }\n    },\n    {\n      \"row_id\": \"T0035\",\n      \"date\": \"2026-08-24\",\n      \"description\": \"PAYNOW QR SGQR SALES SETTLEMENT\",\n      \"counterparty\": \"PAYNOW QR SGQR\",\n      \"debit\": 0,\n      \"credit\": 1522.59,\n      \"balance_after\": 87396.92,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 4,\n        \"bbox\": {\n          \"ymin\": 767,\n          \"xmin\": 62,\n          \"ymax\": 778,\n          \"xmax\": 934\n        },\n        \"snippet\": \"24/08/2026 SH26082461731 PAYNOW QR SGQR SALES SETTLEMENT 1,522.59 87,396.92\"\n      }\n    },\n    {\n      \"row_id\": \"T0036\",\n      \"date\": \"2026-08-25\",\n      \"description\": \"GRAB FOOD PAYOUT GF-102846\",\n      \"counterparty\": \"GRAB FOOD\",\n      \"debit\": 0,\n      \"credit\": 1616.41,\n      \"balance_after\": 89013.33,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 4,\n        \"bbox\": {\n          \"ymin\": 785,\n          \"xmin\": 62,\n          \"ymax\": 797,\n          \"xmax\": 934\n        },\n        \"snippet\": \"25/08/2026 SH26082583987 GRAB FOOD PAYOUT GF-102846 1,616.41 89,013.33\"\n      }\n    },\n    {\n      \"row_id\": \"T0037\",\n      \"date\": \"2026-08-25\",\n      \"description\": \"NETS MERCHANT SETTLEMENT MID 4410424\",\n      \"counterparty\": \"NETS\",\n      \"debit\": 0,\n      \"credit\": 2414.27,\n      \"balance_after\": 91427.60,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 4,\n        \"bbox\": {\n          \"ymin\": 804,\n          \"xmin\": 62,\n          \"ymax\": 815,\n          \"xmax\": 934\n        },\n        \"snippet\": \"25/08/2026 SH26082582690 NETS MERCHANT SETTLEMENT MID 4410424 2,414.27 91,427.60\"\n      }\n    },\n    {\n      \"row_id\": \"T0038\",\n      \"date\": \"2026-08-25\",\n      \"description\": \"PAYNOW QR SGQR SALES SETTLEMENT\",\n      \"counterparty\": \"PAYNOW QR SGQR\",\n      \"debit\": 0,\n      \"credit\": 1211.83,\n      \"balance_after\": 92639.43,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 4,\n        \"bbox\": {\n          \"ymin\": 822,\n          \"xmin\": 62,\n          \"ymax\": 834,\n          \"xmax\": 934\n        },\n        \"snippet\": \"25/08/2026 SH26082533671 PAYNOW QR SGQR SALES SETTLEMENT 1,211.83 92,639.43\"\n      }\n    },\n    {\n      \"row_id\": \"T0039\",\n      \"date\": \"2026-08-25\",\n      \"description\": \"FAST TRF SUPPLIER - DAIRY FARMERS SUPPLY PTE\",\n      \"counterparty\": \"DAIRY FARMERS SUPPLY PTE\",\n      \"debit\": 1669.46,\n      \"credit\": 0,\n      \"balance_after\": 90969.97,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 4,\n        \"bbox\": {\n          \"ymin\": 841,\n          \"xmin\": 62,\n          \"ymax\": 852,\n          \"xmax\": 934\n        },\n        \"snippet\": \"25/08/2026 SH26082504186 FAST TRF SUPPLIER - DAIRY FARMERS SUPPLY PTE 1,669.46 90,969.97\"\n      }\n    },\n    {\n      \"row_id\": \"T0040\",\n      \"date\": \"2026-08-27\",\n      \"description\": \"FAST SALARY - MARIA SANTOS\",\n      \"counterparty\": \"MARIA SANTOS\",\n      \"debit\": 2080.00,\n      \"credit\": 0,\n      \"balance_after\": 88889.97,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 4,\n        \"bbox\": {\n          \"ymin\": 859,\n          \"xmin\": 62,\n          \"ymax\": 871,\n          \"xmax\": 934\n        },\n        \"snippet\": \"27/08/2026 SH26082793417 FAST SALARY - MARIA SANTOS 2,080.00 88,889.97\"\n      }\n    },\n    {\n      \"row_id\": \"T0041\",\n      \"date\": \"2026-08-27\",\n      \"description\": \"FAST SALARY - NUR AISYAH BTE RAHIM\",\n      \"counterparty\": \"NUR AISYAH BTE RAHIM\",\n      \"debit\": 2560.00,\n      \"credit\": 0,\n      \"balance_after\": 86329.97,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 4,\n        \"bbox\": {\n          \"ymin\": 877,\n          \"xmin\": 62,\n          \"ymax\": 889,\n          \"xmax\": 934\n        },\n        \"snippet\": \"27/08/2026 SH26082723509 FAST SALARY - NUR AISYAH BTE RAHIM 2,560.00 86,329.97\"\n      }\n    },\n    {\n      \"row_id\": \"T0042\",\n      \"date\": \"2026-08-27\",\n      \"description\": \"FAST SALARY - TAN JUN HAO\",\n      \"counterparty\": \"TAN JUN HAO\",\n      \"debit\": 2320.00,\n      \"credit\": 0,\n      \"balance_after\": 84009.97,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 4,\n        \"bbox\": {\n          \"ymin\": 896,\n          \"xmin\": 62,\n          \"ymax\": 907,\n          \"xmax\": 934\n        },\n        \"snippet\": \"27/08/2026 SH26082742635 FAST SALARY - TAN JUN HAO 2,320.00 84,009.97\"\n      }\n    }\n  ]\n}",
+ "parsed": {
+  "bank_name": "Straits Harbour Bank",
+  "account_holder": "KOPI & CRUMB BAKEHOUSE",
+  "account_number_masked": "601-****-882",
+  "address": null,
+  "currency": "SGD",
+  "period_start": null,
+  "period_end": null,
+  "opening_balance": null,
+  "closing_balance": null,
+  "transactions": [
+   {
+    "row_id": "T0001",
+    "date": "2026-07-27",
+    "description": "FAST TRF SUPPLIER - DAIRY FARMERS SUPPLY PTE",
+    "counterparty": "DAIRY FARMERS SUPPLY PTE",
+    "debit": 1402.92,
+    "credit": 0.0,
+    "balance_after": 69598.29,
+    "source": {
+     "doc_id": "D01",
+     "page": 4,
+     "bbox": {
+      "ymin": 139,
+      "xmin": 62,
+      "ymax": 150,
+      "xmax": 934
+     },
+     "snippet": "27/07/2026 SH26072795372 FAST TRF SUPPLIER - DAIRY FARMERS SUPPLY PTE 1,402.92 69,598.29"
+    }
+   },
+   {
+    "row_id": "T0002",
+    "date": "2026-07-28",
+    "description": "NETS MERCHANT SETTLEMENT MID 4410337",
+    "counterparty": "NETS",
+    "debit": 0.0,
+    "credit": 1841.96,
+    "balance_after": 71440.25,
+    "source": {
+     "doc_id": "D01",
+     "page": 4,
+     "bbox": {
+      "ymin": 157,
+      "xmin": 62,
+      "ymax": 169,
+      "xmax": 934
+     },
+     "snippet": "28/07/2026 SH26072885781 NETS MERCHANT SETTLEMENT MID 4410337 1,841.96 71,440.25"
+    }
+   },
+   {
+    "row_id": "T0003",
+    "date": "2026-07-28",
+    "description": "PAYNOW QR SGQR SALES SETTLEMENT",
+    "counterparty": "PAYNOW QR SGQR",
+    "debit": 0.0,
+    "credit": 1565.88,
+    "balance_after": 73006.13,
+    "source": {
+     "doc_id": "D01",
+     "page": 4,
+     "bbox": {
+      "ymin": 176,
+      "xmin": 62,
+      "ymax": 188,
+      "xmax": 934
+     },
+     "snippet": "28/07/2026 SH26072859091 PAYNOW QR SGQR SALES SETTLEMENT 1,565.88 73,006.13"
+    }
+   },
+   {
+    "row_id": "T0004",
+    "date": "2026-07-28",
+    "description": "GIRO CPF CONTRIBUTION - SALARY",
+    "counterparty": "CPF",
+    "debit": 2900.73,
+    "credit": 0.0,
+    "balance_after": 70105.4,
+    "source": {
+     "doc_id": "D01",
+     "page": 4,
+     "bbox": {
+      "ymin": 195,
+      "xmin": 62,
+      "ymax": 207,
+      "xmax": 934
+     },
+     "snippet": "28/07/2026 SH26072853215 GIRO CPF CONTRIBUTION - SALARY 2,900.73 70,105.40"
+    }
+   },
+   {
+    "row_id": "T0005",
+    "date": "2026-07-28",
+    "description": "FAST TRF SUPPLIER - KOPI ROASTERS SG PTE LTD",
+    "counterparty": "KOPI ROASTERS SG PTE LTD",
+    "debit": 2204.66,
+    "credit": 0.0,
+    "balance_after": 67900.74,
+    "source": {
+     "doc_id": "D01",
+     "page": 4,
+     "bbox": {
+      "ymin": 213,
+      "xmin": 62,
+      "ymax": 225,
+      "xmax": 934
+     },
+     "snippet": "28/07/2026 SH26072802800 FAST TRF SUPPLIER - KOPI ROASTERS SG PTE LTD 2,204.66 67,900.74"
+    }
+   },
+   {
+    "row_id": "T0006",
+    "date": "2026-07-29",
+    "description": "NETS MERCHANT SETTLEMENT MID 4410532",
+    "counterparty": "NETS",
+    "debit": 0.0,
+    "credit": 1982.54,
+    "balance_after": 69883.28,
+    "source": {
+     "doc_id": "D01",
+     "page": 4,
+     "bbox": {
+      "ymin": 232,
+      "xmin": 62,
+      "ymax": 243,
+      "xmax": 934
+     },
+     "snippet": "29/07/2026 SH26072939812 NETS MERCHANT SETTLEMENT MID 4410532 1,982.54 69,883.28"
+    }
+   },
+   {
+    "row_id": "T0007",
+    "date": "2026-07-30",
+    "description": "PAYNOW QR SGQR SALES SETTLEMENT",
+    "counterparty": "PAYNOW QR SGQR",
+    "debit": 0.0,
+    "credit": 1240.51,
+    "balance_after": 71123.79,
+    "source": {
+     "doc_id": "D01",
+     "page": 4,
+     "bbox": {
+      "ymin": 250,
+      "xmin": 62,
+      "ymax": 262,
+      "xmax": 934
+     },
+     "snippet": "30/07/2026 SH26073028576 PAYNOW QR SGQR SALES SETTLEMENT 1,240.51 71,123.79"
+    }
+   },
+   {
+    "row_id": "T0008",
+    "date": "2026-08-02",
+    "description": "GRAB FOOD PAYOUT GF-690697",
+    "counterparty": "GRAB FOOD",
+    "debit": 0.0,
+    "credit": 2175.79,
+    "balance_after": 73299.58,
+    "source": {
+     "doc_id": "D01",
+     "page": 4,
+     "bbox": {
+      "ymin": 269,
+      "xmin": 62,
+      "ymax": 280,
+      "xmax": 934
+     },
+     "snippet": "02/08/2026 SH26080210326 GRAB FOOD PAYOUT GF-690697 2,175.79 73,299.58"
+    }
+   },
+   {
+    "row_id": "T0009",
+    "date": "2026-08-03",
+    "description": "NETS MERCHANT SETTLEMENT MID 4410329",
+    "counterparty": "NETS",
+    "debit": 0.0,
+    "credit": 1369.77,
+    "balance_after": 74669.35,
+    "source": {
+     "doc_id": "D01",
+     "page": 4,
+     "bbox": {
+      "ymin": 287,
+      "xmin": 62,
+      "ymax": 299,
+      "xmax": 934
+     },
+     "snippet": "03/08/2026 SH26080394467 NETS MERCHANT SETTLEMENT MID 4410329 1,369.77 74,669.35"
+    }
+   },
+   {
+    "row_id": "T0010",
+    "date": "2026-08-03",
+    "description": "GIRO RENT - TAMPINES ST 81 SHOP UNIT",
+    "counterparty": null,
+    "debit": 6800.0,
+    "credit": 0.0,
+    "balance_after": 67869.35,
+    "source": {
+     "doc_id": "D01",
+     "page": 4,
+     "bbox": {
+      "ymin": 305,
+      "xmin": 62,
+      "ymax": 317,
+      "xmax": 934
+     },
+     "snippet": "03/08/2026 SH26080322432 GIRO RENT - TAMPINES ST 81 SHOP UNIT 6,800.00 67,869.35"
+    }
+   },
+   {
+    "row_id": "T0011",
+    "date": "2026-08-04",
+    "description": "CASH DEPOSIT CDM TAMPINES MRT",
+    "counterparty": null,
+    "debit": 0.0,
+    "credit": 1765.12,
+    "balance_after": 69634.47,
+    "source": {
+     "doc_id": "D01",
+     "page": 4,
+     "bbox": {
+      "ymin": 324,
+      "xmin": 62,
+      "ymax": 336,
+      "xmax": 934
+     },
+     "snippet": "04/08/2026 SH26080416899 CASH DEPOSIT CDM TAMPINES MRT 1,765.12 69,634.47"
+    }
+   },
+   {
+    "row_id": "T0012",
+    "date": "2026-08-04",
+    "description": "PAYNOW QR SGQR SALES SETTLEMENT",
+    "counterparty": "PAYNOW QR SGQR",
+    "debit": 0.0,
+    "credit": 1157.58,
+    "balance_after": 70792.05,
+    "source": {
+     "doc_id": "D01",
+     "page": 4,
+     "bbox": {
+      "ymin": 343,
+      "xmin": 62,
+      "ymax": 354,
+      "xmax": 934
+     },
+     "snippet": "04/08/2026 SH26080470442 PAYNOW QR SGQR SALES SETTLEMENT 1,157.58 70,792.05"
+    }
+   },
+   {
+    "row_id": "T0013",
+    "date": "2026-08-05",
+    "description": "NETS MERCHANT SETTLEMENT MID 4410204",
+    "counterparty": "NETS",
+    "debit": 0.0,
+    "credit": 1641.46,
+    "balance_after": 72433.51,
+    "source": {
+     "doc_id": "D01",
+     "page": 4,
+     "bbox": {
+      "ymin": 361,
+      "xmin": 62,
+      "ymax": 372,
+      "xmax": 934
+     },
+     "snippet": "05/08/2026 SH26080543986 NETS MERCHANT SETTLEMENT MID 4410204 1,641.46 72,433.51"
+    }
+   },
+   {
+    "row_id": "T0014",
+    "date": "2026-08-05",
+    "description": "PAYNOW QR SGQR SALES SETTLEMENT",
+    "counterparty": "PAYNOW QR SGQR",
+    "debit": 0.0,
+    "credit": 1567.7,
+    "balance_after": 74001.21,
+    "source": {
+     "doc_id": "D01",
+     "page": 4,
+     "bbox": {
+      "ymin": 379,
+      "xmin": 62,
+      "ymax": 391,
+      "xmax": 934
+     },
+     "snippet": "05/08/2026 SH26080568928 PAYNOW QR SGQR SALES SETTLEMENT 1,567.70 74,001.21"
+    }
+   },
+   {
+    "row_id": "T0015",
+    "date": "2026-08-05",
+    "description": "FAST TRF SUPPLIER - PRIMA FLOUR TRADING PTE L",
+    "counterparty": "PRIMA FLOUR TRADING PTE L",
+    "debit": 1561.71,
+    "credit": 0.0,
+    "balance_after": 72439.5,
+    "source": {
+     "doc_id": "D01",
+     "page": 4,
+     "bbox": {
+      "ymin": 397,
+      "xmin": 62,
+      "ymax": 409,
+      "xmax": 934
+     },
+     "snippet": "05/08/2026 SH26080561447 FAST TRF SUPPLIER - PRIMA FLOUR TRADING PTE L 1,561.71 72,439.50"
+    }
+   },
+   {
+    "row_id": "T0016",
+    "date": "2026-08-06",
+    "description": "GIRO IRAS INCOME TAX",
+    "counterparty": "IRAS",
+    "debit": 610.0,
+    "credit": 0.0,
+    "balance_after": 71829.5,
+    "source": {
+     "doc_id": "D01",
+     "page": 4,
+     "bbox": {
+      "ymin": 416,
+      "xmin": 62,
+      "ymax": 427,
+      "xmax": 934
+     },
+     "snippet": "06/08/2026 SH26080674346 GIRO IRAS INCOME TAX 610.00 71,829.50"
+    }
+   },
+   {
+    "row_id": "T0017",
+    "date": "2026-08-07",
+    "description": "NETS MERCHANT SETTLEMENT MID 4410562",
+    "counterparty": "NETS",
+    "debit": 0.0,
+    "credit": 2083.97,
+    "balance_after": 73913.47,
+    "source": {
+     "doc_id": "D01",
+     "page": 4,
+     "bbox": {
+      "ymin": 435,
+      "xmin": 62,
+      "ymax": 446,
+      "xmax": 934
+     },
+     "snippet": "07/08/2026 SH26080765351 NETS MERCHANT SETTLEMENT MID 4410562 2,083.97 73,913.47"
+    }
+   },
+   {
+    "row_id": "T0018",
+    "date": "2026-08-07",
+    "description": "PAYNOW QR SGQR SALES SETTLEMENT",
+    "counterparty": "PAYNOW QR SGQR",
+    "debit": 0.0,
+    "credit": 1335.12,
+    "balance_after": 75248.59,
+    "source": {
+     "doc_id": "D01",
+     "page": 4,
+     "bbox": {
+      "ymin": 453,
+      "xmin": 62,
+      "ymax": 465,
+      "xmax": 934
+     },
+     "snippet": "07/08/2026 SH26080740785 PAYNOW QR SGQR SALES SETTLEMENT 1,335.12 75,248.59"
+    }
+   },
+   {
+    "row_id": "T0019",
+    "date": "2026-08-07",
+    "description": "FAST TRF SUPPLIER - DAIRY FARMERS SUPPLY PTE",
+    "counterparty": "DAIRY FARMERS SUPPLY PTE",
+    "debit": 1606.24,
+    "credit": 0.0,
+    "balance_after": 73642.35,
+    "source": {
+     "doc_id": "D01",
+     "page": 4,
+     "bbox": {
+      "ymin": 472,
+      "xmin": 62,
+      "ymax": 483,
+      "xmax": 934
+     },
+     "snippet": "07/08/2026 SH26080701375 FAST TRF SUPPLIER - DAIRY FARMERS SUPPLY PTE 1,606.24 73,642.35"
+    }
+   },
+   {
+    "row_id": "T0020",
+    "date": "2026-08-09",
+    "description": "CASH DEPOSIT CDM TAMPINES MRT",
+    "counterparty": null,
+    "debit": 0.0,
+    "credit": 1666.39,
+    "balance_after": 75308.74,
+    "source": {
+     "doc_id": "D01",
+     "page": 4,
+     "bbox": {
+      "ymin": 490,
+      "xmin": 62,
+      "ymax": 502,
+      "xmax": 934
+     },
+     "snippet": "09/08/2026 SH26080990069 CASH DEPOSIT CDM TAMPINES MRT 1,666.39 75,308.74"
+    }
+   },
+   {
+    "row_id": "T0021",
+    "date": "2026-08-12",
+    "description": "GRAB FOOD PAYOUT GF-539542",
+    "counterparty": "GRAB FOOD",
+    "debit": 0.0,
+    "credit": 1424.51,
+    "balance_after": 76733.25,
+    "source": {
+     "doc_id": "D01",
+     "page": 4,
+     "bbox": {
+      "ymin": 508,
+      "xmin": 62,
+      "ymax": 520,
+      "xmax": 934
+     },
+     "snippet": "12/08/2026 SH26081224161 GRAB FOOD PAYOUT GF-539542 1,424.51 76,733.25"
+    }
+   },
+   {
+    "row_id": "T0022",
+    "date": "2026-08-12",
+    "description": "GIRO SINGTEL BIZ FIBRE",
+    "counterparty": "SINGTEL",
+    "debit": 158.6,
+    "credit": 0.0,
+    "balance_after": 76574.65,
+    "source": {
+     "doc_id": "D01",
+     "page": 4,
+     "bbox": {
+      "ymin": 527,
+      "xmin": 62,
+      "ymax": 539,
+      "xmax": 934
+     },
+     "snippet": "12/08/2026 SH26081285924 GIRO SINGTEL BIZ FIBRE 158.60 76,574.65"
+    }
+   },
+   {
+    "row_id": "T0023",
+    "date": "2026-08-13",
+    "description": "NETS MERCHANT SETTLEMENT MID 4410560",
+    "counterparty": "NETS",
+    "debit": 0.0,
+    "credit": 1957.92,
+    "balance_after": 78532.57,
+    "source": {
+     "doc_id": "D01",
+     "page": 4,
+     "bbox": {
+      "ymin": 545,
+      "xmin": 62,
+      "ymax": 557,
+      "xmax": 934
+     },
+     "snippet": "13/08/2026 SH26081311589 NETS MERCHANT SETTLEMENT MID 4410560 1,957.92 78,532.57"
+    }
+   },
+   {
+    "row_id": "T0024",
+    "date": "2026-08-13",
+    "description": "PAYNOW QR SGQR SALES SETTLEMENT",
+    "counterparty": "PAYNOW QR SGQR",
+    "debit": 0.0,
+    "credit": 1143.08,
+    "balance_after": 79675.65,
+    "source": {
+     "doc_id": "D01",
+     "page": 4,
+     "bbox": {
+      "ymin": 564,
+      "xmin": 62,
+      "ymax": 576,
+      "xmax": 934
+     },
+     "snippet": "13/08/2026 SH26081326169 PAYNOW QR SGQR SALES SETTLEMENT 1,143.08 79,675.65"
+    }
+   },
+   {
+    "row_id": "T0025",
+    "date": "2026-08-14",
+    "description": "NETS MERCHANT SETTLEMENT MID 4410830",
+    "counterparty": "NETS",
+    "debit": 0.0,
+    "credit": 1627.02,
+    "balance_after": 81302.67,
+    "source": {
+     "doc_id": "D01",
+     "page": 4,
+     "bbox": {
+      "ymin": 583,
+      "xmin": 62,
+      "ymax": 594,
+      "xmax": 934
+     },
+     "snippet": "14/08/2026 SH26081496740 NETS MERCHANT SETTLEMENT MID 4410830 1,627.02 81,302.67"
+    }
+   },
+   {
+    "row_id": "T0026",
+    "date": "2026-08-14",
+    "description": "PAYNOW QR SGQR SALES SETTLEMENT",
+    "counterparty": "PAYNOW QR SGQR",
+    "debit": 0.0,
+    "credit": 1275.59,
+    "balance_after": 82578.26,
+    "source": {
+     "doc_id": "D01",
+     "page": 4,
+     "bbox": {
+      "ymin": 601,
+      "xmin": 62,
+      "ymax": 613,
+      "xmax": 934
+     },
+     "snippet": "14/08/2026 SH26081464301 PAYNOW QR SGQR SALES SETTLEMENT 1,275.59 82,578.26"
+    }
+   },
+   {
+    "row_id": "T0027",
+    "date": "2026-08-14",
+    "description": "FAST TRF SUPPLIER - KOPI ROASTERS SG PTE LTD",
+    "counterparty": "KOPI ROASTERS SG PTE LTD",
+    "debit": 2654.45,
+    "credit": 0.0,
+    "balance_after": 79923.81,
+    "source": {
+     "doc_id": "D01",
+     "page": 4,
+     "bbox": {
+      "ymin": 619,
+      "xmin": 62,
+      "ymax": 631,
+      "xmax": 934
+     },
+     "snippet": "14/08/2026 SH26081464167 FAST TRF SUPPLIER - KOPI ROASTERS SG PTE LTD 2,654.45 79,923.81"
+    }
+   },
+   {
+    "row_id": "T0028",
+    "date": "2026-08-16",
+    "description": "GRAB FOOD PAYOUT GF-129467",
+    "counterparty": "GRAB FOOD",
+    "debit": 0.0,
+    "credit": 2463.16,
+    "balance_after": 82386.97,
+    "source": {
+     "doc_id": "D01",
+     "page": 4,
+     "bbox": {
+      "ymin": 638,
+      "xmin": 62,
+      "ymax": 650,
+      "xmax": 934
+     },
+     "snippet": "16/08/2026 SH26081609178 GRAB FOOD PAYOUT GF-129467 2,463.16 82,386.97"
+    }
+   },
+   {
+    "row_id": "T0029",
+    "date": "2026-08-18",
+    "description": "GIRO SP SERVICES LTD ELECTRICITY WATER",
+    "counterparty": "SP SERVICES LTD",
+    "debit": 1032.97,
+    "credit": 0.0,
+    "balance_after": 81354.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 4,
+     "bbox": {
+      "ymin": 656,
+      "xmin": 62,
+      "ymax": 668,
+      "xmax": 934
+     },
+     "snippet": "18/08/2026 SH26081857677 GIRO SP SERVICES LTD ELECTRICITY WATER 1,032.97 81,354.00"
+    }
+   },
+   {
+    "row_id": "T0030",
+    "date": "2026-08-20",
+    "description": "NETS MERCHANT SETTLEMENT MID 4410427",
+    "counterparty": "NETS",
+    "debit": 0.0,
+    "credit": 1623.33,
+    "balance_after": 82977.33,
+    "source": {
+     "doc_id": "D01",
+     "page": 4,
+     "bbox": {
+      "ymin": 675,
+      "xmin": 62,
+      "ymax": 686,
+      "xmax": 934
+     },
+     "snippet": "20/08/2026 SH26082049066 NETS MERCHANT SETTLEMENT MID 4410427 1,623.33 82,977.33"
+    }
+   },
+   {
+    "row_id": "T0031",
+    "date": "2026-08-20",
+    "description": "PAYNOW QR SGQR SALES SETTLEMENT",
+    "counterparty": "PAYNOW QR SGQR",
+    "debit": 0.0,
+    "credit": 911.19,
+    "balance_after": 83888.52,
+    "source": {
+     "doc_id": "D01",
+     "page": 4,
+     "bbox": {
+      "ymin": 693,
+      "xmin": 62,
+      "ymax": 705,
+      "xmax": 934
+     },
+     "snippet": "20/08/2026 SH26082060339 PAYNOW QR SGQR SALES SETTLEMENT 911.19 83,888.52"
+    }
+   },
+   {
+    "row_id": "T0032",
+    "date": "2026-08-20",
+    "description": "FAST TRF SUPPLIER - PRIMA FLOUR TRADING PTE L",
+    "counterparty": "PRIMA FLOUR TRADING PTE L",
+    "debit": 1734.99,
+    "credit": 0.0,
+    "balance_after": 82153.53,
+    "source": {
+     "doc_id": "D01",
+     "page": 4,
+     "bbox": {
+      "ymin": 711,
+      "xmin": 62,
+      "ymax": 723,
+      "xmax": 934
+     },
+     "snippet": "20/08/2026 SH26082029311 FAST TRF SUPPLIER - PRIMA FLOUR TRADING PTE L 1,734.99 82,153.53"
+    }
+   },
+   {
+    "row_id": "T0033",
+    "date": "2026-08-21",
+    "description": "NETS MERCHANT SETTLEMENT MID 4410821",
+    "counterparty": "NETS",
+    "debit": 0.0,
+    "credit": 1773.6,
+    "balance_after": 83927.13,
+    "source": {
+     "doc_id": "D01",
+     "page": 4,
+     "bbox": {
+      "ymin": 730,
+      "xmin": 62,
+      "ymax": 742,
+      "xmax": 934
+     },
+     "snippet": "21/08/2026 SH26082120123 NETS MERCHANT SETTLEMENT MID 4410821 1,773.60 83,927.13"
+    }
+   },
+   {
+    "row_id": "T0034",
+    "date": "2026-08-22",
+    "description": "CASH DEPOSIT CDM TAMPINES MRT",
+    "counterparty": null,
+    "debit": 0.0,
+    "credit": 1947.2,
+    "balance_after": 85874.33,
+    "source": {
+     "doc_id": "D01",
+     "page": 4,
+     "bbox": {
+      "ymin": 748,
+      "xmin": 62,
+      "ymax": 760,
+      "xmax": 934
+     },
+     "snippet": "22/08/2026 SH26082203138 CASH DEPOSIT CDM TAMPINES MRT 1,947.20 85,874.33"
+    }
+   },
+   {
+    "row_id": "T0035",
+    "date": "2026-08-24",
+    "description": "PAYNOW QR SGQR SALES SETTLEMENT",
+    "counterparty": "PAYNOW QR SGQR",
+    "debit": 0.0,
+    "credit": 1522.59,
+    "balance_after": 87396.92,
+    "source": {
+     "doc_id": "D01",
+     "page": 4,
+     "bbox": {
+      "ymin": 767,
+      "xmin": 62,
+      "ymax": 778,
+      "xmax": 934
+     },
+     "snippet": "24/08/2026 SH26082461731 PAYNOW QR SGQR SALES SETTLEMENT 1,522.59 87,396.92"
+    }
+   },
+   {
+    "row_id": "T0036",
+    "date": "2026-08-25",
+    "description": "GRAB FOOD PAYOUT GF-102846",
+    "counterparty": "GRAB FOOD",
+    "debit": 0.0,
+    "credit": 1616.41,
+    "balance_after": 89013.33,
+    "source": {
+     "doc_id": "D01",
+     "page": 4,
+     "bbox": {
+      "ymin": 785,
+      "xmin": 62,
+      "ymax": 797,
+      "xmax": 934
+     },
+     "snippet": "25/08/2026 SH26082583987 GRAB FOOD PAYOUT GF-102846 1,616.41 89,013.33"
+    }
+   },
+   {
+    "row_id": "T0037",
+    "date": "2026-08-25",
+    "description": "NETS MERCHANT SETTLEMENT MID 4410424",
+    "counterparty": "NETS",
+    "debit": 0.0,
+    "credit": 2414.27,
+    "balance_after": 91427.6,
+    "source": {
+     "doc_id": "D01",
+     "page": 4,
+     "bbox": {
+      "ymin": 804,
+      "xmin": 62,
+      "ymax": 815,
+      "xmax": 934
+     },
+     "snippet": "25/08/2026 SH26082582690 NETS MERCHANT SETTLEMENT MID 4410424 2,414.27 91,427.60"
+    }
+   },
+   {
+    "row_id": "T0038",
+    "date": "2026-08-25",
+    "description": "PAYNOW QR SGQR SALES SETTLEMENT",
+    "counterparty": "PAYNOW QR SGQR",
+    "debit": 0.0,
+    "credit": 1211.83,
+    "balance_after": 92639.43,
+    "source": {
+     "doc_id": "D01",
+     "page": 4,
+     "bbox": {
+      "ymin": 822,
+      "xmin": 62,
+      "ymax": 834,
+      "xmax": 934
+     },
+     "snippet": "25/08/2026 SH26082533671 PAYNOW QR SGQR SALES SETTLEMENT 1,211.83 92,639.43"
+    }
+   },
+   {
+    "row_id": "T0039",
+    "date": "2026-08-25",
+    "description": "FAST TRF SUPPLIER - DAIRY FARMERS SUPPLY PTE",
+    "counterparty": "DAIRY FARMERS SUPPLY PTE",
+    "debit": 1669.46,
+    "credit": 0.0,
+    "balance_after": 90969.97,
+    "source": {
+     "doc_id": "D01",
+     "page": 4,
+     "bbox": {
+      "ymin": 841,
+      "xmin": 62,
+      "ymax": 852,
+      "xmax": 934
+     },
+     "snippet": "25/08/2026 SH26082504186 FAST TRF SUPPLIER - DAIRY FARMERS SUPPLY PTE 1,669.46 90,969.97"
+    }
+   },
+   {
+    "row_id": "T0040",
+    "date": "2026-08-27",
+    "description": "FAST SALARY - MARIA SANTOS",
+    "counterparty": "MARIA SANTOS",
+    "debit": 2080.0,
+    "credit": 0.0,
+    "balance_after": 88889.97,
+    "source": {
+     "doc_id": "D01",
+     "page": 4,
+     "bbox": {
+      "ymin": 859,
+      "xmin": 62,
+      "ymax": 871,
+      "xmax": 934
+     },
+     "snippet": "27/08/2026 SH26082793417 FAST SALARY - MARIA SANTOS 2,080.00 88,889.97"
+    }
+   },
+   {
+    "row_id": "T0041",
+    "date": "2026-08-27",
+    "description": "FAST SALARY - NUR AISYAH BTE RAHIM",
+    "counterparty": "NUR AISYAH BTE RAHIM",
+    "debit": 2560.0,
+    "credit": 0.0,
+    "balance_after": 86329.97,
+    "source": {
+     "doc_id": "D01",
+     "page": 4,
+     "bbox": {
+      "ymin": 877,
+      "xmin": 62,
+      "ymax": 889,
+      "xmax": 934
+     },
+     "snippet": "27/08/2026 SH26082723509 FAST SALARY - NUR AISYAH BTE RAHIM 2,560.00 86,329.97"
+    }
+   },
+   {
+    "row_id": "T0042",
+    "date": "2026-08-27",
+    "description": "FAST SALARY - TAN JUN HAO",
+    "counterparty": "TAN JUN HAO",
+    "debit": 2320.0,
+    "credit": 0.0,
+    "balance_after": 84009.97,
+    "source": {
+     "doc_id": "D01",
+     "page": 4,
+     "bbox": {
+      "ymin": 896,
+      "xmin": 62,
+      "ymax": 907,
+      "xmax": 934
+     },
+     "snippet": "27/08/2026 SH26082742635 FAST SALARY - TAN JUN HAO 2,320.00 84,009.97"
+    }
+   }
+  ]
+ },
+ "state": {
+  "output": {
+   "bank_name": "Straits Harbour Bank",
+   "account_holder": "KOPI & CRUMB BAKEHOUSE",
+   "account_number_masked": "601-****-882",
+   "currency": "SGD",
+   "transactions": [
+    {
+     "row_id": "T0001",
+     "date": "2026-07-27",
+     "description": "FAST TRF SUPPLIER - DAIRY FARMERS SUPPLY PTE",
+     "counterparty": "DAIRY FARMERS SUPPLY PTE",
+     "debit": 1402.92,
+     "credit": 0.0,
+     "balance_after": 69598.29,
+     "source": {
+      "doc_id": "D01",
+      "page": 4,
+      "bbox": {
+       "ymin": 139,
+       "xmin": 62,
+       "ymax": 150,
+       "xmax": 934
+      },
+      "snippet": "27/07/2026 SH26072795372 FAST TRF SUPPLIER - DAIRY FARMERS SUPPLY PTE 1,402.92 69,598.29"
+     }
+    },
+    {
+     "row_id": "T0002",
+     "date": "2026-07-28",
+     "description": "NETS MERCHANT SETTLEMENT MID 4410337",
+     "counterparty": "NETS",
+     "debit": 0.0,
+     "credit": 1841.96,
+     "balance_after": 71440.25,
+     "source": {
+      "doc_id": "D01",
+      "page": 4,
+      "bbox": {
+       "ymin": 157,
+       "xmin": 62,
+       "ymax": 169,
+       "xmax": 934
+      },
+      "snippet": "28/07/2026 SH26072885781 NETS MERCHANT SETTLEMENT MID 4410337 1,841.96 71,440.25"
+     }
+    },
+    {
+     "row_id": "T0003",
+     "date": "2026-07-28",
+     "description": "PAYNOW QR SGQR SALES SETTLEMENT",
+     "counterparty": "PAYNOW QR SGQR",
+     "debit": 0.0,
+     "credit": 1565.88,
+     "balance_after": 73006.13,
+     "source": {
+      "doc_id": "D01",
+      "page": 4,
+      "bbox": {
+       "ymin": 176,
+       "xmin": 62,
+       "ymax": 188,
+       "xmax": 934
+      },
+      "snippet": "28/07/2026 SH26072859091 PAYNOW QR SGQR SALES SETTLEMENT 1,565.88 73,006.13"
+     }
+    },
+    {
+     "row_id": "T0004",
+     "date": "2026-07-28",
+     "description": "GIRO CPF CONTRIBUTION - SALARY",
+     "counterparty": "CPF",
+     "debit": 2900.73,
+     "credit": 0.0,
+     "balance_after": 70105.4,
+     "source": {
+      "doc_id": "D01",
+      "page": 4,
+      "bbox": {
+       "ymin": 195,
+       "xmin": 62,
+       "ymax": 207,
+       "xmax": 934
+      },
+      "snippet": "28/07/2026 SH26072853215 GIRO CPF CONTRIBUTION - SALARY 2,900.73 70,105.40"
+     }
+    },
+    {
+     "row_id": "T0005",
+     "date": "2026-07-28",
+     "description": "FAST TRF SUPPLIER - KOPI ROASTERS SG PTE LTD",
+     "counterparty": "KOPI ROASTERS SG PTE LTD",
+     "debit": 2204.66,
+     "credit": 0.0,
+     "balance_after": 67900.74,
+     "source": {
+      "doc_id": "D01",
+      "page": 4,
+      "bbox": {
+       "ymin": 213,
+       "xmin": 62,
+       "ymax": 225,
+       "xmax": 934
+      },
+      "snippet": "28/07/2026 SH26072802800 FAST TRF SUPPLIER - KOPI ROASTERS SG PTE LTD 2,204.66 67,900.74"
+     }
+    },
+    {
+     "row_id": "T0006",
+     "date": "2026-07-29",
+     "description": "NETS MERCHANT SETTLEMENT MID 4410532",
+     "counterparty": "NETS",
+     "debit": 0.0,
+     "credit": 1982.54,
+     "balance_after": 69883.28,
+     "source": {
+      "doc_id": "D01",
+      "page": 4,
+      "bbox": {
+       "ymin": 232,
+       "xmin": 62,
+       "ymax": 243,
+       "xmax": 934
+      },
+      "snippet": "29/07/2026 SH26072939812 NETS MERCHANT SETTLEMENT MID 4410532 1,982.54 69,883.28"
+     }
+    },
+    {
+     "row_id": "T0007",
+     "date": "2026-07-30",
+     "description": "PAYNOW QR SGQR SALES SETTLEMENT",
+     "counterparty": "PAYNOW QR SGQR",
+     "debit": 0.0,
+     "credit": 1240.51,
+     "balance_after": 71123.79,
+     "source": {
+      "doc_id": "D01",
+      "page": 4,
+      "bbox": {
+       "ymin": 250,
+       "xmin": 62,
+       "ymax": 262,
+       "xmax": 934
+      },
+      "snippet": "30/07/2026 SH26073028576 PAYNOW QR SGQR SALES SETTLEMENT 1,240.51 71,123.79"
+     }
+    },
+    {
+     "row_id": "T0008",
+     "date": "2026-08-02",
+     "description": "GRAB FOOD PAYOUT GF-690697",
+     "counterparty": "GRAB FOOD",
+     "debit": 0.0,
+     "credit": 2175.79,
+     "balance_after": 73299.58,
+     "source": {
+      "doc_id": "D01",
+      "page": 4,
+      "bbox": {
+       "ymin": 269,
+       "xmin": 62,
+       "ymax": 280,
+       "xmax": 934
+      },
+      "snippet": "02/08/2026 SH26080210326 GRAB FOOD PAYOUT GF-690697 2,175.79 73,299.58"
+     }
+    },
+    {
+     "row_id": "T0009",
+     "date": "2026-08-03",
+     "description": "NETS MERCHANT SETTLEMENT MID 4410329",
+     "counterparty": "NETS",
+     "debit": 0.0,
+     "credit": 1369.77,
+     "balance_after": 74669.35,
+     "source": {
+      "doc_id": "D01",
+      "page": 4,
+      "bbox": {
+       "ymin": 287,
+       "xmin": 62,
+       "ymax": 299,
+       "xmax": 934
+      },
+      "snippet": "03/08/2026 SH26080394467 NETS MERCHANT SETTLEMENT MID 4410329 1,369.77 74,669.35"
+     }
+    },
+    {
+     "row_id": "T0010",
+     "date": "2026-08-03",
+     "description": "GIRO RENT - TAMPINES ST 81 SHOP UNIT",
+     "debit": 6800.0,
+     "credit": 0.0,
+     "balance_after": 67869.35,
+     "source": {
+      "doc_id": "D01",
+      "page": 4,
+      "bbox": {
+       "ymin": 305,
+       "xmin": 62,
+       "ymax": 317,
+       "xmax": 934
+      },
+      "snippet": "03/08/2026 SH26080322432 GIRO RENT - TAMPINES ST 81 SHOP UNIT 6,800.00 67,869.35"
+     }
+    },
+    {
+     "row_id": "T0011",
+     "date": "2026-08-04",
+     "description": "CASH DEPOSIT CDM TAMPINES MRT",
+     "debit": 0.0,
+     "credit": 1765.12,
+     "balance_after": 69634.47,
+     "source": {
+      "doc_id": "D01",
+      "page": 4,
+      "bbox": {
+       "ymin": 324,
+       "xmin": 62,
+       "ymax": 336,
+       "xmax": 934
+      },
+      "snippet": "04/08/2026 SH26080416899 CASH DEPOSIT CDM TAMPINES MRT 1,765.12 69,634.47"
+     }
+    },
+    {
+     "row_id": "T0012",
+     "date": "2026-08-04",
+     "description": "PAYNOW QR SGQR SALES SETTLEMENT",
+     "counterparty": "PAYNOW QR SGQR",
+     "debit": 0.0,
+     "credit": 1157.58,
+     "balance_after": 70792.05,
+     "source": {
+      "doc_id": "D01",
+      "page": 4,
+      "bbox": {
+       "ymin": 343,
+       "xmin": 62,
+       "ymax": 354,
+       "xmax": 934
+      },
+      "snippet": "04/08/2026 SH26080470442 PAYNOW QR SGQR SALES SETTLEMENT 1,157.58 70,792.05"
+     }
+    },
+    {
+     "row_id": "T0013",
+     "date": "2026-08-05",
+     "description": "NETS MERCHANT SETTLEMENT MID 4410204",
+     "counterparty": "NETS",
+     "debit": 0.0,
+     "credit": 1641.46,
+     "balance_after": 72433.51,
+     "source": {
+      "doc_id": "D01",
+      "page": 4,
+      "bbox": {
+       "ymin": 361,
+       "xmin": 62,
+       "ymax": 372,
+       "xmax": 934
+      },
+      "snippet": "05/08/2026 SH26080543986 NETS MERCHANT SETTLEMENT MID 4410204 1,641.46 72,433.51"
+     }
+    },
+    {
+     "row_id": "T0014",
+     "date": "2026-08-05",
+     "description": "PAYNOW QR SGQR SALES SETTLEMENT",
+     "counterparty": "PAYNOW QR SGQR",
+     "debit": 0.0,
+     "credit": 1567.7,
+     "balance_after": 74001.21,
+     "source": {
+      "doc_id": "D01",
+      "page": 4,
+      "bbox": {
+       "ymin": 379,
+       "xmin": 62,
+       "ymax": 391,
+       "xmax": 934
+      },
+      "snippet": "05/08/2026 SH26080568928 PAYNOW QR SGQR SALES SETTLEMENT 1,567.70 74,001.21"
+     }
+    },
+    {
+     "row_id": "T0015",
+     "date": "2026-08-05",
+     "description": "FAST TRF SUPPLIER - PRIMA FLOUR TRADING PTE L",
+     "counterparty": "PRIMA FLOUR TRADING PTE L",
+     "debit": 1561.71,
+     "credit": 0.0,
+     "balance_after": 72439.5,
+     "source": {
+      "doc_id": "D01",
+      "page": 4,
+      "bbox": {
+       "ymin": 397,
+       "xmin": 62,
+       "ymax": 409,
+       "xmax": 934
+      },
+      "snippet": "05/08/2026 SH26080561447 FAST TRF SUPPLIER - PRIMA FLOUR TRADING PTE L 1,561.71 72,439.50"
+     }
+    },
+    {
+     "row_id": "T0016",
+     "date": "2026-08-06",
+     "description": "GIRO IRAS INCOME TAX",
+     "counterparty": "IRAS",
+     "debit": 610.0,
+     "credit": 0.0,
+     "balance_after": 71829.5,
+     "source": {
+      "doc_id": "D01",
+      "page": 4,
+      "bbox": {
+       "ymin": 416,
+       "xmin": 62,
+       "ymax": 427,
+       "xmax": 934
+      },
+      "snippet": "06/08/2026 SH26080674346 GIRO IRAS INCOME TAX 610.00 71,829.50"
+     }
+    },
+    {
+     "row_id": "T0017",
+     "date": "2026-08-07",
+     "description": "NETS MERCHANT SETTLEMENT MID 4410562",
+     "counterparty": "NETS",
+     "debit": 0.0,
+     "credit": 2083.97,
+     "balance_after": 73913.47,
+     "source": {
+      "doc_id": "D01",
+      "page": 4,
+      "bbox": {
+       "ymin": 435,
+       "xmin": 62,
+       "ymax": 446,
+       "xmax": 934
+      },
+      "snippet": "07/08/2026 SH26080765351 NETS MERCHANT SETTLEMENT MID 4410562 2,083.97 73,913.47"
+     }
+    },
+    {
+     "row_id": "T0018",
+     "date": "2026-08-07",
+     "description": "PAYNOW QR SGQR SALES SETTLEMENT",
+     "counterparty": "PAYNOW QR SGQR",
+     "debit": 0.0,
+     "credit": 1335.12,
+     "balance_after": 75248.59,
+     "source": {
+      "doc_id": "D01",
+      "page": 4,
+      "bbox": {
+       "ymin": 453,
+       "xmin": 62,
+       "ymax": 465,
+       "xmax": 934
+      },
+      "snippet": "07/08/2026 SH26080740785 PAYNOW QR SGQR SALES SETTLEMENT 1,335.12 75,248.59"
+     }
+    },
+    {
+     "row_id": "T0019",
+     "date": "2026-08-07",
+     "description": "FAST TRF SUPPLIER - DAIRY FARMERS SUPPLY PTE",
+     "counterparty": "DAIRY FARMERS SUPPLY PTE",
+     "debit": 1606.24,
+     "credit": 0.0,
+     "balance_after": 73642.35,
+     "source": {
+      "doc_id": "D01",
+      "page": 4,
+      "bbox": {
+       "ymin": 472,
+       "xmin": 62,
+       "ymax": 483,
+       "xmax": 934
+      },
+      "snippet": "07/08/2026 SH26080701375 FAST TRF SUPPLIER - DAIRY FARMERS SUPPLY PTE 1,606.24 73,642.35"
+     }
+    },
+    {
+     "row_id": "T0020",
+     "date": "2026-08-09",
+     "description": "CASH DEPOSIT CDM TAMPINES MRT",
+     "debit": 0.0,
+     "credit": 1666.39,
+     "balance_after": 75308.74,
+     "source": {
+      "doc_id": "D01",
+      "page": 4,
+      "bbox": {
+       "ymin": 490,
+       "xmin": 62,
+       "ymax": 502,
+       "xmax": 934
+      },
+      "snippet": "09/08/2026 SH26080990069 CASH DEPOSIT CDM TAMPINES MRT 1,666.39 75,308.74"
+     }
+    },
+    {
+     "row_id": "T0021",
+     "date": "2026-08-12",
+     "description": "GRAB FOOD PAYOUT GF-539542",
+     "counterparty": "GRAB FOOD",
+     "debit": 0.0,
+     "credit": 1424.51,
+     "balance_after": 76733.25,
+     "source": {
+      "doc_id": "D01",
+      "page": 4,
+      "bbox": {
+       "ymin": 508,
+       "xmin": 62,
+       "ymax": 520,
+       "xmax": 934
+      },
+      "snippet": "12/08/2026 SH26081224161 GRAB FOOD PAYOUT GF-539542 1,424.51 76,733.25"
+     }
+    },
+    {
+     "row_id": "T0022",
+     "date": "2026-08-12",
+     "description": "GIRO SINGTEL BIZ FIBRE",
+     "counterparty": "SINGTEL",
+     "debit": 158.6,
+     "credit": 0.0,
+     "balance_after": 76574.65,
+     "source": {
+      "doc_id": "D01",
+      "page": 4,
+      "bbox": {
+       "ymin": 527,
+       "xmin": 62,
+       "ymax": 539,
+       "xmax": 934
+      },
+      "snippet": "12/08/2026 SH26081285924 GIRO SINGTEL BIZ FIBRE 158.60 76,574.65"
+     }
+    },
+    {
+     "row_id": "T0023",
+     "date": "2026-08-13",
+     "description": "NETS MERCHANT SETTLEMENT MID 4410560",
+     "counterparty": "NETS",
+     "debit": 0.0,
+     "credit": 1957.92,
+     "balance_after": 78532.57,
+     "source": {
+      "doc_id": "D01",
+      "page": 4,
+      "bbox": {
+       "ymin": 545,
+       "xmin": 62,
+       "ymax": 557,
+       "xmax": 934
+      },
+      "snippet": "13/08/2026 SH26081311589 NETS MERCHANT SETTLEMENT MID 4410560 1,957.92 78,532.57"
+     }
+    },
+    {
+     "row_id": "T0024",
+     "date": "2026-08-13",
+     "description": "PAYNOW QR SGQR SALES SETTLEMENT",
+     "counterparty": "PAYNOW QR SGQR",
+     "debit": 0.0,
+     "credit": 1143.08,
+     "balance_after": 79675.65,
+     "source": {
+      "doc_id": "D01",
+      "page": 4,
+      "bbox": {
+       "ymin": 564,
+       "xmin": 62,
+       "ymax": 576,
+       "xmax": 934
+      },
+      "snippet": "13/08/2026 SH26081326169 PAYNOW QR SGQR SALES SETTLEMENT 1,143.08 79,675.65"
+     }
+    },
+    {
+     "row_id": "T0025",
+     "date": "2026-08-14",
+     "description": "NETS MERCHANT SETTLEMENT MID 4410830",
+     "counterparty": "NETS",
+     "debit": 0.0,
+     "credit": 1627.02,
+     "balance_after": 81302.67,
+     "source": {
+      "doc_id": "D01",
+      "page": 4,
+      "bbox": {
+       "ymin": 583,
+       "xmin": 62,
+       "ymax": 594,
+       "xmax": 934
+      },
+      "snippet": "14/08/2026 SH26081496740 NETS MERCHANT SETTLEMENT MID 4410830 1,627.02 81,302.67"
+     }
+    },
+    {
+     "row_id": "T0026",
+     "date": "2026-08-14",
+     "description": "PAYNOW QR SGQR SALES SETTLEMENT",
+     "counterparty": "PAYNOW QR SGQR",
+     "debit": 0.0,
+     "credit": 1275.59,
+     "balance_after": 82578.26,
+     "source": {
+      "doc_id": "D01",
+      "page": 4,
+      "bbox": {
+       "ymin": 601,
+       "xmin": 62,
+       "ymax": 613,
+       "xmax": 934
+      },
+      "snippet": "14/08/2026 SH26081464301 PAYNOW QR SGQR SALES SETTLEMENT 1,275.59 82,578.26"
+     }
+    },
+    {
+     "row_id": "T0027",
+     "date": "2026-08-14",
+     "description": "FAST TRF SUPPLIER - KOPI ROASTERS SG PTE LTD",
+     "counterparty": "KOPI ROASTERS SG PTE LTD",
+     "debit": 2654.45,
+     "credit": 0.0,
+     "balance_after": 79923.81,
+     "source": {
+      "doc_id": "D01",
+      "page": 4,
+      "bbox": {
+       "ymin": 619,
+       "xmin": 62,
+       "ymax": 631,
+       "xmax": 934
+      },
+      "snippet": "14/08/2026 SH26081464167 FAST TRF SUPPLIER - KOPI ROASTERS SG PTE LTD 2,654.45 79,923.81"
+     }
+    },
+    {
+     "row_id": "T0028",
+     "date": "2026-08-16",
+     "description": "GRAB FOOD PAYOUT GF-129467",
+     "counterparty": "GRAB FOOD",
+     "debit": 0.0,
+     "credit": 2463.16,
+     "balance_after": 82386.97,
+     "source": {
+      "doc_id": "D01",
+      "page": 4,
+      "bbox": {
+       "ymin": 638,
+       "xmin": 62,
+       "ymax": 650,
+       "xmax": 934
+      },
+      "snippet": "16/08/2026 SH26081609178 GRAB FOOD PAYOUT GF-129467 2,463.16 82,386.97"
+     }
+    },
+    {
+     "row_id": "T0029",
+     "date": "2026-08-18",
+     "description": "GIRO SP SERVICES LTD ELECTRICITY WATER",
+     "counterparty": "SP SERVICES LTD",
+     "debit": 1032.97,
+     "credit": 0.0,
+     "balance_after": 81354.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 4,
+      "bbox": {
+       "ymin": 656,
+       "xmin": 62,
+       "ymax": 668,
+       "xmax": 934
+      },
+      "snippet": "18/08/2026 SH26081857677 GIRO SP SERVICES LTD ELECTRICITY WATER 1,032.97 81,354.00"
+     }
+    },
+    {
+     "row_id": "T0030",
+     "date": "2026-08-20",
+     "description": "NETS MERCHANT SETTLEMENT MID 4410427",
+     "counterparty": "NETS",
+     "debit": 0.0,
+     "credit": 1623.33,
+     "balance_after": 82977.33,
+     "source": {
+      "doc_id": "D01",
+      "page": 4,
+      "bbox": {
+       "ymin": 675,
+       "xmin": 62,
+       "ymax": 686,
+       "xmax": 934
+      },
+      "snippet": "20/08/2026 SH26082049066 NETS MERCHANT SETTLEMENT MID 4410427 1,623.33 82,977.33"
+     }
+    },
+    {
+     "row_id": "T0031",
+     "date": "2026-08-20",
+     "description": "PAYNOW QR SGQR SALES SETTLEMENT",
+     "counterparty": "PAYNOW QR SGQR",
+     "debit": 0.0,
+     "credit": 911.19,
+     "balance_after": 83888.52,
+     "source": {
+      "doc_id": "D01",
+      "page": 4,
+      "bbox": {
+       "ymin": 693,
+       "xmin": 62,
+       "ymax": 705,
+       "xmax": 934
+      },
+      "snippet": "20/08/2026 SH26082060339 PAYNOW QR SGQR SALES SETTLEMENT 911.19 83,888.52"
+     }
+    },
+    {
+     "row_id": "T0032",
+     "date": "2026-08-20",
+     "description": "FAST TRF SUPPLIER - PRIMA FLOUR TRADING PTE L",
+     "counterparty": "PRIMA FLOUR TRADING PTE L",
+     "debit": 1734.99,
+     "credit": 0.0,
+     "balance_after": 82153.53,
+     "source": {
+      "doc_id": "D01",
+      "page": 4,
+      "bbox": {
+       "ymin": 711,
+       "xmin": 62,
+       "ymax": 723,
+       "xmax": 934
+      },
+      "snippet": "20/08/2026 SH26082029311 FAST TRF SUPPLIER - PRIMA FLOUR TRADING PTE L 1,734.99 82,153.53"
+     }
+    },
+    {
+     "row_id": "T0033",
+     "date": "2026-08-21",
+     "description": "NETS MERCHANT SETTLEMENT MID 4410821",
+     "counterparty": "NETS",
+     "debit": 0.0,
+     "credit": 1773.6,
+     "balance_after": 83927.13,
+     "source": {
+      "doc_id": "D01",
+      "page": 4,
+      "bbox": {
+       "ymin": 730,
+       "xmin": 62,
+       "ymax": 742,
+       "xmax": 934
+      },
+      "snippet": "21/08/2026 SH26082120123 NETS MERCHANT SETTLEMENT MID 4410821 1,773.60 83,927.13"
+     }
+    },
+    {
+     "row_id": "T0034",
+     "date": "2026-08-22",
+     "description": "CASH DEPOSIT CDM TAMPINES MRT",
+     "debit": 0.0,
+     "credit": 1947.2,
+     "balance_after": 85874.33,
+     "source": {
+      "doc_id": "D01",
+      "page": 4,
+      "bbox": {
+       "ymin": 748,
+       "xmin": 62,
+       "ymax": 760,
+       "xmax": 934
+      },
+      "snippet": "22/08/2026 SH26082203138 CASH DEPOSIT CDM TAMPINES MRT 1,947.20 85,874.33"
+     }
+    },
+    {
+     "row_id": "T0035",
+     "date": "2026-08-24",
+     "description": "PAYNOW QR SGQR SALES SETTLEMENT",
+     "counterparty": "PAYNOW QR SGQR",
+     "debit": 0.0,
+     "credit": 1522.59,
+     "balance_after": 87396.92,
+     "source": {
+      "doc_id": "D01",
+      "page": 4,
+      "bbox": {
+       "ymin": 767,
+       "xmin": 62,
+       "ymax": 778,
+       "xmax": 934
+      },
+      "snippet": "24/08/2026 SH26082461731 PAYNOW QR SGQR SALES SETTLEMENT 1,522.59 87,396.92"
+     }
+    },
+    {
+     "row_id": "T0036",
+     "date": "2026-08-25",
+     "description": "GRAB FOOD PAYOUT GF-102846",
+     "counterparty": "GRAB FOOD",
+     "debit": 0.0,
+     "credit": 1616.41,
+     "balance_after": 89013.33,
+     "source": {
+      "doc_id": "D01",
+      "page": 4,
+      "bbox": {
+       "ymin": 785,
+       "xmin": 62,
+       "ymax": 797,
+       "xmax": 934
+      },
+      "snippet": "25/08/2026 SH26082583987 GRAB FOOD PAYOUT GF-102846 1,616.41 89,013.33"
+     }
+    },
+    {
+     "row_id": "T0037",
+     "date": "2026-08-25",
+     "description": "NETS MERCHANT SETTLEMENT MID 4410424",
+     "counterparty": "NETS",
+     "debit": 0.0,
+     "credit": 2414.27,
+     "balance_after": 91427.6,
+     "source": {
+      "doc_id": "D01",
+      "page": 4,
+      "bbox": {
+       "ymin": 804,
+       "xmin": 62,
+       "ymax": 815,
+       "xmax": 934
+      },
+      "snippet": "25/08/2026 SH26082582690 NETS MERCHANT SETTLEMENT MID 4410424 2,414.27 91,427.60"
+     }
+    },
+    {
+     "row_id": "T0038",
+     "date": "2026-08-25",
+     "description": "PAYNOW QR SGQR SALES SETTLEMENT",
+     "counterparty": "PAYNOW QR SGQR",
+     "debit": 0.0,
+     "credit": 1211.83,
+     "balance_after": 92639.43,
+     "source": {
+      "doc_id": "D01",
+      "page": 4,
+      "bbox": {
+       "ymin": 822,
+       "xmin": 62,
+       "ymax": 834,
+       "xmax": 934
+      },
+      "snippet": "25/08/2026 SH26082533671 PAYNOW QR SGQR SALES SETTLEMENT 1,211.83 92,639.43"
+     }
+    },
+    {
+     "row_id": "T0039",
+     "date": "2026-08-25",
+     "description": "FAST TRF SUPPLIER - DAIRY FARMERS SUPPLY PTE",
+     "counterparty": "DAIRY FARMERS SUPPLY PTE",
+     "debit": 1669.46,
+     "credit": 0.0,
+     "balance_after": 90969.97,
+     "source": {
+      "doc_id": "D01",
+      "page": 4,
+      "bbox": {
+       "ymin": 841,
+       "xmin": 62,
+       "ymax": 852,
+       "xmax": 934
+      },
+      "snippet": "25/08/2026 SH26082504186 FAST TRF SUPPLIER - DAIRY FARMERS SUPPLY PTE 1,669.46 90,969.97"
+     }
+    },
+    {
+     "row_id": "T0040",
+     "date": "2026-08-27",
+     "description": "FAST SALARY - MARIA SANTOS",
+     "counterparty": "MARIA SANTOS",
+     "debit": 2080.0,
+     "credit": 0.0,
+     "balance_after": 88889.97,
+     "source": {
+      "doc_id": "D01",
+      "page": 4,
+      "bbox": {
+       "ymin": 859,
+       "xmin": 62,
+       "ymax": 871,
+       "xmax": 934
+      },
+      "snippet": "27/08/2026 SH26082793417 FAST SALARY - MARIA SANTOS 2,080.00 88,889.97"
+     }
+    },
+    {
+     "row_id": "T0041",
+     "date": "2026-08-27",
+     "description": "FAST SALARY - NUR AISYAH BTE RAHIM",
+     "counterparty": "NUR AISYAH BTE RAHIM",
+     "debit": 2560.0,
+     "credit": 0.0,
+     "balance_after": 86329.97,
+     "source": {
+      "doc_id": "D01",
+      "page": 4,
+      "bbox": {
+       "ymin": 877,
+       "xmin": 62,
+       "ymax": 889,
+       "xmax": 934
+      },
+      "snippet": "27/08/2026 SH26082723509 FAST SALARY - NUR AISYAH BTE RAHIM 2,560.00 86,329.97"
+     }
+    },
+    {
+     "row_id": "T0042",
+     "date": "2026-08-27",
+     "description": "FAST SALARY - TAN JUN HAO",
+     "counterparty": "TAN JUN HAO",
+     "debit": 2320.0,
+     "credit": 0.0,
+     "balance_after": 84009.97,
+     "source": {
+      "doc_id": "D01",
+      "page": 4,
+      "bbox": {
+       "ymin": 896,
+       "xmin": 62,
+       "ymax": 907,
+       "xmax": 934
+      },
+      "snippet": "27/08/2026 SH26082742635 FAST SALARY - TAN JUN HAO 2,320.00 84,009.97"
+     }
+    }
+   ]
+  }
+ },
+ "input_tokens": 2853,
+ "output_tokens": 10287,
+ "thinking_tokens": 0,
+ "model": "gemini-3.8-flash",
+ "prompt_version": "extractor-page-v1.0",
+ "agent": "extractor:bank_statement:page",
+ "cached_at": "2026-12-01T13:14:34+00:00"
+}

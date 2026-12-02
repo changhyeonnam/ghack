@@ -1,0 +1,85 @@
+{
+ "case_id": "F",
+ "name": "Laundry Kilat Bersih",
+ "business_name": "Laundry Kilat Bersih",
+ "sector": "laundry services",
+ "country": "ID",
+ "city": "Surabaya",
+ "language": "id",
+ "currency": "IDR",
+ "requested_amount": 50000000,
+ "expected_outcome": "approve_with_conditions",
+ "account_holder": "RUDI HARTONO",
+ "bank_name": "Bank Samudra Digital (synthetic)",
+ "application_date": "2026-11-10",
+ "registered_since": "2022-02-21",
+ "notes": "Middle case: healthy QRIS and cash sales, an existing KUR instalment takes about 16% of inflow.",
+ "documents": [
+  {
+   "filename": "mutasi_rekening_2026-05_2026-10.pdf",
+   "doc_type": "bank_statement",
+   "pages": 5,
+   "ground_truth": "ground_truth/bank_statement.json",
+   "description": "6-month bank statement, May-Oct 2026"
+  },
+  {
+   "filename": "receipt_01.jpg",
+   "doc_type": "receipt",
+   "pages": 1,
+   "ground_truth": "ground_truth/receipts.json",
+   "description": "supplier invoice - TOKO KIMIA JAYA"
+  },
+  {
+   "filename": "receipt_02.jpg",
+   "doc_type": "receipt",
+   "pages": 1,
+   "ground_truth": "ground_truth/receipts.json",
+   "description": "supplier invoice - GROSIR PLASTIK SURYA"
+  },
+  {
+   "filename": "receipt_03.jpg",
+   "doc_type": "receipt",
+   "pages": 1,
+   "ground_truth": "ground_truth/receipts.json",
+   "description": "supplier invoice - AGEN GAS PERTAMINA"
+  },
+  {
+   "filename": "premises_01.jpg",
+   "doc_type": "premises_photo",
+   "pages": 1,
+   "ground_truth": null,
+   "description": "storefront"
+  },
+  {
+   "filename": "premises_02.jpg",
+   "doc_type": "premises_photo",
+   "pages": 1,
+   "ground_truth": null,
+   "description": "interior"
+  },
+  {
+   "filename": "nib_oss.pdf",
+   "doc_type": "other",
+   "declared_kind": "business_registration",
+   "pages": 1,
+   "ground_truth": null,
+   "description": "NIB (Nomor Induk Berusaha) from OSS",
+   "supporting": true
+  },
+  {
+   "filename": "npwp_surat_keterangan_terdaftar.pdf",
+   "doc_type": "other",
+   "declared_kind": "tax_registration",
+   "pages": 1,
+   "ground_truth": null,
+   "description": "NPWP - Surat Keterangan Terdaftar",
+   "supporting": true
+  }
+ ],
+ "traps": [],
+ "generated_with": {
+  "generator": "data/synth/gen_extra.py",
+  "seed": 11,
+  "synthetic": true
+ }
+}

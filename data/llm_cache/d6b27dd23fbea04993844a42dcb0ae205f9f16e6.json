@@ -1,0 +1,182 @@
+{
+ "text": "{\n  \"merchant\": \"(주)한빛푸드\",\n  \"date\": \"2026-06-17\",\n  \"receipt_number\": \"INV-8272\",\n  \"currency\": \"KRW\",\n  \"total\": {\n    \"value\": 1246000,\n    \"source\": {\n      \"doc_id\": \"D02\",\n      \"page\": 1,\n      \"bbox\": {\n        \"ymin\": 699,\n        \"xmin\": 688,\n        \"ymax\": 720,\n        \"xmax\": 894\n      },\n      \"snippet\": \"KRW 1,246,000\"\n    }\n  },\n  \"items\": [\n    {\n      \"description\": \"국내산 돼지목살 5kg 3 x 92,000\",\n      \"amount\": 276000,\n      \"source\": {\n        \"doc_id\": \"D02\",\n        \"page\": 1,\n        \"bbox\": {\n          \"ymin\": 369,\n          \"xmin\": 105,\n          \"ymax\": 427,\n          \"xmax\": 892\n        },\n        \"snippet\": \"국내산 돼지목살 5kg\\n3 x 92,000 276,000\"\n      }\n    },\n    {\n      \"description\": \"쌀 20kg 8 x 64,000\",\n      \"amount\": 512000,\n      \"source\": {\n        \"doc_id\": \"D02\",\n        \"page\": 1,\n        \"bbox\": {\n          \"ymin\": 443,\n          \"xmin\": 105,\n          \"ymax\": 501,\n          \"xmax\": 892\n        },\n        \"snippet\": \"쌀 20kg\\n8 x 64,000 512,000\"\n      }\n    },\n    {\n      \"description\": \"참기름 1.8L 7 x 38,000\",\n      \"amount\": 266000,\n      \"source\": {\n        \"doc_id\": \"D02\",\n        \"page\": 1,\n        \"bbox\": {\n          \"ymin\": 515,\n          \"xmin\": 105,\n          \"ymax\": 574,\n          \"xmax\": 892\n        },\n        \"snippet\": \"참기름 1.8L\\n7 x 38,000 266,000\"\n      }\n    },\n    {\n      \"description\": \"양파 15kg 8 x 24,000\",\n      \"amount\": 192000,\n      \"source\": {\n        \"doc_id\": \"D02\",\n        \"page\": 1,\n        \"bbox\": {\n          \"ymin\": 589,\n          \"xmin\": 105,\n          \"ymax\": 648,\n          \"xmax\": 892\n        },\n        \"snippet\": \"양파 15kg\\n8 x 24,000 192,000\"\n      }\n    }\n  ],\n  \"payment_method\": \"계좌이체 결제\",\n  \"direction\": \"purchase\",\n  \"handwritten\": false\n}",
+ "parsed": {
+  "merchant": "(주)한빛푸드",
+  "date": "2026-06-17",
+  "receipt_number": "INV-8272",
+  "currency": "KRW",
+  "total": {
+   "value": 1246000.0,
+   "source": {
+    "doc_id": "D02",
+    "page": 1,
+    "bbox": {
+     "ymin": 699,
+     "xmin": 688,
+     "ymax": 720,
+     "xmax": 894
+    },
+    "snippet": "KRW 1,246,000"
+   }
+  },
+  "items": [
+   {
+    "description": "국내산 돼지목살 5kg 3 x 92,000",
+    "amount": 276000.0,
+    "source": {
+     "doc_id": "D02",
+     "page": 1,
+     "bbox": {
+      "ymin": 369,
+      "xmin": 105,
+      "ymax": 427,
+      "xmax": 892
+     },
+     "snippet": "국내산 돼지목살 5kg\n3 x 92,000 276,000"
+    }
+   },
+   {
+    "description": "쌀 20kg 8 x 64,000",
+    "amount": 512000.0,
+    "source": {
+     "doc_id": "D02",
+     "page": 1,
+     "bbox": {
+      "ymin": 443,
+      "xmin": 105,
+      "ymax": 501,
+      "xmax": 892
+     },
+     "snippet": "쌀 20kg\n8 x 64,000 512,000"
+    }
+   },
+   {
+    "description": "참기름 1.8L 7 x 38,000",
+    "amount": 266000.0,
+    "source": {
+     "doc_id": "D02",
+     "page": 1,
+     "bbox": {
+      "ymin": 515,
+      "xmin": 105,
+      "ymax": 574,
+      "xmax": 892
+     },
+     "snippet": "참기름 1.8L\n7 x 38,000 266,000"
+    }
+   },
+   {
+    "description": "양파 15kg 8 x 24,000",
+    "amount": 192000.0,
+    "source": {
+     "doc_id": "D02",
+     "page": 1,
+     "bbox": {
+      "ymin": 589,
+      "xmin": 105,
+      "ymax": 648,
+      "xmax": 892
+     },
+     "snippet": "양파 15kg\n8 x 24,000 192,000"
+    }
+   }
+  ],
+  "payment_method": "계좌이체 결제",
+  "direction": "purchase",
+  "handwritten": false
+ },
+ "state": {
+  "output": {
+   "merchant": "(주)한빛푸드",
+   "date": "2026-06-17",
+   "receipt_number": "INV-8272",
+   "currency": "KRW",
+   "total": {
+    "value": 1246000.0,
+    "source": {
+     "doc_id": "D02",
+     "page": 1,
+     "bbox": {
+      "ymin": 699,
+      "xmin": 688,
+      "ymax": 720,
+      "xmax": 894
+     },
+     "snippet": "KRW 1,246,000"
+    }
+   },
+   "items": [
+    {
+     "description": "국내산 돼지목살 5kg 3 x 92,000",
+     "amount": 276000.0,
+     "source": {
+      "doc_id": "D02",
+      "page": 1,
+      "bbox": {
+       "ymin": 369,
+       "xmin": 105,
+       "ymax": 427,
+       "xmax": 892
+      },
+      "snippet": "국내산 돼지목살 5kg\n3 x 92,000 276,000"
+     }
+    },
+    {
+     "description": "쌀 20kg 8 x 64,000",
+     "amount": 512000.0,
+     "source": {
+      "doc_id": "D02",
+      "page": 1,
+      "bbox": {
+       "ymin": 443,
+       "xmin": 105,
+       "ymax": 501,
+       "xmax": 892
+      },
+      "snippet": "쌀 20kg\n8 x 64,000 512,000"
+     }
+    },
+    {
+     "description": "참기름 1.8L 7 x 38,000",
+     "amount": 266000.0,
+     "source": {
+      "doc_id": "D02",
+      "page": 1,
+      "bbox": {
+       "ymin": 515,
+       "xmin": 105,
+       "ymax": 574,
+       "xmax": 892
+      },
+      "snippet": "참기름 1.8L\n7 x 38,000 266,000"
+     }
+    },
+    {
+     "description": "양파 15kg 8 x 24,000",
+     "amount": 192000.0,
+     "source": {
+      "doc_id": "D02",
+      "page": 1,
+      "bbox": {
+       "ymin": 589,
+       "xmin": 105,
+       "ymax": 648,
+       "xmax": 892
+      },
+      "snippet": "양파 15kg\n8 x 24,000 192,000"
+     }
+    }
+   ],
+   "payment_method": "계좌이체 결제",
+   "direction": "purchase",
+   "handwritten": false
+  }
+ },
+ "input_tokens": 1947,
+ "output_tokens": 829,
+ "thinking_tokens": 0,
+ "model": "gemini-3.8-flash",
+ "prompt_version": "extractor-v1.1",
+ "agent": "extractor:receipt",
+ "cached_at": "2026-12-01T13:15:46+00:00"
+}

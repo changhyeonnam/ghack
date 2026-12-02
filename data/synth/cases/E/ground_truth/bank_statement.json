@@ -1,0 +1,4755 @@
+{
+ "account_holder": "박서연",
+ "bank_name": "한빛디지털은행 (synthetic)",
+ "account_masked": "352-****-4417-21",
+ "currency": "KRW",
+ "period_start": "2026-05-01",
+ "period_end": "2026-10-31",
+ "opening_balance": 21830000.0,
+ "closing_balance": 86004220.0,
+ "opening_balance_bbox": [
+  239,
+  60,
+  258,
+  940
+ ],
+ "opening_balance_page": 1,
+ "closing_balance_bbox": [
+  503,
+  60,
+  521,
+  940
+ ],
+ "closing_balance_page": 7,
+ "pages": 7,
+ "months_covered": [
+  "2026-05",
+  "2026-06",
+  "2026-07",
+  "2026-08",
+  "2026-09",
+  "2026-10"
+ ],
+ "sections": [
+  {
+   "label": "2026-05",
+   "opening_balance": 21830000.0,
+   "closing_balance": 86004220.0,
+   "opening_bbox": [
+    239,
+    60,
+    258,
+    940
+   ],
+   "opening_page": 1,
+   "closing_bbox": [
+    503,
+    60,
+    521,
+    940
+   ],
+   "closing_page": 7
+  }
+ ],
+ "balance_breaks": [],
+ "transactions": [
+  {
+   "row_id": "T0001",
+   "date": "2026-05-02",
+   "description": "현금입금 ATM",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 682000,
+   "balance_after": 22512000.0,
+   "page": 1,
+   "bbox": [
+    258,
+    60,
+    276,
+    940
+   ],
+   "ref": "HB26050229630",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0002",
+   "date": "2026-05-04",
+   "description": "현대카드 가맹점대금",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1369000,
+   "balance_after": 23881000.0,
+   "page": 1,
+   "bbox": [
+    276,
+    60,
+    295,
+    940
+   ],
+   "ref": "HB26050458021",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0003",
+   "date": "2026-05-04",
+   "description": "바로고 배달대행 수수료",
+   "counterparty": "바로고",
+   "debit": 1214860.0,
+   "credit": 0.0,
+   "balance_after": 22666140.0,
+   "page": 1,
+   "bbox": [
+    295,
+    60,
+    313,
+    940
+   ],
+   "ref": "HB26050402664",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0004",
+   "date": "2026-05-04",
+   "description": "식자재 대금 (주)한빛푸드",
+   "counterparty": "(주)한빛푸드",
+   "debit": 1241000.0,
+   "credit": 0.0,
+   "balance_after": 21425140.0,
+   "page": 1,
+   "bbox": [
+    313,
+    60,
+    331,
+    940
+   ],
+   "ref": "HB26050498841",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0005",
+   "date": "2026-05-05",
+   "description": "BC카드 카드매출",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1110000,
+   "balance_after": 22535140.0,
+   "page": 1,
+   "bbox": [
+    331,
+    60,
+    350,
+    940
+   ],
+   "ref": "HB26050540896",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0006",
+   "date": "2026-05-05",
+   "description": "배민 정산 우아한형제들",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1513000,
+   "balance_after": 24048140.0,
+   "page": 1,
+   "bbox": [
+    350,
+    60,
+    368,
+    940
+   ],
+   "ref": "HB26050550116",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0007",
+   "date": "2026-05-05",
+   "description": "임대료 이체 망원동 상가",
+   "counterparty": "임대료",
+   "debit": 3300000.0,
+   "credit": 0.0,
+   "balance_after": 20748140.0,
+   "page": 1,
+   "bbox": [
+    368,
+    60,
+    387,
+    940
+   ],
+   "ref": "HB26050522607",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0008",
+   "date": "2026-05-06",
+   "description": "KB국민카드 카드매출",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1702000,
+   "balance_after": 22450140.0,
+   "page": 1,
+   "bbox": [
+    387,
+    60,
+    405,
+    940
+   ],
+   "ref": "HB26050681794",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0009",
+   "date": "2026-05-06",
+   "description": "삼성카드 가맹점대금",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1752000,
+   "balance_after": 24202140.0,
+   "page": 1,
+   "bbox": [
+    405,
+    60,
+    423,
+    940
+   ],
+   "ref": "HB26050640064",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0010",
+   "date": "2026-05-06",
+   "description": "신한카드 가맹점대금",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1969000,
+   "balance_after": 26171140.0,
+   "page": 1,
+   "bbox": [
+    423,
+    60,
+    442,
+    940
+   ],
+   "ref": "HB26050666683",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0011",
+   "date": "2026-05-06",
+   "description": "수산물 납품대금 마포수산",
+   "counterparty": "마포수산",
+   "debit": 1927000.0,
+   "credit": 0.0,
+   "balance_after": 24244140.0,
+   "page": 1,
+   "bbox": [
+    442,
+    60,
+    460,
+    940
+   ],
+   "ref": "HB26050611003",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0012",
+   "date": "2026-05-08",
+   "description": "배민 정산 우아한형제들",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 2185000,
+   "balance_after": 26429140.0,
+   "page": 1,
+   "bbox": [
+    460,
+    60,
+    479,
+    940
+   ],
+   "ref": "HB26050891583",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0013",
+   "date": "2026-05-08",
+   "description": "신한카드 가맹점대금",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1803000,
+   "balance_after": 28232140.0,
+   "page": 1,
+   "bbox": [
+    479,
+    60,
+    497,
+    940
+   ],
+   "ref": "HB26050883996",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0014",
+   "date": "2026-05-11",
+   "description": "건강보험 자동이체",
+   "counterparty": "국민건강보험공단",
+   "debit": 245000.0,
+   "credit": 0.0,
+   "balance_after": 27987140.0,
+   "page": 1,
+   "bbox": [
+    497,
+    60,
+    516,
+    940
+   ],
+   "ref": "HB26051105755",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0015",
+   "date": "2026-05-11",
+   "description": "관리비 자동이체",
+   "counterparty": "관리비",
+   "debit": 364610.0,
+   "credit": 0.0,
+   "balance_after": 27622530.0,
+   "page": 1,
+   "bbox": [
+    516,
+    60,
+    534,
+    940
+   ],
+   "ref": "HB26051132245",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0016",
+   "date": "2026-05-11",
+   "description": "국민연금 자동이체",
+   "counterparty": "국민연금공단",
+   "debit": 360000.0,
+   "credit": 0.0,
+   "balance_after": 27262530.0,
+   "page": 1,
+   "bbox": [
+    534,
+    60,
+    552,
+    940
+   ],
+   "ref": "HB26051110323",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0017",
+   "date": "2026-05-11",
+   "description": "급여 이민준",
+   "counterparty": "급여 이민준",
+   "debit": 2350000.0,
+   "credit": 0.0,
+   "balance_after": 24912530.0,
+   "page": 1,
+   "bbox": [
+    552,
+    60,
+    571,
+    940
+   ],
+   "ref": "HB26051186496",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0018",
+   "date": "2026-05-11",
+   "description": "급여 정하늘",
+   "counterparty": "급여 정하늘",
+   "debit": 2250000.0,
+   "credit": 0.0,
+   "balance_after": 22662530.0,
+   "page": 1,
+   "bbox": [
+    571,
+    60,
+    589,
+    940
+   ],
+   "ref": "HB26051143815",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0019",
+   "date": "2026-05-11",
+   "description": "급여 최유나(파트)",
+   "counterparty": "급여 최유나",
+   "debit": 1305520.0,
+   "credit": 0.0,
+   "balance_after": 21357010.0,
+   "page": 1,
+   "bbox": [
+    589,
+    60,
+    608,
+    940
+   ],
+   "ref": "HB26051184860",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0020",
+   "date": "2026-05-11",
+   "description": "채소 납품대금 망원청과",
+   "counterparty": "망원청과",
+   "debit": 1332000.0,
+   "credit": 0.0,
+   "balance_after": 20025010.0,
+   "page": 1,
+   "bbox": [
+    608,
+    60,
+    626,
+    940
+   ],
+   "ref": "HB26051118112",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0021",
+   "date": "2026-05-12",
+   "description": "KB국민카드 카드매출",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1440000,
+   "balance_after": 21465010.0,
+   "page": 1,
+   "bbox": [
+    626,
+    60,
+    644,
+    940
+   ],
+   "ref": "HB26051202200",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0022",
+   "date": "2026-05-13",
+   "description": "포장재 대금 (주)그린팩",
+   "counterparty": "(주)그린팩",
+   "debit": 1509000.0,
+   "credit": 0.0,
+   "balance_after": 19956010.0,
+   "page": 1,
+   "bbox": [
+    644,
+    60,
+    663,
+    940
+   ],
+   "ref": "HB26051353806",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0023",
+   "date": "2026-05-14",
+   "description": "쿠팡이츠 정산",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1351000,
+   "balance_after": 21307010.0,
+   "page": 1,
+   "bbox": [
+    663,
+    60,
+    681,
+    940
+   ],
+   "ref": "HB26051426297",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0024",
+   "date": "2026-05-15",
+   "description": "배민 정산 우아한형제들",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1945000,
+   "balance_after": 23252010.0,
+   "page": 1,
+   "bbox": [
+    681,
+    60,
+    700,
+    940
+   ],
+   "ref": "HB26051538734",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0025",
+   "date": "2026-05-15",
+   "description": "KT 인터넷 요금",
+   "counterparty": "KT",
+   "debit": 66000.0,
+   "credit": 0.0,
+   "balance_after": 23186010.0,
+   "page": 1,
+   "bbox": [
+    700,
+    60,
+    718,
+    940
+   ],
+   "ref": "HB26051541437",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0026",
+   "date": "2026-05-15",
+   "description": "식자재 대금 (주)한빛푸드",
+   "counterparty": "(주)한빛푸드",
+   "debit": 1928000.0,
+   "credit": 0.0,
+   "balance_after": 21258010.0,
+   "page": 1,
+   "bbox": [
+    718,
+    60,
+    736,
+    940
+   ],
+   "ref": "HB26051542465",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0027",
+   "date": "2026-05-18",
+   "description": "KB국민카드 카드매출",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1647000,
+   "balance_after": 22905010.0,
+   "page": 1,
+   "bbox": [
+    736,
+    60,
+    755,
+    940
+   ],
+   "ref": "HB26051877518",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0028",
+   "date": "2026-05-19",
+   "description": "BC카드 카드매출",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1202000,
+   "balance_after": 24107010.0,
+   "page": 1,
+   "bbox": [
+    755,
+    60,
+    773,
+    940
+   ],
+   "ref": "HB26051903430",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0029",
+   "date": "2026-05-19",
+   "description": "삼성카드 가맹점대금",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1353000,
+   "balance_after": 25460010.0,
+   "page": 1,
+   "bbox": [
+    773,
+    60,
+    792,
+    940
+   ],
+   "ref": "HB26051933539",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0030",
+   "date": "2026-05-20",
+   "description": "신한카드 가맹점대금",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1818000,
+   "balance_after": 27278010.0,
+   "page": 1,
+   "bbox": [
+    792,
+    60,
+    810,
+    940
+   ],
+   "ref": "HB26052046993",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0031",
+   "date": "2026-05-20",
+   "description": "한전 전기요금",
+   "counterparty": "한국전력",
+   "debit": 572820.0,
+   "credit": 0.0,
+   "balance_after": 26705190.0,
+   "page": 1,
+   "bbox": [
+    810,
+    60,
+    828,
+    940
+   ],
+   "ref": "HB26052028120",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0032",
+   "date": "2026-05-20",
+   "description": "수산물 납품대금 마포수산",
+   "counterparty": "마포수산",
+   "debit": 1922000.0,
+   "credit": 0.0,
+   "balance_after": 24783190.0,
+   "page": 2,
+   "bbox": [
+    135,
+    60,
+    153,
+    940
+   ],
+   "ref": "HB26052001462",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0033",
+   "date": "2026-05-22",
+   "description": "쿠팡이츠 정산",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1507000,
+   "balance_after": 26290190.0,
+   "page": 2,
+   "bbox": [
+    153,
+    60,
+    172,
+    940
+   ],
+   "ref": "HB26052260170",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0034",
+   "date": "2026-05-22",
+   "description": "도시가스 요금",
+   "counterparty": "서울도시가스",
+   "debit": 440510.0,
+   "credit": 0.0,
+   "balance_after": 25849680.0,
+   "page": 2,
+   "bbox": [
+    172,
+    60,
+    190,
+    940
+   ],
+   "ref": "HB26052216956",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0035",
+   "date": "2026-05-25",
+   "description": "KB국민카드 카드매출",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1285000,
+   "balance_after": 27134680.0,
+   "page": 2,
+   "bbox": [
+    190,
+    60,
+    208,
+    940
+   ],
+   "ref": "HB26052524606",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0036",
+   "date": "2026-05-25",
+   "description": "현대카드 가맹점대금",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1132000,
+   "balance_after": 28266680.0,
+   "page": 2,
+   "bbox": [
+    208,
+    60,
+    227,
+    940
+   ],
+   "ref": "HB26052571709",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0037",
+   "date": "2026-05-25",
+   "description": "채소 납품대금 망원청과",
+   "counterparty": "망원청과",
+   "debit": 1944000.0,
+   "credit": 0.0,
+   "balance_after": 26322680.0,
+   "page": 2,
+   "bbox": [
+    227,
+    60,
+    245,
+    940
+   ],
+   "ref": "HB26052519055",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0038",
+   "date": "2026-05-26",
+   "description": "현금입금 ATM",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1105000,
+   "balance_after": 27427680.0,
+   "page": 2,
+   "bbox": [
+    245,
+    60,
+    264,
+    940
+   ],
+   "ref": "HB26052641198",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0039",
+   "date": "2026-05-27",
+   "description": "BC카드 카드매출",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1261000,
+   "balance_after": 28688680.0,
+   "page": 2,
+   "bbox": [
+    264,
+    60,
+    282,
+    940
+   ],
+   "ref": "HB26052735212",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0040",
+   "date": "2026-05-27",
+   "description": "삼성카드 가맹점대금",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1183000,
+   "balance_after": 29871680.0,
+   "page": 2,
+   "bbox": [
+    282,
+    60,
+    301,
+    940
+   ],
+   "ref": "HB26052733121",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0041",
+   "date": "2026-05-27",
+   "description": "포장재 대금 (주)그린팩",
+   "counterparty": "(주)그린팩",
+   "debit": 1596000.0,
+   "credit": 0.0,
+   "balance_after": 28275680.0,
+   "page": 2,
+   "bbox": [
+    301,
+    60,
+    319,
+    940
+   ],
+   "ref": "HB26052715417",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0042",
+   "date": "2026-05-28",
+   "description": "배민 정산 우아한형제들",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1861000,
+   "balance_after": 30136680.0,
+   "page": 2,
+   "bbox": [
+    319,
+    60,
+    337,
+    940
+   ],
+   "ref": "HB26052891669",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0043",
+   "date": "2026-05-29",
+   "description": "신한카드 가맹점대금",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1556000,
+   "balance_after": 31692680.0,
+   "page": 2,
+   "bbox": [
+    337,
+    60,
+    356,
+    940
+   ],
+   "ref": "HB26052973889",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0044",
+   "date": "2026-06-01",
+   "description": "신한카드 가맹점대금",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1612000,
+   "balance_after": 33304680.0,
+   "page": 2,
+   "bbox": [
+    356,
+    60,
+    374,
+    940
+   ],
+   "ref": "HB26060153731",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0045",
+   "date": "2026-06-01",
+   "description": "식자재 대금 (주)한빛푸드",
+   "counterparty": "(주)한빛푸드",
+   "debit": 1935000.0,
+   "credit": 0.0,
+   "balance_after": 31369680.0,
+   "page": 2,
+   "bbox": [
+    374,
+    60,
+    393,
+    940
+   ],
+   "ref": "HB26060171950",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0046",
+   "date": "2026-06-02",
+   "description": "KB국민카드 카드매출",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1612000,
+   "balance_after": 32981680.0,
+   "page": 2,
+   "bbox": [
+    393,
+    60,
+    411,
+    940
+   ],
+   "ref": "HB26060241703",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0047",
+   "date": "2026-06-02",
+   "description": "배민 정산 우아한형제들",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 2147000,
+   "balance_after": 35128680.0,
+   "page": 2,
+   "bbox": [
+    411,
+    60,
+    429,
+    940
+   ],
+   "ref": "HB26060278287",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0048",
+   "date": "2026-06-03",
+   "description": "BC카드 카드매출",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1004000,
+   "balance_after": 36132680.0,
+   "page": 2,
+   "bbox": [
+    429,
+    60,
+    448,
+    940
+   ],
+   "ref": "HB26060344541",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0049",
+   "date": "2026-06-03",
+   "description": "바로고 배달대행 수수료",
+   "counterparty": "바로고",
+   "debit": 1223180.0,
+   "credit": 0.0,
+   "balance_after": 34909500.0,
+   "page": 2,
+   "bbox": [
+    448,
+    60,
+    466,
+    940
+   ],
+   "ref": "HB26060318125",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0050",
+   "date": "2026-06-03",
+   "description": "수산물 납품대금 마포수산",
+   "counterparty": "마포수산",
+   "debit": 1461000.0,
+   "credit": 0.0,
+   "balance_after": 33448500.0,
+   "page": 2,
+   "bbox": [
+    466,
+    60,
+    485,
+    940
+   ],
+   "ref": "HB26060312535",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0051",
+   "date": "2026-06-05",
+   "description": "임대료 이체 망원동 상가",
+   "counterparty": "임대료",
+   "debit": 3300000.0,
+   "credit": 0.0,
+   "balance_after": 30148500.0,
+   "page": 2,
+   "bbox": [
+    485,
+    60,
+    503,
+    940
+   ],
+   "ref": "HB26060545430",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0052",
+   "date": "2026-06-09",
+   "description": "삼성카드 가맹점대금",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1388000,
+   "balance_after": 31536500.0,
+   "page": 2,
+   "bbox": [
+    503,
+    60,
+    521,
+    940
+   ],
+   "ref": "HB26060907495",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0053",
+   "date": "2026-06-09",
+   "description": "현대카드 가맹점대금",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1164000,
+   "balance_after": 32700500.0,
+   "page": 2,
+   "bbox": [
+    521,
+    60,
+    540,
+    940
+   ],
+   "ref": "HB26060933311",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0054",
+   "date": "2026-06-10",
+   "description": "쿠팡이츠 정산",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1559000,
+   "balance_after": 34259500.0,
+   "page": 2,
+   "bbox": [
+    540,
+    60,
+    558,
+    940
+   ],
+   "ref": "HB26061046034",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0055",
+   "date": "2026-06-10",
+   "description": "건강보험 자동이체",
+   "counterparty": "국민건강보험공단",
+   "debit": 245000.0,
+   "credit": 0.0,
+   "balance_after": 34014500.0,
+   "page": 2,
+   "bbox": [
+    558,
+    60,
+    577,
+    940
+   ],
+   "ref": "HB26061004813",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0056",
+   "date": "2026-06-10",
+   "description": "관리비 자동이체",
+   "counterparty": "관리비",
+   "debit": 366770.0,
+   "credit": 0.0,
+   "balance_after": 33647730.0,
+   "page": 2,
+   "bbox": [
+    577,
+    60,
+    595,
+    940
+   ],
+   "ref": "HB26061016941",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0057",
+   "date": "2026-06-10",
+   "description": "국민연금 자동이체",
+   "counterparty": "국민연금공단",
+   "debit": 360000.0,
+   "credit": 0.0,
+   "balance_after": 33287730.0,
+   "page": 2,
+   "bbox": [
+    595,
+    60,
+    614,
+    940
+   ],
+   "ref": "HB26061000323",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0058",
+   "date": "2026-06-10",
+   "description": "급여 이민준",
+   "counterparty": "급여 이민준",
+   "debit": 2350000.0,
+   "credit": 0.0,
+   "balance_after": 30937730.0,
+   "page": 2,
+   "bbox": [
+    614,
+    60,
+    632,
+    940
+   ],
+   "ref": "HB26061099321",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0059",
+   "date": "2026-06-10",
+   "description": "급여 정하늘",
+   "counterparty": "급여 정하늘",
+   "debit": 2250000.0,
+   "credit": 0.0,
+   "balance_after": 28687730.0,
+   "page": 2,
+   "bbox": [
+    632,
+    60,
+    650,
+    940
+   ],
+   "ref": "HB26061090195",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0060",
+   "date": "2026-06-10",
+   "description": "급여 최유나(파트)",
+   "counterparty": "급여 최유나",
+   "debit": 1204760.0,
+   "credit": 0.0,
+   "balance_after": 27482970.0,
+   "page": 2,
+   "bbox": [
+    650,
+    60,
+    669,
+    940
+   ],
+   "ref": "HB26061063304",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0061",
+   "date": "2026-06-10",
+   "description": "채소 납품대금 망원청과",
+   "counterparty": "망원청과",
+   "debit": 1726000.0,
+   "credit": 0.0,
+   "balance_after": 25756970.0,
+   "page": 2,
+   "bbox": [
+    669,
+    60,
+    687,
+    940
+   ],
+   "ref": "HB26061032466",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0062",
+   "date": "2026-06-11",
+   "description": "KB국민카드 카드매출",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1315000,
+   "balance_after": 27071970.0,
+   "page": 2,
+   "bbox": [
+    687,
+    60,
+    706,
+    940
+   ],
+   "ref": "HB26061184751",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0063",
+   "date": "2026-06-11",
+   "description": "배민 정산 우아한형제들",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1938000,
+   "balance_after": 29009970.0,
+   "page": 2,
+   "bbox": [
+    706,
+    60,
+    724,
+    940
+   ],
+   "ref": "HB26061110067",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0064",
+   "date": "2026-06-11",
+   "description": "삼성카드 가맹점대금",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1737000,
+   "balance_after": 30746970.0,
+   "page": 2,
+   "bbox": [
+    724,
+    60,
+    742,
+    940
+   ],
+   "ref": "HB26061153739",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0065",
+   "date": "2026-06-12",
+   "description": "BC카드 카드매출",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1297000,
+   "balance_after": 32043970.0,
+   "page": 2,
+   "bbox": [
+    742,
+    60,
+    761,
+    940
+   ],
+   "ref": "HB26061270141",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0066",
+   "date": "2026-06-15",
+   "description": "신한카드 가맹점대금",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1859000,
+   "balance_after": 33902970.0,
+   "page": 2,
+   "bbox": [
+    761,
+    60,
+    779,
+    940
+   ],
+   "ref": "HB26061509919",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0067",
+   "date": "2026-06-15",
+   "description": "현금입금 ATM",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1014000,
+   "balance_after": 34916970.0,
+   "page": 2,
+   "bbox": [
+    779,
+    60,
+    798,
+    940
+   ],
+   "ref": "HB26061556308",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0068",
+   "date": "2026-06-15",
+   "description": "KT 인터넷 요금",
+   "counterparty": "KT",
+   "debit": 66000.0,
+   "credit": 0.0,
+   "balance_after": 34850970.0,
+   "page": 2,
+   "bbox": [
+    798,
+    60,
+    816,
+    940
+   ],
+   "ref": "HB26061508483",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0069",
+   "date": "2026-06-15",
+   "description": "포장재 대금 (주)그린팩",
+   "counterparty": "(주)그린팩",
+   "debit": 1125000.0,
+   "credit": 0.0,
+   "balance_after": 33725970.0,
+   "page": 2,
+   "bbox": [
+    816,
+    60,
+    834,
+    940
+   ],
+   "ref": "HB26061541589",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0070",
+   "date": "2026-06-16",
+   "description": "KB국민카드 카드매출",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1597000,
+   "balance_after": 35322970.0,
+   "page": 2,
+   "bbox": [
+    834,
+    60,
+    853,
+    940
+   ],
+   "ref": "HB26061670447",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0071",
+   "date": "2026-06-16",
+   "description": "식자재 대금 (주)한빛푸드",
+   "counterparty": "(주)한빛푸드",
+   "debit": 1430000.0,
+   "credit": 0.0,
+   "balance_after": 33892970.0,
+   "page": 2,
+   "bbox": [
+    853,
+    60,
+    871,
+    940
+   ],
+   "ref": "HB26061678329",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0072",
+   "date": "2026-06-17",
+   "description": "납품대금 (주)한빛푸드",
+   "counterparty": "(주)한빛푸드",
+   "debit": 1246000,
+   "credit": 0.0,
+   "balance_after": 32646970.0,
+   "page": 2,
+   "bbox": [
+    871,
+    60,
+    890,
+    940
+   ],
+   "ref": "HB26061720965",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0073",
+   "date": "2026-06-18",
+   "description": "배민 정산 우아한형제들",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 2145000,
+   "balance_after": 34791970.0,
+   "page": 2,
+   "bbox": [
+    890,
+    60,
+    908,
+    940
+   ],
+   "ref": "HB26061882844",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0074",
+   "date": "2026-06-18",
+   "description": "신한카드 가맹점대금",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 2036000,
+   "balance_after": 36827970.0,
+   "page": 3,
+   "bbox": [
+    135,
+    60,
+    153,
+    940
+   ],
+   "ref": "HB26061822890",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0075",
+   "date": "2026-06-22",
+   "description": "도시가스 요금",
+   "counterparty": "서울도시가스",
+   "debit": 412160.0,
+   "credit": 0.0,
+   "balance_after": 36415810.0,
+   "page": 3,
+   "bbox": [
+    153,
+    60,
+    172,
+    940
+   ],
+   "ref": "HB26062297960",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0076",
+   "date": "2026-06-22",
+   "description": "한전 전기요금",
+   "counterparty": "한국전력",
+   "debit": 627830.0,
+   "credit": 0.0,
+   "balance_after": 35787980.0,
+   "page": 3,
+   "bbox": [
+    172,
+    60,
+    190,
+    940
+   ],
+   "ref": "HB26062288094",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0077",
+   "date": "2026-06-22",
+   "description": "수산물 납품대금 마포수산",
+   "counterparty": "마포수산",
+   "debit": 1179000.0,
+   "credit": 0.0,
+   "balance_after": 34608980.0,
+   "page": 3,
+   "bbox": [
+    190,
+    60,
+    208,
+    940
+   ],
+   "ref": "HB26062216768",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0078",
+   "date": "2026-06-23",
+   "description": "BC카드 카드매출",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1297000,
+   "balance_after": 35905980.0,
+   "page": 3,
+   "bbox": [
+    208,
+    60,
+    227,
+    940
+   ],
+   "ref": "HB26062327316",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0079",
+   "date": "2026-06-24",
+   "description": "KB국민카드 카드매출",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1592000,
+   "balance_after": 37497980.0,
+   "page": 3,
+   "bbox": [
+    227,
+    60,
+    245,
+    940
+   ],
+   "ref": "HB26062431918",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0080",
+   "date": "2026-06-25",
+   "description": "배민 정산 우아한형제들",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1325000,
+   "balance_after": 38822980.0,
+   "page": 3,
+   "bbox": [
+    245,
+    60,
+    264,
+    940
+   ],
+   "ref": "HB26062523069",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0081",
+   "date": "2026-06-25",
+   "description": "삼성카드 가맹점대금",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1192000,
+   "balance_after": 40014980.0,
+   "page": 3,
+   "bbox": [
+    264,
+    60,
+    282,
+    940
+   ],
+   "ref": "HB26062584750",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0082",
+   "date": "2026-06-25",
+   "description": "신한카드 가맹점대금",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1688000,
+   "balance_after": 41702980.0,
+   "page": 3,
+   "bbox": [
+    282,
+    60,
+    301,
+    940
+   ],
+   "ref": "HB26062531209",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0083",
+   "date": "2026-06-25",
+   "description": "현대카드 가맹점대금",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1354000,
+   "balance_after": 43056980.0,
+   "page": 3,
+   "bbox": [
+    301,
+    60,
+    319,
+    940
+   ],
+   "ref": "HB26062536320",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0084",
+   "date": "2026-06-25",
+   "description": "채소 납품대금 망원청과",
+   "counterparty": "망원청과",
+   "debit": 1608000.0,
+   "credit": 0.0,
+   "balance_after": 41448980.0,
+   "page": 3,
+   "bbox": [
+    319,
+    60,
+    337,
+    940
+   ],
+   "ref": "HB26062561432",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0085",
+   "date": "2026-06-26",
+   "description": "포장재 대금 (주)그린팩",
+   "counterparty": "(주)그린팩",
+   "debit": 1781000.0,
+   "credit": 0.0,
+   "balance_after": 39667980.0,
+   "page": 3,
+   "bbox": [
+    337,
+    60,
+    356,
+    940
+   ],
+   "ref": "HB26062626024",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0086",
+   "date": "2026-06-29",
+   "description": "현금입금 ATM",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 785000,
+   "balance_after": 40452980.0,
+   "page": 3,
+   "bbox": [
+    356,
+    60,
+    374,
+    940
+   ],
+   "ref": "HB26062905521",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0087",
+   "date": "2026-06-30",
+   "description": "쿠팡이츠 정산",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1319000,
+   "balance_after": 41771980.0,
+   "page": 3,
+   "bbox": [
+    374,
+    60,
+    393,
+    940
+   ],
+   "ref": "HB26063053988",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0088",
+   "date": "2026-07-01",
+   "description": "KB국민카드 카드매출",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1648000,
+   "balance_after": 43419980.0,
+   "page": 3,
+   "bbox": [
+    393,
+    60,
+    411,
+    940
+   ],
+   "ref": "HB26070113695",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0089",
+   "date": "2026-07-01",
+   "description": "식자재 대금 (주)한빛푸드",
+   "counterparty": "(주)한빛푸드",
+   "debit": 1514000.0,
+   "credit": 0.0,
+   "balance_after": 41905980.0,
+   "page": 3,
+   "bbox": [
+    411,
+    60,
+    429,
+    940
+   ],
+   "ref": "HB26070124347",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0090",
+   "date": "2026-07-02",
+   "description": "BC카드 카드매출",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1497000,
+   "balance_after": 43402980.0,
+   "page": 3,
+   "bbox": [
+    429,
+    60,
+    448,
+    940
+   ],
+   "ref": "HB26070294121",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0091",
+   "date": "2026-07-02",
+   "description": "삼성카드 가맹점대금",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1843000,
+   "balance_after": 45245980.0,
+   "page": 3,
+   "bbox": [
+    448,
+    60,
+    466,
+    940
+   ],
+   "ref": "HB26070279722",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0092",
+   "date": "2026-07-03",
+   "description": "배민 정산 우아한형제들",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1688000,
+   "balance_after": 46933980.0,
+   "page": 3,
+   "bbox": [
+    466,
+    60,
+    485,
+    940
+   ],
+   "ref": "HB26070376623",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0093",
+   "date": "2026-07-03",
+   "description": "바로고 배달대행 수수료",
+   "counterparty": "바로고",
+   "debit": 1236350.0,
+   "credit": 0.0,
+   "balance_after": 45697630.0,
+   "page": 3,
+   "bbox": [
+    485,
+    60,
+    503,
+    940
+   ],
+   "ref": "HB26070381001",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0094",
+   "date": "2026-07-06",
+   "description": "신한카드 가맹점대금",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 2253000,
+   "balance_after": 47950630.0,
+   "page": 3,
+   "bbox": [
+    503,
+    60,
+    521,
+    940
+   ],
+   "ref": "HB26070629162",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0095",
+   "date": "2026-07-06",
+   "description": "쿠팡이츠 정산",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1382000,
+   "balance_after": 49332630.0,
+   "page": 3,
+   "bbox": [
+    521,
+    60,
+    540,
+    940
+   ],
+   "ref": "HB26070627666",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0096",
+   "date": "2026-07-06",
+   "description": "임대료 이체 망원동 상가",
+   "counterparty": "임대료",
+   "debit": 3300000.0,
+   "credit": 0.0,
+   "balance_after": 46032630.0,
+   "page": 3,
+   "bbox": [
+    540,
+    60,
+    558,
+    940
+   ],
+   "ref": "HB26070698127",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0097",
+   "date": "2026-07-06",
+   "description": "수산물 납품대금 마포수산",
+   "counterparty": "마포수산",
+   "debit": 1824000.0,
+   "credit": 0.0,
+   "balance_after": 44208630.0,
+   "page": 3,
+   "bbox": [
+    558,
+    60,
+    577,
+    940
+   ],
+   "ref": "HB26070672222",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0098",
+   "date": "2026-07-09",
+   "description": "채소 납품대금 망원청과",
+   "counterparty": "망원청과",
+   "debit": 1689000.0,
+   "credit": 0.0,
+   "balance_after": 42519630.0,
+   "page": 3,
+   "bbox": [
+    577,
+    60,
+    595,
+    940
+   ],
+   "ref": "HB26070905259",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0099",
+   "date": "2026-07-10",
+   "description": "삼성카드 가맹점대금",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1476000,
+   "balance_after": 43995630.0,
+   "page": 3,
+   "bbox": [
+    595,
+    60,
+    614,
+    940
+   ],
+   "ref": "HB26071098834",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0100",
+   "date": "2026-07-10",
+   "description": "신한카드 가맹점대금",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1396000,
+   "balance_after": 45391630.0,
+   "page": 3,
+   "bbox": [
+    614,
+    60,
+    632,
+    940
+   ],
+   "ref": "HB26071053601",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0101",
+   "date": "2026-07-10",
+   "description": "현금입금 ATM",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 832000,
+   "balance_after": 46223630.0,
+   "page": 3,
+   "bbox": [
+    632,
+    60,
+    650,
+    940
+   ],
+   "ref": "HB26071049489",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0102",
+   "date": "2026-07-10",
+   "description": "건강보험 자동이체",
+   "counterparty": "국민건강보험공단",
+   "debit": 245000.0,
+   "credit": 0.0,
+   "balance_after": 45978630.0,
+   "page": 3,
+   "bbox": [
+    650,
+    60,
+    669,
+    940
+   ],
+   "ref": "HB26071013947",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0103",
+   "date": "2026-07-10",
+   "description": "관리비 자동이체",
+   "counterparty": "관리비",
+   "debit": 374760.0,
+   "credit": 0.0,
+   "balance_after": 45603870.0,
+   "page": 3,
+   "bbox": [
+    669,
+    60,
+    687,
+    940
+   ],
+   "ref": "HB26071045097",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0104",
+   "date": "2026-07-10",
+   "description": "국민연금 자동이체",
+   "counterparty": "국민연금공단",
+   "debit": 360000.0,
+   "credit": 0.0,
+   "balance_after": 45243870.0,
+   "page": 3,
+   "bbox": [
+    687,
+    60,
+    706,
+    940
+   ],
+   "ref": "HB26071030934",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0105",
+   "date": "2026-07-10",
+   "description": "급여 이민준",
+   "counterparty": "급여 이민준",
+   "debit": 2350000.0,
+   "credit": 0.0,
+   "balance_after": 42893870.0,
+   "page": 3,
+   "bbox": [
+    706,
+    60,
+    724,
+    940
+   ],
+   "ref": "HB26071088760",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0106",
+   "date": "2026-07-10",
+   "description": "급여 정하늘",
+   "counterparty": "급여 정하늘",
+   "debit": 2250000.0,
+   "credit": 0.0,
+   "balance_after": 40643870.0,
+   "page": 3,
+   "bbox": [
+    724,
+    60,
+    742,
+    940
+   ],
+   "ref": "HB26071083990",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0107",
+   "date": "2026-07-10",
+   "description": "급여 최유나(파트)",
+   "counterparty": "급여 최유나",
+   "debit": 1249680.0,
+   "credit": 0.0,
+   "balance_after": 39394190.0,
+   "page": 3,
+   "bbox": [
+    742,
+    60,
+    761,
+    940
+   ],
+   "ref": "HB26071030447",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0108",
+   "date": "2026-07-13",
+   "description": "KB국민카드 카드매출",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1410000,
+   "balance_after": 40804190.0,
+   "page": 3,
+   "bbox": [
+    761,
+    60,
+    779,
+    940
+   ],
+   "ref": "HB26071353921",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0109",
+   "date": "2026-07-14",
+   "description": "BC카드 카드매출",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 995000,
+   "balance_after": 41799190.0,
+   "page": 3,
+   "bbox": [
+    779,
+    60,
+    798,
+    940
+   ],
+   "ref": "HB26071433662",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0110",
+   "date": "2026-07-14",
+   "description": "배민 정산 우아한형제들",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 2347000,
+   "balance_after": 44146190.0,
+   "page": 3,
+   "bbox": [
+    798,
+    60,
+    816,
+    940
+   ],
+   "ref": "HB26071489814",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0111",
+   "date": "2026-07-14",
+   "description": "현대카드 가맹점대금",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1353000,
+   "balance_after": 45499190.0,
+   "page": 3,
+   "bbox": [
+    816,
+    60,
+    834,
+    940
+   ],
+   "ref": "HB26071416777",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0112",
+   "date": "2026-07-14",
+   "description": "포장재 대금 (주)그린팩",
+   "counterparty": "(주)그린팩",
+   "debit": 1596000.0,
+   "credit": 0.0,
+   "balance_after": 43903190.0,
+   "page": 3,
+   "bbox": [
+    834,
+    60,
+    853,
+    940
+   ],
+   "ref": "HB26071483857",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0113",
+   "date": "2026-07-15",
+   "description": "KT 인터넷 요금",
+   "counterparty": "KT",
+   "debit": 66000.0,
+   "credit": 0.0,
+   "balance_after": 43837190.0,
+   "page": 3,
+   "bbox": [
+    853,
+    60,
+    871,
+    940
+   ],
+   "ref": "HB26071506338",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0114",
+   "date": "2026-07-16",
+   "description": "배민 정산 우아한형제들",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1763000,
+   "balance_after": 45600190.0,
+   "page": 3,
+   "bbox": [
+    871,
+    60,
+    890,
+    940
+   ],
+   "ref": "HB26071606813",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0115",
+   "date": "2026-07-16",
+   "description": "신한카드 가맹점대금",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1710000,
+   "balance_after": 47310190.0,
+   "page": 3,
+   "bbox": [
+    890,
+    60,
+    908,
+    940
+   ],
+   "ref": "HB26071637428",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0116",
+   "date": "2026-07-17",
+   "description": "현금입금 ATM",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 986000,
+   "balance_after": 48296190.0,
+   "page": 4,
+   "bbox": [
+    135,
+    60,
+    153,
+    940
+   ],
+   "ref": "HB26071763314",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0117",
+   "date": "2026-07-17",
+   "description": "식자재 대금 (주)한빛푸드",
+   "counterparty": "(주)한빛푸드",
+   "debit": 1600000.0,
+   "credit": 0.0,
+   "balance_after": 46696190.0,
+   "page": 4,
+   "bbox": [
+    153,
+    60,
+    172,
+    940
+   ],
+   "ref": "HB26071701557",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0118",
+   "date": "2026-07-20",
+   "description": "한전 전기요금",
+   "counterparty": "한국전력",
+   "debit": 580210.0,
+   "credit": 0.0,
+   "balance_after": 46115980.0,
+   "page": 4,
+   "bbox": [
+    172,
+    60,
+    190,
+    940
+   ],
+   "ref": "HB26072066818",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0119",
+   "date": "2026-07-21",
+   "description": "수산물 납품대금 마포수산",
+   "counterparty": "마포수산",
+   "debit": 1814000.0,
+   "credit": 0.0,
+   "balance_after": 44301980.0,
+   "page": 4,
+   "bbox": [
+    190,
+    60,
+    208,
+    940
+   ],
+   "ref": "HB26072156117",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0120",
+   "date": "2026-07-22",
+   "description": "KB국민카드 카드매출",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1176000,
+   "balance_after": 45477980.0,
+   "page": 4,
+   "bbox": [
+    208,
+    60,
+    227,
+    940
+   ],
+   "ref": "HB26072249597",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0121",
+   "date": "2026-07-22",
+   "description": "쿠팡이츠 정산",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1527000,
+   "balance_after": 47004980.0,
+   "page": 4,
+   "bbox": [
+    227,
+    60,
+    245,
+    940
+   ],
+   "ref": "HB26072276166",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0122",
+   "date": "2026-07-22",
+   "description": "도시가스 요금",
+   "counterparty": "서울도시가스",
+   "debit": 459610.0,
+   "credit": 0.0,
+   "balance_after": 46545370.0,
+   "page": 4,
+   "bbox": [
+    245,
+    60,
+    264,
+    940
+   ],
+   "ref": "HB26072267962",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0123",
+   "date": "2026-07-23",
+   "description": "현대카드 가맹점대금",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1192000,
+   "balance_after": 47737370.0,
+   "page": 4,
+   "bbox": [
+    264,
+    60,
+    282,
+    940
+   ],
+   "ref": "HB26072338864",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0124",
+   "date": "2026-07-24",
+   "description": "배민 정산 우아한형제들",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1838000,
+   "balance_after": 49575370.0,
+   "page": 4,
+   "bbox": [
+    282,
+    60,
+    301,
+    940
+   ],
+   "ref": "HB26072407574",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0125",
+   "date": "2026-07-24",
+   "description": "삼성카드 가맹점대금",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1045000,
+   "balance_after": 50620370.0,
+   "page": 4,
+   "bbox": [
+    301,
+    60,
+    319,
+    940
+   ],
+   "ref": "HB26072406650",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0126",
+   "date": "2026-07-24",
+   "description": "부가세 납부 2026년 1기 확정",
+   "counterparty": "국세",
+   "debit": 1850000.0,
+   "credit": 0.0,
+   "balance_after": 48770370.0,
+   "page": 4,
+   "bbox": [
+    319,
+    60,
+    337,
+    940
+   ],
+   "ref": "HB26072431425",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0127",
+   "date": "2026-07-27",
+   "description": "신한카드 가맹점대금",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1914000,
+   "balance_after": 50684370.0,
+   "page": 4,
+   "bbox": [
+    337,
+    60,
+    356,
+    940
+   ],
+   "ref": "HB26072784488",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0128",
+   "date": "2026-07-28",
+   "description": "BC카드 카드매출",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1144000,
+   "balance_after": 51828370.0,
+   "page": 4,
+   "bbox": [
+    356,
+    60,
+    374,
+    940
+   ],
+   "ref": "HB26072850750",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0129",
+   "date": "2026-07-28",
+   "description": "채소 납품대금 망원청과",
+   "counterparty": "망원청과",
+   "debit": 1662000.0,
+   "credit": 0.0,
+   "balance_after": 50166370.0,
+   "page": 4,
+   "bbox": [
+    374,
+    60,
+    393,
+    940
+   ],
+   "ref": "HB26072823469",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0130",
+   "date": "2026-07-30",
+   "description": "KB국민카드 카드매출",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1948000,
+   "balance_after": 52114370.0,
+   "page": 4,
+   "bbox": [
+    393,
+    60,
+    411,
+    940
+   ],
+   "ref": "HB26073098549",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0131",
+   "date": "2026-07-30",
+   "description": "포장재 대금 (주)그린팩",
+   "counterparty": "(주)그린팩",
+   "debit": 1937000.0,
+   "credit": 0.0,
+   "balance_after": 50177370.0,
+   "page": 4,
+   "bbox": [
+    411,
+    60,
+    429,
+    940
+   ],
+   "ref": "HB26073050087",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0132",
+   "date": "2026-08-03",
+   "description": "현금입금 ATM",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 868000,
+   "balance_after": 51045370.0,
+   "page": 4,
+   "bbox": [
+    429,
+    60,
+    448,
+    940
+   ],
+   "ref": "HB26080393879",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0133",
+   "date": "2026-08-03",
+   "description": "바로고 배달대행 수수료",
+   "counterparty": "바로고",
+   "debit": 1308540.0,
+   "credit": 0.0,
+   "balance_after": 49736830.0,
+   "page": 4,
+   "bbox": [
+    448,
+    60,
+    466,
+    940
+   ],
+   "ref": "HB26080351520",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0134",
+   "date": "2026-08-03",
+   "description": "식자재 대금 (주)한빛푸드",
+   "counterparty": "(주)한빛푸드",
+   "debit": 1652000.0,
+   "credit": 0.0,
+   "balance_after": 48084830.0,
+   "page": 4,
+   "bbox": [
+    466,
+    60,
+    485,
+    940
+   ],
+   "ref": "HB26080344830",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0135",
+   "date": "2026-08-05",
+   "description": "배민 정산 우아한형제들",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1771000,
+   "balance_after": 49855830.0,
+   "page": 4,
+   "bbox": [
+    485,
+    60,
+    503,
+    940
+   ],
+   "ref": "HB26080540477",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0136",
+   "date": "2026-08-05",
+   "description": "임대료 이체 망원동 상가",
+   "counterparty": "임대료",
+   "debit": 3300000.0,
+   "credit": 0.0,
+   "balance_after": 46555830.0,
+   "page": 4,
+   "bbox": [
+    503,
+    60,
+    521,
+    940
+   ],
+   "ref": "HB26080568950",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0137",
+   "date": "2026-08-06",
+   "description": "신한카드 가맹점대금",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1670000,
+   "balance_after": 48225830.0,
+   "page": 4,
+   "bbox": [
+    521,
+    60,
+    540,
+    940
+   ],
+   "ref": "HB26080688366",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0138",
+   "date": "2026-08-06",
+   "description": "납품대금 망원청과",
+   "counterparty": "망원청과",
+   "debit": 331000,
+   "credit": 0.0,
+   "balance_after": 47894830.0,
+   "page": 4,
+   "bbox": [
+    540,
+    60,
+    558,
+    940
+   ],
+   "ref": "HB26080680485",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0139",
+   "date": "2026-08-06",
+   "description": "수산물 납품대금 마포수산",
+   "counterparty": "마포수산",
+   "debit": 1688000.0,
+   "credit": 0.0,
+   "balance_after": 46206830.0,
+   "page": 4,
+   "bbox": [
+    558,
+    60,
+    577,
+    940
+   ],
+   "ref": "HB26080629744",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0140",
+   "date": "2026-08-07",
+   "description": "KB국민카드 카드매출",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1691000,
+   "balance_after": 47897830.0,
+   "page": 4,
+   "bbox": [
+    577,
+    60,
+    595,
+    940
+   ],
+   "ref": "HB26080744740",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0141",
+   "date": "2026-08-07",
+   "description": "삼성카드 가맹점대금",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1512000,
+   "balance_after": 49409830.0,
+   "page": 4,
+   "bbox": [
+    595,
+    60,
+    614,
+    940
+   ],
+   "ref": "HB26080790091",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0142",
+   "date": "2026-08-10",
+   "description": "BC카드 카드매출",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1223000,
+   "balance_after": 50632830.0,
+   "page": 4,
+   "bbox": [
+    614,
+    60,
+    632,
+    940
+   ],
+   "ref": "HB26081087372",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0143",
+   "date": "2026-08-10",
+   "description": "건강보험 자동이체",
+   "counterparty": "국민건강보험공단",
+   "debit": 245000.0,
+   "credit": 0.0,
+   "balance_after": 50387830.0,
+   "page": 4,
+   "bbox": [
+    632,
+    60,
+    650,
+    940
+   ],
+   "ref": "HB26081082420",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0144",
+   "date": "2026-08-10",
+   "description": "관리비 자동이체",
+   "counterparty": "관리비",
+   "debit": 398060.0,
+   "credit": 0.0,
+   "balance_after": 49989770.0,
+   "page": 4,
+   "bbox": [
+    650,
+    60,
+    669,
+    940
+   ],
+   "ref": "HB26081025392",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0145",
+   "date": "2026-08-10",
+   "description": "국민연금 자동이체",
+   "counterparty": "국민연금공단",
+   "debit": 360000.0,
+   "credit": 0.0,
+   "balance_after": 49629770.0,
+   "page": 4,
+   "bbox": [
+    669,
+    60,
+    687,
+    940
+   ],
+   "ref": "HB26081098419",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0146",
+   "date": "2026-08-10",
+   "description": "급여 이민준",
+   "counterparty": "급여 이민준",
+   "debit": 2350000.0,
+   "credit": 0.0,
+   "balance_after": 47279770.0,
+   "page": 4,
+   "bbox": [
+    687,
+    60,
+    706,
+    940
+   ],
+   "ref": "HB26081033623",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0147",
+   "date": "2026-08-10",
+   "description": "급여 정하늘",
+   "counterparty": "급여 정하늘",
+   "debit": 2250000.0,
+   "credit": 0.0,
+   "balance_after": 45029770.0,
+   "page": 4,
+   "bbox": [
+    706,
+    60,
+    724,
+    940
+   ],
+   "ref": "HB26081098391",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0148",
+   "date": "2026-08-10",
+   "description": "급여 최유나(파트)",
+   "counterparty": "급여 최유나",
+   "debit": 1237890.0,
+   "credit": 0.0,
+   "balance_after": 43791880.0,
+   "page": 4,
+   "bbox": [
+    724,
+    60,
+    742,
+    940
+   ],
+   "ref": "HB26081006960",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0149",
+   "date": "2026-08-11",
+   "description": "배민 정산 우아한형제들",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 2344000,
+   "balance_after": 46135880.0,
+   "page": 4,
+   "bbox": [
+    742,
+    60,
+    761,
+    940
+   ],
+   "ref": "HB26081170990",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0150",
+   "date": "2026-08-11",
+   "description": "채소 납품대금 망원청과",
+   "counterparty": "망원청과",
+   "debit": 1707000.0,
+   "credit": 0.0,
+   "balance_after": 44428880.0,
+   "page": 4,
+   "bbox": [
+    761,
+    60,
+    779,
+    940
+   ],
+   "ref": "HB26081196396",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0151",
+   "date": "2026-08-12",
+   "description": "포장재 대금 (주)그린팩",
+   "counterparty": "(주)그린팩",
+   "debit": 2287000.0,
+   "credit": 0.0,
+   "balance_after": 42141880.0,
+   "page": 4,
+   "bbox": [
+    779,
+    60,
+    798,
+    940
+   ],
+   "ref": "HB26081247126",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0152",
+   "date": "2026-08-13",
+   "description": "신한카드 가맹점대금",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1976000,
+   "balance_after": 44117880.0,
+   "page": 4,
+   "bbox": [
+    798,
+    60,
+    816,
+    940
+   ],
+   "ref": "HB26081373739",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0153",
+   "date": "2026-08-13",
+   "description": "현대카드 가맹점대금",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1349000,
+   "balance_after": 45466880.0,
+   "page": 4,
+   "bbox": [
+    816,
+    60,
+    834,
+    940
+   ],
+   "ref": "HB26081358482",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0154",
+   "date": "2026-08-14",
+   "description": "KB국민카드 카드매출",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1858000,
+   "balance_after": 47324880.0,
+   "page": 4,
+   "bbox": [
+    834,
+    60,
+    853,
+    940
+   ],
+   "ref": "HB26081462047",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0155",
+   "date": "2026-08-14",
+   "description": "쿠팡이츠 정산",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1330000,
+   "balance_after": 48654880.0,
+   "page": 4,
+   "bbox": [
+    853,
+    60,
+    871,
+    940
+   ],
+   "ref": "HB26081434479",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0156",
+   "date": "2026-08-17",
+   "description": "KT 인터넷 요금",
+   "counterparty": "KT",
+   "debit": 66000.0,
+   "credit": 0.0,
+   "balance_after": 48588880.0,
+   "page": 4,
+   "bbox": [
+    871,
+    60,
+    890,
+    940
+   ],
+   "ref": "HB26081753561",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0157",
+   "date": "2026-08-18",
+   "description": "삼성카드 가맹점대금",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1397000,
+   "balance_after": 49985880.0,
+   "page": 4,
+   "bbox": [
+    890,
+    60,
+    908,
+    940
+   ],
+   "ref": "HB26081826951",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0158",
+   "date": "2026-08-19",
+   "description": "KB국민카드 카드매출",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1331000,
+   "balance_after": 51316880.0,
+   "page": 5,
+   "bbox": [
+    135,
+    60,
+    153,
+    940
+   ],
+   "ref": "HB26081902812",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0159",
+   "date": "2026-08-19",
+   "description": "배민 정산 우아한형제들",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1922000,
+   "balance_after": 53238880.0,
+   "page": 5,
+   "bbox": [
+    153,
+    60,
+    172,
+    940
+   ],
+   "ref": "HB26081972032",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0160",
+   "date": "2026-08-19",
+   "description": "현금입금 ATM",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1056000,
+   "balance_after": 54294880.0,
+   "page": 5,
+   "bbox": [
+    172,
+    60,
+    190,
+    940
+   ],
+   "ref": "HB26081994511",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0161",
+   "date": "2026-08-19",
+   "description": "식자재 대금 (주)한빛푸드",
+   "counterparty": "(주)한빛푸드",
+   "debit": 1279000.0,
+   "credit": 0.0,
+   "balance_after": 53015880.0,
+   "page": 5,
+   "bbox": [
+    190,
+    60,
+    208,
+    940
+   ],
+   "ref": "HB26081921039",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0162",
+   "date": "2026-08-20",
+   "description": "BC카드 카드매출",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1211000,
+   "balance_after": 54226880.0,
+   "page": 5,
+   "bbox": [
+    208,
+    60,
+    227,
+    940
+   ],
+   "ref": "HB26082016331",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0163",
+   "date": "2026-08-20",
+   "description": "신한카드 가맹점대금",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1970000,
+   "balance_after": 56196880.0,
+   "page": 5,
+   "bbox": [
+    227,
+    60,
+    245,
+    940
+   ],
+   "ref": "HB26082086220",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0164",
+   "date": "2026-08-20",
+   "description": "한전 전기요금",
+   "counterparty": "한국전력",
+   "debit": 693830.0,
+   "credit": 0.0,
+   "balance_after": 55503050.0,
+   "page": 5,
+   "bbox": [
+    245,
+    60,
+    264,
+    940
+   ],
+   "ref": "HB26082002603",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0165",
+   "date": "2026-08-20",
+   "description": "수산물 납품대금 마포수산",
+   "counterparty": "마포수산",
+   "debit": 1879000.0,
+   "credit": 0.0,
+   "balance_after": 53624050.0,
+   "page": 5,
+   "bbox": [
+    264,
+    60,
+    282,
+    940
+   ],
+   "ref": "HB26082049660",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0166",
+   "date": "2026-08-24",
+   "description": "신한카드 가맹점대금",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 2081000,
+   "balance_after": 55705050.0,
+   "page": 5,
+   "bbox": [
+    282,
+    60,
+    301,
+    940
+   ],
+   "ref": "HB26082420420",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0167",
+   "date": "2026-08-24",
+   "description": "도시가스 요금",
+   "counterparty": "서울도시가스",
+   "debit": 457930.0,
+   "credit": 0.0,
+   "balance_after": 55247120.0,
+   "page": 5,
+   "bbox": [
+    301,
+    60,
+    319,
+    940
+   ],
+   "ref": "HB26082431489",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0168",
+   "date": "2026-08-25",
+   "description": "BC카드 카드매출",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1415000,
+   "balance_after": 56662120.0,
+   "page": 5,
+   "bbox": [
+    319,
+    60,
+    337,
+    940
+   ],
+   "ref": "HB26082577644",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0169",
+   "date": "2026-08-25",
+   "description": "현대카드 가맹점대금",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1345000,
+   "balance_after": 58007120.0,
+   "page": 5,
+   "bbox": [
+    337,
+    60,
+    356,
+    940
+   ],
+   "ref": "HB26082552036",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0170",
+   "date": "2026-08-26",
+   "description": "채소 납품대금 망원청과",
+   "counterparty": "망원청과",
+   "debit": 1801000.0,
+   "credit": 0.0,
+   "balance_after": 56206120.0,
+   "page": 5,
+   "bbox": [
+    356,
+    60,
+    374,
+    940
+   ],
+   "ref": "HB26082630538",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0171",
+   "date": "2026-08-27",
+   "description": "KB국민카드 카드매출",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1663000,
+   "balance_after": 57869120.0,
+   "page": 5,
+   "bbox": [
+    374,
+    60,
+    393,
+    940
+   ],
+   "ref": "HB26082750563",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0172",
+   "date": "2026-08-27",
+   "description": "배민 정산 우아한형제들",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 2045000,
+   "balance_after": 59914120.0,
+   "page": 5,
+   "bbox": [
+    393,
+    60,
+    411,
+    940
+   ],
+   "ref": "HB26082713621",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0173",
+   "date": "2026-08-27",
+   "description": "삼성카드 가맹점대금",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1709000,
+   "balance_after": 61623120.0,
+   "page": 5,
+   "bbox": [
+    411,
+    60,
+    429,
+    940
+   ],
+   "ref": "HB26082782193",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0174",
+   "date": "2026-08-27",
+   "description": "쿠팡이츠 정산",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1749000,
+   "balance_after": 63372120.0,
+   "page": 5,
+   "bbox": [
+    429,
+    60,
+    448,
+    940
+   ],
+   "ref": "HB26082724047",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0175",
+   "date": "2026-08-27",
+   "description": "포장재 대금 (주)그린팩",
+   "counterparty": "(주)그린팩",
+   "debit": 1808000.0,
+   "credit": 0.0,
+   "balance_after": 61564120.0,
+   "page": 5,
+   "bbox": [
+    448,
+    60,
+    466,
+    940
+   ],
+   "ref": "HB26082713337",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0176",
+   "date": "2026-09-01",
+   "description": "KB국민카드 카드매출",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1718000,
+   "balance_after": 63282120.0,
+   "page": 5,
+   "bbox": [
+    466,
+    60,
+    485,
+    940
+   ],
+   "ref": "HB26090189813",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0177",
+   "date": "2026-09-01",
+   "description": "신한카드 가맹점대금",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 2387000,
+   "balance_after": 65669120.0,
+   "page": 5,
+   "bbox": [
+    485,
+    60,
+    503,
+    940
+   ],
+   "ref": "HB26090132096",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0178",
+   "date": "2026-09-02",
+   "description": "식자재 대금 (주)한빛푸드",
+   "counterparty": "(주)한빛푸드",
+   "debit": 2119000.0,
+   "credit": 0.0,
+   "balance_after": 63550120.0,
+   "page": 5,
+   "bbox": [
+    503,
+    60,
+    521,
+    940
+   ],
+   "ref": "HB26090274742",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0179",
+   "date": "2026-09-03",
+   "description": "배민 정산 우아한형제들",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 2017000,
+   "balance_after": 65567120.0,
+   "page": 5,
+   "bbox": [
+    521,
+    60,
+    540,
+    940
+   ],
+   "ref": "HB26090301472",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0180",
+   "date": "2026-09-03",
+   "description": "바로고 배달대행 수수료",
+   "counterparty": "바로고",
+   "debit": 1363170.0,
+   "credit": 0.0,
+   "balance_after": 64203950.0,
+   "page": 5,
+   "bbox": [
+    540,
+    60,
+    558,
+    940
+   ],
+   "ref": "HB26090333227",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0181",
+   "date": "2026-09-04",
+   "description": "수산물 납품대금 마포수산",
+   "counterparty": "마포수산",
+   "debit": 1669000.0,
+   "credit": 0.0,
+   "balance_after": 62534950.0,
+   "page": 5,
+   "bbox": [
+    558,
+    60,
+    577,
+    940
+   ],
+   "ref": "HB26090483278",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0182",
+   "date": "2026-09-07",
+   "description": "임대료 이체 망원동 상가",
+   "counterparty": "임대료",
+   "debit": 3300000.0,
+   "credit": 0.0,
+   "balance_after": 59234950.0,
+   "page": 5,
+   "bbox": [
+    577,
+    60,
+    595,
+    940
+   ],
+   "ref": "HB26090762633",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0183",
+   "date": "2026-09-08",
+   "description": "BC카드 카드매출",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1069000,
+   "balance_after": 60303950.0,
+   "page": 5,
+   "bbox": [
+    595,
+    60,
+    614,
+    940
+   ],
+   "ref": "HB26090835011",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0184",
+   "date": "2026-09-08",
+   "description": "신한카드 가맹점대금",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1736000,
+   "balance_after": 62039950.0,
+   "page": 5,
+   "bbox": [
+    614,
+    60,
+    632,
+    940
+   ],
+   "ref": "HB26090812418",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0185",
+   "date": "2026-09-08",
+   "description": "현금입금 ATM",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 943000,
+   "balance_after": 62982950.0,
+   "page": 5,
+   "bbox": [
+    632,
+    60,
+    650,
+    940
+   ],
+   "ref": "HB26090895423",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0186",
+   "date": "2026-09-08",
+   "description": "채소 납품대금 망원청과",
+   "counterparty": "망원청과",
+   "debit": 1996000.0,
+   "credit": 0.0,
+   "balance_after": 60986950.0,
+   "page": 5,
+   "bbox": [
+    650,
+    60,
+    669,
+    940
+   ],
+   "ref": "HB26090824437",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0187",
+   "date": "2026-09-09",
+   "description": "삼성카드 가맹점대금",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1119000,
+   "balance_after": 62105950.0,
+   "page": 5,
+   "bbox": [
+    669,
+    60,
+    687,
+    940
+   ],
+   "ref": "HB26090999817",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0188",
+   "date": "2026-09-10",
+   "description": "쿠팡이츠 정산",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1981000,
+   "balance_after": 64086950.0,
+   "page": 5,
+   "bbox": [
+    687,
+    60,
+    706,
+    940
+   ],
+   "ref": "HB26091048351",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0189",
+   "date": "2026-09-10",
+   "description": "건강보험 자동이체",
+   "counterparty": "국민건강보험공단",
+   "debit": 245000.0,
+   "credit": 0.0,
+   "balance_after": 63841950.0,
+   "page": 5,
+   "bbox": [
+    706,
+    60,
+    724,
+    940
+   ],
+   "ref": "HB26091020139",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0190",
+   "date": "2026-09-10",
+   "description": "관리비 자동이체",
+   "counterparty": "관리비",
+   "debit": 377070.0,
+   "credit": 0.0,
+   "balance_after": 63464880.0,
+   "page": 5,
+   "bbox": [
+    724,
+    60,
+    742,
+    940
+   ],
+   "ref": "HB26091084842",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0191",
+   "date": "2026-09-10",
+   "description": "국민연금 자동이체",
+   "counterparty": "국민연금공단",
+   "debit": 360000.0,
+   "credit": 0.0,
+   "balance_after": 63104880.0,
+   "page": 5,
+   "bbox": [
+    742,
+    60,
+    761,
+    940
+   ],
+   "ref": "HB26091035531",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0192",
+   "date": "2026-09-10",
+   "description": "급여 이민준",
+   "counterparty": "급여 이민준",
+   "debit": 2350000.0,
+   "credit": 0.0,
+   "balance_after": 60754880.0,
+   "page": 5,
+   "bbox": [
+    761,
+    60,
+    779,
+    940
+   ],
+   "ref": "HB26091000750",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0193",
+   "date": "2026-09-10",
+   "description": "급여 정하늘",
+   "counterparty": "급여 정하늘",
+   "debit": 2250000.0,
+   "credit": 0.0,
+   "balance_after": 58504880.0,
+   "page": 5,
+   "bbox": [
+    779,
+    60,
+    798,
+    940
+   ],
+   "ref": "HB26091042995",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0194",
+   "date": "2026-09-10",
+   "description": "급여 최유나(파트)",
+   "counterparty": "급여 최유나",
+   "debit": 1207020.0,
+   "credit": 0.0,
+   "balance_after": 57297860.0,
+   "page": 5,
+   "bbox": [
+    798,
+    60,
+    816,
+    940
+   ],
+   "ref": "HB26091043693",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0195",
+   "date": "2026-09-11",
+   "description": "BC카드 카드매출",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1858000,
+   "balance_after": 59155860.0,
+   "page": 5,
+   "bbox": [
+    816,
+    60,
+    834,
+    940
+   ],
+   "ref": "HB26091152672",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0196",
+   "date": "2026-09-14",
+   "description": "포장재 대금 (주)그린팩",
+   "counterparty": "(주)그린팩",
+   "debit": 1493000.0,
+   "credit": 0.0,
+   "balance_after": 57662860.0,
+   "page": 5,
+   "bbox": [
+    834,
+    60,
+    853,
+    940
+   ],
+   "ref": "HB26091495875",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0197",
+   "date": "2026-09-15",
+   "description": "KB국민카드 카드매출",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1979000,
+   "balance_after": 59641860.0,
+   "page": 5,
+   "bbox": [
+    853,
+    60,
+    871,
+    940
+   ],
+   "ref": "HB26091587758",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0198",
+   "date": "2026-09-15",
+   "description": "배민 정산 우아한형제들",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1738000,
+   "balance_after": 61379860.0,
+   "page": 5,
+   "bbox": [
+    871,
+    60,
+    890,
+    940
+   ],
+   "ref": "HB26091544427",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0199",
+   "date": "2026-09-15",
+   "description": "현대카드 가맹점대금",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1730000,
+   "balance_after": 63109860.0,
+   "page": 5,
+   "bbox": [
+    890,
+    60,
+    908,
+    940
+   ],
+   "ref": "HB26091531303",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0200",
+   "date": "2026-09-15",
+   "description": "KT 인터넷 요금",
+   "counterparty": "KT",
+   "debit": 66000.0,
+   "credit": 0.0,
+   "balance_after": 63043860.0,
+   "page": 6,
+   "bbox": [
+    135,
+    60,
+    153,
+    940
+   ],
+   "ref": "HB26091512033",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0201",
+   "date": "2026-09-16",
+   "description": "KB국민카드 카드매출",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1535000,
+   "balance_after": 64578860.0,
+   "page": 6,
+   "bbox": [
+    153,
+    60,
+    172,
+    940
+   ],
+   "ref": "HB26091665420",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0202",
+   "date": "2026-09-16",
+   "description": "식자재 대금 (주)한빛푸드",
+   "counterparty": "(주)한빛푸드",
+   "debit": 1679000.0,
+   "credit": 0.0,
+   "balance_after": 62899860.0,
+   "page": 6,
+   "bbox": [
+    172,
+    60,
+    190,
+    940
+   ],
+   "ref": "HB26091611761",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0203",
+   "date": "2026-09-18",
+   "description": "삼성카드 가맹점대금",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1883000,
+   "balance_after": 64782860.0,
+   "page": 6,
+   "bbox": [
+    190,
+    60,
+    208,
+    940
+   ],
+   "ref": "HB26091850075",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0204",
+   "date": "2026-09-18",
+   "description": "현대카드 가맹점대금",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1077000,
+   "balance_after": 65859860.0,
+   "page": 6,
+   "bbox": [
+    208,
+    60,
+    227,
+    940
+   ],
+   "ref": "HB26091866567",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0205",
+   "date": "2026-09-18",
+   "description": "수산물 납품대금 마포수산",
+   "counterparty": "마포수산",
+   "debit": 1755000.0,
+   "credit": 0.0,
+   "balance_after": 64104860.0,
+   "page": 6,
+   "bbox": [
+    227,
+    60,
+    245,
+    940
+   ],
+   "ref": "HB26091891317",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0206",
+   "date": "2026-09-21",
+   "description": "삼성카드 가맹점대금",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1809000,
+   "balance_after": 65913860.0,
+   "page": 6,
+   "bbox": [
+    245,
+    60,
+    264,
+    940
+   ],
+   "ref": "HB26092187068",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0207",
+   "date": "2026-09-21",
+   "description": "한전 전기요금",
+   "counterparty": "한국전력",
+   "debit": 684090.0,
+   "credit": 0.0,
+   "balance_after": 65229770.0,
+   "page": 6,
+   "bbox": [
+    264,
+    60,
+    282,
+    940
+   ],
+   "ref": "HB26092132164",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0208",
+   "date": "2026-09-22",
+   "description": "배민 정산 우아한형제들",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 2534000,
+   "balance_after": 67763770.0,
+   "page": 6,
+   "bbox": [
+    282,
+    60,
+    301,
+    940
+   ],
+   "ref": "HB26092273980",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0209",
+   "date": "2026-09-22",
+   "description": "신한카드 가맹점대금",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 2420000,
+   "balance_after": 70183770.0,
+   "page": 6,
+   "bbox": [
+    301,
+    60,
+    319,
+    940
+   ],
+   "ref": "HB26092260164",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0210",
+   "date": "2026-09-22",
+   "description": "쿠팡이츠 정산",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1226000,
+   "balance_after": 71409770.0,
+   "page": 6,
+   "bbox": [
+    319,
+    60,
+    337,
+    940
+   ],
+   "ref": "HB26092219639",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0211",
+   "date": "2026-09-22",
+   "description": "도시가스 요금",
+   "counterparty": "서울도시가스",
+   "debit": 365000.0,
+   "credit": 0.0,
+   "balance_after": 71044770.0,
+   "page": 6,
+   "bbox": [
+    337,
+    60,
+    356,
+    940
+   ],
+   "ref": "HB26092288784",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0212",
+   "date": "2026-09-23",
+   "description": "현금입금 ATM",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1062000,
+   "balance_after": 72106770.0,
+   "page": 6,
+   "bbox": [
+    356,
+    60,
+    374,
+    940
+   ],
+   "ref": "HB26092333215",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0213",
+   "date": "2026-09-24",
+   "description": "신한카드 가맹점대금",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1476000,
+   "balance_after": 73582770.0,
+   "page": 6,
+   "bbox": [
+    374,
+    60,
+    393,
+    940
+   ],
+   "ref": "HB26092408828",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0214",
+   "date": "2026-09-24",
+   "description": "채소 납품대금 망원청과",
+   "counterparty": "망원청과",
+   "debit": 2126000.0,
+   "credit": 0.0,
+   "balance_after": 71456770.0,
+   "page": 6,
+   "bbox": [
+    393,
+    60,
+    411,
+    940
+   ],
+   "ref": "HB26092421005",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0215",
+   "date": "2026-09-25",
+   "description": "KB국민카드 카드매출",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1584000,
+   "balance_after": 73040770.0,
+   "page": 6,
+   "bbox": [
+    411,
+    60,
+    429,
+    940
+   ],
+   "ref": "HB26092545302",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0216",
+   "date": "2026-09-29",
+   "description": "포장재 대금 (주)그린팩",
+   "counterparty": "(주)그린팩",
+   "debit": 2198000.0,
+   "credit": 0.0,
+   "balance_after": 70842770.0,
+   "page": 6,
+   "bbox": [
+    429,
+    60,
+    448,
+    940
+   ],
+   "ref": "HB26092968164",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0217",
+   "date": "2026-09-30",
+   "description": "BC카드 카드매출",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1082000,
+   "balance_after": 71924770.0,
+   "page": 6,
+   "bbox": [
+    448,
+    60,
+    466,
+    940
+   ],
+   "ref": "HB26093037522",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0218",
+   "date": "2026-09-30",
+   "description": "배민 정산 우아한형제들",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 2131000,
+   "balance_after": 74055770.0,
+   "page": 6,
+   "bbox": [
+    466,
+    60,
+    485,
+    940
+   ],
+   "ref": "HB26093056475",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0219",
+   "date": "2026-10-01",
+   "description": "삼성카드 가맹점대금",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1843000,
+   "balance_after": 75898770.0,
+   "page": 6,
+   "bbox": [
+    485,
+    60,
+    503,
+    940
+   ],
+   "ref": "HB26100185135",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0220",
+   "date": "2026-10-01",
+   "description": "쿠팡이츠 정산",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1531000,
+   "balance_after": 77429770.0,
+   "page": 6,
+   "bbox": [
+    503,
+    60,
+    521,
+    940
+   ],
+   "ref": "HB26100102242",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0221",
+   "date": "2026-10-02",
+   "description": "신한카드 가맹점대금",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1846000,
+   "balance_after": 79275770.0,
+   "page": 6,
+   "bbox": [
+    521,
+    60,
+    540,
+    940
+   ],
+   "ref": "HB26100287865",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0222",
+   "date": "2026-10-02",
+   "description": "식자재 대금 (주)한빛푸드",
+   "counterparty": "(주)한빛푸드",
+   "debit": 1904000.0,
+   "credit": 0.0,
+   "balance_after": 77371770.0,
+   "page": 6,
+   "bbox": [
+    540,
+    60,
+    558,
+    940
+   ],
+   "ref": "HB26100287833",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0223",
+   "date": "2026-10-05",
+   "description": "바로고 배달대행 수수료",
+   "counterparty": "바로고",
+   "debit": 1337360.0,
+   "credit": 0.0,
+   "balance_after": 76034410.0,
+   "page": 6,
+   "bbox": [
+    558,
+    60,
+    577,
+    940
+   ],
+   "ref": "HB26100582652",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0224",
+   "date": "2026-10-05",
+   "description": "임대료 이체 망원동 상가",
+   "counterparty": "임대료",
+   "debit": 3300000.0,
+   "credit": 0.0,
+   "balance_after": 72734410.0,
+   "page": 6,
+   "bbox": [
+    577,
+    60,
+    595,
+    940
+   ],
+   "ref": "HB26100507640",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0225",
+   "date": "2026-10-07",
+   "description": "KB국민카드 카드매출",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1524000,
+   "balance_after": 74258410.0,
+   "page": 6,
+   "bbox": [
+    595,
+    60,
+    614,
+    940
+   ],
+   "ref": "HB26100753336",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0226",
+   "date": "2026-10-07",
+   "description": "배민 정산 우아한형제들",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 2175000,
+   "balance_after": 76433410.0,
+   "page": 6,
+   "bbox": [
+    614,
+    60,
+    632,
+    940
+   ],
+   "ref": "HB26100722446",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0227",
+   "date": "2026-10-07",
+   "description": "수산물 납품대금 마포수산",
+   "counterparty": "마포수산",
+   "debit": 1866000.0,
+   "credit": 0.0,
+   "balance_after": 74567410.0,
+   "page": 6,
+   "bbox": [
+    632,
+    60,
+    650,
+    940
+   ],
+   "ref": "HB26100773699",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0228",
+   "date": "2026-10-08",
+   "description": "KB국민카드 카드매출",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1391000,
+   "balance_after": 75958410.0,
+   "page": 6,
+   "bbox": [
+    650,
+    60,
+    669,
+    940
+   ],
+   "ref": "HB26100882591",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0229",
+   "date": "2026-10-09",
+   "description": "BC카드 카드매출",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1331000,
+   "balance_after": 77289410.0,
+   "page": 6,
+   "bbox": [
+    669,
+    60,
+    687,
+    940
+   ],
+   "ref": "HB26100991189",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0230",
+   "date": "2026-10-12",
+   "description": "신한카드 가맹점대금",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 2595000,
+   "balance_after": 79884410.0,
+   "page": 6,
+   "bbox": [
+    687,
+    60,
+    706,
+    940
+   ],
+   "ref": "HB26101240837",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0231",
+   "date": "2026-10-12",
+   "description": "건강보험 자동이체",
+   "counterparty": "국민건강보험공단",
+   "debit": 245000.0,
+   "credit": 0.0,
+   "balance_after": 79639410.0,
+   "page": 6,
+   "bbox": [
+    706,
+    60,
+    724,
+    940
+   ],
+   "ref": "HB26101285538",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0232",
+   "date": "2026-10-12",
+   "description": "관리비 자동이체",
+   "counterparty": "관리비",
+   "debit": 386580.0,
+   "credit": 0.0,
+   "balance_after": 79252830.0,
+   "page": 6,
+   "bbox": [
+    724,
+    60,
+    742,
+    940
+   ],
+   "ref": "HB26101252110",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0233",
+   "date": "2026-10-12",
+   "description": "국민연금 자동이체",
+   "counterparty": "국민연금공단",
+   "debit": 360000.0,
+   "credit": 0.0,
+   "balance_after": 78892830.0,
+   "page": 6,
+   "bbox": [
+    742,
+    60,
+    761,
+    940
+   ],
+   "ref": "HB26101236927",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0234",
+   "date": "2026-10-12",
+   "description": "급여 이민준",
+   "counterparty": "급여 이민준",
+   "debit": 2350000.0,
+   "credit": 0.0,
+   "balance_after": 76542830.0,
+   "page": 6,
+   "bbox": [
+    761,
+    60,
+    779,
+    940
+   ],
+   "ref": "HB26101264435",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0235",
+   "date": "2026-10-12",
+   "description": "급여 정하늘",
+   "counterparty": "급여 정하늘",
+   "debit": 2250000.0,
+   "credit": 0.0,
+   "balance_after": 74292830.0,
+   "page": 6,
+   "bbox": [
+    779,
+    60,
+    798,
+    940
+   ],
+   "ref": "HB26101225864",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0236",
+   "date": "2026-10-12",
+   "description": "급여 최유나(파트)",
+   "counterparty": "급여 최유나",
+   "debit": 1286040.0,
+   "credit": 0.0,
+   "balance_after": 73006790.0,
+   "page": 6,
+   "bbox": [
+    798,
+    60,
+    816,
+    940
+   ],
+   "ref": "HB26101272913",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0237",
+   "date": "2026-10-12",
+   "description": "채소 납품대금 망원청과",
+   "counterparty": "망원청과",
+   "debit": 1839000.0,
+   "credit": 0.0,
+   "balance_after": 71167790.0,
+   "page": 6,
+   "bbox": [
+    816,
+    60,
+    834,
+    940
+   ],
+   "ref": "HB26101242149",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0238",
+   "date": "2026-10-13",
+   "description": "현금입금 ATM",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1243000,
+   "balance_after": 72410790.0,
+   "page": 6,
+   "bbox": [
+    834,
+    60,
+    853,
+    940
+   ],
+   "ref": "HB26101316760",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0239",
+   "date": "2026-10-14",
+   "description": "현대카드 가맹점대금",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1237000,
+   "balance_after": 73647790.0,
+   "page": 6,
+   "bbox": [
+    853,
+    60,
+    871,
+    940
+   ],
+   "ref": "HB26101492102",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0240",
+   "date": "2026-10-14",
+   "description": "포장재 대금 (주)그린팩",
+   "counterparty": "(주)그린팩",
+   "debit": 2089000.0,
+   "credit": 0.0,
+   "balance_after": 71558790.0,
+   "page": 6,
+   "bbox": [
+    871,
+    60,
+    890,
+    940
+   ],
+   "ref": "HB26101461805",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0241",
+   "date": "2026-10-15",
+   "description": "배민 정산 우아한형제들",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 2264000,
+   "balance_after": 73822790.0,
+   "page": 6,
+   "bbox": [
+    890,
+    60,
+    908,
+    940
+   ],
+   "ref": "HB26101560883",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0242",
+   "date": "2026-10-15",
+   "description": "삼성카드 가맹점대금",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1772000,
+   "balance_after": 75594790.0,
+   "page": 7,
+   "bbox": [
+    135,
+    60,
+    153,
+    940
+   ],
+   "ref": "HB26101567820",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0243",
+   "date": "2026-10-15",
+   "description": "KT 인터넷 요금",
+   "counterparty": "KT",
+   "debit": 66000.0,
+   "credit": 0.0,
+   "balance_after": 75528790.0,
+   "page": 7,
+   "bbox": [
+    153,
+    60,
+    172,
+    940
+   ],
+   "ref": "HB26101521523",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0244",
+   "date": "2026-10-19",
+   "description": "식자재 대금 (주)한빛푸드",
+   "counterparty": "(주)한빛푸드",
+   "debit": 1421000.0,
+   "credit": 0.0,
+   "balance_after": 74107790.0,
+   "page": 7,
+   "bbox": [
+    172,
+    60,
+    190,
+    940
+   ],
+   "ref": "HB26101903220",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0245",
+   "date": "2026-10-20",
+   "description": "BC카드 카드매출",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1080000,
+   "balance_after": 75187790.0,
+   "page": 7,
+   "bbox": [
+    190,
+    60,
+    208,
+    940
+   ],
+   "ref": "HB26102008093",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0246",
+   "date": "2026-10-20",
+   "description": "KB국민카드 카드매출",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1666000,
+   "balance_after": 76853790.0,
+   "page": 7,
+   "bbox": [
+    208,
+    60,
+    227,
+    940
+   ],
+   "ref": "HB26102082037",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0247",
+   "date": "2026-10-20",
+   "description": "한전 전기요금",
+   "counterparty": "한국전력",
+   "debit": 637690.0,
+   "credit": 0.0,
+   "balance_after": 76216100.0,
+   "page": 7,
+   "bbox": [
+    227,
+    60,
+    245,
+    940
+   ],
+   "ref": "HB26102082383",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0248",
+   "date": "2026-10-20",
+   "description": "수산물 납품대금 마포수산",
+   "counterparty": "마포수산",
+   "debit": 1582000.0,
+   "credit": 0.0,
+   "balance_after": 74634100.0,
+   "page": 7,
+   "bbox": [
+    245,
+    60,
+    264,
+    940
+   ],
+   "ref": "HB26102097286",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0249",
+   "date": "2026-10-21",
+   "description": "배민 정산 우아한형제들",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1915000,
+   "balance_after": 76549100.0,
+   "page": 7,
+   "bbox": [
+    264,
+    60,
+    282,
+    940
+   ],
+   "ref": "HB26102158190",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0250",
+   "date": "2026-10-21",
+   "description": "신한카드 가맹점대금",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1617000,
+   "balance_after": 78166100.0,
+   "page": 7,
+   "bbox": [
+    282,
+    60,
+    301,
+    940
+   ],
+   "ref": "HB26102100401",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0251",
+   "date": "2026-10-22",
+   "description": "도시가스 요금",
+   "counterparty": "서울도시가스",
+   "debit": 416880.0,
+   "credit": 0.0,
+   "balance_after": 77749220.0,
+   "page": 7,
+   "bbox": [
+    301,
+    60,
+    319,
+    940
+   ],
+   "ref": "HB26102234744",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0252",
+   "date": "2026-10-23",
+   "description": "쿠팡이츠 정산",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1616000,
+   "balance_after": 79365220.0,
+   "page": 7,
+   "bbox": [
+    319,
+    60,
+    337,
+    940
+   ],
+   "ref": "HB26102346792",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0253",
+   "date": "2026-10-25",
+   "description": "현금입금 ATM",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 724000,
+   "balance_after": 80089220.0,
+   "page": 7,
+   "bbox": [
+    337,
+    60,
+    356,
+    940
+   ],
+   "ref": "HB26102556243",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0254",
+   "date": "2026-10-26",
+   "description": "현대카드 가맹점대금",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1516000,
+   "balance_after": 81605220.0,
+   "page": 7,
+   "bbox": [
+    356,
+    60,
+    374,
+    940
+   ],
+   "ref": "HB26102681114",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0255",
+   "date": "2026-10-26",
+   "description": "채소 납품대금 망원청과",
+   "counterparty": "망원청과",
+   "debit": 1753000.0,
+   "credit": 0.0,
+   "balance_after": 79852220.0,
+   "page": 7,
+   "bbox": [
+    374,
+    60,
+    393,
+    940
+   ],
+   "ref": "HB26102623397",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0256",
+   "date": "2026-10-27",
+   "description": "KB국민카드 카드매출",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 2106000,
+   "balance_after": 81958220.0,
+   "page": 7,
+   "bbox": [
+    393,
+    60,
+    411,
+    940
+   ],
+   "ref": "HB26102791256",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0257",
+   "date": "2026-10-27",
+   "description": "배민 정산 우아한형제들",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1906000,
+   "balance_after": 83864220.0,
+   "page": 7,
+   "bbox": [
+    411,
+    60,
+    429,
+    940
+   ],
+   "ref": "HB26102724223",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0258",
+   "date": "2026-10-27",
+   "description": "신한카드 가맹점대금",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1809000,
+   "balance_after": 85673220.0,
+   "page": 7,
+   "bbox": [
+    429,
+    60,
+    448,
+    940
+   ],
+   "ref": "HB26102795954",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0259",
+   "date": "2026-10-29",
+   "description": "포장재 대금 (주)그린팩",
+   "counterparty": "(주)그린팩",
+   "debit": 2296000.0,
+   "credit": 0.0,
+   "balance_after": 83377220.0,
+   "page": 7,
+   "bbox": [
+    448,
+    60,
+    466,
+    940
+   ],
+   "ref": "HB26102959245",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0260",
+   "date": "2026-10-30",
+   "description": "BC카드 카드매출",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1522000,
+   "balance_after": 84899220.0,
+   "page": 7,
+   "bbox": [
+    466,
+    60,
+    485,
+    940
+   ],
+   "ref": "HB26103061920",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0261",
+   "date": "2026-10-30",
+   "description": "삼성카드 가맹점대금",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 1105000,
+   "balance_after": 86004220.0,
+   "page": 7,
+   "bbox": [
+    485,
+    60,
+    503,
+    940
+   ],
+   "ref": "HB26103072268",
+   "trap_ids": []
+  }
+ ]
+}

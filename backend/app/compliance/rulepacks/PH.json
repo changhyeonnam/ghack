@@ -319,5 +319,16 @@
       "start": "2026-12-01",
       "end": "2027-01-06"
     }
-  ]
+  ],
+  "credit_policy": {
+    "product": "Unsecured MSME working-capital loan",
+    "annual_rate": 0.15,
+    "tenor_months": 12,
+    "min_dscr": 1.3,
+    "max_revenue_share": 0.25,
+    "product_cap": 1000000,
+    "min_amount": 20000,
+    "round_to": 1000,
+    "reference": "Illustrative default for an unsecured MSME loan in PHP; each lender sets its own rate, tenor and cap."
+  }
 }

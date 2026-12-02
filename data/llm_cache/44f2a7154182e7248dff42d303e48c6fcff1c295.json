@@ -1,0 +1,59 @@
+{
+ "results": [
+  {
+   "text": "### Q1: Revenue Double Counting\n- **Verdict:** PASS\n- **Evidence:** The applicant submitted 6 months of bank statements (D01) and three purchase receipts (D02, D03, D04). There is no seller dashboard or sales ledger submitted, and all three receipts represent supplier expense purchases (direction: purchase), not customer sales. Automated cash reconciliation indicates no risk of double counting (`double_count_risk=False`). Inflow figures in the credit memo are derived exclusively from bank statement credits.\n\n### Q2: Month-to-Month Swings & Seasonality\n- **Verdict:** PASS\n- **Evidence:** Monthly inflows are exceptionally stable across the 6-month period:\n  - 2026-05: 63,812,000 IDR\n  - 2026-06: 63,877,000 IDR\n  - 2026-07: 64,167,000 IDR\n  - 2026-08: 64,349,000 IDR\n  - 2026-09: 65,937,000 IDR\n  - 2026-10: 66,215,000 IDR\n  The coefficient of variation is 0.015 (`CF.inflow_volatility_cv`), and the monthly revenue trend is steady at +0.81% (`CF.revenue_trend_pct`). No irregular spikes, one-off windfall inflows, or unexplainable swings were identified.\n\n### Q3: Self-Transfers & Round-Trips\n- **Verdict:** PASS\n- **Evidence:** Automated checks detected 0 self-transfers (sender = account holder Rudi Hartono) and 0 round-trip credits returned within 14 days. Bank deposits comprise routine individual QRIS / customer electronic transfers and periodic cash deposits via CDM Ketintang (`CF.cash_deposit_total`: 116,507,000 IDR across 24 deposits).\n\n### Q4: Document Image Reuse & Duplication\n- **Verdict:** PASS\n- **Evidence:** Automated perceptual hash checks detected 0 duplicate images across the file repository. Tool verification via `image_similarity(D05, D06)` returned a Hamming distance of 114 (verdict: different), confirming no duplicate submissions of identical files. Neither receipt nor premises images were duplicated or reused.\n\n### Q5: Period Alignment Across Documents\n- **Verdict:** PASS\n- **Evidence:** Bank statement D01 spans 2026-05-01 through 2026-10-31 (6 full calendar months). The three expense receipts fall neatly within this operational statement window: D02 dated 2026-06-18, D03 dated 2026-08-26, and D04 dated 2026-09-25. No dashboard or external ledger was provided to create date misalignment.\n\n### Q6: Running Balance Continuity\n- **Verdict:** PASS\n- **Evidence:** Tool verification via `recompute_balance_chain(D01)` validated all 195 transaction rows with 0 breaks found. The account moves seamlessly from an opening balance of 18,350,000 IDR (`DOC.D01.opening_balance`) to a closing balance of 64,422,100 IDR (`DOC.D01.closing_balance`).\n\n### Q7: Undisclosed Debt & Recurring Obligations\n- **Verdict:** PASS\n- **Evidence:** Recurring debits were identified and appropriately accounted for in the memo:\n  - Bank Samudra KUR loan installment: 10,200,000 IDR monthly across all 6 months (day 5: T0006, T0040, T0072, T0104, T0139, T0168; `CF.recurring_debt_service_monthly`).\n  - Rental outflow: Sewa Ruko Ketintang at 6,500,000 IDR monthly (T0005, T0036, T0070, T0133, T0165).\n  - Payroll: Four regular employees (Siti Nurhaliza, Ahmad Fauzi, Dwi Astuti, Bayu Pratama) receiving monthly salaries between 3,600,000 and 3,900,000 IDR on the 28th/29th.\n  - Utilities: Telkom IndiHome at 380,000 IDR monthly.\n  The credit memo discloses the Bank Samudra KUR loan obligations and accounts for rent and payroll under operational outflows. No undisclosed third-party or informal debt service was observed.\n\n### Q8: Premises Scale vs. Claimed Revenue\n- **Verdict:** OBJECTION (CRITICAL)\n- **Evidence:** While external premises photo D05 displays a laundromat facade (\"LAUNDRY KILAT BERSIH\") with front-loading laundry machines, interior photo D06 exhibits a severe physical contradiction: it displays a multi-tier shelving unit packed with book-like vertical objects resembling a library or bookstore, beneath a \"LAUNDRY KILAT BERSIH\" signage banner with a QRIS counter. For an enterprise generating ~64.7M IDR monthly revenue exclusively from laundry services (wash, iron, express), the interior operations shown in D06 present an irreconcilable visual discrepancy that strongly indicates artificial staging, photo alteration, or operation of an unrelated business.\n\n### Q9: Sourced Figures in Memo\n- **Verdict:** PASS\n- **Evidence:** Every metric and monetary figure cited in the credit memo corresponds to an active figure ID catalog entry (e.g., `APP.requested_amount`, `CF.receipts_purchases_total`, `CF.months_covered`, `CF.total_inflow`, `CF.avg_monthly_business_inflow`, `CF.avg_monthly_net`, `DOC.D01.opening_balance`, `DOC.D01.closing_balance`, `CF.inflow_volatility_cv`, `CF.revenue_trend_pct`, `CF.cash_deposit_total`, `CF.end_of_month_concentration`, `CF.recurring_debt_service_monthly`, `CF.recurring.1.amount`, `CF.recurring.2.amount`, `CF.request_to_capacity`, `CF.suggested_capacity`, `DOC.D02.total`, `DOC.D03.total`, `DOC.D04.total`). Automated audit confirmed 0 unsourced figure IDs and 0 unsourced prose numerals.\n\n### Q10: Month-End Inflow Concentration (Window Dressing)\n- **Verdict:** PASS\n- **Evidence:** End-of-month inflow concentration (`CF.end_of_month_concentration`) is 0.137 (13.7%), well within normal non-concentrated operational ranges (normal baseline ~16.7% for the last 5 days of a 30-day month). Inflows are distributed evenly across the month via regular electronic customer payments and weekly cash deposits.\n\n### Q11: Entity and Identity Consistency\n- **Verdict:** PASS (with low-severity note)\n- **Evidence:** Business name \"Laundry Kilat Bersih\" is consistent across the application and signage in D05 and D06. Bank statement D01 is held in the personal name of \"RUDI HARTONO\". In Indonesian micro- and small-business (UMKM) lending, sole proprietorships routinely use the personal bank account of the owner/proprietor, matching the operational rent and payroll disbursements observed.\n\n### Q12: Language and Currency Consistency\n- **Verdict:** PASS\n- **Evidence:** All documents (D01, D02, D03, D04, D05, D06) are in Indonesian (`id`) and denominated in Indonesian Rupiah (`IDR`), perfectly matching the stated applicant country (ID) and operational profile.\n\n---\n\n### Overall Assessment\nThe financial metrics and cash flow fundamentals in the bank statements are robust: 195 transaction rows with perfect ledger balance continuity, stable monthly revenue (~64.7M IDR/month, CV 0.015), smooth inflow distribution without month-end spikes, and demonstrated debt repayment of 10.2M IDR/month to Bank Samudra. However, physical premises photo D06 presents a critical anomaly by depicting a bookstore/library interior under a laundry banner, directly contradicting the laundry operations shown in D05 and the stated business model. The memo underwriter correctly identified this risk and appropriately recommended withholding credit approval (`request_more_documents`) pending mandatory field inspection and unedited photo/video operational verification.",
+   "parsed": null
+  },
+  {
+   "text": "{\n  \"objections\": [\n    {\n      \"id\": \"OBJ-001\",\n      \"question_id\": \"Q8\",\n      \"severity\": \"critical\",\n      \"title\": \"Severe Premise Discrepancy: Interior Photo Depicts Bookstore Instead of Laundry Facility\",\n      \"claim\": \"While exterior image D05 shows a functional laundromat facade with front-loading washing machines, interior photo D06 depicts a dense multi-tier library or bookstore filled with book-like vertical objects underneath a mounted 'LAUNDRY KILAT BERSIH' banner. This fundamental contradiction is inconsistent with a laundry service generating 64,726,167 IDR per month and indicates potential photo staging or business misrepresentation.\",\n      \"evidence_refs\": [\n        {\n          \"doc_id\": \"D05\",\n          \"page\": 1,\n          \"bbox\": null,\n          \"snippet\": \"premises_01.jpg\"\n        },\n        {\n          \"doc_id\": \"D06\",\n          \"page\": 1,\n          \"bbox\": null,\n          \"snippet\": \"premises_02.jpg\"\n        }\n      ],\n      \"figure_ids\": [\n        \"CF.avg_monthly_business_inflow\",\n        \"CF.total_inflow\"\n      ],\n      \"tool_evidence\": \"image_similarity\",\n      \"suggested_action\": \"Withhold loan approval, condition underwriting on a physical on-site field inspection of the Ketintang operating address, and request unedited video walkthrough footage demonstrating operational commercial laundry equipment.\",\n      \"financial_impact\": 50000000.0\n    }\n  ],\n  \"questions_checked\": [\n    \"Q1\",\n    \"Q2\",\n    \"Q3\",\n    \"Q4\",\n    \"Q5\",\n    \"Q6\",\n    \"Q7\",\n    \"Q8\",\n    \"Q9\",\n    \"Q10\",\n    \"Q11\",\n    \"Q12\"\n  ],\n  \"overall_assessment\": \"The applicant exhibits strong financial data on paper, including unbroken bank statement ledger continuity across 195 transactions, low revenue volatility (CV of 0.015), and verified monthly debt service to Bank Samudra. However, physical premises documentation presents a critical visual anomaly: interior image D06 shows dense library bookshelves under a laundry sign rather than commercial washing and drying machinery. Loan disbursement should be suspended until physical field verification and genuine video walkthroughs confirm an active, operating laundry business at the stated address.\"\n}",
+   "parsed": {
+    "objections": [
+     {
+      "id": "OBJ-001",
+      "question_id": "Q8",
+      "severity": "critical",
+      "title": "Severe Premise Discrepancy: Interior Photo Depicts Bookstore Instead of Laundry Facility",
+      "claim": "While exterior image D05 shows a functional laundromat facade with front-loading washing machines, interior photo D06 depicts a dense multi-tier library or bookstore filled with book-like vertical objects underneath a mounted 'LAUNDRY KILAT BERSIH' banner. This fundamental contradiction is inconsistent with a laundry service generating 64,726,167 IDR per month and indicates potential photo staging or business misrepresentation.",
+      "evidence_refs": [
+       {
+        "doc_id": "D05",
+        "page": 1,
+        "bbox": null,
+        "snippet": "premises_01.jpg"
+       },
+       {
+        "doc_id": "D06",
+        "page": 1,
+        "bbox": null,
+        "snippet": "premises_02.jpg"
+       }
+      ],
+      "figure_ids": [
+       "CF.avg_monthly_business_inflow",
+       "CF.total_inflow"
+      ],
+      "tool_evidence": "image_similarity",
+      "suggested_action": "Withhold loan approval, condition underwriting on a physical on-site field inspection of the Ketintang operating address, and request unedited video walkthrough footage demonstrating operational commercial laundry equipment.",
+      "financial_impact": 50000000.0
+     }
+    ],
+    "questions_checked": [
+     "Q1",
+     "Q2",
+     "Q3",
+     "Q4",
+     "Q5",
+     "Q6",
+     "Q7",
+     "Q8",
+     "Q9",
+     "Q10",
+     "Q11",
+     "Q12"
+    ],
+    "overall_assessment": "The applicant exhibits strong financial data on paper, including unbroken bank statement ledger continuity across 195 transactions, low revenue volatility (CV of 0.015), and verified monthly debt service to Bank Samudra. However, physical premises documentation presents a critical visual anomaly: interior image D06 shows dense library bookshelves under a laundry sign rather than commercial washing and drying machinery. Loan disbursement should be suspended until physical field verification and genuine video walkthroughs confirm an active, operating laundry business at the stated address."
+   }
+  }
+ ],
+ "cached_at": "2026-12-01T13:21:18+00:00"
+}

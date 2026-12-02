@@ -61,7 +61,17 @@ function useCaseArtifact<T>(loader: () => Promise<T>, key: string): [T | null, b
 }
 
 // ------------------------------------------------------------------ readiness
-export function ReadinessView({ kase, onCaseUpdate }: { kase: Case; onCaseUpdate: (c: Case) => void }) {
+export function ReadinessView({
+  kase,
+  onCaseUpdate,
+  onUpload,
+  uploading,
+}: {
+  kase: Case
+  onCaseUpdate: (c: Case) => void
+  onUpload?: (kind: string | null) => void
+  uploading?: boolean
+}) {
   const toast = useToast()
   const viewer = useViewer()
   const [report, loading, reload] = useCaseArtifact<ReadinessReport>(() => getReadiness(kase.id), `${kase.id}|${kase.updated_at}`)
@@ -131,7 +141,14 @@ export function ReadinessView({ kase, onCaseUpdate }: { kase: Case; onCaseUpdate
                   {it.detail ? <div className="muted small">{it.detail}</div> : null}
                   {it.owner_action && it.status !== 'met' && !staff ? (
                     <div className="readiness-action">
-                      <Icon name="upload" size={12} /> {it.owner_action}
+                      <span>
+                        <Icon name="upload" size={12} /> {it.owner_action}
+                      </span>
+                      {onUpload && it.upload_kind && kase.status !== 'decided' ? (
+                        <button type="button" className="btn btn-secondary btn-sm" disabled={uploading} onClick={() => onUpload(it.upload_kind ?? null)}>
+                          <Icon name="upload" size={12} /> Upload
+                        </button>
+                      ) : null}
                     </div>
                   ) : null}
                   <div className="readiness-foot">

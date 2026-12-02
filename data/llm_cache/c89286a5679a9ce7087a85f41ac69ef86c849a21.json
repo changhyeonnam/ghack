@@ -1,0 +1,1702 @@
+{
+ "text": "{\n  \"bank_name\": \"Pasig River Savings Bank (synthetic)\",\n  \"account_holder\": \"ELENA BAUTISTA\",\n  \"account_number_masked\": \"0118-****-*-3054\",\n  \"address\": null,\n  \"currency\": \"PHP\",\n  \"period_start\": null,\n  \"period_end\": null,\n  \"opening_balance\": null,\n  \"closing_balance\": null,\n  \"transactions\": [\n    {\n      \"row_id\": \"T0001\",\n      \"date\": \"2026-07-22\",\n      \"description\": \"GCASH QR SETTLEMENT\",\n      \"counterparty\": \"GCASH\",\n      \"debit\": 0,\n      \"credit\": 8845.97,\n      \"balance_after\": 90619.87,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 3,\n        \"bbox\": {\n          \"ymin\": 138,\n          \"xmin\": 60,\n          \"ymax\": 151,\n          \"xmax\": 938\n        },\n        \"snippet\": \"07/22/2026 PR26072294787 GCASH QR SETTLEMENT 8,845.97 90,619.87\"\n      }\n    },\n    {\n      \"row_id\": \"T0002\",\n      \"date\": \"2026-07-22\",\n      \"description\": \"BILLS PAYMENT MAYNILAD\",\n      \"counterparty\": \"MAYNILAD\",\n      \"debit\": 828.80,\n      \"credit\": 0,\n      \"balance_after\": 89791.07,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 3,\n        \"bbox\": {\n          \"ymin\": 156,\n          \"xmin\": 60,\n          \"ymax\": 170,\n          \"xmax\": 938\n        },\n        \"snippet\": \"07/22/2026 PR26072260592 BILLS PAYMENT MAYNILAD 828.80 89,791.07\"\n      }\n    },\n    {\n      \"row_id\": \"T0003\",\n      \"date\": \"2026-07-22\",\n      \"description\": \"BILLS PAYMENT MERALCO\",\n      \"counterparty\": \"MERALCO\",\n      \"debit\": 3899.88,\n      \"credit\": 0,\n      \"balance_after\": 85891.19,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 3,\n        \"bbox\": {\n          \"ymin\": 175,\n          \"xmin\": 60,\n          \"ymax\": 188,\n          \"xmax\": 938\n        },\n        \"snippet\": \"07/22/2026 PR26072235149 BILLS PAYMENT MERALCO 3,899.88 85,891.19\"\n      }\n    },\n    {\n      \"row_id\": \"T0004\",\n      \"date\": \"2026-07-24\",\n      \"description\": \"CASH DEPOSIT KAMUNING BRANCH\",\n      \"counterparty\": null,\n      \"debit\": 0,\n      \"credit\": 20245.60,\n      \"balance_after\": 106136.79,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 3,\n        \"bbox\": {\n          \"ymin\": 193,\n          \"xmin\": 60,\n          \"ymax\": 206,\n          \"xmax\": 938\n        },\n        \"snippet\": \"07/24/2026 PR26072403964 CASH DEPOSIT KAMUNING BRANCH 20,245.60 106,136.79\"\n      }\n    },\n    {\n      \"row_id\": \"T0005\",\n      \"date\": \"2026-07-24\",\n      \"description\": \"BIR 2551Q PERCENTAGE TAX\",\n      \"counterparty\": \"BIR\",\n      \"debit\": 15890.42,\n      \"credit\": 0,\n      \"balance_after\": 90246.37,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 3,\n        \"bbox\": {\n          \"ymin\": 211,\n          \"xmin\": 60,\n          \"ymax\": 224,\n          \"xmax\": 938\n        },\n        \"snippet\": \"07/24/2026 PR26072403344 BIR 2551Q PERCENTAGE TAX 15,890.42 90,246.37\"\n      }\n    },\n    {\n      \"row_id\": \"T0006\",\n      \"date\": \"2026-07-27\",\n      \"description\": \"GCASH QR SETTLEMENT\",\n      \"counterparty\": \"GCASH\",\n      \"debit\": 0,\n      \"credit\": 6893.58,\n      \"balance_after\": 97139.95,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 3,\n        \"bbox\": {\n          \"ymin\": 230,\n          \"xmin\": 60,\n          \"ymax\": 243,\n          \"xmax\": 938\n        },\n        \"snippet\": \"07/27/2026 PR26072714947 GCASH QR SETTLEMENT 6,893.58 97,139.95\"\n      }\n    },\n    {\n      \"row_id\": \"T0007\",\n      \"date\": \"2026-07-27\",\n      \"description\": \"PURCHASE - SUPPLIER SAN ROQUE TRADING\",\n      \"counterparty\": \"SAN ROQUE TRADING\",\n      \"debit\": 28387.40,\n      \"credit\": 0,\n      \"balance_after\": 68752.55,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 3,\n        \"bbox\": {\n          \"ymin\": 249,\n          \"xmin\": 60,\n          \"ymax\": 262,\n          \"xmax\": 938\n        },\n        \"snippet\": \"07/27/2026 PR26072757698 PURCHASE - SUPPLIER SAN ROQUE TRADING 28,387.40 68,752.55\"\n      }\n    },\n    {\n      \"row_id\": \"T0008\",\n      \"date\": \"2026-07-29\",\n      \"description\": \"GCASH QR SETTLEMENT\",\n      \"counterparty\": \"GCASH\",\n      \"debit\": 0,\n      \"credit\": 8522.29,\n      \"balance_after\": 77274.84,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 3,\n        \"bbox\": {\n          \"ymin\": 267,\n          \"xmin\": 60,\n          \"ymax\": 280,\n          \"xmax\": 938\n        },\n        \"snippet\": \"07/29/2026 PR26072969269 GCASH QR SETTLEMENT 8,522.29 77,274.84\"\n      }\n    },\n    {\n      \"row_id\": \"T0009\",\n      \"date\": \"2026-07-30\",\n      \"description\": \"CASH DEPOSIT KAMUNING BRANCH\",\n      \"counterparty\": null,\n      \"debit\": 0,\n      \"credit\": 12179.35,\n      \"balance_after\": 89454.19,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 3,\n        \"bbox\": {\n          \"ymin\": 286,\n          \"xmin\": 60,\n          \"ymax\": 299,\n          \"xmax\": 938\n        },\n        \"snippet\": \"07/30/2026 PR26073083290 CASH DEPOSIT KAMUNING BRANCH 12,179.35 89,454.19\"\n      }\n    },\n    {\n      \"row_id\": \"T0010\",\n      \"date\": \"2026-07-30\",\n      \"description\": \"PURCHASE - COCA-COLA BEVERAGES PH\",\n      \"counterparty\": \"COCA-COLA BEVERAGES PH\",\n      \"debit\": 19679.43,\n      \"credit\": 0,\n      \"balance_after\": 69774.76,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 3,\n        \"bbox\": {\n          \"ymin\": 304,\n          \"xmin\": 60,\n          \"ymax\": 317,\n          \"xmax\": 938\n        },\n        \"snippet\": \"07/30/2026 PR26073009043 PURCHASE - COCA-COLA BEVERAGES PH 19,679.43 69,774.76\"\n      }\n    },\n    {\n      \"row_id\": \"T0011\",\n      \"date\": \"2026-08-03\",\n      \"description\": \"GCASH QR SETTLEMENT\",\n      \"counterparty\": \"GCASH\",\n      \"debit\": 0,\n      \"credit\": 6493.65,\n      \"balance_after\": 76268.41,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 3,\n        \"bbox\": {\n          \"ymin\": 322,\n          \"xmin\": 60,\n          \"ymax\": 335,\n          \"xmax\": 938\n        },\n        \"snippet\": \"08/03/2026 PR26080343847 GCASH QR SETTLEMENT 6,493.65 76,268.41\"\n      }\n    },\n    {\n      \"row_id\": \"T0012\",\n      \"date\": \"2026-08-03\",\n      \"description\": \"RENT PAYMENT - STALL 14 KAMUNING\",\n      \"counterparty\": null,\n      \"debit\": 6500.00,\n      \"credit\": 0,\n      \"balance_after\": 69768.41,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 3,\n        \"bbox\": {\n          \"ymin\": 341,\n          \"xmin\": 60,\n          \"ymax\": 354,\n          \"xmax\": 938\n        },\n        \"snippet\": \"08/03/2026 PR26080391555 RENT PAYMENT - STALL 14 KAMUNING 6,500.00 69,768.41\"\n      }\n    },\n    {\n      \"row_id\": \"T0013\",\n      \"date\": \"2026-08-03\",\n      \"description\": \"PURCHASE - SAN ROQUE TRADING\",\n      \"counterparty\": \"SAN ROQUE TRADING\",\n      \"debit\": 5060.00,\n      \"credit\": 0,\n      \"balance_after\": 64708.41,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 3,\n        \"bbox\": {\n          \"ymin\": 359,\n          \"xmin\": 60,\n          \"ymax\": 372,\n          \"xmax\": 938\n        },\n        \"snippet\": \"08/03/2026 PR26080314292 PURCHASE - SAN ROQUE TRADING 5,060.00 64,708.41\"\n      }\n    },\n    {\n      \"row_id\": \"T0014\",\n      \"date\": \"2026-08-04\",\n      \"description\": \"CASH DEPOSIT KAMUNING BRANCH\",\n      \"counterparty\": null,\n      \"debit\": 0,\n      \"credit\": 12666.89,\n      \"balance_after\": 77375.30,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 3,\n        \"bbox\": {\n          \"ymin\": 377,\n          \"xmin\": 60,\n          \"ymax\": 390,\n          \"xmax\": 938\n        },\n        \"snippet\": \"08/04/2026 PR26080494076 CASH DEPOSIT KAMUNING BRANCH 12,666.89 77,375.30\"\n      }\n    },\n    {\n      \"row_id\": \"T0015\",\n      \"date\": \"2026-08-04\",\n      \"description\": \"PURCHASE - PUREGOLD PRICE CLUB WHOLESALE\",\n      \"counterparty\": \"PUREGOLD PRICE CLUB WHOLESALE\",\n      \"debit\": 17806.44,\n      \"credit\": 0,\n      \"balance_after\": 59568.86,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 3,\n        \"bbox\": {\n          \"ymin\": 396,\n          \"xmin\": 60,\n          \"ymax\": 409,\n          \"xmax\": 938\n        },\n        \"snippet\": \"08/04/2026 PR26080423207 PURCHASE - PUREGOLD PRICE CLUB WHOLESALE 17,806.44 59,568.86\"\n      }\n    },\n    {\n      \"row_id\": \"T0016\",\n      \"date\": \"2026-08-06\",\n      \"description\": \"GCASH QR SETTLEMENT\",\n      \"counterparty\": \"GCASH\",\n      \"debit\": 0,\n      \"credit\": 8645.87,\n      \"balance_after\": 68214.73,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 3,\n        \"bbox\": {\n          \"ymin\": 414,\n          \"xmin\": 60,\n          \"ymax\": 427,\n          \"xmax\": 938\n        },\n        \"snippet\": \"08/06/2026 PR26080677560 GCASH QR SETTLEMENT 8,645.87 68,214.73\"\n      }\n    },\n    {\n      \"row_id\": \"T0017\",\n      \"date\": \"2026-08-07\",\n      \"description\": \"BPI LOAN AMORTIZATION 0098-1422\",\n      \"counterparty\": \"BPI\",\n      \"debit\": 10800.00,\n      \"credit\": 0,\n      \"balance_after\": 57414.73,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 3,\n        \"bbox\": {\n          \"ymin\": 433,\n          \"xmin\": 60,\n          \"ymax\": 446,\n          \"xmax\": 938\n        },\n        \"snippet\": \"08/07/2026 PR26080799458 BPI LOAN AMORTIZATION 0098-1422 10,800.00 57,414.73\"\n      }\n    },\n    {\n      \"row_id\": \"T0018\",\n      \"date\": \"2026-08-10\",\n      \"description\": \"CASH DEPOSIT KAMUNING BRANCH\",\n      \"counterparty\": null,\n      \"debit\": 0,\n      \"credit\": 20030.37,\n      \"balance_after\": 77445.10,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 3,\n        \"bbox\": {\n          \"ymin\": 451,\n          \"xmin\": 60,\n          \"ymax\": 464,\n          \"xmax\": 938\n        },\n        \"snippet\": \"08/10/2026 PR26081095989 CASH DEPOSIT KAMUNING BRANCH 20,030.37 77,445.10\"\n      }\n    },\n    {\n      \"row_id\": \"T0019\",\n      \"date\": \"2026-08-10\",\n      \"description\": \"BILLS PAYMENT PLDT HOME FIBR\",\n      \"counterparty\": \"PLDT HOME FIBR\",\n      \"debit\": 1699.00,\n      \"credit\": 0,\n      \"balance_after\": 75746.10,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 3,\n        \"bbox\": {\n          \"ymin\": 470,\n          \"xmin\": 60,\n          \"ymax\": 483,\n          \"xmax\": 938\n        },\n        \"snippet\": \"08/10/2026 PR26081019724 BILLS PAYMENT PLDT HOME FIBR 1,699.00 75,746.10\"\n      }\n    },\n    {\n      \"row_id\": \"T0020\",\n      \"date\": \"2026-08-11\",\n      \"description\": \"CASH DEPOSIT KAMUNING BRANCH\",\n      \"counterparty\": null,\n      \"debit\": 0,\n      \"credit\": 16401.81,\n      \"balance_after\": 92147.91,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 3,\n        \"bbox\": {\n          \"ymin\": 488,\n          \"xmin\": 60,\n          \"ymax\": 501,\n          \"xmax\": 938\n        },\n        \"snippet\": \"08/11/2026 PR26081163125 CASH DEPOSIT KAMUNING BRANCH 16,401.81 92,147.91\"\n      }\n    },\n    {\n      \"row_id\": \"T0021\",\n      \"date\": \"2026-08-11\",\n      \"description\": \"GCASH QR SETTLEMENT\",\n      \"counterparty\": \"GCASH\",\n      \"debit\": 0,\n      \"credit\": 9846.72,\n      \"balance_after\": 101994.63,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 3,\n        \"bbox\": {\n          \"ymin\": 506,\n          \"xmin\": 60,\n          \"ymax\": 520,\n          \"xmax\": 938\n        },\n        \"snippet\": \"08/11/2026 PR26081157435 GCASH QR SETTLEMENT 9,846.72 101,994.63\"\n      }\n    },\n    {\n      \"row_id\": \"T0022\",\n      \"date\": \"2026-08-11\",\n      \"description\": \"PURCHASE - SUPPLIER SAN ROQUE TRADING\",\n      \"counterparty\": \"SAN ROQUE TRADING\",\n      \"debit\": 24403.50,\n      \"credit\": 0,\n      \"balance_after\": 77591.13,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 3,\n        \"bbox\": {\n          \"ymin\": 525,\n          \"xmin\": 60,\n          \"ymax\": 538,\n          \"xmax\": 938\n        },\n        \"snippet\": \"08/11/2026 PR26081100453 PURCHASE - SUPPLIER SAN ROQUE TRADING 24,403.50 77,591.13\"\n      }\n    },\n    {\n      \"row_id\": \"T0023\",\n      \"date\": \"2026-08-12\",\n      \"description\": \"GCASH QR SETTLEMENT\",\n      \"counterparty\": \"GCASH\",\n      \"debit\": 0,\n      \"credit\": 5802.14,\n      \"balance_after\": 83393.27,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 3,\n        \"bbox\": {\n          \"ymin\": 543,\n          \"xmin\": 60,\n          \"ymax\": 556,\n          \"xmax\": 938\n        },\n        \"snippet\": \"08/12/2026 PR26081229315 GCASH QR SETTLEMENT 5,802.14 83,393.27\"\n      }\n    },\n    {\n      \"row_id\": \"T0024\",\n      \"date\": \"2026-08-12\",\n      \"description\": \"PURCHASE - COCA-COLA BEVERAGES PH\",\n      \"counterparty\": \"COCA-COLA BEVERAGES PH\",\n      \"debit\": 24561.42,\n      \"credit\": 0,\n      \"balance_after\": 58831.85,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 3,\n        \"bbox\": {\n          \"ymin\": 562,\n          \"xmin\": 60,\n          \"ymax\": 575,\n          \"xmax\": 938\n        },\n        \"snippet\": \"08/12/2026 PR26081271965 PURCHASE - COCA-COLA BEVERAGES PH 24,561.42 58,831.85\"\n      }\n    },\n    {\n      \"row_id\": \"T0025\",\n      \"date\": \"2026-08-14\",\n      \"description\": \"GCASH QR SETTLEMENT\",\n      \"counterparty\": \"GCASH\",\n      \"debit\": 0,\n      \"credit\": 9882.63,\n      \"balance_after\": 68714.48,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 3,\n        \"bbox\": {\n          \"ymin\": 580,\n          \"xmin\": 60,\n          \"ymax\": 593,\n          \"xmax\": 938\n        },\n        \"snippet\": \"08/14/2026 PR26081480532 GCASH QR SETTLEMENT 9,882.63 68,714.48\"\n      }\n    },\n    {\n      \"row_id\": \"T0026\",\n      \"date\": \"2026-08-17\",\n      \"description\": \"INSTAPAY SALARY - JOY DELA CRUZ\",\n      \"counterparty\": \"JOY DELA CRUZ\",\n      \"debit\": 9500.00,\n      \"credit\": 0,\n      \"balance_after\": 59214.48,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 3,\n        \"bbox\": {\n          \"ymin\": 599,\n          \"xmin\": 60,\n          \"ymax\": 612,\n          \"xmax\": 938\n        },\n        \"snippet\": \"08/17/2026 PR26081755561 INSTAPAY SALARY - JOY DELA CRUZ 9,500.00 59,214.48\"\n      }\n    },\n    {\n      \"row_id\": \"T0027\",\n      \"date\": \"2026-08-18\",\n      \"description\": \"CASH DEPOSIT KAMUNING BRANCH\",\n      \"counterparty\": null,\n      \"debit\": 0,\n      \"credit\": 16974.11,\n      \"balance_after\": 76188.59,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 3,\n        \"bbox\": {\n          \"ymin\": 617,\n          \"xmin\": 60,\n          \"ymax\": 630,\n          \"xmax\": 938\n        },\n        \"snippet\": \"08/18/2026 PR26081879238 CASH DEPOSIT KAMUNING BRANCH 16,974.11 76,188.59\"\n      }\n    },\n    {\n      \"row_id\": \"T0028\",\n      \"date\": \"2026-08-19\",\n      \"description\": \"GCASH QR SETTLEMENT\",\n      \"counterparty\": \"GCASH\",\n      \"debit\": 0,\n      \"credit\": 9144.12,\n      \"balance_after\": 85332.71,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 3,\n        \"bbox\": {\n          \"ymin\": 636,\n          \"xmin\": 60,\n          \"ymax\": 649,\n          \"xmax\": 938\n        },\n        \"snippet\": \"08/19/2026 PR26081942385 GCASH QR SETTLEMENT 9,144.12 85,332.71\"\n      }\n    },\n    {\n      \"row_id\": \"T0029\",\n      \"date\": \"2026-08-19\",\n      \"description\": \"PURCHASE - PUREGOLD PRICE CLUB WHOLESALE\",\n      \"counterparty\": \"PUREGOLD PRICE CLUB WHOLESALE\",\n      \"debit\": 15921.92,\n      \"credit\": 0,\n      \"balance_after\": 69410.79,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 3,\n        \"bbox\": {\n          \"ymin\": 654,\n          \"xmin\": 60,\n          \"ymax\": 667,\n          \"xmax\": 938\n        },\n        \"snippet\": \"08/19/2026 PR26081999561 PURCHASE - PUREGOLD PRICE CLUB WHOLESALE 15,921.92 69,410.79\"\n      }\n    },\n    {\n      \"row_id\": \"T0030\",\n      \"date\": \"2026-08-21\",\n      \"description\": \"CASH DEPOSIT KAMUNING BRANCH\",\n      \"counterparty\": null,\n      \"debit\": 0,\n      \"credit\": 12917.16,\n      \"balance_after\": 82327.95,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 3,\n        \"bbox\": {\n          \"ymin\": 673,\n          \"xmin\": 60,\n          \"ymax\": 686,\n          \"xmax\": 938\n        },\n        \"snippet\": \"08/21/2026 PR26082172736 CASH DEPOSIT KAMUNING BRANCH 12,917.16 82,327.95\"\n      }\n    },\n    {\n      \"row_id\": \"T0031\",\n      \"date\": \"2026-08-24\",\n      \"description\": \"GCASH QR SETTLEMENT\",\n      \"counterparty\": \"GCASH\",\n      \"debit\": 0,\n      \"credit\": 8124.60,\n      \"balance_after\": 90452.55,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 3,\n        \"bbox\": {\n          \"ymin\": 691,\n          \"xmin\": 60,\n          \"ymax\": 704,\n          \"xmax\": 938\n        },\n        \"snippet\": \"08/24/2026 PR26082444388 GCASH QR SETTLEMENT 8,124.60 90,452.55\"\n      }\n    },\n    {\n      \"row_id\": \"T0032\",\n      \"date\": \"2026-08-24\",\n      \"description\": \"BILLS PAYMENT MAYNILAD\",\n      \"counterparty\": \"MAYNILAD\",\n      \"debit\": 823.96,\n      \"credit\": 0,\n      \"balance_after\": 89628.59,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 3,\n        \"bbox\": {\n          \"ymin\": 709,\n          \"xmin\": 60,\n          \"ymax\": 722,\n          \"xmax\": 938\n        },\n        \"snippet\": \"08/24/2026 PR26082458141 BILLS PAYMENT MAYNILAD 823.96 89,628.59\"\n      }\n    },\n    {\n      \"row_id\": \"T0033\",\n      \"date\": \"2026-08-24\",\n      \"description\": \"BILLS PAYMENT MERALCO\",\n      \"counterparty\": \"MERALCO\",\n      \"debit\": 3945.77,\n      \"credit\": 0,\n      \"balance_after\": 85682.82,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 3,\n        \"bbox\": {\n          \"ymin\": 728,\n          \"xmin\": 60,\n          \"ymax\": 741,\n          \"xmax\": 938\n        },\n        \"snippet\": \"08/24/2026 PR26082491738 BILLS PAYMENT MERALCO 3,945.77 85,682.82\"\n      }\n    },\n    {\n      \"row_id\": \"T0034\",\n      \"date\": \"2026-08-24\",\n      \"description\": \"PURCHASE - SUPPLIER SAN ROQUE TRADING\",\n      \"counterparty\": \"SAN ROQUE TRADING\",\n      \"debit\": 14288.71,\n      \"credit\": 0,\n      \"balance_after\": 71394.11,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 3,\n        \"bbox\": {\n          \"ymin\": 746,\n          \"xmin\": 60,\n          \"ymax\": 759,\n          \"xmax\": 938\n        },\n        \"snippet\": \"08/24/2026 PR26082466794 PURCHASE - SUPPLIER SAN ROQUE TRADING 14,288.71 71,394.11\"\n      }\n    },\n    {\n      \"row_id\": \"T0035\",\n      \"date\": \"2026-08-26\",\n      \"description\": \"GCASH QR SETTLEMENT\",\n      \"counterparty\": \"GCASH\",\n      \"debit\": 0,\n      \"credit\": 10292.38,\n      \"balance_after\": 81686.49,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 3,\n        \"bbox\": {\n          \"ymin\": 765,\n          \"xmin\": 60,\n          \"ymax\": 778,\n          \"xmax\": 938\n        },\n        \"snippet\": \"08/26/2026 PR26082670214 GCASH QR SETTLEMENT 10,292.38 81,686.49\"\n      }\n    },\n    {\n      \"row_id\": \"T0036\",\n      \"date\": \"2026-08-28\",\n      \"description\": \"GCASH QR SETTLEMENT\",\n      \"counterparty\": \"GCASH\",\n      \"debit\": 0,\n      \"credit\": 9621.55,\n      \"balance_after\": 91308.04,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 3,\n        \"bbox\": {\n          \"ymin\": 783,\n          \"xmin\": 60,\n          \"ymax\": 796,\n          \"xmax\": 938\n        },\n        \"snippet\": \"08/28/2026 PR26082877660 GCASH QR SETTLEMENT 9,621.55 91,308.04\"\n      }\n    },\n    {\n      \"row_id\": \"T0037\",\n      \"date\": \"2026-08-31\",\n      \"description\": \"CASH DEPOSIT KAMUNING BRANCH\",\n      \"counterparty\": null,\n      \"debit\": 0,\n      \"credit\": 20092.13,\n      \"balance_after\": 111400.17,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 3,\n        \"bbox\": {\n          \"ymin\": 801,\n          \"xmin\": 60,\n          \"ymax\": 814,\n          \"xmax\": 938\n        },\n        \"snippet\": \"08/31/2026 PR26083111963 CASH DEPOSIT KAMUNING BRANCH 20,092.13 111,400.17\"\n      }\n    },\n    {\n      \"row_id\": \"T0038\",\n      \"date\": \"2026-08-31\",\n      \"description\": \"PURCHASE - COCA-COLA BEVERAGES PH\",\n      \"counterparty\": \"COCA-COLA BEVERAGES PH\",\n      \"debit\": 21811.73,\n      \"credit\": 0,\n      \"balance_after\": 89588.44,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 3,\n        \"bbox\": {\n          \"ymin\": 820,\n          \"xmin\": 60,\n          \"ymax\": 833,\n          \"xmax\": 938\n        },\n        \"snippet\": \"08/31/2026 PR26083165491 PURCHASE - COCA-COLA BEVERAGES PH 21,811.73 89,588.44\"\n      }\n    },\n    {\n      \"row_id\": \"T0039\",\n      \"date\": \"2026-09-01\",\n      \"description\": \"RENT PAYMENT - STALL 14 KAMUNING\",\n      \"counterparty\": null,\n      \"debit\": 6500.00,\n      \"credit\": 0,\n      \"balance_after\": 83088.44,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 3,\n        \"bbox\": {\n          \"ymin\": 838,\n          \"xmin\": 60,\n          \"ymax\": 851,\n          \"xmax\": 938\n        },\n        \"snippet\": \"09/01/2026 PR26090126937 RENT PAYMENT - STALL 14 KAMUNING 6,500.00 83,088.44\"\n      }\n    },\n    {\n      \"row_id\": \"T0040\",\n      \"date\": \"2026-09-01\",\n      \"description\": \"PURCHASE - PUREGOLD PRICE CLUB WHOLESALE\",\n      \"counterparty\": \"PUREGOLD PRICE CLUB WHOLESALE\",\n      \"debit\": 19724.48,\n      \"credit\": 0,\n      \"balance_after\": 63363.96,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 3,\n        \"bbox\": {\n          \"ymin\": 857,\n          \"xmin\": 60,\n          \"ymax\": 870,\n          \"xmax\": 938\n        },\n        \"snippet\": \"09/01/2026 PR26090129818 PURCHASE - PUREGOLD PRICE CLUB WHOLESALE 19,724.48 63,363.96\"\n      }\n    },\n    {\n      \"row_id\": \"T0041\",\n      \"date\": \"2026-09-02\",\n      \"description\": \"GCASH QR SETTLEMENT\",\n      \"counterparty\": \"GCASH\",\n      \"debit\": 0,\n      \"credit\": 6656.61,\n      \"balance_after\": 70020.57,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 3,\n        \"bbox\": {\n          \"ymin\": 875,\n          \"xmin\": 60,\n          \"ymax\": 888,\n          \"xmax\": 938\n        },\n        \"snippet\": \"09/02/2026 PR26090245298 GCASH QR SETTLEMENT 6,656.61 70,020.57\"\n      }\n    },\n    {\n      \"row_id\": \"T0042\",\n      \"date\": \"2026-09-03\",\n      \"description\": \"CASH DEPOSIT KAMUNING BRANCH\",\n      \"counterparty\": null,\n      \"debit\": 0,\n      \"credit\": 14817.27,\n      \"balance_after\": 84837.84,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 3,\n        \"bbox\": {\n          \"ymin\": 894,\n          \"xmin\": 60,\n          \"ymax\": 907,\n          \"xmax\": 938\n        },\n        \"snippet\": \"09/03/2026 PR26090333676 CASH DEPOSIT KAMUNING BRANCH 14,817.27 84,837.84\"\n      }\n    }\n  ]\n}",
+ "parsed": {
+  "bank_name": "Pasig River Savings Bank (synthetic)",
+  "account_holder": "ELENA BAUTISTA",
+  "account_number_masked": "0118-****-*-3054",
+  "address": null,
+  "currency": "PHP",
+  "period_start": null,
+  "period_end": null,
+  "opening_balance": null,
+  "closing_balance": null,
+  "transactions": [
+   {
+    "row_id": "T0001",
+    "date": "2026-07-22",
+    "description": "GCASH QR SETTLEMENT",
+    "counterparty": "GCASH",
+    "debit": 0.0,
+    "credit": 8845.97,
+    "balance_after": 90619.87,
+    "source": {
+     "doc_id": "D01",
+     "page": 3,
+     "bbox": {
+      "ymin": 138,
+      "xmin": 60,
+      "ymax": 151,
+      "xmax": 938
+     },
+     "snippet": "07/22/2026 PR26072294787 GCASH QR SETTLEMENT 8,845.97 90,619.87"
+    }
+   },
+   {
+    "row_id": "T0002",
+    "date": "2026-07-22",
+    "description": "BILLS PAYMENT MAYNILAD",
+    "counterparty": "MAYNILAD",
+    "debit": 828.8,
+    "credit": 0.0,
+    "balance_after": 89791.07,
+    "source": {
+     "doc_id": "D01",
+     "page": 3,
+     "bbox": {
+      "ymin": 156,
+      "xmin": 60,
+      "ymax": 170,
+      "xmax": 938
+     },
+     "snippet": "07/22/2026 PR26072260592 BILLS PAYMENT MAYNILAD 828.80 89,791.07"
+    }
+   },
+   {
+    "row_id": "T0003",
+    "date": "2026-07-22",
+    "description": "BILLS PAYMENT MERALCO",
+    "counterparty": "MERALCO",
+    "debit": 3899.88,
+    "credit": 0.0,
+    "balance_after": 85891.19,
+    "source": {
+     "doc_id": "D01",
+     "page": 3,
+     "bbox": {
+      "ymin": 175,
+      "xmin": 60,
+      "ymax": 188,
+      "xmax": 938
+     },
+     "snippet": "07/22/2026 PR26072235149 BILLS PAYMENT MERALCO 3,899.88 85,891.19"
+    }
+   },
+   {
+    "row_id": "T0004",
+    "date": "2026-07-24",
+    "description": "CASH DEPOSIT KAMUNING BRANCH",
+    "counterparty": null,
+    "debit": 0.0,
+    "credit": 20245.6,
+    "balance_after": 106136.79,
+    "source": {
+     "doc_id": "D01",
+     "page": 3,
+     "bbox": {
+      "ymin": 193,
+      "xmin": 60,
+      "ymax": 206,
+      "xmax": 938
+     },
+     "snippet": "07/24/2026 PR26072403964 CASH DEPOSIT KAMUNING BRANCH 20,245.60 106,136.79"
+    }
+   },
+   {
+    "row_id": "T0005",
+    "date": "2026-07-24",
+    "description": "BIR 2551Q PERCENTAGE TAX",
+    "counterparty": "BIR",
+    "debit": 15890.42,
+    "credit": 0.0,
+    "balance_after": 90246.37,
+    "source": {
+     "doc_id": "D01",
+     "page": 3,
+     "bbox": {
+      "ymin": 211,
+      "xmin": 60,
+      "ymax": 224,
+      "xmax": 938
+     },
+     "snippet": "07/24/2026 PR26072403344 BIR 2551Q PERCENTAGE TAX 15,890.42 90,246.37"
+    }
+   },
+   {
+    "row_id": "T0006",
+    "date": "2026-07-27",
+    "description": "GCASH QR SETTLEMENT",
+    "counterparty": "GCASH",
+    "debit": 0.0,
+    "credit": 6893.58,
+    "balance_after": 97139.95,
+    "source": {
+     "doc_id": "D01",
+     "page": 3,
+     "bbox": {
+      "ymin": 230,
+      "xmin": 60,
+      "ymax": 243,
+      "xmax": 938
+     },
+     "snippet": "07/27/2026 PR26072714947 GCASH QR SETTLEMENT 6,893.58 97,139.95"
+    }
+   },
+   {
+    "row_id": "T0007",
+    "date": "2026-07-27",
+    "description": "PURCHASE - SUPPLIER SAN ROQUE TRADING",
+    "counterparty": "SAN ROQUE TRADING",
+    "debit": 28387.4,
+    "credit": 0.0,
+    "balance_after": 68752.55,
+    "source": {
+     "doc_id": "D01",
+     "page": 3,
+     "bbox": {
+      "ymin": 249,
+      "xmin": 60,
+      "ymax": 262,
+      "xmax": 938
+     },
+     "snippet": "07/27/2026 PR26072757698 PURCHASE - SUPPLIER SAN ROQUE TRADING 28,387.40 68,752.55"
+    }
+   },
+   {
+    "row_id": "T0008",
+    "date": "2026-07-29",
+    "description": "GCASH QR SETTLEMENT",
+    "counterparty": "GCASH",
+    "debit": 0.0,
+    "credit": 8522.29,
+    "balance_after": 77274.84,
+    "source": {
+     "doc_id": "D01",
+     "page": 3,
+     "bbox": {
+      "ymin": 267,
+      "xmin": 60,
+      "ymax": 280,
+      "xmax": 938
+     },
+     "snippet": "07/29/2026 PR26072969269 GCASH QR SETTLEMENT 8,522.29 77,274.84"
+    }
+   },
+   {
+    "row_id": "T0009",
+    "date": "2026-07-30",
+    "description": "CASH DEPOSIT KAMUNING BRANCH",
+    "counterparty": null,
+    "debit": 0.0,
+    "credit": 12179.35,
+    "balance_after": 89454.19,
+    "source": {
+     "doc_id": "D01",
+     "page": 3,
+     "bbox": {
+      "ymin": 286,
+      "xmin": 60,
+      "ymax": 299,
+      "xmax": 938
+     },
+     "snippet": "07/30/2026 PR26073083290 CASH DEPOSIT KAMUNING BRANCH 12,179.35 89,454.19"
+    }
+   },
+   {
+    "row_id": "T0010",
+    "date": "2026-07-30",
+    "description": "PURCHASE - COCA-COLA BEVERAGES PH",
+    "counterparty": "COCA-COLA BEVERAGES PH",
+    "debit": 19679.43,
+    "credit": 0.0,
+    "balance_after": 69774.76,
+    "source": {
+     "doc_id": "D01",
+     "page": 3,
+     "bbox": {
+      "ymin": 304,
+      "xmin": 60,
+      "ymax": 317,
+      "xmax": 938
+     },
+     "snippet": "07/30/2026 PR26073009043 PURCHASE - COCA-COLA BEVERAGES PH 19,679.43 69,774.76"
+    }
+   },
+   {
+    "row_id": "T0011",
+    "date": "2026-08-03",
+    "description": "GCASH QR SETTLEMENT",
+    "counterparty": "GCASH",
+    "debit": 0.0,
+    "credit": 6493.65,
+    "balance_after": 76268.41,
+    "source": {
+     "doc_id": "D01",
+     "page": 3,
+     "bbox": {
+      "ymin": 322,
+      "xmin": 60,
+      "ymax": 335,
+      "xmax": 938
+     },
+     "snippet": "08/03/2026 PR26080343847 GCASH QR SETTLEMENT 6,493.65 76,268.41"
+    }
+   },
+   {
+    "row_id": "T0012",
+    "date": "2026-08-03",
+    "description": "RENT PAYMENT - STALL 14 KAMUNING",
+    "counterparty": null,
+    "debit": 6500.0,
+    "credit": 0.0,
+    "balance_after": 69768.41,
+    "source": {
+     "doc_id": "D01",
+     "page": 3,
+     "bbox": {
+      "ymin": 341,
+      "xmin": 60,
+      "ymax": 354,
+      "xmax": 938
+     },
+     "snippet": "08/03/2026 PR26080391555 RENT PAYMENT - STALL 14 KAMUNING 6,500.00 69,768.41"
+    }
+   },
+   {
+    "row_id": "T0013",
+    "date": "2026-08-03",
+    "description": "PURCHASE - SAN ROQUE TRADING",
+    "counterparty": "SAN ROQUE TRADING",
+    "debit": 5060.0,
+    "credit": 0.0,
+    "balance_after": 64708.41,
+    "source": {
+     "doc_id": "D01",
+     "page": 3,
+     "bbox": {
+      "ymin": 359,
+      "xmin": 60,
+      "ymax": 372,
+      "xmax": 938
+     },
+     "snippet": "08/03/2026 PR26080314292 PURCHASE - SAN ROQUE TRADING 5,060.00 64,708.41"
+    }
+   },
+   {
+    "row_id": "T0014",
+    "date": "2026-08-04",
+    "description": "CASH DEPOSIT KAMUNING BRANCH",
+    "counterparty": null,
+    "debit": 0.0,
+    "credit": 12666.89,
+    "balance_after": 77375.3,
+    "source": {
+     "doc_id": "D01",
+     "page": 3,
+     "bbox": {
+      "ymin": 377,
+      "xmin": 60,
+      "ymax": 390,
+      "xmax": 938
+     },
+     "snippet": "08/04/2026 PR26080494076 CASH DEPOSIT KAMUNING BRANCH 12,666.89 77,375.30"
+    }
+   },
+   {
+    "row_id": "T0015",
+    "date": "2026-08-04",
+    "description": "PURCHASE - PUREGOLD PRICE CLUB WHOLESALE",
+    "counterparty": "PUREGOLD PRICE CLUB WHOLESALE",
+    "debit": 17806.44,
+    "credit": 0.0,
+    "balance_after": 59568.86,
+    "source": {
+     "doc_id": "D01",
+     "page": 3,
+     "bbox": {
+      "ymin": 396,
+      "xmin": 60,
+      "ymax": 409,
+      "xmax": 938
+     },
+     "snippet": "08/04/2026 PR26080423207 PURCHASE - PUREGOLD PRICE CLUB WHOLESALE 17,806.44 59,568.86"
+    }
+   },
+   {
+    "row_id": "T0016",
+    "date": "2026-08-06",
+    "description": "GCASH QR SETTLEMENT",
+    "counterparty": "GCASH",
+    "debit": 0.0,
+    "credit": 8645.87,
+    "balance_after": 68214.73,
+    "source": {
+     "doc_id": "D01",
+     "page": 3,
+     "bbox": {
+      "ymin": 414,
+      "xmin": 60,
+      "ymax": 427,
+      "xmax": 938
+     },
+     "snippet": "08/06/2026 PR26080677560 GCASH QR SETTLEMENT 8,645.87 68,214.73"
+    }
+   },
+   {
+    "row_id": "T0017",
+    "date": "2026-08-07",
+    "description": "BPI LOAN AMORTIZATION 0098-1422",
+    "counterparty": "BPI",
+    "debit": 10800.0,
+    "credit": 0.0,
+    "balance_after": 57414.73,
+    "source": {
+     "doc_id": "D01",
+     "page": 3,
+     "bbox": {
+      "ymin": 433,
+      "xmin": 60,
+      "ymax": 446,
+      "xmax": 938
+     },
+     "snippet": "08/07/2026 PR26080799458 BPI LOAN AMORTIZATION 0098-1422 10,800.00 57,414.73"
+    }
+   },
+   {
+    "row_id": "T0018",
+    "date": "2026-08-10",
+    "description": "CASH DEPOSIT KAMUNING BRANCH",
+    "counterparty": null,
+    "debit": 0.0,
+    "credit": 20030.37,
+    "balance_after": 77445.1,
+    "source": {
+     "doc_id": "D01",
+     "page": 3,
+     "bbox": {
+      "ymin": 451,
+      "xmin": 60,
+      "ymax": 464,
+      "xmax": 938
+     },
+     "snippet": "08/10/2026 PR26081095989 CASH DEPOSIT KAMUNING BRANCH 20,030.37 77,445.10"
+    }
+   },
+   {
+    "row_id": "T0019",
+    "date": "2026-08-10",
+    "description": "BILLS PAYMENT PLDT HOME FIBR",
+    "counterparty": "PLDT HOME FIBR",
+    "debit": 1699.0,
+    "credit": 0.0,
+    "balance_after": 75746.1,
+    "source": {
+     "doc_id": "D01",
+     "page": 3,
+     "bbox": {
+      "ymin": 470,
+      "xmin": 60,
+      "ymax": 483,
+      "xmax": 938
+     },
+     "snippet": "08/10/2026 PR26081019724 BILLS PAYMENT PLDT HOME FIBR 1,699.00 75,746.10"
+    }
+   },
+   {
+    "row_id": "T0020",
+    "date": "2026-08-11",
+    "description": "CASH DEPOSIT KAMUNING BRANCH",
+    "counterparty": null,
+    "debit": 0.0,
+    "credit": 16401.81,
+    "balance_after": 92147.91,
+    "source": {
+     "doc_id": "D01",
+     "page": 3,
+     "bbox": {
+      "ymin": 488,
+      "xmin": 60,
+      "ymax": 501,
+      "xmax": 938
+     },
+     "snippet": "08/11/2026 PR26081163125 CASH DEPOSIT KAMUNING BRANCH 16,401.81 92,147.91"
+    }
+   },
+   {
+    "row_id": "T0021",
+    "date": "2026-08-11",
+    "description": "GCASH QR SETTLEMENT",
+    "counterparty": "GCASH",
+    "debit": 0.0,
+    "credit": 9846.72,
+    "balance_after": 101994.63,
+    "source": {
+     "doc_id": "D01",
+     "page": 3,
+     "bbox": {
+      "ymin": 506,
+      "xmin": 60,
+      "ymax": 520,
+      "xmax": 938
+     },
+     "snippet": "08/11/2026 PR26081157435 GCASH QR SETTLEMENT 9,846.72 101,994.63"
+    }
+   },
+   {
+    "row_id": "T0022",
+    "date": "2026-08-11",
+    "description": "PURCHASE - SUPPLIER SAN ROQUE TRADING",
+    "counterparty": "SAN ROQUE TRADING",
+    "debit": 24403.5,
+    "credit": 0.0,
+    "balance_after": 77591.13,
+    "source": {
+     "doc_id": "D01",
+     "page": 3,
+     "bbox": {
+      "ymin": 525,
+      "xmin": 60,
+      "ymax": 538,
+      "xmax": 938
+     },
+     "snippet": "08/11/2026 PR26081100453 PURCHASE - SUPPLIER SAN ROQUE TRADING 24,403.50 77,591.13"
+    }
+   },
+   {
+    "row_id": "T0023",
+    "date": "2026-08-12",
+    "description": "GCASH QR SETTLEMENT",
+    "counterparty": "GCASH",
+    "debit": 0.0,
+    "credit": 5802.14,
+    "balance_after": 83393.27,
+    "source": {
+     "doc_id": "D01",
+     "page": 3,
+     "bbox": {
+      "ymin": 543,
+      "xmin": 60,
+      "ymax": 556,
+      "xmax": 938
+     },
+     "snippet": "08/12/2026 PR26081229315 GCASH QR SETTLEMENT 5,802.14 83,393.27"
+    }
+   },
+   {
+    "row_id": "T0024",
+    "date": "2026-08-12",
+    "description": "PURCHASE - COCA-COLA BEVERAGES PH",
+    "counterparty": "COCA-COLA BEVERAGES PH",
+    "debit": 24561.42,
+    "credit": 0.0,
+    "balance_after": 58831.85,
+    "source": {
+     "doc_id": "D01",
+     "page": 3,
+     "bbox": {
+      "ymin": 562,
+      "xmin": 60,
+      "ymax": 575,
+      "xmax": 938
+     },
+     "snippet": "08/12/2026 PR26081271965 PURCHASE - COCA-COLA BEVERAGES PH 24,561.42 58,831.85"
+    }
+   },
+   {
+    "row_id": "T0025",
+    "date": "2026-08-14",
+    "description": "GCASH QR SETTLEMENT",
+    "counterparty": "GCASH",
+    "debit": 0.0,
+    "credit": 9882.63,
+    "balance_after": 68714.48,
+    "source": {
+     "doc_id": "D01",
+     "page": 3,
+     "bbox": {
+      "ymin": 580,
+      "xmin": 60,
+      "ymax": 593,
+      "xmax": 938
+     },
+     "snippet": "08/14/2026 PR26081480532 GCASH QR SETTLEMENT 9,882.63 68,714.48"
+    }
+   },
+   {
+    "row_id": "T0026",
+    "date": "2026-08-17",
+    "description": "INSTAPAY SALARY - JOY DELA CRUZ",
+    "counterparty": "JOY DELA CRUZ",
+    "debit": 9500.0,
+    "credit": 0.0,
+    "balance_after": 59214.48,
+    "source": {
+     "doc_id": "D01",
+     "page": 3,
+     "bbox": {
+      "ymin": 599,
+      "xmin": 60,
+      "ymax": 612,
+      "xmax": 938
+     },
+     "snippet": "08/17/2026 PR26081755561 INSTAPAY SALARY - JOY DELA CRUZ 9,500.00 59,214.48"
+    }
+   },
+   {
+    "row_id": "T0027",
+    "date": "2026-08-18",
+    "description": "CASH DEPOSIT KAMUNING BRANCH",
+    "counterparty": null,
+    "debit": 0.0,
+    "credit": 16974.11,
+    "balance_after": 76188.59,
+    "source": {
+     "doc_id": "D01",
+     "page": 3,
+     "bbox": {
+      "ymin": 617,
+      "xmin": 60,
+      "ymax": 630,
+      "xmax": 938
+     },
+     "snippet": "08/18/2026 PR26081879238 CASH DEPOSIT KAMUNING BRANCH 16,974.11 76,188.59"
+    }
+   },
+   {
+    "row_id": "T0028",
+    "date": "2026-08-19",
+    "description": "GCASH QR SETTLEMENT",
+    "counterparty": "GCASH",
+    "debit": 0.0,
+    "credit": 9144.12,
+    "balance_after": 85332.71,
+    "source": {
+     "doc_id": "D01",
+     "page": 3,
+     "bbox": {
+      "ymin": 636,
+      "xmin": 60,
+      "ymax": 649,
+      "xmax": 938
+     },
+     "snippet": "08/19/2026 PR26081942385 GCASH QR SETTLEMENT 9,144.12 85,332.71"
+    }
+   },
+   {
+    "row_id": "T0029",
+    "date": "2026-08-19",
+    "description": "PURCHASE - PUREGOLD PRICE CLUB WHOLESALE",
+    "counterparty": "PUREGOLD PRICE CLUB WHOLESALE",
+    "debit": 15921.92,
+    "credit": 0.0,
+    "balance_after": 69410.79,
+    "source": {
+     "doc_id": "D01",
+     "page": 3,
+     "bbox": {
+      "ymin": 654,
+      "xmin": 60,
+      "ymax": 667,
+      "xmax": 938
+     },
+     "snippet": "08/19/2026 PR26081999561 PURCHASE - PUREGOLD PRICE CLUB WHOLESALE 15,921.92 69,410.79"
+    }
+   },
+   {
+    "row_id": "T0030",
+    "date": "2026-08-21",
+    "description": "CASH DEPOSIT KAMUNING BRANCH",
+    "counterparty": null,
+    "debit": 0.0,
+    "credit": 12917.16,
+    "balance_after": 82327.95,
+    "source": {
+     "doc_id": "D01",
+     "page": 3,
+     "bbox": {
+      "ymin": 673,
+      "xmin": 60,
+      "ymax": 686,
+      "xmax": 938
+     },
+     "snippet": "08/21/2026 PR26082172736 CASH DEPOSIT KAMUNING BRANCH 12,917.16 82,327.95"
+    }
+   },
+   {
+    "row_id": "T0031",
+    "date": "2026-08-24",
+    "description": "GCASH QR SETTLEMENT",
+    "counterparty": "GCASH",
+    "debit": 0.0,
+    "credit": 8124.6,
+    "balance_after": 90452.55,
+    "source": {
+     "doc_id": "D01",
+     "page": 3,
+     "bbox": {
+      "ymin": 691,
+      "xmin": 60,
+      "ymax": 704,
+      "xmax": 938
+     },
+     "snippet": "08/24/2026 PR26082444388 GCASH QR SETTLEMENT 8,124.60 90,452.55"
+    }
+   },
+   {
+    "row_id": "T0032",
+    "date": "2026-08-24",
+    "description": "BILLS PAYMENT MAYNILAD",
+    "counterparty": "MAYNILAD",
+    "debit": 823.96,
+    "credit": 0.0,
+    "balance_after": 89628.59,
+    "source": {
+     "doc_id": "D01",
+     "page": 3,
+     "bbox": {
+      "ymin": 709,
+      "xmin": 60,
+      "ymax": 722,
+      "xmax": 938
+     },
+     "snippet": "08/24/2026 PR26082458141 BILLS PAYMENT MAYNILAD 823.96 89,628.59"
+    }
+   },
+   {
+    "row_id": "T0033",
+    "date": "2026-08-24",
+    "description": "BILLS PAYMENT MERALCO",
+    "counterparty": "MERALCO",
+    "debit": 3945.77,
+    "credit": 0.0,
+    "balance_after": 85682.82,
+    "source": {
+     "doc_id": "D01",
+     "page": 3,
+     "bbox": {
+      "ymin": 728,
+      "xmin": 60,
+      "ymax": 741,
+      "xmax": 938
+     },
+     "snippet": "08/24/2026 PR26082491738 BILLS PAYMENT MERALCO 3,945.77 85,682.82"
+    }
+   },
+   {
+    "row_id": "T0034",
+    "date": "2026-08-24",
+    "description": "PURCHASE - SUPPLIER SAN ROQUE TRADING",
+    "counterparty": "SAN ROQUE TRADING",
+    "debit": 14288.71,
+    "credit": 0.0,
+    "balance_after": 71394.11,
+    "source": {
+     "doc_id": "D01",
+     "page": 3,
+     "bbox": {
+      "ymin": 746,
+      "xmin": 60,
+      "ymax": 759,
+      "xmax": 938
+     },
+     "snippet": "08/24/2026 PR26082466794 PURCHASE - SUPPLIER SAN ROQUE TRADING 14,288.71 71,394.11"
+    }
+   },
+   {
+    "row_id": "T0035",
+    "date": "2026-08-26",
+    "description": "GCASH QR SETTLEMENT",
+    "counterparty": "GCASH",
+    "debit": 0.0,
+    "credit": 10292.38,
+    "balance_after": 81686.49,
+    "source": {
+     "doc_id": "D01",
+     "page": 3,
+     "bbox": {
+      "ymin": 765,
+      "xmin": 60,
+      "ymax": 778,
+      "xmax": 938
+     },
+     "snippet": "08/26/2026 PR26082670214 GCASH QR SETTLEMENT 10,292.38 81,686.49"
+    }
+   },
+   {
+    "row_id": "T0036",
+    "date": "2026-08-28",
+    "description": "GCASH QR SETTLEMENT",
+    "counterparty": "GCASH",
+    "debit": 0.0,
+    "credit": 9621.55,
+    "balance_after": 91308.04,
+    "source": {
+     "doc_id": "D01",
+     "page": 3,
+     "bbox": {
+      "ymin": 783,
+      "xmin": 60,
+      "ymax": 796,
+      "xmax": 938
+     },
+     "snippet": "08/28/2026 PR26082877660 GCASH QR SETTLEMENT 9,621.55 91,308.04"
+    }
+   },
+   {
+    "row_id": "T0037",
+    "date": "2026-08-31",
+    "description": "CASH DEPOSIT KAMUNING BRANCH",
+    "counterparty": null,
+    "debit": 0.0,
+    "credit": 20092.13,
+    "balance_after": 111400.17,
+    "source": {
+     "doc_id": "D01",
+     "page": 3,
+     "bbox": {
+      "ymin": 801,
+      "xmin": 60,
+      "ymax": 814,
+      "xmax": 938
+     },
+     "snippet": "08/31/2026 PR26083111963 CASH DEPOSIT KAMUNING BRANCH 20,092.13 111,400.17"
+    }
+   },
+   {
+    "row_id": "T0038",
+    "date": "2026-08-31",
+    "description": "PURCHASE - COCA-COLA BEVERAGES PH",
+    "counterparty": "COCA-COLA BEVERAGES PH",
+    "debit": 21811.73,
+    "credit": 0.0,
+    "balance_after": 89588.44,
+    "source": {
+     "doc_id": "D01",
+     "page": 3,
+     "bbox": {
+      "ymin": 820,
+      "xmin": 60,
+      "ymax": 833,
+      "xmax": 938
+     },
+     "snippet": "08/31/2026 PR26083165491 PURCHASE - COCA-COLA BEVERAGES PH 21,811.73 89,588.44"
+    }
+   },
+   {
+    "row_id": "T0039",
+    "date": "2026-09-01",
+    "description": "RENT PAYMENT - STALL 14 KAMUNING",
+    "counterparty": null,
+    "debit": 6500.0,
+    "credit": 0.0,
+    "balance_after": 83088.44,
+    "source": {
+     "doc_id": "D01",
+     "page": 3,
+     "bbox": {
+      "ymin": 838,
+      "xmin": 60,
+      "ymax": 851,
+      "xmax": 938
+     },
+     "snippet": "09/01/2026 PR26090126937 RENT PAYMENT - STALL 14 KAMUNING 6,500.00 83,088.44"
+    }
+   },
+   {
+    "row_id": "T0040",
+    "date": "2026-09-01",
+    "description": "PURCHASE - PUREGOLD PRICE CLUB WHOLESALE",
+    "counterparty": "PUREGOLD PRICE CLUB WHOLESALE",
+    "debit": 19724.48,
+    "credit": 0.0,
+    "balance_after": 63363.96,
+    "source": {
+     "doc_id": "D01",
+     "page": 3,
+     "bbox": {
+      "ymin": 857,
+      "xmin": 60,
+      "ymax": 870,
+      "xmax": 938
+     },
+     "snippet": "09/01/2026 PR26090129818 PURCHASE - PUREGOLD PRICE CLUB WHOLESALE 19,724.48 63,363.96"
+    }
+   },
+   {
+    "row_id": "T0041",
+    "date": "2026-09-02",
+    "description": "GCASH QR SETTLEMENT",
+    "counterparty": "GCASH",
+    "debit": 0.0,
+    "credit": 6656.61,
+    "balance_after": 70020.57,
+    "source": {
+     "doc_id": "D01",
+     "page": 3,
+     "bbox": {
+      "ymin": 875,
+      "xmin": 60,
+      "ymax": 888,
+      "xmax": 938
+     },
+     "snippet": "09/02/2026 PR26090245298 GCASH QR SETTLEMENT 6,656.61 70,020.57"
+    }
+   },
+   {
+    "row_id": "T0042",
+    "date": "2026-09-03",
+    "description": "CASH DEPOSIT KAMUNING BRANCH",
+    "counterparty": null,
+    "debit": 0.0,
+    "credit": 14817.27,
+    "balance_after": 84837.84,
+    "source": {
+     "doc_id": "D01",
+     "page": 3,
+     "bbox": {
+      "ymin": 894,
+      "xmin": 60,
+      "ymax": 907,
+      "xmax": 938
+     },
+     "snippet": "09/03/2026 PR26090333676 CASH DEPOSIT KAMUNING BRANCH 14,817.27 84,837.84"
+    }
+   }
+  ]
+ },
+ "state": {
+  "output": {
+   "bank_name": "Pasig River Savings Bank (synthetic)",
+   "account_holder": "ELENA BAUTISTA",
+   "account_number_masked": "0118-****-*-3054",
+   "currency": "PHP",
+   "transactions": [
+    {
+     "row_id": "T0001",
+     "date": "2026-07-22",
+     "description": "GCASH QR SETTLEMENT",
+     "counterparty": "GCASH",
+     "debit": 0.0,
+     "credit": 8845.97,
+     "balance_after": 90619.87,
+     "source": {
+      "doc_id": "D01",
+      "page": 3,
+      "bbox": {
+       "ymin": 138,
+       "xmin": 60,
+       "ymax": 151,
+       "xmax": 938
+      },
+      "snippet": "07/22/2026 PR26072294787 GCASH QR SETTLEMENT 8,845.97 90,619.87"
+     }
+    },
+    {
+     "row_id": "T0002",
+     "date": "2026-07-22",
+     "description": "BILLS PAYMENT MAYNILAD",
+     "counterparty": "MAYNILAD",
+     "debit": 828.8,
+     "credit": 0.0,
+     "balance_after": 89791.07,
+     "source": {
+      "doc_id": "D01",
+      "page": 3,
+      "bbox": {
+       "ymin": 156,
+       "xmin": 60,
+       "ymax": 170,
+       "xmax": 938
+      },
+      "snippet": "07/22/2026 PR26072260592 BILLS PAYMENT MAYNILAD 828.80 89,791.07"
+     }
+    },
+    {
+     "row_id": "T0003",
+     "date": "2026-07-22",
+     "description": "BILLS PAYMENT MERALCO",
+     "counterparty": "MERALCO",
+     "debit": 3899.88,
+     "credit": 0.0,
+     "balance_after": 85891.19,
+     "source": {
+      "doc_id": "D01",
+      "page": 3,
+      "bbox": {
+       "ymin": 175,
+       "xmin": 60,
+       "ymax": 188,
+       "xmax": 938
+      },
+      "snippet": "07/22/2026 PR26072235149 BILLS PAYMENT MERALCO 3,899.88 85,891.19"
+     }
+    },
+    {
+     "row_id": "T0004",
+     "date": "2026-07-24",
+     "description": "CASH DEPOSIT KAMUNING BRANCH",
+     "debit": 0.0,
+     "credit": 20245.6,
+     "balance_after": 106136.79,
+     "source": {
+      "doc_id": "D01",
+      "page": 3,
+      "bbox": {
+       "ymin": 193,
+       "xmin": 60,
+       "ymax": 206,
+       "xmax": 938
+      },
+      "snippet": "07/24/2026 PR26072403964 CASH DEPOSIT KAMUNING BRANCH 20,245.60 106,136.79"
+     }
+    },
+    {
+     "row_id": "T0005",
+     "date": "2026-07-24",
+     "description": "BIR 2551Q PERCENTAGE TAX",
+     "counterparty": "BIR",
+     "debit": 15890.42,
+     "credit": 0.0,
+     "balance_after": 90246.37,
+     "source": {
+      "doc_id": "D01",
+      "page": 3,
+      "bbox": {
+       "ymin": 211,
+       "xmin": 60,
+       "ymax": 224,
+       "xmax": 938
+      },
+      "snippet": "07/24/2026 PR26072403344 BIR 2551Q PERCENTAGE TAX 15,890.42 90,246.37"
+     }
+    },
+    {
+     "row_id": "T0006",
+     "date": "2026-07-27",
+     "description": "GCASH QR SETTLEMENT",
+     "counterparty": "GCASH",
+     "debit": 0.0,
+     "credit": 6893.58,
+     "balance_after": 97139.95,
+     "source": {
+      "doc_id": "D01",
+      "page": 3,
+      "bbox": {
+       "ymin": 230,
+       "xmin": 60,
+       "ymax": 243,
+       "xmax": 938
+      },
+      "snippet": "07/27/2026 PR26072714947 GCASH QR SETTLEMENT 6,893.58 97,139.95"
+     }
+    },
+    {
+     "row_id": "T0007",
+     "date": "2026-07-27",
+     "description": "PURCHASE - SUPPLIER SAN ROQUE TRADING",
+     "counterparty": "SAN ROQUE TRADING",
+     "debit": 28387.4,
+     "credit": 0.0,
+     "balance_after": 68752.55,
+     "source": {
+      "doc_id": "D01",
+      "page": 3,
+      "bbox": {
+       "ymin": 249,
+       "xmin": 60,
+       "ymax": 262,
+       "xmax": 938
+      },
+      "snippet": "07/27/2026 PR26072757698 PURCHASE - SUPPLIER SAN ROQUE TRADING 28,387.40 68,752.55"
+     }
+    },
+    {
+     "row_id": "T0008",
+     "date": "2026-07-29",
+     "description": "GCASH QR SETTLEMENT",
+     "counterparty": "GCASH",
+     "debit": 0.0,
+     "credit": 8522.29,
+     "balance_after": 77274.84,
+     "source": {
+      "doc_id": "D01",
+      "page": 3,
+      "bbox": {
+       "ymin": 267,
+       "xmin": 60,
+       "ymax": 280,
+       "xmax": 938
+      },
+      "snippet": "07/29/2026 PR26072969269 GCASH QR SETTLEMENT 8,522.29 77,274.84"
+     }
+    },
+    {
+     "row_id": "T0009",
+     "date": "2026-07-30",
+     "description": "CASH DEPOSIT KAMUNING BRANCH",
+     "debit": 0.0,
+     "credit": 12179.35,
+     "balance_after": 89454.19,
+     "source": {
+      "doc_id": "D01",
+      "page": 3,
+      "bbox": {
+       "ymin": 286,
+       "xmin": 60,
+       "ymax": 299,
+       "xmax": 938
+      },
+      "snippet": "07/30/2026 PR26073083290 CASH DEPOSIT KAMUNING BRANCH 12,179.35 89,454.19"
+     }
+    },
+    {
+     "row_id": "T0010",
+     "date": "2026-07-30",
+     "description": "PURCHASE - COCA-COLA BEVERAGES PH",
+     "counterparty": "COCA-COLA BEVERAGES PH",
+     "debit": 19679.43,
+     "credit": 0.0,
+     "balance_after": 69774.76,
+     "source": {
+      "doc_id": "D01",
+      "page": 3,
+      "bbox": {
+       "ymin": 304,
+       "xmin": 60,
+       "ymax": 317,
+       "xmax": 938
+      },
+      "snippet": "07/30/2026 PR26073009043 PURCHASE - COCA-COLA BEVERAGES PH 19,679.43 69,774.76"
+     }
+    },
+    {
+     "row_id": "T0011",
+     "date": "2026-08-03",
+     "description": "GCASH QR SETTLEMENT",
+     "counterparty": "GCASH",
+     "debit": 0.0,
+     "credit": 6493.65,
+     "balance_after": 76268.41,
+     "source": {
+      "doc_id": "D01",
+      "page": 3,
+      "bbox": {
+       "ymin": 322,
+       "xmin": 60,
+       "ymax": 335,
+       "xmax": 938
+      },
+      "snippet": "08/03/2026 PR26080343847 GCASH QR SETTLEMENT 6,493.65 76,268.41"
+     }
+    },
+    {
+     "row_id": "T0012",
+     "date": "2026-08-03",
+     "description": "RENT PAYMENT - STALL 14 KAMUNING",
+     "debit": 6500.0,
+     "credit": 0.0,
+     "balance_after": 69768.41,
+     "source": {
+      "doc_id": "D01",
+      "page": 3,
+      "bbox": {
+       "ymin": 341,
+       "xmin": 60,
+       "ymax": 354,
+       "xmax": 938
+      },
+      "snippet": "08/03/2026 PR26080391555 RENT PAYMENT - STALL 14 KAMUNING 6,500.00 69,768.41"
+     }
+    },
+    {
+     "row_id": "T0013",
+     "date": "2026-08-03",
+     "description": "PURCHASE - SAN ROQUE TRADING",
+     "counterparty": "SAN ROQUE TRADING",
+     "debit": 5060.0,
+     "credit": 0.0,
+     "balance_after": 64708.41,
+     "source": {
+      "doc_id": "D01",
+      "page": 3,
+      "bbox": {
+       "ymin": 359,
+       "xmin": 60,
+       "ymax": 372,
+       "xmax": 938
+      },
+      "snippet": "08/03/2026 PR26080314292 PURCHASE - SAN ROQUE TRADING 5,060.00 64,708.41"
+     }
+    },
+    {
+     "row_id": "T0014",
+     "date": "2026-08-04",
+     "description": "CASH DEPOSIT KAMUNING BRANCH",
+     "debit": 0.0,
+     "credit": 12666.89,
+     "balance_after": 77375.3,
+     "source": {
+      "doc_id": "D01",
+      "page": 3,
+      "bbox": {
+       "ymin": 377,
+       "xmin": 60,
+       "ymax": 390,
+       "xmax": 938
+      },
+      "snippet": "08/04/2026 PR26080494076 CASH DEPOSIT KAMUNING BRANCH 12,666.89 77,375.30"
+     }
+    },
+    {
+     "row_id": "T0015",
+     "date": "2026-08-04",
+     "description": "PURCHASE - PUREGOLD PRICE CLUB WHOLESALE",
+     "counterparty": "PUREGOLD PRICE CLUB WHOLESALE",
+     "debit": 17806.44,
+     "credit": 0.0,
+     "balance_after": 59568.86,
+     "source": {
+      "doc_id": "D01",
+      "page": 3,
+      "bbox": {
+       "ymin": 396,
+       "xmin": 60,
+       "ymax": 409,
+       "xmax": 938
+      },
+      "snippet": "08/04/2026 PR26080423207 PURCHASE - PUREGOLD PRICE CLUB WHOLESALE 17,806.44 59,568.86"
+     }
+    },
+    {
+     "row_id": "T0016",
+     "date": "2026-08-06",
+     "description": "GCASH QR SETTLEMENT",
+     "counterparty": "GCASH",
+     "debit": 0.0,
+     "credit": 8645.87,
+     "balance_after": 68214.73,
+     "source": {
+      "doc_id": "D01",
+      "page": 3,
+      "bbox": {
+       "ymin": 414,
+       "xmin": 60,
+       "ymax": 427,
+       "xmax": 938
+      },
+      "snippet": "08/06/2026 PR26080677560 GCASH QR SETTLEMENT 8,645.87 68,214.73"
+     }
+    },
+    {
+     "row_id": "T0017",
+     "date": "2026-08-07",
+     "description": "BPI LOAN AMORTIZATION 0098-1422",
+     "counterparty": "BPI",
+     "debit": 10800.0,
+     "credit": 0.0,
+     "balance_after": 57414.73,
+     "source": {
+      "doc_id": "D01",
+      "page": 3,
+      "bbox": {
+       "ymin": 433,
+       "xmin": 60,
+       "ymax": 446,
+       "xmax": 938
+      },
+      "snippet": "08/07/2026 PR26080799458 BPI LOAN AMORTIZATION 0098-1422 10,800.00 57,414.73"
+     }
+    },
+    {
+     "row_id": "T0018",
+     "date": "2026-08-10",
+     "description": "CASH DEPOSIT KAMUNING BRANCH",
+     "debit": 0.0,
+     "credit": 20030.37,
+     "balance_after": 77445.1,
+     "source": {
+      "doc_id": "D01",
+      "page": 3,
+      "bbox": {
+       "ymin": 451,
+       "xmin": 60,
+       "ymax": 464,
+       "xmax": 938
+      },
+      "snippet": "08/10/2026 PR26081095989 CASH DEPOSIT KAMUNING BRANCH 20,030.37 77,445.10"
+     }
+    },
+    {
+     "row_id": "T0019",
+     "date": "2026-08-10",
+     "description": "BILLS PAYMENT PLDT HOME FIBR",
+     "counterparty": "PLDT HOME FIBR",
+     "debit": 1699.0,
+     "credit": 0.0,
+     "balance_after": 75746.1,
+     "source": {
+      "doc_id": "D01",
+      "page": 3,
+      "bbox": {
+       "ymin": 470,
+       "xmin": 60,
+       "ymax": 483,
+       "xmax": 938
+      },
+      "snippet": "08/10/2026 PR26081019724 BILLS PAYMENT PLDT HOME FIBR 1,699.00 75,746.10"
+     }
+    },
+    {
+     "row_id": "T0020",
+     "date": "2026-08-11",
+     "description": "CASH DEPOSIT KAMUNING BRANCH",
+     "debit": 0.0,
+     "credit": 16401.81,
+     "balance_after": 92147.91,
+     "source": {
+      "doc_id": "D01",
+      "page": 3,
+      "bbox": {
+       "ymin": 488,
+       "xmin": 60,
+       "ymax": 501,
+       "xmax": 938
+      },
+      "snippet": "08/11/2026 PR26081163125 CASH DEPOSIT KAMUNING BRANCH 16,401.81 92,147.91"
+     }
+    },
+    {
+     "row_id": "T0021",
+     "date": "2026-08-11",
+     "description": "GCASH QR SETTLEMENT",
+     "counterparty": "GCASH",
+     "debit": 0.0,
+     "credit": 9846.72,
+     "balance_after": 101994.63,
+     "source": {
+      "doc_id": "D01",
+      "page": 3,
+      "bbox": {
+       "ymin": 506,
+       "xmin": 60,
+       "ymax": 520,
+       "xmax": 938
+      },
+      "snippet": "08/11/2026 PR26081157435 GCASH QR SETTLEMENT 9,846.72 101,994.63"
+     }
+    },
+    {
+     "row_id": "T0022",
+     "date": "2026-08-11",
+     "description": "PURCHASE - SUPPLIER SAN ROQUE TRADING",
+     "counterparty": "SAN ROQUE TRADING",
+     "debit": 24403.5,
+     "credit": 0.0,
+     "balance_after": 77591.13,
+     "source": {
+      "doc_id": "D01",
+      "page": 3,
+      "bbox": {
+       "ymin": 525,
+       "xmin": 60,
+       "ymax": 538,
+       "xmax": 938
+      },
+      "snippet": "08/11/2026 PR26081100453 PURCHASE - SUPPLIER SAN ROQUE TRADING 24,403.50 77,591.13"
+     }
+    },
+    {
+     "row_id": "T0023",
+     "date": "2026-08-12",
+     "description": "GCASH QR SETTLEMENT",
+     "counterparty": "GCASH",
+     "debit": 0.0,
+     "credit": 5802.14,
+     "balance_after": 83393.27,
+     "source": {
+      "doc_id": "D01",
+      "page": 3,
+      "bbox": {
+       "ymin": 543,
+       "xmin": 60,
+       "ymax": 556,
+       "xmax": 938
+      },
+      "snippet": "08/12/2026 PR26081229315 GCASH QR SETTLEMENT 5,802.14 83,393.27"
+     }
+    },
+    {
+     "row_id": "T0024",
+     "date": "2026-08-12",
+     "description": "PURCHASE - COCA-COLA BEVERAGES PH",
+     "counterparty": "COCA-COLA BEVERAGES PH",
+     "debit": 24561.42,
+     "credit": 0.0,
+     "balance_after": 58831.85,
+     "source": {
+      "doc_id": "D01",
+      "page": 3,
+      "bbox": {
+       "ymin": 562,
+       "xmin": 60,
+       "ymax": 575,
+       "xmax": 938
+      },
+      "snippet": "08/12/2026 PR26081271965 PURCHASE - COCA-COLA BEVERAGES PH 24,561.42 58,831.85"
+     }
+    },
+    {
+     "row_id": "T0025",
+     "date": "2026-08-14",
+     "description": "GCASH QR SETTLEMENT",
+     "counterparty": "GCASH",
+     "debit": 0.0,
+     "credit": 9882.63,
+     "balance_after": 68714.48,
+     "source": {
+      "doc_id": "D01",
+      "page": 3,
+      "bbox": {
+       "ymin": 580,
+       "xmin": 60,
+       "ymax": 593,
+       "xmax": 938
+      },
+      "snippet": "08/14/2026 PR26081480532 GCASH QR SETTLEMENT 9,882.63 68,714.48"
+     }
+    },
+    {
+     "row_id": "T0026",
+     "date": "2026-08-17",
+     "description": "INSTAPAY SALARY - JOY DELA CRUZ",
+     "counterparty": "JOY DELA CRUZ",
+     "debit": 9500.0,
+     "credit": 0.0,
+     "balance_after": 59214.48,
+     "source": {
+      "doc_id": "D01",
+      "page": 3,
+      "bbox": {
+       "ymin": 599,
+       "xmin": 60,
+       "ymax": 612,
+       "xmax": 938
+      },
+      "snippet": "08/17/2026 PR26081755561 INSTAPAY SALARY - JOY DELA CRUZ 9,500.00 59,214.48"
+     }
+    },
+    {
+     "row_id": "T0027",
+     "date": "2026-08-18",
+     "description": "CASH DEPOSIT KAMUNING BRANCH",
+     "debit": 0.0,
+     "credit": 16974.11,
+     "balance_after": 76188.59,
+     "source": {
+      "doc_id": "D01",
+      "page": 3,
+      "bbox": {
+       "ymin": 617,
+       "xmin": 60,
+       "ymax": 630,
+       "xmax": 938
+      },
+      "snippet": "08/18/2026 PR26081879238 CASH DEPOSIT KAMUNING BRANCH 16,974.11 76,188.59"
+     }
+    },
+    {
+     "row_id": "T0028",
+     "date": "2026-08-19",
+     "description": "GCASH QR SETTLEMENT",
+     "counterparty": "GCASH",
+     "debit": 0.0,
+     "credit": 9144.12,
+     "balance_after": 85332.71,
+     "source": {
+      "doc_id": "D01",
+      "page": 3,
+      "bbox": {
+       "ymin": 636,
+       "xmin": 60,
+       "ymax": 649,
+       "xmax": 938
+      },
+      "snippet": "08/19/2026 PR26081942385 GCASH QR SETTLEMENT 9,144.12 85,332.71"
+     }
+    },
+    {
+     "row_id": "T0029",
+     "date": "2026-08-19",
+     "description": "PURCHASE - PUREGOLD PRICE CLUB WHOLESALE",
+     "counterparty": "PUREGOLD PRICE CLUB WHOLESALE",
+     "debit": 15921.92,
+     "credit": 0.0,
+     "balance_after": 69410.79,
+     "source": {
+      "doc_id": "D01",
+      "page": 3,
+      "bbox": {
+       "ymin": 654,
+       "xmin": 60,
+       "ymax": 667,
+       "xmax": 938
+      },
+      "snippet": "08/19/2026 PR26081999561 PURCHASE - PUREGOLD PRICE CLUB WHOLESALE 15,921.92 69,410.79"
+     }
+    },
+    {
+     "row_id": "T0030",
+     "date": "2026-08-21",
+     "description": "CASH DEPOSIT KAMUNING BRANCH",
+     "debit": 0.0,
+     "credit": 12917.16,
+     "balance_after": 82327.95,
+     "source": {
+      "doc_id": "D01",
+      "page": 3,
+      "bbox": {
+       "ymin": 673,
+       "xmin": 60,
+       "ymax": 686,
+       "xmax": 938
+      },
+      "snippet": "08/21/2026 PR26082172736 CASH DEPOSIT KAMUNING BRANCH 12,917.16 82,327.95"
+     }
+    },
+    {
+     "row_id": "T0031",
+     "date": "2026-08-24",
+     "description": "GCASH QR SETTLEMENT",
+     "counterparty": "GCASH",
+     "debit": 0.0,
+     "credit": 8124.6,
+     "balance_after": 90452.55,
+     "source": {
+      "doc_id": "D01",
+      "page": 3,
+      "bbox": {
+       "ymin": 691,
+       "xmin": 60,
+       "ymax": 704,
+       "xmax": 938
+      },
+      "snippet": "08/24/2026 PR26082444388 GCASH QR SETTLEMENT 8,124.60 90,452.55"
+     }
+    },
+    {
+     "row_id": "T0032",
+     "date": "2026-08-24",
+     "description": "BILLS PAYMENT MAYNILAD",
+     "counterparty": "MAYNILAD",
+     "debit": 823.96,
+     "credit": 0.0,
+     "balance_after": 89628.59,
+     "source": {
+      "doc_id": "D01",
+      "page": 3,
+      "bbox": {
+       "ymin": 709,
+       "xmin": 60,
+       "ymax": 722,
+       "xmax": 938
+      },
+      "snippet": "08/24/2026 PR26082458141 BILLS PAYMENT MAYNILAD 823.96 89,628.59"
+     }
+    },
+    {
+     "row_id": "T0033",
+     "date": "2026-08-24",
+     "description": "BILLS PAYMENT MERALCO",
+     "counterparty": "MERALCO",
+     "debit": 3945.77,
+     "credit": 0.0,
+     "balance_after": 85682.82,
+     "source": {
+      "doc_id": "D01",
+      "page": 3,
+      "bbox": {
+       "ymin": 728,
+       "xmin": 60,
+       "ymax": 741,
+       "xmax": 938
+      },
+      "snippet": "08/24/2026 PR26082491738 BILLS PAYMENT MERALCO 3,945.77 85,682.82"
+     }
+    },
+    {
+     "row_id": "T0034",
+     "date": "2026-08-24",
+     "description": "PURCHASE - SUPPLIER SAN ROQUE TRADING",
+     "counterparty": "SAN ROQUE TRADING",
+     "debit": 14288.71,
+     "credit": 0.0,
+     "balance_after": 71394.11,
+     "source": {
+      "doc_id": "D01",
+      "page": 3,
+      "bbox": {
+       "ymin": 746,
+       "xmin": 60,
+       "ymax": 759,
+       "xmax": 938
+      },
+      "snippet": "08/24/2026 PR26082466794 PURCHASE - SUPPLIER SAN ROQUE TRADING 14,288.71 71,394.11"
+     }
+    },
+    {
+     "row_id": "T0035",
+     "date": "2026-08-26",
+     "description": "GCASH QR SETTLEMENT",
+     "counterparty": "GCASH",
+     "debit": 0.0,
+     "credit": 10292.38,
+     "balance_after": 81686.49,
+     "source": {
+      "doc_id": "D01",
+      "page": 3,
+      "bbox": {
+       "ymin": 765,
+       "xmin": 60,
+       "ymax": 778,
+       "xmax": 938
+      },
+      "snippet": "08/26/2026 PR26082670214 GCASH QR SETTLEMENT 10,292.38 81,686.49"
+     }
+    },
+    {
+     "row_id": "T0036",
+     "date": "2026-08-28",
+     "description": "GCASH QR SETTLEMENT",
+     "counterparty": "GCASH",
+     "debit": 0.0,
+     "credit": 9621.55,
+     "balance_after": 91308.04,
+     "source": {
+      "doc_id": "D01",
+      "page": 3,
+      "bbox": {
+       "ymin": 783,
+       "xmin": 60,
+       "ymax": 796,
+       "xmax": 938
+      },
+      "snippet": "08/28/2026 PR26082877660 GCASH QR SETTLEMENT 9,621.55 91,308.04"
+     }
+    },
+    {
+     "row_id": "T0037",
+     "date": "2026-08-31",
+     "description": "CASH DEPOSIT KAMUNING BRANCH",
+     "debit": 0.0,
+     "credit": 20092.13,
+     "balance_after": 111400.17,
+     "source": {
+      "doc_id": "D01",
+      "page": 3,
+      "bbox": {
+       "ymin": 801,
+       "xmin": 60,
+       "ymax": 814,
+       "xmax": 938
+      },
+      "snippet": "08/31/2026 PR26083111963 CASH DEPOSIT KAMUNING BRANCH 20,092.13 111,400.17"
+     }
+    },
+    {
+     "row_id": "T0038",
+     "date": "2026-08-31",
+     "description": "PURCHASE - COCA-COLA BEVERAGES PH",
+     "counterparty": "COCA-COLA BEVERAGES PH",
+     "debit": 21811.73,
+     "credit": 0.0,
+     "balance_after": 89588.44,
+     "source": {
+      "doc_id": "D01",
+      "page": 3,
+      "bbox": {
+       "ymin": 820,
+       "xmin": 60,
+       "ymax": 833,
+       "xmax": 938
+      },
+      "snippet": "08/31/2026 PR26083165491 PURCHASE - COCA-COLA BEVERAGES PH 21,811.73 89,588.44"
+     }
+    },
+    {
+     "row_id": "T0039",
+     "date": "2026-09-01",
+     "description": "RENT PAYMENT - STALL 14 KAMUNING",
+     "debit": 6500.0,
+     "credit": 0.0,
+     "balance_after": 83088.44,
+     "source": {
+      "doc_id": "D01",
+      "page": 3,
+      "bbox": {
+       "ymin": 838,
+       "xmin": 60,
+       "ymax": 851,
+       "xmax": 938
+      },
+      "snippet": "09/01/2026 PR26090126937 RENT PAYMENT - STALL 14 KAMUNING 6,500.00 83,088.44"
+     }
+    },
+    {
+     "row_id": "T0040",
+     "date": "2026-09-01",
+     "description": "PURCHASE - PUREGOLD PRICE CLUB WHOLESALE",
+     "counterparty": "PUREGOLD PRICE CLUB WHOLESALE",
+     "debit": 19724.48,
+     "credit": 0.0,
+     "balance_after": 63363.96,
+     "source": {
+      "doc_id": "D01",
+      "page": 3,
+      "bbox": {
+       "ymin": 857,
+       "xmin": 60,
+       "ymax": 870,
+       "xmax": 938
+      },
+      "snippet": "09/01/2026 PR26090129818 PURCHASE - PUREGOLD PRICE CLUB WHOLESALE 19,724.48 63,363.96"
+     }
+    },
+    {
+     "row_id": "T0041",
+     "date": "2026-09-02",
+     "description": "GCASH QR SETTLEMENT",
+     "counterparty": "GCASH",
+     "debit": 0.0,
+     "credit": 6656.61,
+     "balance_after": 70020.57,
+     "source": {
+      "doc_id": "D01",
+      "page": 3,
+      "bbox": {
+       "ymin": 875,
+       "xmin": 60,
+       "ymax": 888,
+       "xmax": 938
+      },
+      "snippet": "09/02/2026 PR26090245298 GCASH QR SETTLEMENT 6,656.61 70,020.57"
+     }
+    },
+    {
+     "row_id": "T0042",
+     "date": "2026-09-03",
+     "description": "CASH DEPOSIT KAMUNING BRANCH",
+     "debit": 0.0,
+     "credit": 14817.27,
+     "balance_after": 84837.84,
+     "source": {
+      "doc_id": "D01",
+      "page": 3,
+      "bbox": {
+       "ymin": 894,
+       "xmin": 60,
+       "ymax": 907,
+       "xmax": 938
+      },
+      "snippet": "09/03/2026 PR26090333676 CASH DEPOSIT KAMUNING BRANCH 14,817.27 84,837.84"
+     }
+    }
+   ]
+  }
+ },
+ "input_tokens": 2864,
+ "output_tokens": 10044,
+ "thinking_tokens": 0,
+ "model": "gemini-3.8-flash",
+ "prompt_version": "extractor-page-v1.0",
+ "agent": "extractor:bank_statement:page",
+ "cached_at": "2026-12-01T13:24:22+00:00"
+}

@@ -1,0 +1,329 @@
+{
+  "market": "PH",
+  "compiled": "2026-12-01",
+  "purpose": "Calibration magnitudes and formats for a synthetic demo case (Reyes Auto Repair, Quiapo, Manila; Jan-Jun 2026). No real people, businesses or account data.",
+  "items": [
+    {
+      "key": "repair.oil_change.independent.vios",
+      "value": {"min": 1200, "max": 2800},
+      "unit": "PHP per job (oil + filter + labour)",
+      "as_of": "2026-10-10",
+      "source_title": "Toyota Vios PMS Price Philippines (Car Care PH)",
+      "source_url": "https://carcareph.com/guides/car-maintenance/toyota-vios-maintenance-cost-philippines/",
+      "note": "Independent shop. Casa: PHP 2,800-4,500 semi-synthetic, 4,000-6,500 full synthetic. Publisher is a garage directory with affiliate links (secondary source)."
+    },
+    {
+      "key": "repair.oil_change.by_oil_type",
+      "value": {"mineral": [500, 1500], "semi_synthetic": [1000, 2000], "full_synthetic": [1500, 4000]},
+      "unit": "PHP per job",
+      "as_of": "2026-10-28",
+      "source_title": "Car Maintenance Cost Philippines 2026 (Car Care PH)",
+      "source_url": "https://carcareph.com/guides/car-maintenance/car-maintenance-cost-philippines/",
+      "note": "Secondary guide, not a shop price list."
+    },
+    {
+      "key": "repair.oil_change.metro_manila_range_2022",
+      "value": {"general_min": 1000, "general_max": 3000, "rapide_vios_min": 2200, "rapide_vios_max": 4450},
+      "unit": "PHP per job",
+      "as_of": "2022-11-08",
+      "source_title": "10 Auto Repair Shop Options for Your Next Car Tune-Up (Moneymax)",
+      "source_url": "https://www.moneymax.ph/car-insurance/articles/auto-repair-shop-service-centers",
+      "note": "Older; source prints '3,0000' (typo for 3,000). Rapide is a chain, not a small independent."
+    },
+    {
+      "key": "repair.brake_pads.front.sedan",
+      "value": {"parts": [1200, 3500], "labour": [300, 800], "all_in_independent": [1500, 4300], "all_in_casa": [4000, 9000]},
+      "unit": "PHP per axle job",
+      "as_of": "2026-06-13",
+      "source_title": "Brake Pad Replacement Cost Philippines 2026 (Car Care PH)",
+      "source_url": "https://carcareph.com/guides/car-maintenance/brake-pad-replacement-cost-philippines/",
+      "note": "Groups Vios with City and Mirage. Says independents are 30-50% cheaper than casa."
+    },
+    {
+      "key": "repair.brake_pads.rapide_vios_2022",
+      "value": 2450,
+      "unit": "PHP per job",
+      "as_of": "2022-11-08",
+      "source_title": "10 Auto Repair Shop Options for Your Next Car Tune-Up (Moneymax)",
+      "source_url": "https://www.moneymax.ph/car-insurance/articles/auto-repair-shop-service-centers",
+      "note": "Rapide estimate for Toyota Vios; brake cleaning/adjust PHP 300."
+    },
+    {
+      "key": "repair.aircon_cleaning.sedan",
+      "value": {"no_pull_down": [3000, 5500], "pull_down": [5000, 8000], "cabin_filter_installed": [900, 1500]},
+      "unit": "PHP per job",
+      "as_of": "2026-10-12",
+      "source_title": "Car Aircon Cleaning Price Philippines 2026 (Car Care PH)",
+      "source_url": "https://carcareph.com/guides/car-repair/car-aircon-cleaning-price-philippines/",
+      "note": "Pull-down upper bound given as 'PHP 8,000 or more'. Quotes under PHP 3,000 usually a lighter job."
+    },
+    {
+      "key": "repair.aircon_recharge.casa",
+      "value": 3000,
+      "unit": "PHP per job (approx.)",
+      "as_of": "2026-10-10",
+      "source_title": "Toyota Vios PMS Price Philippines (Car Care PH)",
+      "source_url": "https://carcareph.com/guides/car-maintenance/toyota-vios-maintenance-cost-philippines/",
+      "note": "Casa figure; no independent-shop recharge price found on an opened page."
+    },
+    {
+      "key": "repair.tune_up.metro_manila",
+      "value": {"min": 1500, "max": 5000},
+      "unit": "PHP per job",
+      "as_of": "2022-11-08",
+      "source_title": "10 Auto Repair Shop Options for Your Next Car Tune-Up (Moneymax)",
+      "source_url": "https://www.moneymax.ph/car-insurance/articles/auto-repair-shop-service-centers",
+      "note": "Older source; no 2025-2026 tune-up price found on an opened page."
+    },
+    {
+      "key": "repair.wheel_alignment",
+      "value": {"min": 500, "max": 1500},
+      "unit": "PHP per job",
+      "as_of": "2026-10-28",
+      "source_title": "Car Maintenance Cost Philippines 2026 (Car Care PH)",
+      "source_url": "https://carcareph.com/guides/car-maintenance/car-maintenance-cost-philippines/",
+      "note": "Moneymax (2022) lists Rapide Vios alignment at PHP 1,500."
+    },
+    {
+      "key": "parts.oil_filter.vios",
+      "value": {"min": 50, "max": 120},
+      "unit": "PHP per piece",
+      "as_of": "2026-10-10",
+      "source_title": "Toyota Vios PMS Price Philippines (Car Care PH)",
+      "source_url": "https://carcareph.com/guides/car-maintenance/toyota-vios-maintenance-cost-philippines/",
+      "note": "Marketplace-level price (aftermarket / VIC type). Genuine dealer price not found."
+    },
+    {
+      "key": "parts.engine_oil.full_synthetic_per_litre",
+      "value": 536,
+      "unit": "PHP per litre",
+      "as_of": "2026-10-28",
+      "source_title": "Car Maintenance Cost Philippines 2026 (Car Care PH)",
+      "source_url": "https://carcareph.com/guides/car-maintenance/car-maintenance-cost-philippines/",
+      "note": "AISIN 5W-30 fully synthetic. 4 L at this price is about PHP 2,144 (derived, not stated by source)."
+    },
+    {
+      "key": "utility.meralco.residential_overall_rate.2026",
+      "value": {"2026-01": 12.9508, "2026-02": 13.1734, "2026-03": 13.8161, "2026-04": 14.3496, "2026-05": 14.3345, "2026-06": 14.4833, "2026-07": 14.8261, "2026-10": 15.0615, "2026-11": 15.5510},
+      "unit": "PHP per kWh (typical household, 200 kWh)",
+      "as_of": "2026-11-13",
+      "source_title": "GMA News monthly Meralco rate reports (Jan, Mar, May, Jul 2026); Daily Tribune (Nov 2026)",
+      "source_url": "https://www.gmanetwork.com/news/money/companies/972500/meralco-rates-down-for-second-straight-month-in-january-2026/story",
+      "note": "Jan: GMA 2026-01-12 (Dec 2025 was 13.1145). Feb/Mar: https://www.gmanetwork.com/news/money/companies/979391/meralco-hikes-power-rate-by-64-centavos-per-kwh-this-march-2026/story . Apr/May: https://www.gmanetwork.com/news/money/economy/987443/meralco-cuts-power-rate-by-p0-0151-kwh-this-may-2026/story/ . Jun/Jul: https://www.gmanetwork.com/news/money/companies/994402/meralco-raises-electricity-rate-by-34-centavos-per-kwh-for-july-2026/story/ . Oct/Nov: https://tribune.net.ph/2026/11/13/heat-higher-demand-push-up-meralco-november-bill . A 200 kWh household bill is roughly PHP 2,600-2,900 over Jan-Jun (derived)."
+    },
+    {
+      "key": "utility.meralco.general_service_rate",
+      "value": null,
+      "unit": "PHP per kWh",
+      "as_of": null,
+      "source_title": null,
+      "source_url": null,
+      "note": "Not found on an opened page. Meralco's rates archive redirected to the homepage. A small shop on GS-A would be in the same order of magnitude as residential; treat as unverified."
+    },
+    {
+      "key": "utility.maynilad.all_in_tariff.jan2026",
+      "value": {"unsewered": 67.61, "sewered": 78.46, "unsewered_prev": 65.76, "sewered_prev": 76.31},
+      "unit": "PHP per cubic metre (average all-in)",
+      "as_of": "2025-12-15",
+      "source_title": "Manila Water, Maynilad monthly bills to increase in January 2026 (GMA News)",
+      "source_url": "https://www.gmanetwork.com/news/money/companies/969603/manila-water-maynilad-monthly-bills-to-increase-in-january-2026/story",
+      "note": "Monthly bill increases ranged PHP 1.02-39.04 depending on consumption (table was an image)."
+    },
+    {
+      "key": "utility.maynilad.average_basic_charge.2026",
+      "value": 52.86,
+      "unit": "PHP per cubic metre",
+      "as_of": "2026-06-04",
+      "source_title": "Maynilad cuts water tariffs in July (Daily Tribune)",
+      "source_url": "https://tribune.net.ph/2026/06/04/maynilad-cuts-water-tariffs-in-july",
+      "note": "Q2 2026 FCDA reported as -0.13/cu.m; Q3 2026 FCDA -0.25/cu.m (-0.47% of basic charge), net -0.12/cu.m from 1 July 2026. Other outlets reported Q2 FCDA differently; treat FCDA as small (<0.5 PHP/cu.m). All-in tariff = basic + FCDA + environmental/sewer charges + VAT; the tiered block structure was not found."
+    },
+    {
+      "key": "labour.ncr_min_wage.wo_ncr26",
+      "value": {"non_agriculture": 695, "agriculture_and_small_retail_service_le15_and_small_mfg_lt10": 658},
+      "unit": "PHP per day",
+      "as_of": "2025-07-18",
+      "source_title": "Wage board approves P50 wage increase in NCR (SunStar); DOLE: P60 wage hike in NCR takes effect Sept 26 (GMA)",
+      "source_url": "https://www.sunstar.com.ph/manila/wage-board-approves-p50-wage-increase-in-ncr",
+      "note": "Applies to the whole Jan-Jun 2026 statement period. An auto repair shop with <=15 workers falls in the service-establishment category (PHP 658). Prior rates 645/608 (PMAP circular 2025-043). The 658 figure for small retail/service is confirmed as the 'prior' rate in the GMA NCR-28 article."
+    },
+    {
+      "key": "labour.ncr_min_wage.wo_ncr28",
+      "value": {"non_agriculture": 755, "agriculture_and_small_retail_service_le15_and_small_mfg_lt10": 718},
+      "unit": "PHP per day",
+      "as_of": "2026-09-26",
+      "source_title": "DOLE: P60 wage hike in NCR takes effect Sept 26 (GMA News)",
+      "source_url": "https://www.gmanetwork.com/news/money/economy/1003769/dole-p60-wage-hike-in-ncr-takes-effect-sept-26/story/",
+      "note": "After the case period; do not use for Jan-Jun 2026 payroll."
+    },
+    {
+      "key": "payments.gcash.instapay_bank_transfer_fee",
+      "value": {"until_2026-07-03": 15, "from_2026-07-04": 10},
+      "unit": "PHP per transaction",
+      "as_of": "2026-09-10",
+      "source_title": "GCash Fees (gcash.com); LIST: Banks, e-wallets that cut, waived InstaPay, PESONet transfer fees (Philstar)",
+      "source_url": "https://gcash.com/terms-and-conditions/fees",
+      "note": "Philstar 2026-07-10: https://www.philstar.com/headlines/2026/07/07/2540294/list-banks-e-wallets-cut-waived-instapay-pesonet-transfer-fees . InstaPay max PHP 50,000 per transaction. For Jan-Jun 2026 use PHP 15."
+    },
+    {
+      "key": "payments.gcash.send_money_g2g",
+      "value": {"free_sends_per_month": 500, "free_receives_per_month": 500, "fee_after_quota": 5},
+      "unit": "count / PHP per transaction",
+      "as_of": "2026-09-10",
+      "source_title": "GCash Fees (gcash.com)",
+      "source_url": "https://gcash.com/terms-and-conditions/fees",
+      "note": "PHP 5 applies only to Send Money+ eligible users beyond quota. Offline cash-in: first PHP 8,000/month free, then 2%."
+    },
+    {
+      "key": "payments.gcash.qrph_merchant_mdr",
+      "value": 0.8,
+      "unit": "percent of transaction",
+      "as_of": "2026-09-10",
+      "source_title": "GCash Fees (gcash.com)",
+      "source_url": "https://gcash.com/terms-and-conditions/fees",
+      "note": "QRPH rack rate via SoundPay for G4B self-service sign-ups; cards acquiring 3.2%. GCash help centre (not opened, 403) reportedly states 1.0% for QRPH; use 0.8-1.0%."
+    },
+    {
+      "key": "payments.bank_instapay_fees.2026",
+      "value": {"BPI": "free from 2026-07-01 (was PHP 10 in app)", "BDO": "free from 2026-07-09", "Maya": "PHP 10 from 2026-07-06 (was 15)"},
+      "unit": "PHP per transaction",
+      "as_of": "2026-07-10",
+      "source_title": "LIST: Banks, e-wallets that cut, waived InstaPay, PESONet transfer fees (Philstar)",
+      "source_url": "https://www.philstar.com/headlines/2026/07/07/2540294/list-banks-e-wallets-cut-waived-instapay-pesonet-transfer-fees",
+      "note": "BDO's pre-July 2026 InstaPay fee was not confirmed on an opened page (ABS-CBN Feb 2025 article returned 403). Receiving InstaPay credits is normally free; no source opened states this explicitly."
+    },
+    {
+      "key": "loan.bdo_auto_loan.rates",
+      "value": {"brand_new": {"12m": 7.50, "18m": 8.00, "24m": 9.25, "36m": 10.00, "48m": 10.25, "60m": 10.50}, "second_hand": {"24m": 12.00, "36m": 13.00, "48m": 13.00}},
+      "unit": "percent per annum, effective (declining balance), personal use",
+      "as_of": "2026-09-28",
+      "source_title": "BDO Auto Loan (Expressway.ph)",
+      "source_url": "https://www.expressway.ph/car-loans/bdo-auto-loan",
+      "note": "Third-party aggregator; BDO's own calculator page timed out. Example: PHP 1,000,000 at 10.50% over 60 months = PHP 21,494/month. Business use: brand new max 3 years with 30% down; pre-owned max 2 years with 40% down. Minimum loan PHP 100,000."
+    },
+    {
+      "key": "loan.bdo_auto_loan.business_owner_requirements",
+      "value": ["at least 2 consecutive profitable years", "audited financial statements last 2 years + latest ITR", "3 months bank statements or passbook", "certificate of business registration", "minimum gross family income PHP 50,000/month", "age 21-70 at maturity"],
+      "unit": "list",
+      "as_of": "2026-09-28",
+      "source_title": "BDO Auto Loan (Expressway.ph)",
+      "source_url": "https://www.expressway.ph/car-loans/bdo-auto-loan",
+      "note": "Useful for realism: a thin-file shop owner may hold a vehicle loan taken as an individual borrower."
+    },
+    {
+      "key": "informal_lending.five_six.terms",
+      "value": {"nominal_interest": "20% over the agreed loan term (borrow 5, repay 6)", "collection": "daily (morning/afternoon)", "example_1": "PHP 10,000 over 80 days at PHP 150/day", "example_2": "PHP 15,000 over 150 days at PHP 120/day", "typical_size": "PHP 15,000-20,000 for vendors"},
+      "unit": "terms",
+      "as_of": "2003-10",
+      "source_title": "The 'Bombay 5-6': Last Resource Informal Financiers for Philippine Micro-Enterprises (Mari Kondo, Kyoto Review of Southeast Asia, Issue 4)",
+      "source_url": "https://kyotoreview.org/?p=5250",
+      "note": "IMPORTANT: the opened source says 20% per agreed period, NOT 20% per month; example 1 implies ~12,000 repaid on 10,000 over 80 days. IMTFI (Dula & Grego, 2017, Tacloban: https://blog.imtfi.uci.edu/2017/04/part-one-in-every-economic-crisis-comes.html?m=0) says repayment within two months or less, collector visits daily by motorbike with a notebook. Weekly collection is not documented in opened sources; a weekly schedule in the synthetic case is a design choice."
+    },
+    {
+      "key": "registration.dti_business_name",
+      "value": {"validity_years": 5, "fee_barangay": 200, "fee_city_municipality": 500, "fee_regional": 1000, "fee_national": 2000, "documentary_stamp_tax": 30, "late_surcharge_pct": 50},
+      "unit": "years / PHP",
+      "as_of": "2026-12-01",
+      "source_title": "BNRS FAQ (DTI Business Name Registration System)",
+      "source_url": "https://bnrs.dti.gov.ph/faq",
+      "note": "BN registration only gives a legal identity; a Business/Mayor's Permit is also required to operate. Certificate number format not described on the page."
+    },
+    {
+      "key": "registration.bir_cor_2303_and_arf",
+      "value": {"annual_registration_fee": "abolished effective 2024-01-22 (RA 11976 EOPT Act)", "old_cor_with_registration_fee": "remains valid"},
+      "unit": "rule",
+      "as_of": "2024-01-22",
+      "source_title": "Payment of Annual Registration Fee no longer required effective January 22, 2024 (Grant Thornton PH)",
+      "source_url": "https://www.grantthornton.com.ph/alerts-and-publications/technical-alerts/tax-alert/2024/payment-of-annual-registration-fee-no-longer-required-effective-january-22-2024/",
+      "note": "A synthetic 2026 COR should not show a payable PHP 500 annual fee. Filipiknow guide (https://filipiknow.net/bir-form-2303/) describes the COR as showing TIN, registered tax types (income tax, percentage tax/VAT, withholding) and due dates; it is outdated on the ARF."
+    },
+    {
+      "key": "registration.tin_format",
+      "value": "XXX-XXX-XXX base (9 digits) + branch code; head office branch code all zeros (examples show -000; ORUS reportedly uses 5 digits -00000)",
+      "unit": "format",
+      "as_of": "unknown",
+      "source_title": "Understanding the 9-Digit TIN in the Philippines (lawyer-philippines.com)",
+      "source_url": "https://www.lawyer-philippines.com/articles/understanding-the-9-digit-tin-in-the-philippines-1",
+      "note": "Low-authority source; 3- vs 5-digit branch suffix not confirmed from a BIR page. Safe synthetic choice: 123-456-789-000 or 123-456-789-00000 with an obviously fake base."
+    },
+    {
+      "key": "registration.manila_business_permit_2026",
+      "value": {"office": "Bureau of Permits, Manila City Hall", "renewal_deadline_extended_to": "2026-02-13", "new_permits_jan_1_25_2026": 384, "renewals_processed_jan_1_25_2026": 45261},
+      "unit": "facts",
+      "as_of": "2026-01-27",
+      "source_title": "Manila posts 40% jump in new business permits (Daily Tribune)",
+      "source_url": "https://tribune.net.ph/2026/01/27/manila-posts-40-jump-in-new-business-permits",
+      "note": "Annual renewal normally due in January (extended without penalty). Manila-specific document checklist not found."
+    },
+    {
+      "key": "lender_requirements.sbcorp_rise_up",
+      "value": {"micro_loan_max": 300000, "rate_pa_diminishing": 12, "term_years_max": 3, "grace_months": 12, "micro_docs": ["1-year business track record", "Barangay certification / BMBE certificate / Mayor's permit (by loan size)", "government ID", "photos/videos of operations and assets"], "sme_first_timer_docs": ["BMBE certificate or Mayor's permit", "BIR-filed FS for 2 prior years with positive net income", "proof of sales and assets"]},
+      "unit": "PHP / percent / list",
+      "as_of": "2023-10-04",
+      "source_title": "DTI Loans for Small Business: Guide to P3 and RISE UP (Moneymax)",
+      "source_url": "https://www.moneymax.ph/government-services/blog/dti-loans",
+      "note": "Secondary and older; SB Corp official guidelines not opened. Suki SME loans ask for proof of sales including bank statements."
+    },
+    {
+      "key": "seasonality.rainy_season_onset.2026",
+      "value": "2026-06-04",
+      "unit": "date",
+      "as_of": "2026-06-04",
+      "source_title": "Onset of the Rainy Season (PAGASA press release)",
+      "source_url": "https://pagasa.dost.gov.ph/press-release/214",
+      "note": "Declared for western Luzon and Visayas (incl. Metro Manila) on Southwest Monsoon rains; El Nino flagged. So Jan-May 2026 is dry season and only June of the case period is rainy season."
+    },
+    {
+      "key": "seasonality.tropical_cyclones",
+      "value": {"avg_entering_PAR_per_year": 20, "avg_crossing_per_year": "8-9", "peak_months": ["Jul", "Aug", "Sep", "Oct"], "peak_share_pct": 70},
+      "unit": "count / months",
+      "as_of": "2026-12-01",
+      "source_title": "Tropical Cyclone Information (PAGASA)",
+      "source_url": "https://www.pagasa.dost.gov.ph/climate/tropical-cyclone-information",
+      "note": "Peak is outside the Jan-Jun case window."
+    },
+    {
+      "key": "seasonality.flood_repair_demand_evidence",
+      "value": "Post-flood backlog at Manila repair shops after Typhoon Ondoy (2009): one shop had 37 flood cars waiting, backlog expected to last until Christmas; engine/cabin cleanup at least PHP 10,000 per vehicle; towing PHP 1,500",
+      "unit": "qualitative",
+      "as_of": "2009-10-01",
+      "source_title": "Business booms for car mechanics after Philippine floods (AFP via TerraDaily)",
+      "source_url": "https://www.terradaily.com/reports/Business_booms_for_car_mechanics_after_Philippine_floods_999.html",
+      "note": "GMA (2009-10-14) also describes a 'post-flood boom' for talyers: https://www.gmanetwork.com/news/topstories/nation/174631/car-troubles-pile-up-in-ondoy-aftermath/story . Anecdotal, event-driven; no statistic on routine rainy-season demand uplift was found."
+    },
+    {
+      "key": "msme_credit.bank_msme_loans.end2025",
+      "value": {"total_php_bn": 574.8, "yoy_growth_pct": 5.2, "micro_small_php_bn": 238.45, "medium_php_bn": 336.35, "share_of_total_bank_loans_pct": 4.7},
+      "unit": "PHP billion / percent",
+      "as_of": "2025-12-31",
+      "source_title": "Banks lend 5.2% more to MSMEs (Philstar)",
+      "source_url": "https://www.philstar.com/business/2026/03/06/2512273/banks-lend-52-more-msmes",
+      "note": "BSP data. The Magna Carta mandatory allocation (8% micro/small + 2% medium) expired on 2018-06-16."
+    },
+    {
+      "key": "msme_credit.wbes_2023.firms_with_bank_loan",
+      "value": {"small_5_19": 15, "medium_20_99": 31, "large_100plus": 37, "checking_or_savings_small": 78, "pct_firms_using_banks_for_investment_all": 28.9, "investment_financed_by_banks_pct_all": 19.8},
+      "unit": "percent of firms",
+      "as_of": "2023",
+      "source_title": "Enterprise Surveys, Pilipinas 2023 Country Profile (World Bank)",
+      "source_url": "https://espanol.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country-profiles/Philippines-2023-TGL.pdf",
+      "note": "Figure 14 and appendix. Survey covers formal firms with 5+ employees, so micro/informal shops (the case profile) are excluded and likely even less banked."
+    }
+  ],
+  "gaps": [
+    {"topic": "Independent-shop labour rate per hour (Metro Manila)", "detail": "No published per-hour shop billing rate found; Philippine shops quote per job. PayScale/ERI pages are mechanic wages, not shop rates."},
+    {"topic": "4 L engine oil retail price (2025-2026)", "detail": "No opened retailer listing for a 4 L pack (Shell/Petron/Castrol) with a current PHP price. Only per-litre AISIN figure (PHP 536/L) found."},
+    {"topic": "Toyota Vios brake pad retail price (parts only, specific listing)", "detail": "Lazada/Shopee listings not retrievable; only category range PHP 1,200-3,500 from a guide."},
+    {"topic": "Banawe Street parts prices", "detail": "No credible published price list for Banawe Street auto supply shops found."},
+    {"topic": "Meralco General Service (GS-A/GS-B) rate", "detail": "Only residential 'typical household' rates are published in news; Meralco rate schedule page not reachable."},
+    {"topic": "Maynilad tiered block tariff and 10 cu.m minimum bill", "detail": "Tariff matrix not found. A Manila Bulletin snippet suggested about PHP 187 for <=10 cu.m from Jan 2026 but the page returned 403, so it is not recorded as a value."},
+    {"topic": "BDO InstaPay fee Jan-Jun 2026", "detail": "Pre-waiver BDO fee not confirmed on an opened page."},
+    {"topic": "5-6 at 20% per month with weekly collection", "detail": "Opened sources describe 20% per loan term with daily collection. '20% per month' and weekly collection are not supported by an opened credible source."},
+    {"topic": "Bank statement column layout and transaction description strings (BDO, BPI, Metrobank, Landbank, digital banks)", "detail": "No bank-published sample statement or passbook code list found. PhilPaSS purpose codes (IBFT00, BLSPAY) exist but are interbank settlement codes, not statement labels. Any description strings in the synthetic statement are invented and should be labelled as such."},
+    {"topic": "BIR TIN branch-code length (3 vs 5 digits)", "detail": "Not confirmed from a BIR page."},
+    {"topic": "Manila Mayor's/business permit document checklist and permit number format", "detail": "Not found on an official Manila page."},
+    {"topic": "IFC MSME finance gap for the Philippines", "detail": "No current IFC/SME Finance Forum figure found on an opened page. IFC project page says the gap is still to be quantified."},
+    {"topic": "BSP share of MSMEs with a bank loan", "detail": "No BSP demand-side survey result found; used World Bank Enterprise Survey 2023 instead."},
+    {"topic": "Statistic on routine rainy-season uplift in car repair demand", "detail": "Only anecdotal post-typhoon backlog reports (2009). No quantitative seasonal index found."}
+  ]
+}

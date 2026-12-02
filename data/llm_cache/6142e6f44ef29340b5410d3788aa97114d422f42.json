@@ -1,0 +1,139 @@
+{
+ "text": "{\"signage_text\":\"ALING NENA'S SARI-SARI STORE\\nLoad • Softdrinks • Grocery • GCash\",\"business_type_guess\":\"sari-sari store / neighbourhood grocery\",\"apparent_size\":\"small\",\"inventory_level\":\"dense\",\"observations\":[{\"text\":\"Prominent red signage displaying business name 'ALING NENA'S SARI-SARI STORE'\",\"source\":{\"doc_id\":\"D05\",\"page\":1,\"bbox\":{\"ymin\":181,\"xmin\":156,\"ymax\":289,\"xmax\":846},\"snippet\":\"ALING NENA'S SARI-SARI STORE\"}},{\"text\":\"Secondary signage listing services and products: Load, Softdrinks, Grocery, GCash\",\"source\":{\"doc_id\":\"D05\",\"page\":1,\"bbox\":{\"ymin\":308,\"xmin\":341,\"ymax\":337,\"xmax\":660},\"snippet\":\"Load • Softdrinks • Grocery • GCash\"}},{\"text\":\"Storefront display shelves densely stocked with multi-colored items and goods\",\"source\":{\"doc_id\":\"D05\",\"page\":1,\"bbox\":{\"ymin\":357,\"xmin\":164,\"ymax\":628,\"xmax\":838},\"snippet\":null}},{\"text\":\"Image appears to be a digital 3D/synthetic rendering or illustration rather than an authentic photographic image of physical premises\",\"source\":{\"doc_id\":\"D05\",\"page\":1,\"bbox\":{\"ymin\":956,\"xmin\":793,\"ymax\":995,\"xmax\":994},\"snippet\":\"SYNTHETIC • FOR DEMO\"}}]}",
+ "parsed": {
+  "signage_text": "ALING NENA'S SARI-SARI STORE\nLoad • Softdrinks • Grocery • GCash",
+  "business_type_guess": "sari-sari store / neighbourhood grocery",
+  "apparent_size": "small",
+  "inventory_level": "dense",
+  "observations": [
+   {
+    "text": "Prominent red signage displaying business name 'ALING NENA'S SARI-SARI STORE'",
+    "source": {
+     "doc_id": "D05",
+     "page": 1,
+     "bbox": {
+      "ymin": 181,
+      "xmin": 156,
+      "ymax": 289,
+      "xmax": 846
+     },
+     "snippet": "ALING NENA'S SARI-SARI STORE"
+    }
+   },
+   {
+    "text": "Secondary signage listing services and products: Load, Softdrinks, Grocery, GCash",
+    "source": {
+     "doc_id": "D05",
+     "page": 1,
+     "bbox": {
+      "ymin": 308,
+      "xmin": 341,
+      "ymax": 337,
+      "xmax": 660
+     },
+     "snippet": "Load • Softdrinks • Grocery • GCash"
+    }
+   },
+   {
+    "text": "Storefront display shelves densely stocked with multi-colored items and goods",
+    "source": {
+     "doc_id": "D05",
+     "page": 1,
+     "bbox": {
+      "ymin": 357,
+      "xmin": 164,
+      "ymax": 628,
+      "xmax": 838
+     },
+     "snippet": null
+    }
+   },
+   {
+    "text": "Image appears to be a digital 3D/synthetic rendering or illustration rather than an authentic photographic image of physical premises",
+    "source": {
+     "doc_id": "D05",
+     "page": 1,
+     "bbox": {
+      "ymin": 956,
+      "xmin": 793,
+      "ymax": 995,
+      "xmax": 994
+     },
+     "snippet": "SYNTHETIC • FOR DEMO"
+    }
+   }
+  ]
+ },
+ "state": {
+  "output": {
+   "signage_text": "ALING NENA'S SARI-SARI STORE\nLoad • Softdrinks • Grocery • GCash",
+   "business_type_guess": "sari-sari store / neighbourhood grocery",
+   "apparent_size": "small",
+   "inventory_level": "dense",
+   "observations": [
+    {
+     "text": "Prominent red signage displaying business name 'ALING NENA'S SARI-SARI STORE'",
+     "source": {
+      "doc_id": "D05",
+      "page": 1,
+      "bbox": {
+       "ymin": 181,
+       "xmin": 156,
+       "ymax": 289,
+       "xmax": 846
+      },
+      "snippet": "ALING NENA'S SARI-SARI STORE"
+     }
+    },
+    {
+     "text": "Secondary signage listing services and products: Load, Softdrinks, Grocery, GCash",
+     "source": {
+      "doc_id": "D05",
+      "page": 1,
+      "bbox": {
+       "ymin": 308,
+       "xmin": 341,
+       "ymax": 337,
+       "xmax": 660
+      },
+      "snippet": "Load • Softdrinks • Grocery • GCash"
+     }
+    },
+    {
+     "text": "Storefront display shelves densely stocked with multi-colored items and goods",
+     "source": {
+      "doc_id": "D05",
+      "page": 1,
+      "bbox": {
+       "ymin": 357,
+       "xmin": 164,
+       "ymax": 628,
+       "xmax": 838
+      }
+     }
+    },
+    {
+     "text": "Image appears to be a digital 3D/synthetic rendering or illustration rather than an authentic photographic image of physical premises",
+     "source": {
+      "doc_id": "D05",
+      "page": 1,
+      "bbox": {
+       "ymin": 956,
+       "xmin": 793,
+       "ymax": 995,
+       "xmax": 994
+      },
+      "snippet": "SYNTHETIC • FOR DEMO"
+     }
+    }
+   ]
+  }
+ },
+ "input_tokens": 1500,
+ "output_tokens": 349,
+ "thinking_tokens": 0,
+ "model": "gemini-3.8-flash",
+ "prompt_version": "extractor-v1.1",
+ "agent": "extractor:premises_photo",
+ "cached_at": "2026-12-01T13:23:51+00:00"
+}

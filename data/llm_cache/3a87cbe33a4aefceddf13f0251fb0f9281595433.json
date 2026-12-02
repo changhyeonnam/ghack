@@ -1,0 +1,184 @@
+{
+ "text": "{\n  \"documents\": [\n    {\n      \"doc_id\": \"D01\",\n      \"doc_type\": \"bank_statement\",\n      \"language\": \"id\",\n      \"currency\": \"IDR\",\n      \"quality_flags\": [\n        \"synthetic_watermark\"\n      ],\n      \"confidence\": 0.98,\n      \"summary\": \"Bank account statement from Bank Samudra Digital for account holder Rudi Hartono covering May to October 2026.\"\n    },\n    {\n      \"doc_id\": \"D02\",\n      \"doc_type\": \"receipt\",\n      \"language\": \"id\",\n      \"currency\": \"IDR\",\n      \"quality_flags\": [\n        \"synthetic_watermark\"\n      ],\n      \"confidence\": 0.98,\n      \"summary\": \"Purchase invoice from Toko Kimia Jaya to Laundry Kilat Bersih for detergent, softener, and laundry supplies.\"\n    },\n    {\n      \"doc_id\": \"D03\",\n      \"doc_type\": \"receipt\",\n      \"language\": \"id\",\n      \"currency\": \"IDR\",\n      \"quality_flags\": [\n        \"synthetic_watermark\"\n      ],\n      \"confidence\": 0.98,\n      \"summary\": \"Purchase invoice from Grosir Plastik Surya to Laundry Kilat Bersih for packaging plastic, hangers, and note labels.\"\n    },\n    {\n      \"doc_id\": \"D04\",\n      \"doc_type\": \"receipt\",\n      \"language\": \"id\",\n      \"currency\": \"IDR\",\n      \"quality_flags\": [\n        \"synthetic_watermark\"\n      ],\n      \"confidence\": 0.98,\n      \"summary\": \"Cash purchase receipt from Agen Gas Pertamina to Laundry Kilat Bersih for 12kg and 50kg LPG tanks.\"\n    },\n    {\n      \"doc_id\": \"D05\",\n      \"doc_type\": \"premises_photo\",\n      \"language\": \"id\",\n      \"currency\": null,\n      \"quality_flags\": [\n        \"synthetic_watermark\"\n      ],\n      \"confidence\": 0.95,\n      \"summary\": \"Exterior storefront illustration/photo of Laundry Kilat Bersih featuring a front banner and row of washing machines.\"\n    },\n    {\n      \"doc_id\": \"D06\",\n      \"doc_type\": \"premises_photo\",\n      \"language\": \"id\",\n      \"currency\": null,\n      \"quality_flags\": [\n        \"synthetic_watermark\"\n      ],\n      \"confidence\": 0.95,\n      \"summary\": \"Interior view of Laundry Kilat Bersih showing shelving for laundry, a front counter, and a QRIS payment stand.\"\n    }\n  ],\n  \"business_name_candidates\": [\n    \"Laundry Kilat Bersih\",\n    \"Bank Samudra Digital\",\n    \"Toko Kimia Jaya\",\n    \"Grosir Plastik Surya\",\n    \"Agen Gas Pertamina\",\n    \"PT Klinik Sehat Abadi\",\n    \"Hotel Merapi Indah\",\n    \"CV Teknik Laundry\"\n  ],\n  \"location_candidates\": [\n    \"KCP Ketintang, Surabaya\",\n    \"Jl. Ketintang Baru No. 18, Surabaya\",\n    \"Pasar Wonokromo Blok B-31\",\n    \"Jl. Gayungan PTT No. 4\"\n  ],\n  \"notes\": \"All documents carry synthetic demo watermarks and appear to be synthetic demo/case data for Laundry Kilat Bersih.\"\n}",
+ "parsed": {
+  "documents": [
+   {
+    "doc_id": "D01",
+    "doc_type": "bank_statement",
+    "language": "id",
+    "currency": "IDR",
+    "quality_flags": [
+     "synthetic_watermark"
+    ],
+    "confidence": 0.98,
+    "summary": "Bank account statement from Bank Samudra Digital for account holder Rudi Hartono covering May to October 2026."
+   },
+   {
+    "doc_id": "D02",
+    "doc_type": "receipt",
+    "language": "id",
+    "currency": "IDR",
+    "quality_flags": [
+     "synthetic_watermark"
+    ],
+    "confidence": 0.98,
+    "summary": "Purchase invoice from Toko Kimia Jaya to Laundry Kilat Bersih for detergent, softener, and laundry supplies."
+   },
+   {
+    "doc_id": "D03",
+    "doc_type": "receipt",
+    "language": "id",
+    "currency": "IDR",
+    "quality_flags": [
+     "synthetic_watermark"
+    ],
+    "confidence": 0.98,
+    "summary": "Purchase invoice from Grosir Plastik Surya to Laundry Kilat Bersih for packaging plastic, hangers, and note labels."
+   },
+   {
+    "doc_id": "D04",
+    "doc_type": "receipt",
+    "language": "id",
+    "currency": "IDR",
+    "quality_flags": [
+     "synthetic_watermark"
+    ],
+    "confidence": 0.98,
+    "summary": "Cash purchase receipt from Agen Gas Pertamina to Laundry Kilat Bersih for 12kg and 50kg LPG tanks."
+   },
+   {
+    "doc_id": "D05",
+    "doc_type": "premises_photo",
+    "language": "id",
+    "currency": null,
+    "quality_flags": [
+     "synthetic_watermark"
+    ],
+    "confidence": 0.95,
+    "summary": "Exterior storefront illustration/photo of Laundry Kilat Bersih featuring a front banner and row of washing machines."
+   },
+   {
+    "doc_id": "D06",
+    "doc_type": "premises_photo",
+    "language": "id",
+    "currency": null,
+    "quality_flags": [
+     "synthetic_watermark"
+    ],
+    "confidence": 0.95,
+    "summary": "Interior view of Laundry Kilat Bersih showing shelving for laundry, a front counter, and a QRIS payment stand."
+   }
+  ],
+  "business_name_candidates": [
+   "Laundry Kilat Bersih",
+   "Bank Samudra Digital",
+   "Toko Kimia Jaya",
+   "Grosir Plastik Surya",
+   "Agen Gas Pertamina",
+   "PT Klinik Sehat Abadi",
+   "Hotel Merapi Indah",
+   "CV Teknik Laundry"
+  ],
+  "location_candidates": [
+   "KCP Ketintang, Surabaya",
+   "Jl. Ketintang Baru No. 18, Surabaya",
+   "Pasar Wonokromo Blok B-31",
+   "Jl. Gayungan PTT No. 4"
+  ],
+  "notes": "All documents carry synthetic demo watermarks and appear to be synthetic demo/case data for Laundry Kilat Bersih."
+ },
+ "state": {
+  "output": {
+   "documents": [
+    {
+     "doc_id": "D01",
+     "doc_type": "bank_statement",
+     "language": "id",
+     "currency": "IDR",
+     "quality_flags": [
+      "synthetic_watermark"
+     ],
+     "confidence": 0.98,
+     "summary": "Bank account statement from Bank Samudra Digital for account holder Rudi Hartono covering May to October 2026."
+    },
+    {
+     "doc_id": "D02",
+     "doc_type": "receipt",
+     "language": "id",
+     "currency": "IDR",
+     "quality_flags": [
+      "synthetic_watermark"
+     ],
+     "confidence": 0.98,
+     "summary": "Purchase invoice from Toko Kimia Jaya to Laundry Kilat Bersih for detergent, softener, and laundry supplies."
+    },
+    {
+     "doc_id": "D03",
+     "doc_type": "receipt",
+     "language": "id",
+     "currency": "IDR",
+     "quality_flags": [
+      "synthetic_watermark"
+     ],
+     "confidence": 0.98,
+     "summary": "Purchase invoice from Grosir Plastik Surya to Laundry Kilat Bersih for packaging plastic, hangers, and note labels."
+    },
+    {
+     "doc_id": "D04",
+     "doc_type": "receipt",
+     "language": "id",
+     "currency": "IDR",
+     "quality_flags": [
+      "synthetic_watermark"
+     ],
+     "confidence": 0.98,
+     "summary": "Cash purchase receipt from Agen Gas Pertamina to Laundry Kilat Bersih for 12kg and 50kg LPG tanks."
+    },
+    {
+     "doc_id": "D05",
+     "doc_type": "premises_photo",
+     "language": "id",
+     "quality_flags": [
+      "synthetic_watermark"
+     ],
+     "confidence": 0.95,
+     "summary": "Exterior storefront illustration/photo of Laundry Kilat Bersih featuring a front banner and row of washing machines."
+    },
+    {
+     "doc_id": "D06",
+     "doc_type": "premises_photo",
+     "language": "id",
+     "quality_flags": [
+      "synthetic_watermark"
+     ],
+     "confidence": 0.95,
+     "summary": "Interior view of Laundry Kilat Bersih showing shelving for laundry, a front counter, and a QRIS payment stand."
+    }
+   ],
+   "business_name_candidates": [
+    "Laundry Kilat Bersih",
+    "Bank Samudra Digital",
+    "Toko Kimia Jaya",
+    "Grosir Plastik Surya",
+    "Agen Gas Pertamina",
+    "PT Klinik Sehat Abadi",
+    "Hotel Merapi Indah",
+    "CV Teknik Laundry"
+   ],
+   "location_candidates": [
+    "KCP Ketintang, Surabaya",
+    "Jl. Ketintang Baru No. 18, Surabaya",
+    "Pasar Wonokromo Blok B-31",
+    "Jl. Gayungan PTT No. 4"
+   ],
+   "notes": "All documents carry synthetic demo watermarks and appear to be synthetic demo/case data for Laundry Kilat Bersih."
+  }
+ },
+ "input_tokens": 4309,
+ "output_tokens": 820,
+ "thinking_tokens": 0,
+ "model": "gemini-3.8-flash",
+ "prompt_version": "intake-v1.0",
+ "agent": "intake",
+ "cached_at": "2026-12-01T13:18:25+00:00"
+}

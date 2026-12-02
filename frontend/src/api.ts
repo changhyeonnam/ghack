@@ -9,6 +9,8 @@ import type {
   Case,
   CaseCreate,
   CashflowSummary,
+  CreditAssessment,
+  Outlook,
   ChallengeResult,
   CustomerLetter,
   DecisionRequest,
@@ -28,6 +30,7 @@ import type {
   ReadinessReport,
   RulePack,
   SecurityReport,
+  RedTeamReport,
 } from './types'
 import { idToken, session, signOut, type AuthConfig, type Role } from './session'
 
@@ -59,7 +62,26 @@ function newWorkspaceId(): string {
   return Array.from(bytes, (b) => b.toString(16).padStart(2, '0')).join('')
 }
 
+/** A shared demo link (`?demo=<id>`) puts every browser that opens it in the same demo workspace, so a presenter's
+ * pre-analysed cases appear on any device, private windows included. Returns true when the workspace changed. */
+export function adoptSharedWorkspace(): boolean {
+  const url = new URL(window.location.href)
+  const id = url.searchParams.get('demo')
+  if (id === null) return false
+  url.searchParams.delete('demo')
+  window.history.replaceState(null, '', url.pathname + url.search + url.hash)
+  if (!/^[A-Za-z0-9_-]{8,64}$/.test(id) || id === workspaceId()) return false
+  memoryWorkspace = id
+  try {
+    localStorage.setItem(WORKSPACE_KEY, id)
+  } catch {
+    // storage blocked: the in-memory id holds for this page load
+  }
+  return true
+}
+
 export function workspaceId(): string {
+  if (memoryWorkspace) return memoryWorkspace
   try {
     let id = localStorage.getItem(WORKSPACE_KEY)
     if (!id) {
@@ -202,6 +224,12 @@ export const attestRequirement = (caseId: string, body: { requirement_id: string
   json<Case>(`/api/cases/${encodeURIComponent(caseId)}/attestations`, 'POST', body)
 export const giveConsent = (caseId: string, purposes: string[], language?: string) =>
   json<Case>(`/api/cases/${encodeURIComponent(caseId)}/consents`, 'POST', { purposes, language })
+/** Indicative credit grade and loan size. Owners get the owner view (no Challenger data), staff the lender view. */
+export const getAssessment = (caseId: string) =>
+  request<CreditAssessment>(`/api/cases/${encodeURIComponent(caseId)}/assessment`)
+/** Money in/out mix, a six-month revenue projection and what similar businesses borrowed. */
+export const getOutlook = (caseId: string) => request<Outlook>(`/api/cases/${encodeURIComponent(caseId)}/outlook`)
+export const getRedTeam = (caseId: string) => request<RedTeamReport>(`/api/cases/${encodeURIComponent(caseId)}/redteam`)
 export const getMarketContext = (caseId: string) => request<MarketContext>(`/api/cases/${encodeURIComponent(caseId)}/market-context`)
 export const getMarkets = () => request<MarketSummary[]>('/api/markets')
 export const getRulePack = (market: string, lender?: string | null) =>

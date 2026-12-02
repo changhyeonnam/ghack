@@ -328,5 +328,16 @@
       "start": "2027-01-10",
       "end": "2027-02-12"
     }
-  ]
+  ],
+  "credit_policy": {
+    "product": "Khoản vay vốn lưu động không tài sản bảo đảm",
+    "annual_rate": 0.11,
+    "tenor_months": 12,
+    "min_dscr": 1.3,
+    "max_revenue_share": 0.25,
+    "product_cap": 1000000000,
+    "min_amount": 20000000,
+    "round_to": 1000000,
+    "reference": "Illustrative default for an unsecured SME working-capital loan in VND; each lender sets its own rate, tenor and cap."
+  }
 }

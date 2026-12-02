@@ -1,0 +1,3549 @@
+{
+ "account_holder": "RUDI HARTONO",
+ "bank_name": "Bank Samudra Digital (synthetic)",
+ "account_masked": "0274 **** **** 5190",
+ "currency": "IDR",
+ "period_start": "2026-05-01",
+ "period_end": "2026-10-31",
+ "opening_balance": 18350000.0,
+ "closing_balance": 64422100.0,
+ "opening_balance_bbox": [
+  239,
+  60,
+  258,
+  940
+ ],
+ "opening_balance_page": 1,
+ "closing_balance_bbox": [
+  816,
+  60,
+  834,
+  940
+ ],
+ "closing_balance_page": 5,
+ "pages": 5,
+ "months_covered": [
+  "2026-05",
+  "2026-06",
+  "2026-07",
+  "2026-08",
+  "2026-09",
+  "2026-10"
+ ],
+ "sections": [
+  {
+   "label": "2026-05",
+   "opening_balance": 18350000.0,
+   "closing_balance": 64422100.0,
+   "opening_bbox": [
+    239,
+    60,
+    258,
+    940
+   ],
+   "opening_page": 1,
+   "closing_bbox": [
+    816,
+    60,
+    834,
+    940
+   ],
+   "closing_page": 5
+  }
+ ],
+ "balance_breaks": [],
+ "transactions": [
+  {
+   "row_id": "T0001",
+   "date": "2026-05-01",
+   "description": "QRIS SETTLEMENT MERCHANT 9360",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 4499000,
+   "balance_after": 22849000.0,
+   "page": 1,
+   "bbox": [
+    258,
+    60,
+    276,
+    940
+   ],
+   "ref": "SD26050197650",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0002",
+   "date": "2026-05-01",
+   "description": "BELANJA DETERJEN - TOKO KIMIA JAYA",
+   "counterparty": "TOKO KIMIA JAYA",
+   "debit": 3089000.0,
+   "credit": 0.0,
+   "balance_after": 19760000.0,
+   "page": 1,
+   "bbox": [
+    276,
+    60,
+    295,
+    940
+   ],
+   "ref": "SD26050173763",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0003",
+   "date": "2026-05-03",
+   "description": "SETOR TUNAI CDM KETINTANG",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 4250000,
+   "balance_after": 24010000.0,
+   "page": 1,
+   "bbox": [
+    295,
+    60,
+    313,
+    940
+   ],
+   "ref": "SD26050326371",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0004",
+   "date": "2026-05-04",
+   "description": "TRF KE SEWA RUKO KETINTANG",
+   "counterparty": "SEWA RUKO KETINTANG",
+   "debit": 6500000.0,
+   "credit": 0.0,
+   "balance_after": 17510000.0,
+   "page": 1,
+   "bbox": [
+    313,
+    60,
+    331,
+    940
+   ],
+   "ref": "SD26050464439",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0005",
+   "date": "2026-05-05",
+   "description": "ANGSURAN KREDIT KUR - BANK SAMUDRA",
+   "counterparty": "BANK SAMUDRA KUR",
+   "debit": 10200000.0,
+   "credit": 0.0,
+   "balance_after": 7310000.0,
+   "page": 1,
+   "bbox": [
+    331,
+    60,
+    350,
+    940
+   ],
+   "ref": "SD26050557868",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0006",
+   "date": "2026-05-06",
+   "description": "QRIS SETTLEMENT MERCHANT 9360",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 3237000,
+   "balance_after": 10547000.0,
+   "page": 1,
+   "bbox": [
+    350,
+    60,
+    368,
+    940
+   ],
+   "ref": "SD26050684179",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0007",
+   "date": "2026-05-07",
+   "description": "QRIS SETTLEMENT MERCHANT 9360",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 2869000,
+   "balance_after": 13416000.0,
+   "page": 1,
+   "bbox": [
+    368,
+    60,
+    387,
+    940
+   ],
+   "ref": "SD26050785102",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0008",
+   "date": "2026-05-07",
+   "description": "TRF DARI HOTEL MERAPI INDAH INV LAUNDRY",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 4371000,
+   "balance_after": 17787000.0,
+   "page": 1,
+   "bbox": [
+    387,
+    60,
+    405,
+    940
+   ],
+   "ref": "SD26050782168",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0009",
+   "date": "2026-05-10",
+   "description": "SETOR TUNAI CDM KETINTANG",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 4601000,
+   "balance_after": 22388000.0,
+   "page": 1,
+   "bbox": [
+    405,
+    60,
+    423,
+    940
+   ],
+   "ref": "SD26051072653",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0010",
+   "date": "2026-05-11",
+   "description": "BELANJA LPG - AGEN GAS PERTAMINA",
+   "counterparty": "AGEN GAS PERTAMINA",
+   "debit": 2232100.0,
+   "credit": 0.0,
+   "balance_after": 20155900.0,
+   "page": 1,
+   "bbox": [
+    423,
+    60,
+    442,
+    940
+   ],
+   "ref": "SD26051191172",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0011",
+   "date": "2026-05-12",
+   "description": "QRIS SETTLEMENT MERCHANT 9360",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 3348000,
+   "balance_after": 23503900.0,
+   "page": 1,
+   "bbox": [
+    442,
+    60,
+    460,
+    940
+   ],
+   "ref": "SD26051254400",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0012",
+   "date": "2026-05-14",
+   "description": "TELKOM INDIHOME",
+   "counterparty": "TELKOM",
+   "debit": 380000.0,
+   "credit": 0.0,
+   "balance_after": 23123900.0,
+   "page": 1,
+   "bbox": [
+    460,
+    60,
+    479,
+    940
+   ],
+   "ref": "SD26051497530",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0013",
+   "date": "2026-05-14",
+   "description": "BELANJA PLASTIK - GROSIR PLASTIK SURYA",
+   "counterparty": "GROSIR PLASTIK SURYA",
+   "debit": 4663000.0,
+   "credit": 0.0,
+   "balance_after": 18460900.0,
+   "page": 1,
+   "bbox": [
+    479,
+    60,
+    497,
+    940
+   ],
+   "ref": "SD26051401825",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0014",
+   "date": "2026-05-15",
+   "description": "QRIS SETTLEMENT MERCHANT 9360",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 3592000,
+   "balance_after": 22052900.0,
+   "page": 1,
+   "bbox": [
+    497,
+    60,
+    516,
+    940
+   ],
+   "ref": "SD26051542179",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0015",
+   "date": "2026-05-15",
+   "description": "PAJAK PPH FINAL 0,5% DJP",
+   "counterparty": "DJP",
+   "debit": 319100.0,
+   "credit": 0.0,
+   "balance_after": 21733800.0,
+   "page": 1,
+   "bbox": [
+    516,
+    60,
+    534,
+    940
+   ],
+   "ref": "SD26051568487",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0016",
+   "date": "2026-05-15",
+   "description": "BELANJA DETERJEN - TOKO KIMIA JAYA",
+   "counterparty": "TOKO KIMIA JAYA",
+   "debit": 3444000.0,
+   "credit": 0.0,
+   "balance_after": 18289800.0,
+   "page": 1,
+   "bbox": [
+    534,
+    60,
+    552,
+    940
+   ],
+   "ref": "SD26051595770",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0017",
+   "date": "2026-05-18",
+   "description": "QRIS SETTLEMENT MERCHANT 9360",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 3901000,
+   "balance_after": 22190800.0,
+   "page": 1,
+   "bbox": [
+    552,
+    60,
+    571,
+    940
+   ],
+   "ref": "SD26051838911",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0018",
+   "date": "2026-05-18",
+   "description": "TRF DARI PT KLINIK SEHAT ABADI INV LAUNDRY",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 3318000,
+   "balance_after": 25508800.0,
+   "page": 1,
+   "bbox": [
+    571,
+    60,
+    589,
+    940
+   ],
+   "ref": "SD26051874173",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0019",
+   "date": "2026-05-19",
+   "description": "SETOR TUNAI CDM KETINTANG",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 4845000,
+   "balance_after": 30353800.0,
+   "page": 1,
+   "bbox": [
+    589,
+    60,
+    608,
+    940
+   ],
+   "ref": "SD26051999456",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0020",
+   "date": "2026-05-20",
+   "description": "PDAM SURYA SEMBADA",
+   "counterparty": "PDAM",
+   "debit": 1077600.0,
+   "credit": 0.0,
+   "balance_after": 29276200.0,
+   "page": 1,
+   "bbox": [
+    608,
+    60,
+    626,
+    940
+   ],
+   "ref": "SD26052037693",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0021",
+   "date": "2026-05-20",
+   "description": "PLN TAGIHAN LISTRIK",
+   "counterparty": "PLN",
+   "debit": 4363600.0,
+   "credit": 0.0,
+   "balance_after": 24912600.0,
+   "page": 1,
+   "bbox": [
+    626,
+    60,
+    644,
+    940
+   ],
+   "ref": "SD26052044313",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0022",
+   "date": "2026-05-21",
+   "description": "QRIS SETTLEMENT MERCHANT 9360",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 4785000,
+   "balance_after": 29697600.0,
+   "page": 1,
+   "bbox": [
+    644,
+    60,
+    663,
+    940
+   ],
+   "ref": "SD26052128551",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0023",
+   "date": "2026-05-25",
+   "description": "SERVIS MESIN CUCI - CV TEKNIK LAUNDRY",
+   "counterparty": "CV TEKNIK LAUNDRY",
+   "debit": 1771500.0,
+   "credit": 0.0,
+   "balance_after": 27926100.0,
+   "page": 1,
+   "bbox": [
+    663,
+    60,
+    681,
+    940
+   ],
+   "ref": "SD26052586608",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0024",
+   "date": "2026-05-26",
+   "description": "QRIS SETTLEMENT MERCHANT 9360",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 3106000,
+   "balance_after": 31032100.0,
+   "page": 1,
+   "bbox": [
+    681,
+    60,
+    700,
+    940
+   ],
+   "ref": "SD26052608570",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0025",
+   "date": "2026-05-27",
+   "description": "SETOR TUNAI CDM KETINTANG",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 5448000,
+   "balance_after": 36480100.0,
+   "page": 1,
+   "bbox": [
+    700,
+    60,
+    718,
+    940
+   ],
+   "ref": "SD26052788645",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0026",
+   "date": "2026-05-28",
+   "description": "GAJI KARYAWAN - AHMAD FAUZI",
+   "counterparty": "AHMAD FAUZI",
+   "debit": 3800000.0,
+   "credit": 0.0,
+   "balance_after": 32680100.0,
+   "page": 1,
+   "bbox": [
+    718,
+    60,
+    736,
+    940
+   ],
+   "ref": "SD26052801098",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0027",
+   "date": "2026-05-28",
+   "description": "GAJI KARYAWAN - BAYU PRATAMA",
+   "counterparty": "BAYU PRATAMA",
+   "debit": 3600000.0,
+   "credit": 0.0,
+   "balance_after": 29080100.0,
+   "page": 1,
+   "bbox": [
+    736,
+    60,
+    755,
+    940
+   ],
+   "ref": "SD26052818976",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0028",
+   "date": "2026-05-28",
+   "description": "GAJI KARYAWAN - DWI ASTUTI",
+   "counterparty": "DWI ASTUTI",
+   "debit": 3700000.0,
+   "credit": 0.0,
+   "balance_after": 25380100.0,
+   "page": 1,
+   "bbox": [
+    755,
+    60,
+    773,
+    940
+   ],
+   "ref": "SD26052862140",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0029",
+   "date": "2026-05-28",
+   "description": "GAJI KARYAWAN - SITI NURHALIZA",
+   "counterparty": "SITI NURHALIZA",
+   "debit": 3900000.0,
+   "credit": 0.0,
+   "balance_after": 21480100.0,
+   "page": 1,
+   "bbox": [
+    773,
+    60,
+    792,
+    940
+   ],
+   "ref": "SD26052854574",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0030",
+   "date": "2026-05-29",
+   "description": "QRIS SETTLEMENT MERCHANT 9360",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 3845000,
+   "balance_after": 25325100.0,
+   "page": 1,
+   "bbox": [
+    792,
+    60,
+    810,
+    940
+   ],
+   "ref": "SD26052988980",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0031",
+   "date": "2026-05-29",
+   "description": "TRF DARI PT KLINIK SEHAT ABADI INV LAUNDRY",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 3797000,
+   "balance_after": 29122100.0,
+   "page": 1,
+   "bbox": [
+    810,
+    60,
+    828,
+    940
+   ],
+   "ref": "SD26052968379",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0032",
+   "date": "2026-05-29",
+   "description": "BELANJA PLASTIK - GROSIR PLASTIK SURYA",
+   "counterparty": "GROSIR PLASTIK SURYA",
+   "debit": 4119000.0,
+   "credit": 0.0,
+   "balance_after": 25003100.0,
+   "page": 2,
+   "bbox": [
+    135,
+    60,
+    153,
+    940
+   ],
+   "ref": "SD26052969334",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0033",
+   "date": "2026-06-01",
+   "description": "QRIS SETTLEMENT MERCHANT 9360",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 3161000,
+   "balance_after": 28164100.0,
+   "page": 2,
+   "bbox": [
+    153,
+    60,
+    172,
+    940
+   ],
+   "ref": "SD26060152069",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0034",
+   "date": "2026-06-01",
+   "description": "SETOR TUNAI CDM KETINTANG",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 5242000,
+   "balance_after": 33406100.0,
+   "page": 2,
+   "bbox": [
+    172,
+    60,
+    190,
+    940
+   ],
+   "ref": "SD26060114968",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0035",
+   "date": "2026-06-02",
+   "description": "TRF KE SEWA RUKO KETINTANG",
+   "counterparty": "SEWA RUKO KETINTANG",
+   "debit": 6500000.0,
+   "credit": 0.0,
+   "balance_after": 26906100.0,
+   "page": 2,
+   "bbox": [
+    190,
+    60,
+    208,
+    940
+   ],
+   "ref": "SD26060239377",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0036",
+   "date": "2026-06-03",
+   "description": "TRF DARI KOS PUTRI MELATI INV LAUNDRY",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 3629000,
+   "balance_after": 30535100.0,
+   "page": 2,
+   "bbox": [
+    208,
+    60,
+    227,
+    940
+   ],
+   "ref": "SD26060380369",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0037",
+   "date": "2026-06-04",
+   "description": "QRIS SETTLEMENT MERCHANT 9360",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 2955000,
+   "balance_after": 33490100.0,
+   "page": 2,
+   "bbox": [
+    227,
+    60,
+    245,
+    940
+   ],
+   "ref": "SD26060484134",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0038",
+   "date": "2026-06-05",
+   "description": "QRIS SETTLEMENT MERCHANT 9360",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 4419000,
+   "balance_after": 37909100.0,
+   "page": 2,
+   "bbox": [
+    245,
+    60,
+    264,
+    940
+   ],
+   "ref": "SD26060558351",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0039",
+   "date": "2026-06-05",
+   "description": "ANGSURAN KREDIT KUR - BANK SAMUDRA",
+   "counterparty": "BANK SAMUDRA KUR",
+   "debit": 10200000.0,
+   "credit": 0.0,
+   "balance_after": 27709100.0,
+   "page": 2,
+   "bbox": [
+    264,
+    60,
+    282,
+    940
+   ],
+   "ref": "SD26060537765",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0040",
+   "date": "2026-06-05",
+   "description": "BELANJA DETERJEN - TOKO KIMIA JAYA",
+   "counterparty": "TOKO KIMIA JAYA",
+   "debit": 2614000.0,
+   "credit": 0.0,
+   "balance_after": 25095100.0,
+   "page": 2,
+   "bbox": [
+    282,
+    60,
+    301,
+    940
+   ],
+   "ref": "SD26060547687",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0041",
+   "date": "2026-06-09",
+   "description": "BELANJA LPG - AGEN GAS PERTAMINA",
+   "counterparty": "AGEN GAS PERTAMINA",
+   "debit": 2075700.0,
+   "credit": 0.0,
+   "balance_after": 23019400.0,
+   "page": 2,
+   "bbox": [
+    301,
+    60,
+    319,
+    940
+   ],
+   "ref": "SD26060957227",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0042",
+   "date": "2026-06-11",
+   "description": "QRIS SETTLEMENT MERCHANT 9360",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 3396000,
+   "balance_after": 26415400.0,
+   "page": 2,
+   "bbox": [
+    319,
+    60,
+    337,
+    940
+   ],
+   "ref": "SD26061137749",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0043",
+   "date": "2026-06-14",
+   "description": "SETOR TUNAI CDM KETINTANG",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 4062000,
+   "balance_after": 30477400.0,
+   "page": 2,
+   "bbox": [
+    337,
+    60,
+    356,
+    940
+   ],
+   "ref": "SD26061449727",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0044",
+   "date": "2026-06-15",
+   "description": "QRIS SETTLEMENT MERCHANT 9360",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 3755000,
+   "balance_after": 34232400.0,
+   "page": 2,
+   "bbox": [
+    356,
+    60,
+    374,
+    940
+   ],
+   "ref": "SD26061556263",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0045",
+   "date": "2026-06-15",
+   "description": "PAJAK PPH FINAL 0,5% DJP",
+   "counterparty": "DJP",
+   "debit": 319400.0,
+   "credit": 0.0,
+   "balance_after": 33913000.0,
+   "page": 2,
+   "bbox": [
+    374,
+    60,
+    393,
+    940
+   ],
+   "ref": "SD26061537574",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0046",
+   "date": "2026-06-15",
+   "description": "TELKOM INDIHOME",
+   "counterparty": "TELKOM",
+   "debit": 380000.0,
+   "credit": 0.0,
+   "balance_after": 33533000.0,
+   "page": 2,
+   "bbox": [
+    393,
+    60,
+    411,
+    940
+   ],
+   "ref": "SD26061549445",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0047",
+   "date": "2026-06-15",
+   "description": "BELANJA PLASTIK - GROSIR PLASTIK SURYA",
+   "counterparty": "GROSIR PLASTIK SURYA",
+   "debit": 2723000.0,
+   "credit": 0.0,
+   "balance_after": 30810000.0,
+   "page": 2,
+   "bbox": [
+    411,
+    60,
+    429,
+    940
+   ],
+   "ref": "SD26061598415",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0048",
+   "date": "2026-06-16",
+   "description": "BELANJA DETERJEN - TOKO KIMIA JAYA",
+   "counterparty": "TOKO KIMIA JAYA",
+   "debit": 3384000.0,
+   "credit": 0.0,
+   "balance_after": 27426000.0,
+   "page": 2,
+   "bbox": [
+    429,
+    60,
+    448,
+    940
+   ],
+   "ref": "SD26061664737",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0049",
+   "date": "2026-06-17",
+   "description": "QRIS SETTLEMENT MERCHANT 9360",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 3531000,
+   "balance_after": 30957000.0,
+   "page": 2,
+   "bbox": [
+    448,
+    60,
+    466,
+    940
+   ],
+   "ref": "SD26061785449",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0050",
+   "date": "2026-06-18",
+   "description": "TRF DARI PT KLINIK SEHAT ABADI INV LAUNDRY",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 4145000,
+   "balance_after": 35102000.0,
+   "page": 2,
+   "bbox": [
+    466,
+    60,
+    485,
+    940
+   ],
+   "ref": "SD26061847035",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0051",
+   "date": "2026-06-18",
+   "description": "BELANJA - TOKO KIMIA JAYA",
+   "counterparty": "TOKO KIMIA JAYA",
+   "debit": 4510000,
+   "credit": 0.0,
+   "balance_after": 30592000.0,
+   "page": 2,
+   "bbox": [
+    485,
+    60,
+    503,
+    940
+   ],
+   "ref": "SD26061871120",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0052",
+   "date": "2026-06-19",
+   "description": "QRIS SETTLEMENT MERCHANT 9360",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 4458000,
+   "balance_after": 35050000.0,
+   "page": 2,
+   "bbox": [
+    503,
+    60,
+    521,
+    940
+   ],
+   "ref": "SD26061967909",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0053",
+   "date": "2026-06-20",
+   "description": "SETOR TUNAI CDM KETINTANG",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 4931000,
+   "balance_after": 39981000.0,
+   "page": 2,
+   "bbox": [
+    521,
+    60,
+    540,
+    940
+   ],
+   "ref": "SD26062009641",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0054",
+   "date": "2026-06-22",
+   "description": "TRF DARI KOS PUTRI MELATI INV LAUNDRY",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 3724000,
+   "balance_after": 43705000.0,
+   "page": 2,
+   "bbox": [
+    540,
+    60,
+    558,
+    940
+   ],
+   "ref": "SD26062250026",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0055",
+   "date": "2026-06-22",
+   "description": "PDAM SURYA SEMBADA",
+   "counterparty": "PDAM",
+   "debit": 1119600.0,
+   "credit": 0.0,
+   "balance_after": 42585400.0,
+   "page": 2,
+   "bbox": [
+    558,
+    60,
+    577,
+    940
+   ],
+   "ref": "SD26062290494",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0056",
+   "date": "2026-06-22",
+   "description": "PLN TAGIHAN LISTRIK",
+   "counterparty": "PLN",
+   "debit": 4370300.0,
+   "credit": 0.0,
+   "balance_after": 38215100.0,
+   "page": 2,
+   "bbox": [
+    577,
+    60,
+    595,
+    940
+   ],
+   "ref": "SD26062233615",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0057",
+   "date": "2026-06-23",
+   "description": "SERVIS MESIN CUCI - CV TEKNIK LAUNDRY",
+   "counterparty": "CV TEKNIK LAUNDRY",
+   "debit": 1474300.0,
+   "credit": 0.0,
+   "balance_after": 36740800.0,
+   "page": 2,
+   "bbox": [
+    595,
+    60,
+    614,
+    940
+   ],
+   "ref": "SD26062377495",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0058",
+   "date": "2026-06-24",
+   "description": "QRIS SETTLEMENT MERCHANT 9360",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 4463000,
+   "balance_after": 41203800.0,
+   "page": 2,
+   "bbox": [
+    614,
+    60,
+    632,
+    940
+   ],
+   "ref": "SD26062436195",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0059",
+   "date": "2026-06-26",
+   "description": "BELANJA PLASTIK - GROSIR PLASTIK SURYA",
+   "counterparty": "GROSIR PLASTIK SURYA",
+   "debit": 2100000.0,
+   "credit": 0.0,
+   "balance_after": 39103800.0,
+   "page": 2,
+   "bbox": [
+    632,
+    60,
+    650,
+    940
+   ],
+   "ref": "SD26062662409",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0060",
+   "date": "2026-06-27",
+   "description": "SETOR TUNAI CDM KETINTANG",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 4928000,
+   "balance_after": 44031800.0,
+   "page": 2,
+   "bbox": [
+    650,
+    60,
+    669,
+    940
+   ],
+   "ref": "SD26062759005",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0061",
+   "date": "2026-06-29",
+   "description": "GAJI KARYAWAN - AHMAD FAUZI",
+   "counterparty": "AHMAD FAUZI",
+   "debit": 3800000.0,
+   "credit": 0.0,
+   "balance_after": 40231800.0,
+   "page": 2,
+   "bbox": [
+    669,
+    60,
+    687,
+    940
+   ],
+   "ref": "SD26062991965",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0062",
+   "date": "2026-06-29",
+   "description": "GAJI KARYAWAN - BAYU PRATAMA",
+   "counterparty": "BAYU PRATAMA",
+   "debit": 3600000.0,
+   "credit": 0.0,
+   "balance_after": 36631800.0,
+   "page": 2,
+   "bbox": [
+    687,
+    60,
+    706,
+    940
+   ],
+   "ref": "SD26062916191",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0063",
+   "date": "2026-06-29",
+   "description": "GAJI KARYAWAN - DWI ASTUTI",
+   "counterparty": "DWI ASTUTI",
+   "debit": 3700000.0,
+   "credit": 0.0,
+   "balance_after": 32931800.0,
+   "page": 2,
+   "bbox": [
+    706,
+    60,
+    724,
+    940
+   ],
+   "ref": "SD26062943495",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0064",
+   "date": "2026-06-29",
+   "description": "GAJI KARYAWAN - SITI NURHALIZA",
+   "counterparty": "SITI NURHALIZA",
+   "debit": 3900000.0,
+   "credit": 0.0,
+   "balance_after": 29031800.0,
+   "page": 2,
+   "bbox": [
+    724,
+    60,
+    742,
+    940
+   ],
+   "ref": "SD26062931609",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0065",
+   "date": "2026-06-30",
+   "description": "QRIS SETTLEMENT MERCHANT 9360",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 3078000,
+   "balance_after": 32109800.0,
+   "page": 2,
+   "bbox": [
+    742,
+    60,
+    761,
+    940
+   ],
+   "ref": "SD26063034270",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0066",
+   "date": "2026-07-01",
+   "description": "BELANJA DETERJEN - TOKO KIMIA JAYA",
+   "counterparty": "TOKO KIMIA JAYA",
+   "debit": 4191000.0,
+   "credit": 0.0,
+   "balance_after": 27918800.0,
+   "page": 2,
+   "bbox": [
+    761,
+    60,
+    779,
+    940
+   ],
+   "ref": "SD26070107948",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0067",
+   "date": "2026-07-02",
+   "description": "QRIS SETTLEMENT MERCHANT 9360",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 4344000,
+   "balance_after": 32262800.0,
+   "page": 2,
+   "bbox": [
+    779,
+    60,
+    798,
+    940
+   ],
+   "ref": "SD26070272831",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0068",
+   "date": "2026-07-02",
+   "description": "TRF DARI KOS PUTRI MELATI INV LAUNDRY",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 4086000,
+   "balance_after": 36348800.0,
+   "page": 2,
+   "bbox": [
+    798,
+    60,
+    816,
+    940
+   ],
+   "ref": "SD26070210456",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0069",
+   "date": "2026-07-02",
+   "description": "TRF KE SEWA RUKO KETINTANG",
+   "counterparty": "SEWA RUKO KETINTANG",
+   "debit": 6500000.0,
+   "credit": 0.0,
+   "balance_after": 29848800.0,
+   "page": 2,
+   "bbox": [
+    816,
+    60,
+    834,
+    940
+   ],
+   "ref": "SD26070269281",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0070",
+   "date": "2026-07-03",
+   "description": "QRIS SETTLEMENT MERCHANT 9360",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 4250000,
+   "balance_after": 34098800.0,
+   "page": 2,
+   "bbox": [
+    834,
+    60,
+    853,
+    940
+   ],
+   "ref": "SD26070357294",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0071",
+   "date": "2026-07-06",
+   "description": "ANGSURAN KREDIT KUR - BANK SAMUDRA",
+   "counterparty": "BANK SAMUDRA KUR",
+   "debit": 10200000.0,
+   "credit": 0.0,
+   "balance_after": 23898800.0,
+   "page": 2,
+   "bbox": [
+    853,
+    60,
+    871,
+    940
+   ],
+   "ref": "SD26070652004",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0072",
+   "date": "2026-07-07",
+   "description": "SETOR TUNAI CDM KETINTANG",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 4398000,
+   "balance_after": 28296800.0,
+   "page": 2,
+   "bbox": [
+    871,
+    60,
+    890,
+    940
+   ],
+   "ref": "SD26070775205",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0073",
+   "date": "2026-07-09",
+   "description": "QRIS SETTLEMENT MERCHANT 9360",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 3561000,
+   "balance_after": 31857800.0,
+   "page": 2,
+   "bbox": [
+    890,
+    60,
+    908,
+    940
+   ],
+   "ref": "SD26070990851",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0074",
+   "date": "2026-07-09",
+   "description": "BELANJA LPG - AGEN GAS PERTAMINA",
+   "counterparty": "AGEN GAS PERTAMINA",
+   "debit": 2081300.0,
+   "credit": 0.0,
+   "balance_after": 29776500.0,
+   "page": 3,
+   "bbox": [
+    135,
+    60,
+    153,
+    940
+   ],
+   "ref": "SD26070964724",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0075",
+   "date": "2026-07-10",
+   "description": "BELANJA PLASTIK - GROSIR PLASTIK SURYA",
+   "counterparty": "GROSIR PLASTIK SURYA",
+   "debit": 4720000.0,
+   "credit": 0.0,
+   "balance_after": 25056500.0,
+   "page": 3,
+   "bbox": [
+    153,
+    60,
+    172,
+    940
+   ],
+   "ref": "SD26071040064",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0076",
+   "date": "2026-07-12",
+   "description": "SETOR TUNAI CDM KETINTANG",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 6015000,
+   "balance_after": 31071500.0,
+   "page": 3,
+   "bbox": [
+    172,
+    60,
+    190,
+    940
+   ],
+   "ref": "SD26071294581",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0077",
+   "date": "2026-07-14",
+   "description": "QRIS SETTLEMENT MERCHANT 9360",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 3244000,
+   "balance_after": 34315500.0,
+   "page": 3,
+   "bbox": [
+    190,
+    60,
+    208,
+    940
+   ],
+   "ref": "SD26071436546",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0078",
+   "date": "2026-07-14",
+   "description": "TELKOM INDIHOME",
+   "counterparty": "TELKOM",
+   "debit": 380000.0,
+   "credit": 0.0,
+   "balance_after": 33935500.0,
+   "page": 3,
+   "bbox": [
+    208,
+    60,
+    227,
+    940
+   ],
+   "ref": "SD26071473149",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0079",
+   "date": "2026-07-15",
+   "description": "PAJAK PPH FINAL 0,5% DJP",
+   "counterparty": "DJP",
+   "debit": 320800.0,
+   "credit": 0.0,
+   "balance_after": 33614700.0,
+   "page": 3,
+   "bbox": [
+    227,
+    60,
+    245,
+    940
+   ],
+   "ref": "SD26071592008",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0080",
+   "date": "2026-07-16",
+   "description": "QRIS SETTLEMENT MERCHANT 9360",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 4115000,
+   "balance_after": 37729700.0,
+   "page": 3,
+   "bbox": [
+    245,
+    60,
+    264,
+    940
+   ],
+   "ref": "SD26071624975",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0081",
+   "date": "2026-07-17",
+   "description": "QRIS SETTLEMENT MERCHANT 9360",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 4162000,
+   "balance_after": 41891700.0,
+   "page": 3,
+   "bbox": [
+    264,
+    60,
+    282,
+    940
+   ],
+   "ref": "SD26071745313",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0082",
+   "date": "2026-07-19",
+   "description": "SETOR TUNAI CDM KETINTANG",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 4521000,
+   "balance_after": 46412700.0,
+   "page": 3,
+   "bbox": [
+    282,
+    60,
+    301,
+    940
+   ],
+   "ref": "SD26071940622",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0083",
+   "date": "2026-07-20",
+   "description": "TRF DARI PT KLINIK SEHAT ABADI INV LAUNDRY",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 3934000,
+   "balance_after": 50346700.0,
+   "page": 3,
+   "bbox": [
+    301,
+    60,
+    319,
+    940
+   ],
+   "ref": "SD26072087157",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0084",
+   "date": "2026-07-20",
+   "description": "PDAM SURYA SEMBADA",
+   "counterparty": "PDAM",
+   "debit": 1091700.0,
+   "credit": 0.0,
+   "balance_after": 49255000.0,
+   "page": 3,
+   "bbox": [
+    319,
+    60,
+    337,
+    940
+   ],
+   "ref": "SD26072019768",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0085",
+   "date": "2026-07-20",
+   "description": "PLN TAGIHAN LISTRIK",
+   "counterparty": "PLN",
+   "debit": 4072800.0,
+   "credit": 0.0,
+   "balance_after": 45182200.0,
+   "page": 3,
+   "bbox": [
+    337,
+    60,
+    356,
+    940
+   ],
+   "ref": "SD26072043384",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0086",
+   "date": "2026-07-21",
+   "description": "BELANJA DETERJEN - TOKO KIMIA JAYA",
+   "counterparty": "TOKO KIMIA JAYA",
+   "debit": 3531000.0,
+   "credit": 0.0,
+   "balance_after": 41651200.0,
+   "page": 3,
+   "bbox": [
+    356,
+    60,
+    374,
+    940
+   ],
+   "ref": "SD26072170237",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0087",
+   "date": "2026-07-22",
+   "description": "QRIS SETTLEMENT MERCHANT 9360",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 4463000,
+   "balance_after": 46114200.0,
+   "page": 3,
+   "bbox": [
+    374,
+    60,
+    393,
+    940
+   ],
+   "ref": "SD26072231740",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0088",
+   "date": "2026-07-23",
+   "description": "SERVIS MESIN CUCI - CV TEKNIK LAUNDRY",
+   "counterparty": "CV TEKNIK LAUNDRY",
+   "debit": 1410400.0,
+   "credit": 0.0,
+   "balance_after": 44703800.0,
+   "page": 3,
+   "bbox": [
+    393,
+    60,
+    411,
+    940
+   ],
+   "ref": "SD26072361688",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0089",
+   "date": "2026-07-24",
+   "description": "QRIS SETTLEMENT MERCHANT 9360",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 2500000,
+   "balance_after": 47203800.0,
+   "page": 3,
+   "bbox": [
+    411,
+    60,
+    429,
+    940
+   ],
+   "ref": "SD26072460322",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0090",
+   "date": "2026-07-26",
+   "description": "SETOR TUNAI CDM KETINTANG",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 4316000,
+   "balance_after": 51519800.0,
+   "page": 3,
+   "bbox": [
+    429,
+    60,
+    448,
+    940
+   ],
+   "ref": "SD26072605835",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0091",
+   "date": "2026-07-27",
+   "description": "TRF DARI HOTEL MERAPI INDAH INV LAUNDRY",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 3530000,
+   "balance_after": 55049800.0,
+   "page": 3,
+   "bbox": [
+    448,
+    60,
+    466,
+    940
+   ],
+   "ref": "SD26072790545",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0092",
+   "date": "2026-07-28",
+   "description": "GAJI KARYAWAN - AHMAD FAUZI",
+   "counterparty": "AHMAD FAUZI",
+   "debit": 3800000.0,
+   "credit": 0.0,
+   "balance_after": 51249800.0,
+   "page": 3,
+   "bbox": [
+    466,
+    60,
+    485,
+    940
+   ],
+   "ref": "SD26072845202",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0093",
+   "date": "2026-07-28",
+   "description": "GAJI KARYAWAN - BAYU PRATAMA",
+   "counterparty": "BAYU PRATAMA",
+   "debit": 3600000.0,
+   "credit": 0.0,
+   "balance_after": 47649800.0,
+   "page": 3,
+   "bbox": [
+    485,
+    60,
+    503,
+    940
+   ],
+   "ref": "SD26072818274",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0094",
+   "date": "2026-07-28",
+   "description": "GAJI KARYAWAN - DWI ASTUTI",
+   "counterparty": "DWI ASTUTI",
+   "debit": 3700000.0,
+   "credit": 0.0,
+   "balance_after": 43949800.0,
+   "page": 3,
+   "bbox": [
+    503,
+    60,
+    521,
+    940
+   ],
+   "ref": "SD26072844471",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0095",
+   "date": "2026-07-28",
+   "description": "GAJI KARYAWAN - SITI NURHALIZA",
+   "counterparty": "SITI NURHALIZA",
+   "debit": 3900000.0,
+   "credit": 0.0,
+   "balance_after": 40049800.0,
+   "page": 3,
+   "bbox": [
+    521,
+    60,
+    540,
+    940
+   ],
+   "ref": "SD26072895963",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0096",
+   "date": "2026-07-29",
+   "description": "BELANJA PLASTIK - GROSIR PLASTIK SURYA",
+   "counterparty": "GROSIR PLASTIK SURYA",
+   "debit": 2958000.0,
+   "credit": 0.0,
+   "balance_after": 37091800.0,
+   "page": 3,
+   "bbox": [
+    540,
+    60,
+    558,
+    940
+   ],
+   "ref": "SD26072950018",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0097",
+   "date": "2026-07-31",
+   "description": "QRIS SETTLEMENT MERCHANT 9360",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 2728000,
+   "balance_after": 39819800.0,
+   "page": 3,
+   "bbox": [
+    558,
+    60,
+    577,
+    940
+   ],
+   "ref": "SD26073196332",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0098",
+   "date": "2026-08-02",
+   "description": "SETOR TUNAI CDM KETINTANG",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 3686000,
+   "balance_after": 43505800.0,
+   "page": 3,
+   "bbox": [
+    577,
+    60,
+    595,
+    940
+   ],
+   "ref": "SD26080298124",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0099",
+   "date": "2026-08-03",
+   "description": "QRIS SETTLEMENT MERCHANT 9360",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 4095000,
+   "balance_after": 47600800.0,
+   "page": 3,
+   "bbox": [
+    595,
+    60,
+    614,
+    940
+   ],
+   "ref": "SD26080325907",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0100",
+   "date": "2026-08-03",
+   "description": "TRF DARI HOTEL MERAPI INDAH INV LAUNDRY",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 4643000,
+   "balance_after": 52243800.0,
+   "page": 3,
+   "bbox": [
+    614,
+    60,
+    632,
+    940
+   ],
+   "ref": "SD26080367831",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0101",
+   "date": "2026-08-03",
+   "description": "TRF KE SEWA RUKO KETINTANG",
+   "counterparty": "SEWA RUKO KETINTANG",
+   "debit": 6500000.0,
+   "credit": 0.0,
+   "balance_after": 45743800.0,
+   "page": 3,
+   "bbox": [
+    632,
+    60,
+    650,
+    940
+   ],
+   "ref": "SD26080348438",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0102",
+   "date": "2026-08-05",
+   "description": "QRIS SETTLEMENT MERCHANT 9360",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 4359000,
+   "balance_after": 50102800.0,
+   "page": 3,
+   "bbox": [
+    650,
+    60,
+    669,
+    940
+   ],
+   "ref": "SD26080510821",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0103",
+   "date": "2026-08-05",
+   "description": "ANGSURAN KREDIT KUR - BANK SAMUDRA",
+   "counterparty": "BANK SAMUDRA KUR",
+   "debit": 10200000.0,
+   "credit": 0.0,
+   "balance_after": 39902800.0,
+   "page": 3,
+   "bbox": [
+    669,
+    60,
+    687,
+    940
+   ],
+   "ref": "SD26080598570",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0104",
+   "date": "2026-08-07",
+   "description": "BELANJA DETERJEN - TOKO KIMIA JAYA",
+   "counterparty": "TOKO KIMIA JAYA",
+   "debit": 2639000.0,
+   "credit": 0.0,
+   "balance_after": 37263800.0,
+   "page": 3,
+   "bbox": [
+    687,
+    60,
+    706,
+    940
+   ],
+   "ref": "SD26080771742",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0105",
+   "date": "2026-08-09",
+   "description": "SETOR TUNAI CDM KETINTANG",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 5594000,
+   "balance_after": 42857800.0,
+   "page": 3,
+   "bbox": [
+    706,
+    60,
+    724,
+    940
+   ],
+   "ref": "SD26080996853",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0106",
+   "date": "2026-08-10",
+   "description": "QRIS SETTLEMENT MERCHANT 9360",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 4503000,
+   "balance_after": 47360800.0,
+   "page": 3,
+   "bbox": [
+    724,
+    60,
+    742,
+    940
+   ],
+   "ref": "SD26081048498",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0107",
+   "date": "2026-08-10",
+   "description": "BELANJA LPG - AGEN GAS PERTAMINA",
+   "counterparty": "AGEN GAS PERTAMINA",
+   "debit": 2443600.0,
+   "credit": 0.0,
+   "balance_after": 44917200.0,
+   "page": 3,
+   "bbox": [
+    742,
+    60,
+    761,
+    940
+   ],
+   "ref": "SD26081012805",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0108",
+   "date": "2026-08-13",
+   "description": "QRIS SETTLEMENT MERCHANT 9360",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 3028000,
+   "balance_after": 47945200.0,
+   "page": 3,
+   "bbox": [
+    761,
+    60,
+    779,
+    940
+   ],
+   "ref": "SD26081369475",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0109",
+   "date": "2026-08-14",
+   "description": "QRIS SETTLEMENT MERCHANT 9360",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 3530000,
+   "balance_after": 51475200.0,
+   "page": 3,
+   "bbox": [
+    779,
+    60,
+    798,
+    940
+   ],
+   "ref": "SD26081463332",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0110",
+   "date": "2026-08-14",
+   "description": "TELKOM INDIHOME",
+   "counterparty": "TELKOM",
+   "debit": 380000.0,
+   "credit": 0.0,
+   "balance_after": 51095200.0,
+   "page": 3,
+   "bbox": [
+    798,
+    60,
+    816,
+    940
+   ],
+   "ref": "SD26081487802",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0111",
+   "date": "2026-08-14",
+   "description": "BELANJA PLASTIK - GROSIR PLASTIK SURYA",
+   "counterparty": "GROSIR PLASTIK SURYA",
+   "debit": 4166000.0,
+   "credit": 0.0,
+   "balance_after": 46929200.0,
+   "page": 3,
+   "bbox": [
+    816,
+    60,
+    834,
+    940
+   ],
+   "ref": "SD26081454802",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0112",
+   "date": "2026-08-17",
+   "description": "PAJAK PPH FINAL 0,5% DJP",
+   "counterparty": "DJP",
+   "debit": 321700.0,
+   "credit": 0.0,
+   "balance_after": 46607500.0,
+   "page": 3,
+   "bbox": [
+    834,
+    60,
+    853,
+    940
+   ],
+   "ref": "SD26081776098",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0113",
+   "date": "2026-08-18",
+   "description": "QRIS SETTLEMENT MERCHANT 9360",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 3170000,
+   "balance_after": 49777500.0,
+   "page": 3,
+   "bbox": [
+    853,
+    60,
+    871,
+    940
+   ],
+   "ref": "SD26081805802",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0114",
+   "date": "2026-08-18",
+   "description": "SETOR TUNAI CDM KETINTANG",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 4124000,
+   "balance_after": 53901500.0,
+   "page": 3,
+   "bbox": [
+    871,
+    60,
+    890,
+    940
+   ],
+   "ref": "SD26081850460",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0115",
+   "date": "2026-08-19",
+   "description": "BELANJA DETERJEN - TOKO KIMIA JAYA",
+   "counterparty": "TOKO KIMIA JAYA",
+   "debit": 3227000.0,
+   "credit": 0.0,
+   "balance_after": 50674500.0,
+   "page": 3,
+   "bbox": [
+    890,
+    60,
+    908,
+    940
+   ],
+   "ref": "SD26081949532",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0116",
+   "date": "2026-08-20",
+   "description": "TRF DARI KOS PUTRI MELATI INV LAUNDRY",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 3840000,
+   "balance_after": 54514500.0,
+   "page": 4,
+   "bbox": [
+    135,
+    60,
+    153,
+    940
+   ],
+   "ref": "SD26082041685",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0117",
+   "date": "2026-08-20",
+   "description": "PDAM SURYA SEMBADA",
+   "counterparty": "PDAM",
+   "debit": 1075400.0,
+   "credit": 0.0,
+   "balance_after": 53439100.0,
+   "page": 4,
+   "bbox": [
+    153,
+    60,
+    172,
+    940
+   ],
+   "ref": "SD26082008151",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0118",
+   "date": "2026-08-20",
+   "description": "PLN TAGIHAN LISTRIK",
+   "counterparty": "PLN",
+   "debit": 3986800.0,
+   "credit": 0.0,
+   "balance_after": 49452300.0,
+   "page": 4,
+   "bbox": [
+    172,
+    60,
+    190,
+    940
+   ],
+   "ref": "SD26082027835",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0119",
+   "date": "2026-08-21",
+   "description": "QRIS SETTLEMENT MERCHANT 9360",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 2490000,
+   "balance_after": 51942300.0,
+   "page": 4,
+   "bbox": [
+    190,
+    60,
+    208,
+    940
+   ],
+   "ref": "SD26082120134",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0120",
+   "date": "2026-08-24",
+   "description": "SERVIS MESIN CUCI - CV TEKNIK LAUNDRY",
+   "counterparty": "CV TEKNIK LAUNDRY",
+   "debit": 1689000.0,
+   "credit": 0.0,
+   "balance_after": 50253300.0,
+   "page": 4,
+   "bbox": [
+    208,
+    60,
+    227,
+    940
+   ],
+   "ref": "SD26082429002",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0121",
+   "date": "2026-08-26",
+   "description": "QRIS SETTLEMENT MERCHANT 9360",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 3735000,
+   "balance_after": 53988300.0,
+   "page": 4,
+   "bbox": [
+    227,
+    60,
+    245,
+    940
+   ],
+   "ref": "SD26082662036",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0122",
+   "date": "2026-08-26",
+   "description": "TRF DARI KOS PUTRI MELATI INV LAUNDRY",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 3100000,
+   "balance_after": 57088300.0,
+   "page": 4,
+   "bbox": [
+    245,
+    60,
+    264,
+    940
+   ],
+   "ref": "SD26082643525",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0123",
+   "date": "2026-08-26",
+   "description": "BELANJA - GROSIR PLASTIK SURYA",
+   "counterparty": "GROSIR PLASTIK SURYA",
+   "debit": 1398000,
+   "credit": 0.0,
+   "balance_after": 55690300.0,
+   "page": 4,
+   "bbox": [
+    264,
+    60,
+    282,
+    940
+   ],
+   "ref": "SD26082678672",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0124",
+   "date": "2026-08-26",
+   "description": "BELANJA PLASTIK - GROSIR PLASTIK SURYA",
+   "counterparty": "GROSIR PLASTIK SURYA",
+   "debit": 4014000.0,
+   "credit": 0.0,
+   "balance_after": 51676300.0,
+   "page": 4,
+   "bbox": [
+    282,
+    60,
+    301,
+    940
+   ],
+   "ref": "SD26082618846",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0125",
+   "date": "2026-08-27",
+   "description": "QRIS SETTLEMENT MERCHANT 9360",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 4551000,
+   "balance_after": 56227300.0,
+   "page": 4,
+   "bbox": [
+    301,
+    60,
+    319,
+    940
+   ],
+   "ref": "SD26082744095",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0126",
+   "date": "2026-08-28",
+   "description": "SETOR TUNAI CDM KETINTANG",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 5901000,
+   "balance_after": 62128300.0,
+   "page": 4,
+   "bbox": [
+    319,
+    60,
+    337,
+    940
+   ],
+   "ref": "SD26082867821",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0127",
+   "date": "2026-08-28",
+   "description": "GAJI KARYAWAN - AHMAD FAUZI",
+   "counterparty": "AHMAD FAUZI",
+   "debit": 3800000.0,
+   "credit": 0.0,
+   "balance_after": 58328300.0,
+   "page": 4,
+   "bbox": [
+    337,
+    60,
+    356,
+    940
+   ],
+   "ref": "SD26082810396",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0128",
+   "date": "2026-08-28",
+   "description": "GAJI KARYAWAN - BAYU PRATAMA",
+   "counterparty": "BAYU PRATAMA",
+   "debit": 3600000.0,
+   "credit": 0.0,
+   "balance_after": 54728300.0,
+   "page": 4,
+   "bbox": [
+    356,
+    60,
+    374,
+    940
+   ],
+   "ref": "SD26082848270",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0129",
+   "date": "2026-08-28",
+   "description": "GAJI KARYAWAN - DWI ASTUTI",
+   "counterparty": "DWI ASTUTI",
+   "debit": 3700000.0,
+   "credit": 0.0,
+   "balance_after": 51028300.0,
+   "page": 4,
+   "bbox": [
+    374,
+    60,
+    393,
+    940
+   ],
+   "ref": "SD26082835718",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0130",
+   "date": "2026-08-28",
+   "description": "GAJI KARYAWAN - SITI NURHALIZA",
+   "counterparty": "SITI NURHALIZA",
+   "debit": 3900000.0,
+   "credit": 0.0,
+   "balance_after": 47128300.0,
+   "page": 4,
+   "bbox": [
+    393,
+    60,
+    411,
+    940
+   ],
+   "ref": "SD26082826267",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0131",
+   "date": "2026-09-01",
+   "description": "QRIS SETTLEMENT MERCHANT 9360",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 3372000,
+   "balance_after": 50500300.0,
+   "page": 4,
+   "bbox": [
+    411,
+    60,
+    429,
+    940
+   ],
+   "ref": "SD26090135278",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0132",
+   "date": "2026-09-02",
+   "description": "TRF KE SEWA RUKO KETINTANG",
+   "counterparty": "SEWA RUKO KETINTANG",
+   "debit": 6500000.0,
+   "credit": 0.0,
+   "balance_after": 44000300.0,
+   "page": 4,
+   "bbox": [
+    429,
+    60,
+    448,
+    940
+   ],
+   "ref": "SD26090266630",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0133",
+   "date": "2026-09-02",
+   "description": "BELANJA DETERJEN - TOKO KIMIA JAYA",
+   "counterparty": "TOKO KIMIA JAYA",
+   "debit": 5230000.0,
+   "credit": 0.0,
+   "balance_after": 38770300.0,
+   "page": 4,
+   "bbox": [
+    448,
+    60,
+    466,
+    940
+   ],
+   "ref": "SD26090292044",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0134",
+   "date": "2026-09-03",
+   "description": "QRIS SETTLEMENT MERCHANT 9360",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 4323000,
+   "balance_after": 43093300.0,
+   "page": 4,
+   "bbox": [
+    466,
+    60,
+    485,
+    940
+   ],
+   "ref": "SD26090387215",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0135",
+   "date": "2026-09-03",
+   "description": "TRF DARI PT KLINIK SEHAT ABADI INV LAUNDRY",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 4206000,
+   "balance_after": 47299300.0,
+   "page": 4,
+   "bbox": [
+    485,
+    60,
+    503,
+    940
+   ],
+   "ref": "SD26090375026",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0136",
+   "date": "2026-09-07",
+   "description": "QRIS SETTLEMENT MERCHANT 9360",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 4384000,
+   "balance_after": 51683300.0,
+   "page": 4,
+   "bbox": [
+    503,
+    60,
+    521,
+    940
+   ],
+   "ref": "SD26090745294",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0137",
+   "date": "2026-09-07",
+   "description": "SETOR TUNAI CDM KETINTANG",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 4550000,
+   "balance_after": 56233300.0,
+   "page": 4,
+   "bbox": [
+    521,
+    60,
+    540,
+    940
+   ],
+   "ref": "SD26090769893",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0138",
+   "date": "2026-09-07",
+   "description": "ANGSURAN KREDIT KUR - BANK SAMUDRA",
+   "counterparty": "BANK SAMUDRA KUR",
+   "debit": 10200000.0,
+   "credit": 0.0,
+   "balance_after": 46033300.0,
+   "page": 4,
+   "bbox": [
+    540,
+    60,
+    558,
+    940
+   ],
+   "ref": "SD26090730774",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0139",
+   "date": "2026-09-08",
+   "description": "SETOR TUNAI CDM KETINTANG",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 4896000,
+   "balance_after": 50929300.0,
+   "page": 4,
+   "bbox": [
+    558,
+    60,
+    577,
+    940
+   ],
+   "ref": "SD26090806635",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0140",
+   "date": "2026-09-09",
+   "description": "BELANJA LPG - AGEN GAS PERTAMINA",
+   "counterparty": "AGEN GAS PERTAMINA",
+   "debit": 2299800.0,
+   "credit": 0.0,
+   "balance_after": 48629500.0,
+   "page": 4,
+   "bbox": [
+    577,
+    60,
+    595,
+    940
+   ],
+   "ref": "SD26090908853",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0141",
+   "date": "2026-09-10",
+   "description": "QRIS SETTLEMENT MERCHANT 9360",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 2504000,
+   "balance_after": 51133500.0,
+   "page": 4,
+   "bbox": [
+    595,
+    60,
+    614,
+    940
+   ],
+   "ref": "SD26091063534",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0142",
+   "date": "2026-09-11",
+   "description": "BELANJA PLASTIK - GROSIR PLASTIK SURYA",
+   "counterparty": "GROSIR PLASTIK SURYA",
+   "debit": 3157000.0,
+   "credit": 0.0,
+   "balance_after": 47976500.0,
+   "page": 4,
+   "bbox": [
+    614,
+    60,
+    632,
+    940
+   ],
+   "ref": "SD26091115727",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0143",
+   "date": "2026-09-14",
+   "description": "TELKOM INDIHOME",
+   "counterparty": "TELKOM",
+   "debit": 380000.0,
+   "credit": 0.0,
+   "balance_after": 47596500.0,
+   "page": 4,
+   "bbox": [
+    632,
+    60,
+    650,
+    940
+   ],
+   "ref": "SD26091499939",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0144",
+   "date": "2026-09-15",
+   "description": "PAJAK PPH FINAL 0,5% DJP",
+   "counterparty": "DJP",
+   "debit": 329700.0,
+   "credit": 0.0,
+   "balance_after": 47266800.0,
+   "page": 4,
+   "bbox": [
+    650,
+    60,
+    669,
+    940
+   ],
+   "ref": "SD26091586222",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0145",
+   "date": "2026-09-16",
+   "description": "QRIS SETTLEMENT MERCHANT 9360",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 4251000,
+   "balance_after": 51517800.0,
+   "page": 4,
+   "bbox": [
+    669,
+    60,
+    687,
+    940
+   ],
+   "ref": "SD26091663240",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0146",
+   "date": "2026-09-17",
+   "description": "QRIS SETTLEMENT MERCHANT 9360",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 4099000,
+   "balance_after": 55616800.0,
+   "page": 4,
+   "bbox": [
+    687,
+    60,
+    706,
+    940
+   ],
+   "ref": "SD26091762877",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0147",
+   "date": "2026-09-17",
+   "description": "TRF DARI KOS PUTRI MELATI INV LAUNDRY",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 3776000,
+   "balance_after": 59392800.0,
+   "page": 4,
+   "bbox": [
+    706,
+    60,
+    724,
+    940
+   ],
+   "ref": "SD26091729436",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0148",
+   "date": "2026-09-20",
+   "description": "SETOR TUNAI CDM KETINTANG",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 6480000,
+   "balance_after": 65872800.0,
+   "page": 4,
+   "bbox": [
+    724,
+    60,
+    742,
+    940
+   ],
+   "ref": "SD26092090798",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0149",
+   "date": "2026-09-21",
+   "description": "PDAM SURYA SEMBADA",
+   "counterparty": "PDAM",
+   "debit": 999300.0,
+   "credit": 0.0,
+   "balance_after": 64873500.0,
+   "page": 4,
+   "bbox": [
+    742,
+    60,
+    761,
+    940
+   ],
+   "ref": "SD26092113119",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0150",
+   "date": "2026-09-21",
+   "description": "PLN TAGIHAN LISTRIK",
+   "counterparty": "PLN",
+   "debit": 4199300.0,
+   "credit": 0.0,
+   "balance_after": 60674200.0,
+   "page": 4,
+   "bbox": [
+    761,
+    60,
+    779,
+    940
+   ],
+   "ref": "SD26092109641",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0151",
+   "date": "2026-09-21",
+   "description": "BELANJA DETERJEN - TOKO KIMIA JAYA",
+   "counterparty": "TOKO KIMIA JAYA",
+   "debit": 2926000.0,
+   "credit": 0.0,
+   "balance_after": 57748200.0,
+   "page": 4,
+   "bbox": [
+    779,
+    60,
+    798,
+    940
+   ],
+   "ref": "SD26092107500",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0152",
+   "date": "2026-09-22",
+   "description": "QRIS SETTLEMENT MERCHANT 9360",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 3244000,
+   "balance_after": 60992200.0,
+   "page": 4,
+   "bbox": [
+    798,
+    60,
+    816,
+    940
+   ],
+   "ref": "SD26092252062",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0153",
+   "date": "2026-09-23",
+   "description": "SETOR TUNAI CDM KETINTANG",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 3855000,
+   "balance_after": 64847200.0,
+   "page": 4,
+   "bbox": [
+    816,
+    60,
+    834,
+    940
+   ],
+   "ref": "SD26092399237",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0154",
+   "date": "2026-09-23",
+   "description": "SERVIS MESIN CUCI - CV TEKNIK LAUNDRY",
+   "counterparty": "CV TEKNIK LAUNDRY",
+   "debit": 1380700.0,
+   "credit": 0.0,
+   "balance_after": 63466500.0,
+   "page": 4,
+   "bbox": [
+    834,
+    60,
+    853,
+    940
+   ],
+   "ref": "SD26092308806",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0155",
+   "date": "2026-09-25",
+   "description": "QRIS SETTLEMENT MERCHANT 9360",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 4099000,
+   "balance_after": 67565500.0,
+   "page": 4,
+   "bbox": [
+    853,
+    60,
+    871,
+    940
+   ],
+   "ref": "SD26092568992",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0156",
+   "date": "2026-09-25",
+   "description": "TRF DARI PT KLINIK SEHAT ABADI INV LAUNDRY",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 3887000,
+   "balance_after": 71452500.0,
+   "page": 4,
+   "bbox": [
+    871,
+    60,
+    890,
+    940
+   ],
+   "ref": "SD26092589791",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0157",
+   "date": "2026-09-28",
+   "description": "GAJI KARYAWAN - AHMAD FAUZI",
+   "counterparty": "AHMAD FAUZI",
+   "debit": 3800000.0,
+   "credit": 0.0,
+   "balance_after": 67652500.0,
+   "page": 4,
+   "bbox": [
+    890,
+    60,
+    908,
+    940
+   ],
+   "ref": "SD26092863210",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0158",
+   "date": "2026-09-28",
+   "description": "GAJI KARYAWAN - BAYU PRATAMA",
+   "counterparty": "BAYU PRATAMA",
+   "debit": 3600000.0,
+   "credit": 0.0,
+   "balance_after": 64052500.0,
+   "page": 5,
+   "bbox": [
+    135,
+    60,
+    153,
+    940
+   ],
+   "ref": "SD26092875616",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0159",
+   "date": "2026-09-28",
+   "description": "GAJI KARYAWAN - DWI ASTUTI",
+   "counterparty": "DWI ASTUTI",
+   "debit": 3700000.0,
+   "credit": 0.0,
+   "balance_after": 60352500.0,
+   "page": 5,
+   "bbox": [
+    153,
+    60,
+    172,
+    940
+   ],
+   "ref": "SD26092898313",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0160",
+   "date": "2026-09-28",
+   "description": "GAJI KARYAWAN - SITI NURHALIZA",
+   "counterparty": "SITI NURHALIZA",
+   "debit": 3900000.0,
+   "credit": 0.0,
+   "balance_after": 56452500.0,
+   "page": 5,
+   "bbox": [
+    172,
+    60,
+    190,
+    940
+   ],
+   "ref": "SD26092804114",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0161",
+   "date": "2026-09-28",
+   "description": "BELANJA PLASTIK - GROSIR PLASTIK SURYA",
+   "counterparty": "GROSIR PLASTIK SURYA",
+   "debit": 4512000.0,
+   "credit": 0.0,
+   "balance_after": 51940500.0,
+   "page": 5,
+   "bbox": [
+    190,
+    60,
+    208,
+    940
+   ],
+   "ref": "SD26092851549",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0162",
+   "date": "2026-09-29",
+   "description": "QRIS SETTLEMENT MERCHANT 9360",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 4011000,
+   "balance_after": 55951500.0,
+   "page": 5,
+   "bbox": [
+    208,
+    60,
+    227,
+    940
+   ],
+   "ref": "SD26092944403",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0163",
+   "date": "2026-10-01",
+   "description": "QRIS SETTLEMENT MERCHANT 9360",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 4173000,
+   "balance_after": 60124500.0,
+   "page": 5,
+   "bbox": [
+    227,
+    60,
+    245,
+    940
+   ],
+   "ref": "SD26100143236",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0164",
+   "date": "2026-10-02",
+   "description": "TRF KE SEWA RUKO KETINTANG",
+   "counterparty": "SEWA RUKO KETINTANG",
+   "debit": 6500000.0,
+   "credit": 0.0,
+   "balance_after": 53624500.0,
+   "page": 5,
+   "bbox": [
+    245,
+    60,
+    264,
+    940
+   ],
+   "ref": "SD26100205693",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0165",
+   "date": "2026-10-04",
+   "description": "SETOR TUNAI CDM KETINTANG",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 3906000,
+   "balance_after": 57530500.0,
+   "page": 5,
+   "bbox": [
+    264,
+    60,
+    282,
+    940
+   ],
+   "ref": "SD26100472259",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0166",
+   "date": "2026-10-05",
+   "description": "QRIS SETTLEMENT MERCHANT 9360",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 3429000,
+   "balance_after": 60959500.0,
+   "page": 5,
+   "bbox": [
+    282,
+    60,
+    301,
+    940
+   ],
+   "ref": "SD26100503347",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0167",
+   "date": "2026-10-05",
+   "description": "ANGSURAN KREDIT KUR - BANK SAMUDRA",
+   "counterparty": "BANK SAMUDRA KUR",
+   "debit": 10200000.0,
+   "credit": 0.0,
+   "balance_after": 50759500.0,
+   "page": 5,
+   "bbox": [
+    301,
+    60,
+    319,
+    940
+   ],
+   "ref": "SD26100508679",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0168",
+   "date": "2026-10-05",
+   "description": "BELANJA DETERJEN - TOKO KIMIA JAYA",
+   "counterparty": "TOKO KIMIA JAYA",
+   "debit": 3234000.0,
+   "credit": 0.0,
+   "balance_after": 47525500.0,
+   "page": 5,
+   "bbox": [
+    319,
+    60,
+    337,
+    940
+   ],
+   "ref": "SD26100519371",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0169",
+   "date": "2026-10-08",
+   "description": "QRIS SETTLEMENT MERCHANT 9360",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 3704000,
+   "balance_after": 51229500.0,
+   "page": 5,
+   "bbox": [
+    337,
+    60,
+    356,
+    940
+   ],
+   "ref": "SD26100838922",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0170",
+   "date": "2026-10-09",
+   "description": "SETOR TUNAI CDM KETINTANG",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 5136000,
+   "balance_after": 56365500.0,
+   "page": 5,
+   "bbox": [
+    356,
+    60,
+    374,
+    940
+   ],
+   "ref": "SD26100942212",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0171",
+   "date": "2026-10-09",
+   "description": "TRF DARI HOTEL MERAPI INDAH INV LAUNDRY",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 4367000,
+   "balance_after": 60732500.0,
+   "page": 5,
+   "bbox": [
+    374,
+    60,
+    393,
+    940
+   ],
+   "ref": "SD26100906890",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0172",
+   "date": "2026-10-09",
+   "description": "BELANJA LPG - AGEN GAS PERTAMINA",
+   "counterparty": "AGEN GAS PERTAMINA",
+   "debit": 2520700.0,
+   "credit": 0.0,
+   "balance_after": 58211800.0,
+   "page": 5,
+   "bbox": [
+    393,
+    60,
+    411,
+    940
+   ],
+   "ref": "SD26100921219",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0173",
+   "date": "2026-10-09",
+   "description": "BELANJA PLASTIK - GROSIR PLASTIK SURYA",
+   "counterparty": "GROSIR PLASTIK SURYA",
+   "debit": 4572000.0,
+   "credit": 0.0,
+   "balance_after": 53639800.0,
+   "page": 5,
+   "bbox": [
+    411,
+    60,
+    429,
+    940
+   ],
+   "ref": "SD26100938890",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0174",
+   "date": "2026-10-12",
+   "description": "QRIS SETTLEMENT MERCHANT 9360",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 4697000,
+   "balance_after": 58336800.0,
+   "page": 5,
+   "bbox": [
+    429,
+    60,
+    448,
+    940
+   ],
+   "ref": "SD26101216298",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0175",
+   "date": "2026-10-14",
+   "description": "TRF DARI KOS PUTRI MELATI INV LAUNDRY",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 3844000,
+   "balance_after": 62180800.0,
+   "page": 5,
+   "bbox": [
+    448,
+    60,
+    466,
+    940
+   ],
+   "ref": "SD26101430730",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0176",
+   "date": "2026-10-14",
+   "description": "TELKOM INDIHOME",
+   "counterparty": "TELKOM",
+   "debit": 380000.0,
+   "credit": 0.0,
+   "balance_after": 61800800.0,
+   "page": 5,
+   "bbox": [
+    466,
+    60,
+    485,
+    940
+   ],
+   "ref": "SD26101448570",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0177",
+   "date": "2026-10-15",
+   "description": "PAJAK PPH FINAL 0,5% DJP",
+   "counterparty": "DJP",
+   "debit": 331100.0,
+   "credit": 0.0,
+   "balance_after": 61469700.0,
+   "page": 5,
+   "bbox": [
+    485,
+    60,
+    503,
+    940
+   ],
+   "ref": "SD26101534899",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0178",
+   "date": "2026-10-16",
+   "description": "QRIS SETTLEMENT MERCHANT 9360",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 2857000,
+   "balance_after": 64326700.0,
+   "page": 5,
+   "bbox": [
+    503,
+    60,
+    521,
+    940
+   ],
+   "ref": "SD26101692552",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0179",
+   "date": "2026-10-17",
+   "description": "SETOR TUNAI CDM KETINTANG",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 5498000,
+   "balance_after": 69824700.0,
+   "page": 5,
+   "bbox": [
+    521,
+    60,
+    540,
+    940
+   ],
+   "ref": "SD26101745620",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0180",
+   "date": "2026-10-19",
+   "description": "QRIS SETTLEMENT MERCHANT 9360",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 3729000,
+   "balance_after": 73553700.0,
+   "page": 5,
+   "bbox": [
+    540,
+    60,
+    558,
+    940
+   ],
+   "ref": "SD26101915887",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0181",
+   "date": "2026-10-20",
+   "description": "PDAM SURYA SEMBADA",
+   "counterparty": "PDAM",
+   "debit": 1078000.0,
+   "credit": 0.0,
+   "balance_after": 72475700.0,
+   "page": 5,
+   "bbox": [
+    558,
+    60,
+    577,
+    940
+   ],
+   "ref": "SD26102039233",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0182",
+   "date": "2026-10-20",
+   "description": "PLN TAGIHAN LISTRIK",
+   "counterparty": "PLN",
+   "debit": 4501400.0,
+   "credit": 0.0,
+   "balance_after": 67974300.0,
+   "page": 5,
+   "bbox": [
+    577,
+    60,
+    595,
+    940
+   ],
+   "ref": "SD26102073489",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0183",
+   "date": "2026-10-21",
+   "description": "QRIS SETTLEMENT MERCHANT 9360",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 4294000,
+   "balance_after": 72268300.0,
+   "page": 5,
+   "bbox": [
+    595,
+    60,
+    614,
+    940
+   ],
+   "ref": "SD26102148115",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0184",
+   "date": "2026-10-21",
+   "description": "BELANJA DETERJEN - TOKO KIMIA JAYA",
+   "counterparty": "TOKO KIMIA JAYA",
+   "debit": 3224000.0,
+   "credit": 0.0,
+   "balance_after": 69044300.0,
+   "page": 5,
+   "bbox": [
+    614,
+    60,
+    632,
+    940
+   ],
+   "ref": "SD26102198943",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0185",
+   "date": "2026-10-23",
+   "description": "SERVIS MESIN CUCI - CV TEKNIK LAUNDRY",
+   "counterparty": "CV TEKNIK LAUNDRY",
+   "debit": 1341200.0,
+   "credit": 0.0,
+   "balance_after": 67703100.0,
+   "page": 5,
+   "bbox": [
+    632,
+    60,
+    650,
+    940
+   ],
+   "ref": "SD26102373136",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0186",
+   "date": "2026-10-26",
+   "description": "SETOR TUNAI CDM KETINTANG",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 5324000,
+   "balance_after": 73027100.0,
+   "page": 5,
+   "bbox": [
+    650,
+    60,
+    669,
+    940
+   ],
+   "ref": "SD26102656348",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0187",
+   "date": "2026-10-27",
+   "description": "QRIS SETTLEMENT MERCHANT 9360",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 3986000,
+   "balance_after": 77013100.0,
+   "page": 5,
+   "bbox": [
+    669,
+    60,
+    687,
+    940
+   ],
+   "ref": "SD26102773063",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0188",
+   "date": "2026-10-28",
+   "description": "GAJI KARYAWAN - AHMAD FAUZI",
+   "counterparty": "AHMAD FAUZI",
+   "debit": 3800000.0,
+   "credit": 0.0,
+   "balance_after": 73213100.0,
+   "page": 5,
+   "bbox": [
+    687,
+    60,
+    706,
+    940
+   ],
+   "ref": "SD26102828105",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0189",
+   "date": "2026-10-28",
+   "description": "GAJI KARYAWAN - BAYU PRATAMA",
+   "counterparty": "BAYU PRATAMA",
+   "debit": 3600000.0,
+   "credit": 0.0,
+   "balance_after": 69613100.0,
+   "page": 5,
+   "bbox": [
+    706,
+    60,
+    724,
+    940
+   ],
+   "ref": "SD26102837898",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0190",
+   "date": "2026-10-28",
+   "description": "GAJI KARYAWAN - DWI ASTUTI",
+   "counterparty": "DWI ASTUTI",
+   "debit": 3700000.0,
+   "credit": 0.0,
+   "balance_after": 65913100.0,
+   "page": 5,
+   "bbox": [
+    724,
+    60,
+    742,
+    940
+   ],
+   "ref": "SD26102844659",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0191",
+   "date": "2026-10-28",
+   "description": "GAJI KARYAWAN - SITI NURHALIZA",
+   "counterparty": "SITI NURHALIZA",
+   "debit": 3900000.0,
+   "credit": 0.0,
+   "balance_after": 62013100.0,
+   "page": 5,
+   "bbox": [
+    742,
+    60,
+    761,
+    940
+   ],
+   "ref": "SD26102837975",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0192",
+   "date": "2026-10-29",
+   "description": "QRIS SETTLEMENT MERCHANT 9360",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 3563000,
+   "balance_after": 65576100.0,
+   "page": 5,
+   "bbox": [
+    761,
+    60,
+    779,
+    940
+   ],
+   "ref": "SD26102973181",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0193",
+   "date": "2026-10-29",
+   "description": "BELANJA PLASTIK - GROSIR PLASTIK SURYA",
+   "counterparty": "GROSIR PLASTIK SURYA",
+   "debit": 4862000.0,
+   "credit": 0.0,
+   "balance_after": 60714100.0,
+   "page": 5,
+   "bbox": [
+    779,
+    60,
+    798,
+    940
+   ],
+   "ref": "SD26102907161",
+   "trap_ids": []
+  },
+  {
+   "row_id": "T0194",
+   "date": "2026-10-30",
+   "description": "TRF DARI KOS PUTRI MELATI INV LAUNDRY",
+   "counterparty": null,
+   "debit": 0.0,
+   "credit": 3708000,
+   "balance_after": 64422100.0,
+   "page": 5,
+   "bbox": [
+    798,
+    60,
+    816,
+    940
+   ],
+   "ref": "SD26103094395",
+   "trap_ids": []
+  }
+ ]
+}

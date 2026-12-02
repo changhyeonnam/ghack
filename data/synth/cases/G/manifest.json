@@ -1,0 +1,85 @@
+{
+ "case_id": "G",
+ "name": "Gio Bien Coffee",
+ "business_name": "Cà phê Gió Biển",
+ "sector": "coffee shop",
+ "country": "VN",
+ "city": "Da Nang",
+ "language": "vi",
+ "currency": "VND",
+ "requested_amount": 300000000,
+ "expected_outcome": "approve",
+ "account_holder": "TRAN VAN MINH",
+ "bank_name": "Ngan Hang So Song Han (synthetic)",
+ "application_date": "2026-11-10",
+ "registered_since": "2021-11-05",
+ "notes": "Clean case: VietQR, card and delivery-app sales with a summer tourist peak; declared revenue matches the bank.",
+ "documents": [
+  {
+   "filename": "sao_ke_2026-05_2026-10.pdf",
+   "doc_type": "bank_statement",
+   "pages": 7,
+   "ground_truth": "ground_truth/bank_statement.json",
+   "description": "6-month bank statement, May-Oct 2026"
+  },
+  {
+   "filename": "receipt_01.jpg",
+   "doc_type": "receipt",
+   "pages": 1,
+   "ground_truth": "ground_truth/receipts.json",
+   "description": "supplier invoice - CONG TY TNHH CA PHE TAY NGUYEN"
+  },
+  {
+   "filename": "receipt_02.jpg",
+   "doc_type": "receipt",
+   "pages": 1,
+   "ground_truth": "ground_truth/receipts.json",
+   "description": "supplier invoice - CONG TY TNHH THUC PHAM MIEN TRUNG"
+  },
+  {
+   "filename": "receipt_03.jpg",
+   "doc_type": "receipt",
+   "pages": 1,
+   "ground_truth": "ground_truth/receipts.json",
+   "description": "supplier invoice - CHO HAN HANG HOA"
+  },
+  {
+   "filename": "premises_01.jpg",
+   "doc_type": "premises_photo",
+   "pages": 1,
+   "ground_truth": null,
+   "description": "storefront"
+  },
+  {
+   "filename": "premises_02.jpg",
+   "doc_type": "premises_photo",
+   "pages": 1,
+   "ground_truth": null,
+   "description": "interior"
+  },
+  {
+   "filename": "giay_chung_nhan_dang_ky_ho_kinh_doanh.pdf",
+   "doc_type": "other",
+   "declared_kind": "business_registration",
+   "pages": 1,
+   "ground_truth": null,
+   "description": "Giấy chứng nhận đăng ký hộ kinh doanh",
+   "supporting": true
+  },
+  {
+   "filename": "thong_bao_ma_so_thue.pdf",
+   "doc_type": "other",
+   "declared_kind": "tax_registration",
+   "pages": 1,
+   "ground_truth": null,
+   "description": "Thông báo mã số thuế",
+   "supporting": true
+  }
+ ],
+ "traps": [],
+ "generated_with": {
+  "generator": "data/synth/gen_extra.py",
+  "seed": 11,
+  "synthetic": true
+ }
+}

@@ -21,6 +21,8 @@ from .agents.explainer import run_explainer
 from .agents.extractor import run_extraction
 from .agents.intake import run_intake
 from .agents.runner import BudgetExceeded, CacheMiss
+from .compliance import credit as credit_mod
+from .compliance import outlook as outlook_mod
 from .compliance import readiness as readiness_mod
 from .compliance import retention
 from .compliance.rulepack import RulePack, normalize_market, resolve_pack
@@ -31,6 +33,8 @@ from .security.privacy import scan_document, secret_for
 from .verification import merge_alerts, verify_case
 from .feedback import compute_priorities, load_priorities
 from .llm.groundtruth import GroundTruth, load_manifests, load_past_index
+from .agents.common import SUPPORTING_KINDS
+from .integrity.gov_records import demo_record
 from .schemas import (
     AuditEntry, Case, CaseCreate, CashflowSummary, ChallengeResult, ConsentRecord, CustomerLetter, Decision, DocType, DocumentExtraction,
     DocumentMeta, IntakeResult, Memo, Objection, ObjectionResolution, ReadingAlert, SecurityFinding, Severity, SourceRef, StageName, utcnow_iso,
@@ -148,6 +152,93 @@ class Pipeline:
         cf = self.artifact(case.id, "cashflow", CashflowSummary)
         return readiness_mod.evaluate(case, self.pack(case), extractions=self.extractions(case.id), cashflow=cf)
 
+    def assessment(self, case: Case, audience: str) -> "credit_mod.CreditAssessment":
+        """Indicative grade and loan size. The owner view never uses the Challenger's objections."""
+        cf = self.artifact(case.id, "cashflow", CashflowSummary)
+        rd = self.readiness(case)
+        ch = self.artifact(case.id, "challenge", ChallengeResult) if audience == "lender" else None
+        rt = self.redteam(case, cf) if cf else None
+        return credit_mod.assess(case, self.pack(case), cashflow=cf, readiness=rd, challenge=ch, audience=audience, redteam=rt)  # type: ignore[arg-type]
+
+    def gov_record(self, case: Case) -> Optional["GovRecord"]:
+        from .integrity.gov_records import demo_record
+        synth = next((t.split(":", 1)[1] for t in case.tags if t.startswith("synthetic:")), None)
+        return demo_record(self.settings.synth_dir, synth, self.pack(case).market) if case.is_demo else None
+
+    def redteam(self, case: Case, cf: Optional[CashflowSummary] = None, exs: Optional[list] = None) -> "RedTeamReport":
+        from .integrity.redteam import check
+        cf = cf if cf is not None else self.artifact(case.id, "cashflow", CashflowSummary)
+        exs = exs if exs is not None else self.extractions(case.id)
+        names = [case.business_name] + [x.bank_statement.account_holder for x in exs if x.bank_statement and x.bank_statement.account_holder]
+        rep = check(case.id, case.currency, names, exs, cf, self.gov_record(case), self.other_applicants(case),
+                    patterns=self.pack(case).statement_patterns)
+        return rep
+
+    def other_applicants(self, case: Case, limit: int = 300) -> dict[str, list[str]]:
+        """Names of other applicants on the platform (business and account holder), excluding demo copies of the same
+        template and the case itself. Used to spot money moving between two applicants."""
+        out: dict[str, list[str]] = {}
+        tag = next((t for t in case.tags if t.startswith("synthetic:")), None)
+        for c in self.repo.list_cases():
+            if len(out) >= limit:
+                break
+            if c.id == case.id or (tag and tag in c.tags):
+                continue
+            out[c.id] = [c.business_name] if c.business_name else []
+        return out
+
+    def _redteam_objections(self, case: Case, cf: CashflowSummary, exs: list, start: int) -> list:
+        from .schemas import Objection, Severity
+        rep = self.redteam(case, cf, exs)
+        self.repo.save_artifact(case.id, "redteam", rep.model_dump(mode="json"))
+        objs = []
+        for i, s in enumerate(s for s in rep.signals if s.severity != "low"):
+            objs.append(Objection(id=f"O{start + i + 1:02d}", question_id=s.question_id, severity=Severity(s.severity), title=s.title, claim=s.detail,
+                                  evidence_refs=s.evidence_refs, tool_evidence=f"red-team check {s.kind}" + (f" · implied rate {s.implied_annual_rate:.0%}/yr" if s.implied_annual_rate else ""),
+                                  suggested_action=s.ask, financial_impact=s.amount))
+        if objs:
+            self.audit(case.id, "tool:redteam", "moral_hazard_checks", signals=[f"{s.kind}:{s.severity}" for s in rep.signals],
+                       gov_record=(rep.gov_record.connector if rep.gov_record else None))
+        return objs
+
+    def outlook(self, case: Case) -> "outlook_mod.Outlook":
+        from .compliance.market_context import market_context
+        cf = self.artifact(case.id, "cashflow", CashflowSummary)
+        pack = self.pack(case)
+        ctx = market_context(self.extractions(case.id), cf, pack) if cf else None
+        return outlook_mod.outlook(case, pack, cf, ctx, self.platform_peer_rows(pack.market, exclude=case.id))
+
+    def platform_peer_rows(self, market: str, exclude: str, limit: int = 200) -> list[tuple[float, float, Optional[float], str]]:
+        """Anonymised (inflow, margin, approved amount or None, grade) of decided cases in a market. Demo copies are skipped
+        so the synthetic demo cases never count as peers of themselves."""
+        rows: list[tuple[float, float, Optional[float], str]] = []
+        for c in self.repo.list_cases():
+            if len(rows) >= limit:
+                break
+            if c.id == exclude or c.is_demo or not c.decision or (c.market or "") != market:
+                continue
+            cf = self.artifact(c.id, "cashflow", CashflowSummary)
+            if not cf or cf.avg_monthly_business_inflow <= 0:
+                continue
+            inflow = cf.avg_monthly_business_inflow
+            ok = c.decision.outcome in ("approve", "approve_with_conditions")
+            rows.append((inflow, (inflow - cf.avg_monthly_outflow) / inflow, (c.requested_amount or c.stats.credit_max_loan) if ok else None,
+                         c.stats.credit_grade or ""))
+        return rows
+
+    def refresh_credit(self, case: Case) -> None:
+        try:
+            lender = self.assessment(case, "lender")
+            owner = self.assessment(case, "owner")
+        except Exception:  # never let the pre-assessment break a stage or a decision
+            log.exception("credit assessment failed for case %s", case.id)
+            return
+        case.stats.credit_grade = lender.grade
+        case.stats.credit_score = lender.score
+        case.stats.credit_max_loan = lender.loan.max_amount if lender.loan else None
+        case.stats.owner_grade = owner.grade
+        case.stats.owner_max_loan = owner.loan.max_amount if owner.loan else None
+
     # ------------------------------------------------------------------ cases & documents
     def create_case(self, body: CaseCreate, *, is_demo: bool = False, tags: Optional[list[str]] = None, expected: Optional[str] = None,
                     workspace: Optional[str] = None, owner_uid: Optional[str] = None) -> Case:
@@ -192,7 +283,10 @@ class Pipeline:
         if not self.repo.has_blob(path):
             self.repo.put_blob(path, data, mime)
         meta = DocumentMeta(doc_id=doc_id, filename=Path(filename).name, mime_type=mime, size_bytes=len(data), pages=pages,
-                            sha256=sha, storage_path=path, page_hashes=list(hashes), declared_kind=declared_kind)
+                            sha256=sha, storage_path=path, page_hashes=list(hashes), declared_kind=declared_kind,
+                            supporting=declared_kind in SUPPORTING_KINDS)
+        if meta.supporting:
+            meta.doc_type = DocType.other
         case.documents.append(meta)
         case.status = "documents_uploaded" if case.status == "draft" else case.status
         case.updated_at = utcnow_iso()
@@ -284,6 +378,8 @@ class Pipeline:
         new_traces = self.repo.list_traces(case.id)[traces_before:]
         st.cached = bool(new_traces) and all(t.cached for t in new_traces)
         self._refresh_stats(case, time.time() - t0, traces_before)
+        if stage in (StageName.cashflow, StageName.challenge):
+            self.refresh_credit(case)
         case.updated_at = utcnow_iso()
         self.repo.save_case(case)
         return case
@@ -359,6 +455,7 @@ class Pipeline:
                                    mock_context=self.mock_context(case), past_index=past, priorities=load_priorities(self.repo))
         res.version = (prev or {}).get("version", 0) + 1
         res.objections += self._security_objections(case)
+        res.objections += self._redteam_objections(case, cf, exs, start=len(res.objections))
         self.repo.save_artifact(case.id, "challenge", res.model_dump(mode="json"))
         case.stats.n_objections = len(res.objections)
         case.objection_resolutions = [ObjectionResolution(objection_id=o.id) for o in res.objections]
@@ -374,6 +471,7 @@ class Pipeline:
                 found = True
         if not found:
             case.objection_resolutions.append(ObjectionResolution(objection_id=objection_id, status=status, note=note, by=by, at=utcnow_iso()))  # type: ignore[arg-type]
+        self.refresh_credit(case)
         case.updated_at = utcnow_iso()
         self.repo.save_case(case)
         self.audit(case.id, f"underwriter:{by or 'anonymous'}", "objection_resolved", objection_id=objection_id, status=status, note=note)
@@ -503,10 +601,22 @@ class Pipeline:
                               consent_purposes=["assessment", "credit_bureau"])
             case = self.create_case(body, is_demo=True, tags=["synthetic", tag], expected=m.get("expected_outcome"), workspace=workspace,
                                     owner_uid=owner_uid)
+            # A/B/C were generated before filing dates were recorded: their statements end in mid-2026.
+            case.application_date = m.get("application_date") or "2026-07-06"
+            g = demo_record(self.settings.synth_dir, sid, body.country or "")
+            case.registered_since = g.registered_since if g else None
             for d in m["documents"]:
                 p = Path(m["_dir"]) / "docs" / d["filename"]
                 if p.exists():
-                    self.add_document(case, d["filename"], p.read_bytes())
+                    self.add_document(case, d["filename"], p.read_bytes(), declared_kind=d.get("declared_kind"))
+            # Registration and tax certificates added after the recorded runs go last, so the documents the models read
+            # keep their ids and their recorded answers still replay.
+            extra = Path(self.settings.synth_dir) / "supporting" / sid / "manifest_extra.json"
+            if extra.exists():
+                for d in json.loads(extra.read_text("utf-8")).get("documents", []):
+                    p = extra.parent / d["filename"]
+                    if p.exists():
+                        self.add_document(case, d["filename"], p.read_bytes(), declared_kind=d.get("declared_kind"))
             self.repo.save_case(case)
             created.append(case.id)
         return created

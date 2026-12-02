@@ -1,0 +1,152 @@
+{
+ "text": "{\n  \"merchant\": \"CHO HAN HANG HOA\",\n  \"date\": \"2026-09-15\",\n  \"receipt_number\": \"CH-4514\",\n  \"currency\": \"VND\",\n  \"total\": {\n    \"value\": 2295000,\n    \"source\": {\n      \"doc_id\": \"D04\",\n      \"page\": 1,\n      \"bbox\": {\n        \"ymin\": 657,\n        \"xmin\": 684,\n        \"ymax\": 682,\n        \"xmax\": 890\n      },\n      \"snippet\": \"VND 2.295.000\"\n    }\n  },\n  \"items\": [\n    {\n      \"description\": \"Cam sanh 10kg\",\n      \"amount\": 520000,\n      \"source\": {\n        \"doc_id\": \"D04\",\n        \"page\": 1,\n        \"bbox\": {\n          \"ymin\": 405,\n          \"xmin\": 113,\n          \"ymax\": 469,\n          \"xmax\": 878\n        },\n        \"snippet\": \"Cam sanh 10kg\\n 2 x 260.000 520.000\"\n      }\n    },\n    {\n      \"description\": \"Chanh day 5kg\",\n      \"amount\": 875000,\n      \"source\": {\n        \"doc_id\": \"D04\",\n        \"page\": 1,\n        \"bbox\": {\n          \"ymin\": 483,\n          \"xmin\": 117,\n          \"ymax\": 547,\n          \"xmax\": 881\n        },\n        \"snippet\": \"Chanh day 5kg\\n 5 x 175.000 875.000\"\n      }\n    },\n    {\n      \"description\": \"Dua tuoi 30 trai\",\n      \"amount\": 900000,\n      \"source\": {\n        \"doc_id\": \"D04\",\n        \"page\": 1,\n        \"bbox\": {\n          \"ymin\": 561,\n          \"xmin\": 121,\n          \"ymax\": 624,\n          \"xmax\": 886\n        },\n        \"snippet\": \"Dua tuoi 30 trai\\n 3 x 300.000 900.000\"\n      }\n    }\n  ],\n  \"payment_method\": \"Tien mat\",\n  \"direction\": \"purchase\",\n  \"handwritten\": false\n}",
+ "parsed": {
+  "merchant": "CHO HAN HANG HOA",
+  "date": "2026-09-15",
+  "receipt_number": "CH-4514",
+  "currency": "VND",
+  "total": {
+   "value": 2295000.0,
+   "source": {
+    "doc_id": "D04",
+    "page": 1,
+    "bbox": {
+     "ymin": 657,
+     "xmin": 684,
+     "ymax": 682,
+     "xmax": 890
+    },
+    "snippet": "VND 2.295.000"
+   }
+  },
+  "items": [
+   {
+    "description": "Cam sanh 10kg",
+    "amount": 520000.0,
+    "source": {
+     "doc_id": "D04",
+     "page": 1,
+     "bbox": {
+      "ymin": 405,
+      "xmin": 113,
+      "ymax": 469,
+      "xmax": 878
+     },
+     "snippet": "Cam sanh 10kg\n 2 x 260.000 520.000"
+    }
+   },
+   {
+    "description": "Chanh day 5kg",
+    "amount": 875000.0,
+    "source": {
+     "doc_id": "D04",
+     "page": 1,
+     "bbox": {
+      "ymin": 483,
+      "xmin": 117,
+      "ymax": 547,
+      "xmax": 881
+     },
+     "snippet": "Chanh day 5kg\n 5 x 175.000 875.000"
+    }
+   },
+   {
+    "description": "Dua tuoi 30 trai",
+    "amount": 900000.0,
+    "source": {
+     "doc_id": "D04",
+     "page": 1,
+     "bbox": {
+      "ymin": 561,
+      "xmin": 121,
+      "ymax": 624,
+      "xmax": 886
+     },
+     "snippet": "Dua tuoi 30 trai\n 3 x 300.000 900.000"
+    }
+   }
+  ],
+  "payment_method": "Tien mat",
+  "direction": "purchase",
+  "handwritten": false
+ },
+ "state": {
+  "output": {
+   "merchant": "CHO HAN HANG HOA",
+   "date": "2026-09-15",
+   "receipt_number": "CH-4514",
+   "currency": "VND",
+   "total": {
+    "value": 2295000.0,
+    "source": {
+     "doc_id": "D04",
+     "page": 1,
+     "bbox": {
+      "ymin": 657,
+      "xmin": 684,
+      "ymax": 682,
+      "xmax": 890
+     },
+     "snippet": "VND 2.295.000"
+    }
+   },
+   "items": [
+    {
+     "description": "Cam sanh 10kg",
+     "amount": 520000.0,
+     "source": {
+      "doc_id": "D04",
+      "page": 1,
+      "bbox": {
+       "ymin": 405,
+       "xmin": 113,
+       "ymax": 469,
+       "xmax": 878
+      },
+      "snippet": "Cam sanh 10kg\n 2 x 260.000 520.000"
+     }
+    },
+    {
+     "description": "Chanh day 5kg",
+     "amount": 875000.0,
+     "source": {
+      "doc_id": "D04",
+      "page": 1,
+      "bbox": {
+       "ymin": 483,
+       "xmin": 117,
+       "ymax": 547,
+       "xmax": 881
+      },
+      "snippet": "Chanh day 5kg\n 5 x 175.000 875.000"
+     }
+    },
+    {
+     "description": "Dua tuoi 30 trai",
+     "amount": 900000.0,
+     "source": {
+      "doc_id": "D04",
+      "page": 1,
+      "bbox": {
+       "ymin": 561,
+       "xmin": 121,
+       "ymax": 624,
+       "xmax": 886
+      },
+      "snippet": "Dua tuoi 30 trai\n 3 x 300.000 900.000"
+     }
+    }
+   ],
+   "payment_method": "Tien mat",
+   "direction": "purchase",
+   "handwritten": false
+  }
+ },
+ "input_tokens": 1935,
+ "output_tokens": 644,
+ "thinking_tokens": 0,
+ "model": "gemini-3.8-flash",
+ "prompt_version": "extractor-v1.1",
+ "agent": "extractor:receipt",
+ "cached_at": "2026-12-01T13:21:40+00:00"
+}

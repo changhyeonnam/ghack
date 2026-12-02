@@ -1,0 +1,97 @@
+{
+ "results": [
+  {
+   "text": "### Q1: Revenue Double Counting\n- **Verdict:** PASS\n- **Evidence:** The applicant operates a retail coffee shop. Bank platform payouts total 356,991,000 VND [CF.platform_payout_total] and cash deposits total 194,722,000 VND [CF.cash_deposit_total]. No seller dashboard gross figures or sales ledgers were submitted, and receipts D02, D03, and D04 are all purchase/expense receipts rather than sales receipts. Hence, no revenue was double-counted between statements and platform/ledger reports (`double_count_risk=False`).\n\n### Q2: Month-to-Month Swings & Seasonality\n- **Verdict:** PASS\n- **Evidence:** Monthly business inflows are very steady across the 6-month window: May (262,244,000 VND), June (269,995,000 VND), July (288,352,000 VND), August (290,444,000 VND), September (258,496,000 VND), and October (253,156,000 VND). The coefficient of variation is low at 0.053 [CF.inflow_volatility_cv] and there are no anomalous one-off spikes distorting operating cash flow.\n\n### Q3: Self-Transfers & Round-Trips\n- **Verdict:** PASS\n- **Evidence:** Automated cross-checks and transaction lookups identify 0 self-transfers (sender = TRAN VAN MINH) and 0 round-trips (credits returned within 14 days). Inflows consist of regular point-of-sale QR transactions, delivery platform payouts, and branch cash deposits.\n\n### Q4: Image Duplication or Cross-Case Reuse\n- **Verdict:** PASS\n- **Evidence:** Receipts D02, D03, and D04 represent distinct supplier purchases with differing dates, vendors, and totals. Perceptual hashing between premises photos D05 and D06 confirms they are distinct images (`hamming_distance: 126`, verdict: different). No duplicated or cross-case reused images were found.\n\n### Q5: Period Alignment Across Documents\n- **Verdict:** PASS\n- **Evidence:** Bank statement D01 covers a continuous 6-month period from 2026-05-01 through 2026-10-31 with zero missing months. Supporting purchase invoices D02 (2026-06-08), D03 (2026-08-05), and D04 (2026-09-15) fall squarely within the statement period.\n\n### Q6: Running Balance Continuity\n- **Verdict:** OBJECTION (Low severity / Parser artifact)\n- **Evidence:** Running `recompute_balance_chain` on D01 flags two balance breaks at rows T0075 and T0076 on 2026-06-17 (Page 3). Specifically, T0075 shows an extracted reported balance of 18,561,570 VND (expected 185,615,700 VND, difference -167,054,130 VND), and T0076 shows reported balance 197,898,700 VND (expected 30,844,570 VND, difference +167,054,130 VND). However, the PDF snippet for T0075 clearly displays `185.615.700`, exactly matching previous balance + 6,468,000 deposit, and immediately self-corrects on T0076. The PDF text layer is 100% intact (274/274 amounts match), confirming this is an automated extraction digit-drop/parser glitch rather than an altered or fabricated document.\n\n### Q7: Undisclosed Debt Service & Recurring Transfers\n- **Verdict:** PASS\n- **Evidence:** Recurring debits comprise monthly premises rent of 35,000,000 VND [TX.T0002, TX.T0048, TX.T0229], monthly payroll on the 5th to seven recurring employees (Nguyen Thi Hoa, Le Van Tuan, Pham Thi Mai, Ho Van Nam, Vo Thi Lan, Dang Minh Khoa, Bui Thi Thu), and a monthly telecom utility payment to Viettel of 495,000 VND. No loan, fintech, or BNPL repayment signatures are detected.\n\n### Q8: Plausibility of Premises Photo vs Scale\n- **Verdict:** PASS\n- **Evidence:** Photos D05 and D06 show an active storefront coffee shop (\"GIÓ BIỂN COFFEE\") with branded signage, coffee bar, customer window seating, inventory shelving, and a prominent VietQR payment stand on the counter. The physical layout and setup align plausibly with ~270M VND monthly gross retail coffee/beverage turnover.\n\n### Q9: Sourced Memo Figures\n- **Verdict:** PASS\n- **Evidence:** Every figure and metric cited in the credit memo prose is tagged with valid figure IDs, transaction references, or document citations. The automated figure catalog confirms 0 unsourced figure IDs and 0 unsourced numerals in prose.\n\n### Q10: Month-End Inflow Concentration\n- **Verdict:** PASS\n- **Evidence:** The share of inflows received in the last 5 days of each month is 15.1% [CF.end_of_month_concentration], which is consistent with normal linear daily operations and shows no evidence of window dressing or artificial month-end padding.\n\n### Q11: Entity and Account Holder Consistency\n- **Verdict:** OBJECTION (Medium severity)\n- **Evidence:** The applicant business name on the application and premises signage (D05, D06) is \"Cà phê Gió Biển\" (GIÓ BIỂN COFFEE). The bank account holder on D01 is TRAN VAN MINH. Under Vietnamese sole proprietorship practice, micro-business banking is commonly conducted via the individual owner's account; however, the loan application dossier lacks explicit business registration or identity documentation linking Tran Van Minh as the registered proprietor or legal owner of Cà phê Gió Biển. Verification of identity/ownership linking Tran Van Minh to the coffee shop should be confirmed prior to disbursement.\n\n### Q12: Language and Currency\n- **Verdict:** PASS\n- **Evidence:** All documents (D01 through D06) are in Vietnamese (vi) and denominated in Vietnamese Dong (VND), completely consistent with operations in Vietnam.\n\n---\n\n### Overall Assessment\nThe credit memo represents a fundamentally sound and accurate evaluation of Cà phê Gió Biển. Operating cash flows are authentic, granular, and stable, fixed operating overheads (rent and payroll) are well documented, and image and period checks pass without issue. The two balance breaks noted in automated checking are OCR/parser artifacts where a digit was dropped from the reported balance field on row T0075 while the actual document text layer is coherent and continuous. The primary substantive procedural gap is that the bank account holder (Tran Van Minh) is an individual whose legal ownership of Cà phê Gió Biển must be substantiated with business registration or identity records as a standard closing condition.",
+   "parsed": null
+  },
+  {
+   "text": "{\n  \"objections\": [\n    {\n      \"id\": \"OBJ-001\",\n      \"question_id\": \"Q6\",\n      \"severity\": \"low\",\n      \"title\": \"Automated balance continuity break due to parser artifact on bank statement\",\n      \"claim\": \"Recomputation of the balance chain on D01 flags two balance breaks at rows T0075 and T0076 on 2026-06-17, caused by an extraction digit-drop on row T0075 where the underlying document text displays 185.615.700 VND.\",\n      \"evidence_refs\": [\n        {\n          \"doc_id\": \"D01\",\n          \"page\": 3,\n          \"bbox\": {\n            \"ymin\": 158,\n            \"xmin\": 63,\n            \"ymax\": 169,\n            \"xmax\": 935\n          },\n          \"snippet\": \"17/06/2026 SHN26061707009 NOP TIEN MAT TAI CN HAI CHAU 6.468.000 185.615.700\"\n        },\n        {\n          \"doc_id\": \"D01\",\n          \"page\": 3,\n          \"bbox\": {\n            \"ymin\": 176,\n            \"xmin\": 63,\n            \"ymax\": 188,\n            \"xmax\": 935\n          },\n          \"snippet\": \"17/06/2026 SHN26061770837 VIETQR NHAN TIEN BAN HANG 12.283.000 197.898.700\"\n        }\n      ],\n      \"figure_ids\": [],\n      \"tool_evidence\": \"recompute_balance_chain\",\n      \"suggested_action\": \"Verify line row T0075 on page 3 of bank statement D01 to confirm that the physical document text reads 185.615.700 VND and that the running balance is intact.\",\n      \"financial_impact\": null\n    },\n    {\n      \"id\": \"OBJ-002\",\n      \"question_id\": \"Q11\",\n      \"severity\": \"medium\",\n      \"title\": \"Bank account holder name differs from business name without documentary proof of ownership\",\n      \"claim\": \"The bank statement D01 is held under the personal name TRAN VAN MINH, whereas the applicant business name on the application and premises signage is Cà phê Gió Biển, with no business registration or owner ID connecting the two.\",\n      \"evidence_refs\": [\n        {\n          \"doc_id\": \"D01\",\n          \"page\": 1,\n          \"bbox\": null,\n          \"snippet\": \"sao_ke_2026-05_2026-10.pdf\"\n        },\n        {\n          \"doc_id\": \"D05\",\n          \"page\": 1,\n          \"bbox\": null,\n          \"snippet\": \"premises_01.jpg\"\n        },\n        {\n          \"doc_id\": \"D06\",\n          \"page\": 1,\n          \"bbox\": null,\n          \"snippet\": \"premises_02.jpg\"\n        }\n      ],\n      \"figure_ids\": [],\n      \"tool_evidence\": \"entity_checks\",\n      \"suggested_action\": \"Request the applicant's business registration certificate (Giấy chứng nhận đăng ký hộ kinh doanh) or citizen identity card (CCCD) confirming Tran Van Minh is the registered proprietor of Cà phê Gió Biển.\",\n      \"financial_impact\": null\n    }\n  ],\n  \"questions_checked\": [\n    \"Q1\",\n    \"Q2\",\n    \"Q3\",\n    \"Q4\",\n    \"Q5\",\n    \"Q6\",\n    \"Q7\",\n    \"Q8\",\n    \"Q9\",\n    \"Q10\",\n    \"Q11\",\n    \"Q12\"\n  ],\n  \"overall_assessment\": \"The operational financials of Cà phê Gió Biển are robust, exhibiting consistent retail cash flow, verified overhead expenses, and fully sourced metrics across the six-month observation window. The identified running balance discrepancy is confirmed to be an OCR/parser digit drop on row T0075 rather than a physical statement alteration. The primary outstanding requirement is to substantiate the legal ownership link between personal account holder Tran Van Minh and the trade name Cà phê Gió Biển prior to loan approval.\"\n}",
+   "parsed": {
+    "objections": [
+     {
+      "id": "OBJ-001",
+      "question_id": "Q6",
+      "severity": "low",
+      "title": "Automated balance continuity break due to parser artifact on bank statement",
+      "claim": "Recomputation of the balance chain on D01 flags two balance breaks at rows T0075 and T0076 on 2026-06-17, caused by an extraction digit-drop on row T0075 where the underlying document text displays 185.615.700 VND.",
+      "evidence_refs": [
+       {
+        "doc_id": "D01",
+        "page": 3,
+        "bbox": {
+         "ymin": 158,
+         "xmin": 63,
+         "ymax": 169,
+         "xmax": 935
+        },
+        "snippet": "17/06/2026 SHN26061707009 NOP TIEN MAT TAI CN HAI CHAU 6.468.000 185.615.700"
+       },
+       {
+        "doc_id": "D01",
+        "page": 3,
+        "bbox": {
+         "ymin": 176,
+         "xmin": 63,
+         "ymax": 188,
+         "xmax": 935
+        },
+        "snippet": "17/06/2026 SHN26061770837 VIETQR NHAN TIEN BAN HANG 12.283.000 197.898.700"
+       }
+      ],
+      "figure_ids": [],
+      "tool_evidence": "recompute_balance_chain",
+      "suggested_action": "Verify line row T0075 on page 3 of bank statement D01 to confirm that the physical document text reads 185.615.700 VND and that the running balance is intact.",
+      "financial_impact": null
+     },
+     {
+      "id": "OBJ-002",
+      "question_id": "Q11",
+      "severity": "medium",
+      "title": "Bank account holder name differs from business name without documentary proof of ownership",
+      "claim": "The bank statement D01 is held under the personal name TRAN VAN MINH, whereas the applicant business name on the application and premises signage is Cà phê Gió Biển, with no business registration or owner ID connecting the two.",
+      "evidence_refs": [
+       {
+        "doc_id": "D01",
+        "page": 1,
+        "bbox": null,
+        "snippet": "sao_ke_2026-05_2026-10.pdf"
+       },
+       {
+        "doc_id": "D05",
+        "page": 1,
+        "bbox": null,
+        "snippet": "premises_01.jpg"
+       },
+       {
+        "doc_id": "D06",
+        "page": 1,
+        "bbox": null,
+        "snippet": "premises_02.jpg"
+       }
+      ],
+      "figure_ids": [],
+      "tool_evidence": "entity_checks",
+      "suggested_action": "Request the applicant's business registration certificate (Giấy chứng nhận đăng ký hộ kinh doanh) or citizen identity card (CCCD) confirming Tran Van Minh is the registered proprietor of Cà phê Gió Biển.",
+      "financial_impact": null
+     }
+    ],
+    "questions_checked": [
+     "Q1",
+     "Q2",
+     "Q3",
+     "Q4",
+     "Q5",
+     "Q6",
+     "Q7",
+     "Q8",
+     "Q9",
+     "Q10",
+     "Q11",
+     "Q12"
+    ],
+    "overall_assessment": "The operational financials of Cà phê Gió Biển are robust, exhibiting consistent retail cash flow, verified overhead expenses, and fully sourced metrics across the six-month observation window. The identified running balance discrepancy is confirmed to be an OCR/parser digit drop on row T0075 rather than a physical statement alteration. The primary outstanding requirement is to substantiate the legal ownership link between personal account holder Tran Van Minh and the trade name Cà phê Gió Biển prior to loan approval."
+   }
+  }
+ ],
+ "cached_at": "2026-12-01T13:23:14+00:00"
+}

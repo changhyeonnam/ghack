@@ -1,0 +1,165 @@
+{
+ "text": "{\"signage_text\": \"KOPI & CRUMB\\nBakehouse • Kopi • Cakes\", \"business_type_guess\": \"bakery and cafe\", \"apparent_size\": \"small\", \"inventory_level\": \"sparse\", \"observations\": [{\"text\": \"Storefront sign displays business name and offerings\", \"source\": {\"doc_id\": \"D05\", \"page\": 1, \"bbox\": {\"ymin\": 179, \"xmin\": 154, \"ymax\": 344, \"xmax\": 847}, \"snippet\": \"KOPI & CRUMB\\nBakehouse • Kopi • Cakes\"}}, {\"text\": \"Storefront counter displays items on shelves\", \"source\": {\"doc_id\": \"D05\", \"page\": 1, \"bbox\": {\"ymin\": 384, \"xmin\": 182, \"ymax\": 629, \"xmax\": 542}, \"snippet\": null}}, {\"text\": \"Seating area visible with four bar stools\", \"source\": {\"doc_id\": \"D05\", \"page\": 1, \"bbox\": {\"ymin\": 496, \"xmin\": 583, \"ymax\": 617, \"xmax\": 816}, \"snippet\": null}}, {\"text\": \"Image is a synthetic 2D vector/digital illustration rather than an authentic photographic image of physical premises\", \"source\": {\"doc_id\": \"D05\", \"page\": 1, \"bbox\": {\"ymin\": 149, \"xmin\": 118, \"ymax\": 639, \"xmax\": 880}, \"snippet\": null}}, {\"text\": \"Watermark indicates image is synthetic/demo\", \"source\": {\"doc_id\": \"D05\", \"page\": 1, \"bbox\": {\"ymin\": 956, \"xmin\": 791, \"ymax\": 993, \"xmax\": 993}, \"snippet\": \"SYNTHETIC · FOR DEMO\"}}]}",
+ "parsed": {
+  "signage_text": "KOPI & CRUMB\nBakehouse • Kopi • Cakes",
+  "business_type_guess": "bakery and cafe",
+  "apparent_size": "small",
+  "inventory_level": "sparse",
+  "observations": [
+   {
+    "text": "Storefront sign displays business name and offerings",
+    "source": {
+     "doc_id": "D05",
+     "page": 1,
+     "bbox": {
+      "ymin": 179,
+      "xmin": 154,
+      "ymax": 344,
+      "xmax": 847
+     },
+     "snippet": "KOPI & CRUMB\nBakehouse • Kopi • Cakes"
+    }
+   },
+   {
+    "text": "Storefront counter displays items on shelves",
+    "source": {
+     "doc_id": "D05",
+     "page": 1,
+     "bbox": {
+      "ymin": 384,
+      "xmin": 182,
+      "ymax": 629,
+      "xmax": 542
+     },
+     "snippet": null
+    }
+   },
+   {
+    "text": "Seating area visible with four bar stools",
+    "source": {
+     "doc_id": "D05",
+     "page": 1,
+     "bbox": {
+      "ymin": 496,
+      "xmin": 583,
+      "ymax": 617,
+      "xmax": 816
+     },
+     "snippet": null
+    }
+   },
+   {
+    "text": "Image is a synthetic 2D vector/digital illustration rather than an authentic photographic image of physical premises",
+    "source": {
+     "doc_id": "D05",
+     "page": 1,
+     "bbox": {
+      "ymin": 149,
+      "xmin": 118,
+      "ymax": 639,
+      "xmax": 880
+     },
+     "snippet": null
+    }
+   },
+   {
+    "text": "Watermark indicates image is synthetic/demo",
+    "source": {
+     "doc_id": "D05",
+     "page": 1,
+     "bbox": {
+      "ymin": 956,
+      "xmin": 791,
+      "ymax": 993,
+      "xmax": 993
+     },
+     "snippet": "SYNTHETIC · FOR DEMO"
+    }
+   }
+  ]
+ },
+ "state": {
+  "output": {
+   "signage_text": "KOPI & CRUMB\nBakehouse • Kopi • Cakes",
+   "business_type_guess": "bakery and cafe",
+   "apparent_size": "small",
+   "inventory_level": "sparse",
+   "observations": [
+    {
+     "text": "Storefront sign displays business name and offerings",
+     "source": {
+      "doc_id": "D05",
+      "page": 1,
+      "bbox": {
+       "ymin": 179,
+       "xmin": 154,
+       "ymax": 344,
+       "xmax": 847
+      },
+      "snippet": "KOPI & CRUMB\nBakehouse • Kopi • Cakes"
+     }
+    },
+    {
+     "text": "Storefront counter displays items on shelves",
+     "source": {
+      "doc_id": "D05",
+      "page": 1,
+      "bbox": {
+       "ymin": 384,
+       "xmin": 182,
+       "ymax": 629,
+       "xmax": 542
+      }
+     }
+    },
+    {
+     "text": "Seating area visible with four bar stools",
+     "source": {
+      "doc_id": "D05",
+      "page": 1,
+      "bbox": {
+       "ymin": 496,
+       "xmin": 583,
+       "ymax": 617,
+       "xmax": 816
+      }
+     }
+    },
+    {
+     "text": "Image is a synthetic 2D vector/digital illustration rather than an authentic photographic image of physical premises",
+     "source": {
+      "doc_id": "D05",
+      "page": 1,
+      "bbox": {
+       "ymin": 149,
+       "xmin": 118,
+       "ymax": 639,
+       "xmax": 880
+      }
+     }
+    },
+    {
+     "text": "Watermark indicates image is synthetic/demo",
+     "source": {
+      "doc_id": "D05",
+      "page": 1,
+      "bbox": {
+       "ymin": 956,
+       "xmin": 791,
+       "ymax": 993,
+       "xmax": 993
+      },
+      "snippet": "SYNTHETIC · FOR DEMO"
+     }
+    }
+   ]
+  }
+ },
+ "input_tokens": 1487,
+ "output_tokens": 450,
+ "thinking_tokens": 0,
+ "model": "gemini-3.8-flash",
+ "prompt_version": "extractor-v1.1",
+ "agent": "extractor:premises_photo",
+ "cached_at": "2026-12-01T13:13:50+00:00"
+}

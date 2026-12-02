@@ -1,0 +1,16 @@
+{
+ "case_id": "C",
+ "application_date": null,
+ "documents": [
+  {
+   "filename": "dti_business_name_registration.pdf",
+   "doc_type": "other",
+   "declared_kind": "business_registration",
+   "pages": 1,
+   "ground_truth": null,
+   "description": "DTI Certificate of Business Name Registration",
+   "supporting": true
+  }
+ ],
+ "note": "Registration and tax documents for the original demo case, kept outside cases/ so the recorded model responses for that case stay valid. Not sent to the extractor."
+}

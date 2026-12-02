@@ -1,0 +1,152 @@
+{
+ "text": "{\n  \"merchant\": \"CONG TY TNHH THUC PHAM MIEN TRUNG\",\n  \"date\": \"2026-08-05\",\n  \"receipt_number\": \"CO-9437\",\n  \"currency\": \"VND\",\n  \"total\": {\n    \"value\": 7430000,\n    \"source\": {\n      \"doc_id\": \"D03\",\n      \"page\": 1,\n      \"bbox\": {\n        \"ymin\": 673,\n        \"xmin\": 679,\n        \"ymax\": 697,\n        \"xmax\": 890\n      },\n      \"snippet\": \"VND 7.430.000\"\n    }\n  },\n  \"items\": [\n    {\n      \"description\": \"Sua dac Ong Tho (thung 48)\",\n      \"amount\": 2640000,\n      \"source\": {\n        \"doc_id\": \"D03\",\n        \"page\": 1,\n        \"bbox\": {\n          \"ymin\": 393,\n          \"xmin\": 107,\n          \"ymax\": 460,\n          \"xmax\": 893\n        },\n        \"snippet\": \"Sua dac Ong Tho (thung 48)\\n 2 x 1.320.000 2.640.000\"\n      }\n    },\n    {\n      \"description\": \"Sua tuoi 1L (thung 12)\",\n      \"amount\": 1640000,\n      \"source\": {\n        \"doc_id\": \"D03\",\n        \"page\": 1,\n        \"bbox\": {\n          \"ymin\": 472,\n          \"xmin\": 107,\n          \"ymax\": 539,\n          \"xmax\": 893\n        },\n        \"snippet\": \"Sua tuoi 1L (thung 12)\\n 4 x 410.000 1.640.000\"\n      }\n    },\n    {\n      \"description\": \"Duong cat 50kg\",\n      \"amount\": 3150000,\n      \"source\": {\n        \"doc_id\": \"D03\",\n        \"page\": 1,\n        \"bbox\": {\n          \"ymin\": 551,\n          \"xmin\": 107,\n          \"ymax\": 618,\n          \"xmax\": 893\n        },\n        \"snippet\": \"Duong cat 50kg\\n 3 x 1.050.000 3.150.000\"\n      }\n    }\n  ],\n  \"payment_method\": \"Chuyen khoan\",\n  \"direction\": \"purchase\",\n  \"handwritten\": false\n}",
+ "parsed": {
+  "merchant": "CONG TY TNHH THUC PHAM MIEN TRUNG",
+  "date": "2026-08-05",
+  "receipt_number": "CO-9437",
+  "currency": "VND",
+  "total": {
+   "value": 7430000.0,
+   "source": {
+    "doc_id": "D03",
+    "page": 1,
+    "bbox": {
+     "ymin": 673,
+     "xmin": 679,
+     "ymax": 697,
+     "xmax": 890
+    },
+    "snippet": "VND 7.430.000"
+   }
+  },
+  "items": [
+   {
+    "description": "Sua dac Ong Tho (thung 48)",
+    "amount": 2640000.0,
+    "source": {
+     "doc_id": "D03",
+     "page": 1,
+     "bbox": {
+      "ymin": 393,
+      "xmin": 107,
+      "ymax": 460,
+      "xmax": 893
+     },
+     "snippet": "Sua dac Ong Tho (thung 48)\n 2 x 1.320.000 2.640.000"
+    }
+   },
+   {
+    "description": "Sua tuoi 1L (thung 12)",
+    "amount": 1640000.0,
+    "source": {
+     "doc_id": "D03",
+     "page": 1,
+     "bbox": {
+      "ymin": 472,
+      "xmin": 107,
+      "ymax": 539,
+      "xmax": 893
+     },
+     "snippet": "Sua tuoi 1L (thung 12)\n 4 x 410.000 1.640.000"
+    }
+   },
+   {
+    "description": "Duong cat 50kg",
+    "amount": 3150000.0,
+    "source": {
+     "doc_id": "D03",
+     "page": 1,
+     "bbox": {
+      "ymin": 551,
+      "xmin": 107,
+      "ymax": 618,
+      "xmax": 893
+     },
+     "snippet": "Duong cat 50kg\n 3 x 1.050.000 3.150.000"
+    }
+   }
+  ],
+  "payment_method": "Chuyen khoan",
+  "direction": "purchase",
+  "handwritten": false
+ },
+ "state": {
+  "output": {
+   "merchant": "CONG TY TNHH THUC PHAM MIEN TRUNG",
+   "date": "2026-08-05",
+   "receipt_number": "CO-9437",
+   "currency": "VND",
+   "total": {
+    "value": 7430000.0,
+    "source": {
+     "doc_id": "D03",
+     "page": 1,
+     "bbox": {
+      "ymin": 673,
+      "xmin": 679,
+      "ymax": 697,
+      "xmax": 890
+     },
+     "snippet": "VND 7.430.000"
+    }
+   },
+   "items": [
+    {
+     "description": "Sua dac Ong Tho (thung 48)",
+     "amount": 2640000.0,
+     "source": {
+      "doc_id": "D03",
+      "page": 1,
+      "bbox": {
+       "ymin": 393,
+       "xmin": 107,
+       "ymax": 460,
+       "xmax": 893
+      },
+      "snippet": "Sua dac Ong Tho (thung 48)\n 2 x 1.320.000 2.640.000"
+     }
+    },
+    {
+     "description": "Sua tuoi 1L (thung 12)",
+     "amount": 1640000.0,
+     "source": {
+      "doc_id": "D03",
+      "page": 1,
+      "bbox": {
+       "ymin": 472,
+       "xmin": 107,
+       "ymax": 539,
+       "xmax": 893
+      },
+      "snippet": "Sua tuoi 1L (thung 12)\n 4 x 410.000 1.640.000"
+     }
+    },
+    {
+     "description": "Duong cat 50kg",
+     "amount": 3150000.0,
+     "source": {
+      "doc_id": "D03",
+      "page": 1,
+      "bbox": {
+       "ymin": 551,
+       "xmin": 107,
+       "ymax": 618,
+       "xmax": 893
+      },
+      "snippet": "Duong cat 50kg\n 3 x 1.050.000 3.150.000"
+     }
+    }
+   ],
+   "payment_method": "Chuyen khoan",
+   "direction": "purchase",
+   "handwritten": false
+  }
+ },
+ "input_tokens": 1956,
+ "output_tokens": 686,
+ "thinking_tokens": 0,
+ "model": "gemini-3.8-flash",
+ "prompt_version": "extractor-v1.1",
+ "agent": "extractor:receipt",
+ "cached_at": "2026-12-01T13:21:34+00:00"
+}

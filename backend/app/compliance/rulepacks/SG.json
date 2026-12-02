@@ -365,5 +365,16 @@
       "start": "2027-01-15",
       "end": "2027-02-10"
     }
-  ]
+  ],
+  "credit_policy": {
+    "product": "Unsecured SME working-capital loan",
+    "annual_rate": 0.08,
+    "tenor_months": 36,
+    "min_dscr": 1.25,
+    "max_revenue_share": 0.25,
+    "product_cap": 300000,
+    "min_amount": 10000,
+    "round_to": 1000,
+    "reference": "Illustrative default sized on the scale of Enterprise Singapore's EFS working-capital loan; each lender sets its own rate, tenor and cap."
+  }
 }

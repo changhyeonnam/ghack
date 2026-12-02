@@ -1,0 +1,100 @@
+{
+ "text": "{\n  \"bank_name\": \"Straits Harbour Bank\",\n  \"account_holder\": \"KOPI & CRUMB BAKEHOUSE\",\n  \"account_number_masked\": \"601-****-882\",\n  \"address\": null,\n  \"currency\": \"SGD\",\n  \"period_start\": null,\n  \"period_end\": null,\n  \"opening_balance\": null,\n  \"closing_balance\": {\n    \"value\": 111234.94,\n    \"source\": {\n      \"doc_id\": \"D01\",\n      \"page\": 7,\n      \"bbox\": {\n        \"ymin\": 158,\n        \"xmin\": 860,\n        \"ymax\": 169,\n        \"xmax\": 935\n      },\n      \"snippet\": \"111,234.94\"\n    }\n  },\n  \"transactions\": [\n    {\n      \"row_id\": \"T0001\",\n      \"date\": \"2026-10-30\",\n      \"description\": \"GRAB FOOD PAYOUT GF-713856\",\n      \"counterparty\": \"GRAB FOOD\",\n      \"debit\": 0,\n      \"credit\": 2123.06,\n      \"balance_after\": 111234.94,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 7,\n        \"bbox\": {\n          \"ymin\": 139,\n          \"xmin\": 60,\n          \"ymax\": 153,\n          \"xmax\": 938\n        },\n        \"snippet\": \"30/10/2026 SH26103085098 GRAB FOOD PAYOUT GF-713856 2,123.06 111,234.94\"\n      }\n    }\n  ]\n}",
+ "parsed": {
+  "bank_name": "Straits Harbour Bank",
+  "account_holder": "KOPI & CRUMB BAKEHOUSE",
+  "account_number_masked": "601-****-882",
+  "address": null,
+  "currency": "SGD",
+  "period_start": null,
+  "period_end": null,
+  "opening_balance": null,
+  "closing_balance": {
+   "value": 111234.94,
+   "source": {
+    "doc_id": "D01",
+    "page": 7,
+    "bbox": {
+     "ymin": 158,
+     "xmin": 860,
+     "ymax": 169,
+     "xmax": 935
+    },
+    "snippet": "111,234.94"
+   }
+  },
+  "transactions": [
+   {
+    "row_id": "T0001",
+    "date": "2026-10-30",
+    "description": "GRAB FOOD PAYOUT GF-713856",
+    "counterparty": "GRAB FOOD",
+    "debit": 0.0,
+    "credit": 2123.06,
+    "balance_after": 111234.94,
+    "source": {
+     "doc_id": "D01",
+     "page": 7,
+     "bbox": {
+      "ymin": 139,
+      "xmin": 60,
+      "ymax": 153,
+      "xmax": 938
+     },
+     "snippet": "30/10/2026 SH26103085098 GRAB FOOD PAYOUT GF-713856 2,123.06 111,234.94"
+    }
+   }
+  ]
+ },
+ "state": {
+  "output": {
+   "bank_name": "Straits Harbour Bank",
+   "account_holder": "KOPI & CRUMB BAKEHOUSE",
+   "account_number_masked": "601-****-882",
+   "currency": "SGD",
+   "closing_balance": {
+    "value": 111234.94,
+    "source": {
+     "doc_id": "D01",
+     "page": 7,
+     "bbox": {
+      "ymin": 158,
+      "xmin": 860,
+      "ymax": 169,
+      "xmax": 935
+     },
+     "snippet": "111,234.94"
+    }
+   },
+   "transactions": [
+    {
+     "row_id": "T0001",
+     "date": "2026-10-30",
+     "description": "GRAB FOOD PAYOUT GF-713856",
+     "counterparty": "GRAB FOOD",
+     "debit": 0.0,
+     "credit": 2123.06,
+     "balance_after": 111234.94,
+     "source": {
+      "doc_id": "D01",
+      "page": 7,
+      "bbox": {
+       "ymin": 139,
+       "xmin": 60,
+       "ymax": 153,
+       "xmax": 938
+      },
+      "snippet": "30/10/2026 SH26103085098 GRAB FOOD PAYOUT GF-713856 2,123.06 111,234.94"
+     }
+    }
+   ]
+  }
+ },
+ "input_tokens": 2853,
+ "output_tokens": 473,
+ "thinking_tokens": 0,
+ "model": "gemini-3.8-flash",
+ "prompt_version": "extractor-page-v1.0",
+ "agent": "extractor:bank_statement:page",
+ "cached_at": "2026-12-01T13:13:37+00:00"
+}

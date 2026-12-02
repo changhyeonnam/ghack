@@ -1,6 +1,9 @@
 """Demo cases are per browser workspace: signing or resetting in one workspace never touches another."""
 from __future__ import annotations
 
+from pathlib import Path
+
+SYNTH = Path(__file__).resolve().parents[2] / "data" / "synth"
 from test_pipeline_mock import client  # noqa: F401  (fixture)
 
 WS1 = {"X-LedgerLens-Workspace": "ws-judge-0001"}
@@ -14,7 +17,8 @@ def _ids(client, headers):  # noqa: F811
 def test_workspaces_get_their_own_demo_cases_and_reset_only_their_own(client):  # noqa: F811
     a = client.post("/api/demo/seed", headers=WS1).json()["cases"]
     b = client.post("/api/demo/seed", headers=WS2).json()["cases"]
-    assert len(a) == 3 and len(b) == 3 and not set(a) & set(b)
+    n = len(list((SYNTH / "cases").glob("*/manifest.json")))  # one copy of every synthetic case
+    assert n >= 3 and len(a) == n and len(b) == n and not set(a) & set(b)
     assert _ids(client, WS1) == set(a) and _ids(client, WS2) == set(b)
     assert _ids(client, {}) == set()  # shared space is separate
     # seeding again without force returns the same copies

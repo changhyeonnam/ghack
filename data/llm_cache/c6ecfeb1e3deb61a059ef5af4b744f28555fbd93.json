@@ -1,0 +1,218 @@
+{
+ "text": "{\n  \"headline\": \"Application requires physical verification due to severe visual discrepancies in premises photos despite consistent operational bank cash flows.\",\n  \"sections\": [\n    {\n      \"heading\": \"Business overview\",\n      \"paragraphs\": [\n        \"Laundry Kilat Bersih is a laundry service enterprise operating in Indonesia, applying for a loan facility of {fig:APP.requested_amount}. Bank statement documentation lists Rudi Hartono as the account holder across the evaluated operating period.\",\n        \"Operational documentation includes purchase receipts for chemical supplies, plastics, and gas, totaling {fig:CF.receipts_purchases_total} across three verified supplier transactions between June and September 2026.\"\n      ],\n      \"figure_ids\": [\n        \"APP.requested_amount\",\n        \"CF.receipts_purchases_total\"\n      ]\n    },\n    {\n      \"heading\": \"Cash flow\",\n      \"paragraphs\": [\n        \"The applicant submitted bank statements spanning {fig:CF.months_covered} from May to October 2026 with no missing statement months. Total business inflows over this duration reached {fig:CF.total_inflow}, yielding an average monthly business inflow of {fig:CF.avg_monthly_business_inflow}.\",\n        \"Monthly net cash flow has remained steadily positive, averaging {fig:CF.avg_monthly_net} per month. This allowed the account to build from an opening balance of {fig:DOC.D01.opening_balance} to a closing balance of {fig:DOC.D01.closing_balance} as of October 2026.\"\n      ],\n      \"figure_ids\": [\n        \"CF.months_covered\",\n        \"CF.total_inflow\",\n        \"CF.avg_monthly_business_inflow\",\n        \"CF.avg_monthly_net\",\n        \"DOC.D01.opening_balance\",\n        \"DOC.D01.closing_balance\"\n      ]\n    },\n    {\n      \"heading\": \"Revenue quality and concentration\",\n      \"paragraphs\": [\n        \"Inflows show high stability, reflected in an inflow volatility coefficient of variation of {fig:CF.inflow_volatility_cv} and a monthly revenue trend of {fig:CF.revenue_trend_pct}. A substantial portion of bank deposits comprises cash deposits totaling {fig:CF.cash_deposit_total} across the active period.\",\n        \"Timing concentration indicates that the share of total monthly inflows landing in the final five days of each month is limited to {fig:CF.end_of_month_concentration}, demonstrating smooth intake throughout the calendar months without artificial end-of-month spikes.\"\n      ],\n      \"figure_ids\": [\n        \"CF.inflow_volatility_cv\",\n        \"CF.revenue_trend_pct\",\n        \"CF.cash_deposit_total\",\n        \"CF.end_of_month_concentration\"\n      ]\n    },\n    {\n      \"heading\": \"Obligations and leverage\",\n      \"paragraphs\": [\n        \"Bank debit analysis reveals ongoing monthly loan service to Bank Samudra of {fig:CF.recurring_debt_service_monthly}, evidenced across all six evaluated months through recurring installments of {fig:CF.recurring.1.amount}.\",\n        \"Fixed operating commitments also feature monthly rent payments to Sewa Ruko Ketintang of {fig:CF.recurring.2.amount} observed across five months, alongside regular payroll distributions to four individuals each month. Total requested funding represents {fig:CF.request_to_capacity} times the business's illustrative capacity of {fig:CF.suggested_capacity}.\"\n      ],\n      \"figure_ids\": [\n        \"CF.recurring_debt_service_monthly\",\n        \"CF.recurring.1.amount\",\n        \"CF.recurring.2.amount\",\n        \"CF.suggested_capacity\",\n        \"CF.request_to_capacity\"\n      ]\n    },\n    {\n      \"heading\": \"Document quality and coverage\",\n      \"paragraphs\": [\n        \"Bank statement D01 covers six uninterrupted months with fully balanced ledger continuity. Receipts D02, D03, and D04 correspond to expected operating cost categories for a laundry operation, including detergent purchases of {fig:DOC.D02.total}, packaging materials of {fig:DOC.D03.total}, and gas supplies of {fig:DOC.D04.total}.\",\n        \"However, physical documentation presents severe anomalies. While premises image D05 shows a functional laundromat facade with front-loading equipment, premises image D06 portrays an interior resembling a library or bookstore packed with book shelves beneath a laundry business banner. This raises fundamental concerns regarding premise staging or misrepresentation.\"\n      ],\n      \"figure_ids\": [\n        \"DOC.D02.total\",\n        \"DOC.D03.total\",\n        \"DOC.D04.total\"\n      ]\n    },\n    {\n      \"heading\": \"Recommendation\",\n      \"paragraphs\": [\n        \"The application is placed on hold pending additional documentation and field inspection. Although debt service coverage and cash margins appear sound on paper, the physical premises conflict must be cleared prior to credit commitment.\",\n        \"The file must be referred for an on-site verification visit, and the applicant must submit genuine interior operating photographs showing commercial laundry machinery in active service.\"\n      ],\n      \"figure_ids\": []\n    }\n  ],\n  \"key_figure_ids\": [\n    \"APP.requested_amount\",\n    \"CF.avg_monthly_business_inflow\",\n    \"CF.avg_monthly_net\",\n    \"CF.recurring_debt_service_monthly\",\n    \"CF.suggested_capacity\",\n    \"CF.request_to_capacity\"\n  ],\n  \"strengths\": [\n    \"Consistent business inflows with very low volatility across six uninterrupted months of bank statements\",\n    \"Healthy net cash accumulation resulting in substantial end-of-period liquidity\",\n    \"Demonstrated repayment record on existing formal bank debt obligations\"\n  ],\n  \"concerns\": [\n    \"Severe discrepancy in physical premises imagery where interior photo displays dense bookshelves rather than laundry operating machinery\",\n    \"Existing debt service absorbs significant cash flow each month\",\n    \"High reliance on physical cash deposits to evidence top-line revenue\"\n  ],\n  \"recommendation\": \"request_more_documents\",\n  \"conditions\": [\n    \"Independent field officer physical visit to confirm ongoing laundry operations at the Ketintang location\",\n    \"Submission of unedited interior photographs and video walkthrough showing operational washing machines, drying equipment, and work areas\",\n    \"Formal explanation regarding the bookstore interior captured in premises submission D06\"\n  ],\n  \"rationale\": \"While financial data indicates adequate surplus cash flow and consistent turnover, the presence of conflicting premises images suggesting potential photo staging or document alteration requires immediate fraud review and physical verification before lending.\"\n}",
+ "parsed": {
+  "headline": "Application requires physical verification due to severe visual discrepancies in premises photos despite consistent operational bank cash flows.",
+  "sections": [
+   {
+    "heading": "Business overview",
+    "paragraphs": [
+     "Laundry Kilat Bersih is a laundry service enterprise operating in Indonesia, applying for a loan facility of {fig:APP.requested_amount}. Bank statement documentation lists Rudi Hartono as the account holder across the evaluated operating period.",
+     "Operational documentation includes purchase receipts for chemical supplies, plastics, and gas, totaling {fig:CF.receipts_purchases_total} across three verified supplier transactions between June and September 2026."
+    ],
+    "figure_ids": [
+     "APP.requested_amount",
+     "CF.receipts_purchases_total"
+    ]
+   },
+   {
+    "heading": "Cash flow",
+    "paragraphs": [
+     "The applicant submitted bank statements spanning {fig:CF.months_covered} from May to October 2026 with no missing statement months. Total business inflows over this duration reached {fig:CF.total_inflow}, yielding an average monthly business inflow of {fig:CF.avg_monthly_business_inflow}.",
+     "Monthly net cash flow has remained steadily positive, averaging {fig:CF.avg_monthly_net} per month. This allowed the account to build from an opening balance of {fig:DOC.D01.opening_balance} to a closing balance of {fig:DOC.D01.closing_balance} as of October 2026."
+    ],
+    "figure_ids": [
+     "CF.months_covered",
+     "CF.total_inflow",
+     "CF.avg_monthly_business_inflow",
+     "CF.avg_monthly_net",
+     "DOC.D01.opening_balance",
+     "DOC.D01.closing_balance"
+    ]
+   },
+   {
+    "heading": "Revenue quality and concentration",
+    "paragraphs": [
+     "Inflows show high stability, reflected in an inflow volatility coefficient of variation of {fig:CF.inflow_volatility_cv} and a monthly revenue trend of {fig:CF.revenue_trend_pct}. A substantial portion of bank deposits comprises cash deposits totaling {fig:CF.cash_deposit_total} across the active period.",
+     "Timing concentration indicates that the share of total monthly inflows landing in the final five days of each month is limited to {fig:CF.end_of_month_concentration}, demonstrating smooth intake throughout the calendar months without artificial end-of-month spikes."
+    ],
+    "figure_ids": [
+     "CF.inflow_volatility_cv",
+     "CF.revenue_trend_pct",
+     "CF.cash_deposit_total",
+     "CF.end_of_month_concentration"
+    ]
+   },
+   {
+    "heading": "Obligations and leverage",
+    "paragraphs": [
+     "Bank debit analysis reveals ongoing monthly loan service to Bank Samudra of {fig:CF.recurring_debt_service_monthly}, evidenced across all six evaluated months through recurring installments of {fig:CF.recurring.1.amount}.",
+     "Fixed operating commitments also feature monthly rent payments to Sewa Ruko Ketintang of {fig:CF.recurring.2.amount} observed across five months, alongside regular payroll distributions to four individuals each month. Total requested funding represents {fig:CF.request_to_capacity} times the business's illustrative capacity of {fig:CF.suggested_capacity}."
+    ],
+    "figure_ids": [
+     "CF.recurring_debt_service_monthly",
+     "CF.recurring.1.amount",
+     "CF.recurring.2.amount",
+     "CF.suggested_capacity",
+     "CF.request_to_capacity"
+    ]
+   },
+   {
+    "heading": "Document quality and coverage",
+    "paragraphs": [
+     "Bank statement D01 covers six uninterrupted months with fully balanced ledger continuity. Receipts D02, D03, and D04 correspond to expected operating cost categories for a laundry operation, including detergent purchases of {fig:DOC.D02.total}, packaging materials of {fig:DOC.D03.total}, and gas supplies of {fig:DOC.D04.total}.",
+     "However, physical documentation presents severe anomalies. While premises image D05 shows a functional laundromat facade with front-loading equipment, premises image D06 portrays an interior resembling a library or bookstore packed with book shelves beneath a laundry business banner. This raises fundamental concerns regarding premise staging or misrepresentation."
+    ],
+    "figure_ids": [
+     "DOC.D02.total",
+     "DOC.D03.total",
+     "DOC.D04.total"
+    ]
+   },
+   {
+    "heading": "Recommendation",
+    "paragraphs": [
+     "The application is placed on hold pending additional documentation and field inspection. Although debt service coverage and cash margins appear sound on paper, the physical premises conflict must be cleared prior to credit commitment.",
+     "The file must be referred for an on-site verification visit, and the applicant must submit genuine interior operating photographs showing commercial laundry machinery in active service."
+    ],
+    "figure_ids": []
+   }
+  ],
+  "key_figure_ids": [
+   "APP.requested_amount",
+   "CF.avg_monthly_business_inflow",
+   "CF.avg_monthly_net",
+   "CF.recurring_debt_service_monthly",
+   "CF.suggested_capacity",
+   "CF.request_to_capacity"
+  ],
+  "strengths": [
+   "Consistent business inflows with very low volatility across six uninterrupted months of bank statements",
+   "Healthy net cash accumulation resulting in substantial end-of-period liquidity",
+   "Demonstrated repayment record on existing formal bank debt obligations"
+  ],
+  "concerns": [
+   "Severe discrepancy in physical premises imagery where interior photo displays dense bookshelves rather than laundry operating machinery",
+   "Existing debt service absorbs significant cash flow each month",
+   "High reliance on physical cash deposits to evidence top-line revenue"
+  ],
+  "recommendation": "request_more_documents",
+  "conditions": [
+   "Independent field officer physical visit to confirm ongoing laundry operations at the Ketintang location",
+   "Submission of unedited interior photographs and video walkthrough showing operational washing machines, drying equipment, and work areas",
+   "Formal explanation regarding the bookstore interior captured in premises submission D06"
+  ],
+  "rationale": "While financial data indicates adequate surplus cash flow and consistent turnover, the presence of conflicting premises images suggesting potential photo staging or document alteration requires immediate fraud review and physical verification before lending."
+ },
+ "state": {
+  "output": {
+   "headline": "Application requires physical verification due to severe visual discrepancies in premises photos despite consistent operational bank cash flows.",
+   "sections": [
+    {
+     "heading": "Business overview",
+     "paragraphs": [
+      "Laundry Kilat Bersih is a laundry service enterprise operating in Indonesia, applying for a loan facility of {fig:APP.requested_amount}. Bank statement documentation lists Rudi Hartono as the account holder across the evaluated operating period.",
+      "Operational documentation includes purchase receipts for chemical supplies, plastics, and gas, totaling {fig:CF.receipts_purchases_total} across three verified supplier transactions between June and September 2026."
+     ],
+     "figure_ids": [
+      "APP.requested_amount",
+      "CF.receipts_purchases_total"
+     ]
+    },
+    {
+     "heading": "Cash flow",
+     "paragraphs": [
+      "The applicant submitted bank statements spanning {fig:CF.months_covered} from May to October 2026 with no missing statement months. Total business inflows over this duration reached {fig:CF.total_inflow}, yielding an average monthly business inflow of {fig:CF.avg_monthly_business_inflow}.",
+      "Monthly net cash flow has remained steadily positive, averaging {fig:CF.avg_monthly_net} per month. This allowed the account to build from an opening balance of {fig:DOC.D01.opening_balance} to a closing balance of {fig:DOC.D01.closing_balance} as of October 2026."
+     ],
+     "figure_ids": [
+      "CF.months_covered",
+      "CF.total_inflow",
+      "CF.avg_monthly_business_inflow",
+      "CF.avg_monthly_net",
+      "DOC.D01.opening_balance",
+      "DOC.D01.closing_balance"
+     ]
+    },
+    {
+     "heading": "Revenue quality and concentration",
+     "paragraphs": [
+      "Inflows show high stability, reflected in an inflow volatility coefficient of variation of {fig:CF.inflow_volatility_cv} and a monthly revenue trend of {fig:CF.revenue_trend_pct}. A substantial portion of bank deposits comprises cash deposits totaling {fig:CF.cash_deposit_total} across the active period.",
+      "Timing concentration indicates that the share of total monthly inflows landing in the final five days of each month is limited to {fig:CF.end_of_month_concentration}, demonstrating smooth intake throughout the calendar months without artificial end-of-month spikes."
+     ],
+     "figure_ids": [
+      "CF.inflow_volatility_cv",
+      "CF.revenue_trend_pct",
+      "CF.cash_deposit_total",
+      "CF.end_of_month_concentration"
+     ]
+    },
+    {
+     "heading": "Obligations and leverage",
+     "paragraphs": [
+      "Bank debit analysis reveals ongoing monthly loan service to Bank Samudra of {fig:CF.recurring_debt_service_monthly}, evidenced across all six evaluated months through recurring installments of {fig:CF.recurring.1.amount}.",
+      "Fixed operating commitments also feature monthly rent payments to Sewa Ruko Ketintang of {fig:CF.recurring.2.amount} observed across five months, alongside regular payroll distributions to four individuals each month. Total requested funding represents {fig:CF.request_to_capacity} times the business's illustrative capacity of {fig:CF.suggested_capacity}."
+     ],
+     "figure_ids": [
+      "CF.recurring_debt_service_monthly",
+      "CF.recurring.1.amount",
+      "CF.recurring.2.amount",
+      "CF.suggested_capacity",
+      "CF.request_to_capacity"
+     ]
+    },
+    {
+     "heading": "Document quality and coverage",
+     "paragraphs": [
+      "Bank statement D01 covers six uninterrupted months with fully balanced ledger continuity. Receipts D02, D03, and D04 correspond to expected operating cost categories for a laundry operation, including detergent purchases of {fig:DOC.D02.total}, packaging materials of {fig:DOC.D03.total}, and gas supplies of {fig:DOC.D04.total}.",
+      "However, physical documentation presents severe anomalies. While premises image D05 shows a functional laundromat facade with front-loading equipment, premises image D06 portrays an interior resembling a library or bookstore packed with book shelves beneath a laundry business banner. This raises fundamental concerns regarding premise staging or misrepresentation."
+     ],
+     "figure_ids": [
+      "DOC.D02.total",
+      "DOC.D03.total",
+      "DOC.D04.total"
+     ]
+    },
+    {
+     "heading": "Recommendation",
+     "paragraphs": [
+      "The application is placed on hold pending additional documentation and field inspection. Although debt service coverage and cash margins appear sound on paper, the physical premises conflict must be cleared prior to credit commitment.",
+      "The file must be referred for an on-site verification visit, and the applicant must submit genuine interior operating photographs showing commercial laundry machinery in active service."
+     ],
+     "figure_ids": []
+    }
+   ],
+   "key_figure_ids": [
+    "APP.requested_amount",
+    "CF.avg_monthly_business_inflow",
+    "CF.avg_monthly_net",
+    "CF.recurring_debt_service_monthly",
+    "CF.suggested_capacity",
+    "CF.request_to_capacity"
+   ],
+   "strengths": [
+    "Consistent business inflows with very low volatility across six uninterrupted months of bank statements",
+    "Healthy net cash accumulation resulting in substantial end-of-period liquidity",
+    "Demonstrated repayment record on existing formal bank debt obligations"
+   ],
+   "concerns": [
+    "Severe discrepancy in physical premises imagery where interior photo displays dense bookshelves rather than laundry operating machinery",
+    "Existing debt service absorbs significant cash flow each month",
+    "High reliance on physical cash deposits to evidence top-line revenue"
+   ],
+   "recommendation": "request_more_documents",
+   "conditions": [
+    "Independent field officer physical visit to confirm ongoing laundry operations at the Ketintang location",
+    "Submission of unedited interior photographs and video walkthrough showing operational washing machines, drying equipment, and work areas",
+    "Formal explanation regarding the bookstore interior captured in premises submission D06"
+   ],
+   "rationale": "While financial data indicates adequate surplus cash flow and consistent turnover, the presence of conflicting premises images suggesting potential photo staging or document alteration requires immediate fraud review and physical verification before lending."
+  }
+ },
+ "input_tokens": 8373,
+ "output_tokens": 1525,
+ "thinking_tokens": 0,
+ "model": "gemini-3.8-flash",
+ "prompt_version": "analyst-v1.4",
+ "agent": "analyst",
+ "cached_at": "2026-12-01T13:19:40+00:00"
+}

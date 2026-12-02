@@ -1,0 +1,176 @@
+{
+ "text": "{\n  \"documents\": [\n    {\n      \"doc_id\": \"D01\",\n      \"doc_type\": \"bank_statement\",\n      \"language\": \"en\",\n      \"currency\": \"PHP\",\n      \"quality_flags\": [\"synthetic_watermark\"],\n      \"confidence\": 0.99,\n      \"summary\": \"Bank statement from Pasig River Savings Bank for account holder Elena Bautista covering May to October 2026.\"\n    },\n    {\n      \"doc_id\": \"D02\",\n      \"doc_type\": \"receipt\",\n      \"language\": \"en\",\n      \"currency\": \"PHP\",\n      \"quality_flags\": [\"synthetic_watermark\"],\n      \"confidence\": 0.98,\n      \"summary\": \"Sales invoice from Puregold Price Club to Aling Nena's Sari-Sari Store dated June 22, 2026.\"\n    },\n    {\n      \"doc_id\": \"D03\",\n      \"doc_type\": \"receipt\",\n      \"language\": \"en\",\n      \"currency\": \"PHP\",\n      \"quality_flags\": [\"synthetic_watermark\"],\n      \"confidence\": 0.98,\n      \"summary\": \"Sales invoice from San Roque Trading to Aling Nena's Sari-Sari Store dated August 3, 2026.\"\n    },\n    {\n      \"doc_id\": \"D04\",\n      \"doc_type\": \"receipt\",\n      \"language\": \"en\",\n      \"currency\": \"PHP\",\n      \"quality_flags\": [\"synthetic_watermark\"],\n      \"confidence\": 0.98,\n      \"summary\": \"Sales invoice from Coca-Cola Beverages PH to Aling Nena's Sari-Sari Store dated September 29, 2026.\"\n    },\n    {\n      \"doc_id\": \"D05\",\n      \"doc_type\": \"premises_photo\",\n      \"language\": \"en\",\n      \"currency\": null,\n      \"quality_flags\": [\"synthetic_watermark\"],\n      \"confidence\": 0.95,\n      \"summary\": \"Exterior storefront illustration of Aling Nena's Sari-Sari Store.\"\n    },\n    {\n      \"doc_id\": \"D06\",\n      \"doc_type\": \"premises_photo\",\n      \"language\": \"en\",\n      \"currency\": null,\n      \"quality_flags\": [\"synthetic_watermark\"],\n      \"confidence\": 0.95,\n      \"summary\": \"Interior store counter and shelving view of Aling Nena's Sari-Sari Store with GCash QR code.\"\n    }\n  ],\n  \"business_name_candidates\": [\n    \"Aling Nena's Sari-Sari Store\",\n    \"Pasig River Savings Bank\",\n    \"Puregold Price Club\",\n    \"San Roque Trading\",\n    \"Coca-Cola Beverages PH\"\n  ],\n  \"location_candidates\": [\n    \"Kamuning Branch, Quezon City\",\n    \"Mabini St, Kamuning, QC\",\n    \"Edsa Diliman Sales Office\"\n  ],\n  \"notes\": \"All documents bear synthetic demo watermarks.\"\n}",
+ "parsed": {
+  "documents": [
+   {
+    "doc_id": "D01",
+    "doc_type": "bank_statement",
+    "language": "en",
+    "currency": "PHP",
+    "quality_flags": [
+     "synthetic_watermark"
+    ],
+    "confidence": 0.99,
+    "summary": "Bank statement from Pasig River Savings Bank for account holder Elena Bautista covering May to October 2026."
+   },
+   {
+    "doc_id": "D02",
+    "doc_type": "receipt",
+    "language": "en",
+    "currency": "PHP",
+    "quality_flags": [
+     "synthetic_watermark"
+    ],
+    "confidence": 0.98,
+    "summary": "Sales invoice from Puregold Price Club to Aling Nena's Sari-Sari Store dated June 22, 2026."
+   },
+   {
+    "doc_id": "D03",
+    "doc_type": "receipt",
+    "language": "en",
+    "currency": "PHP",
+    "quality_flags": [
+     "synthetic_watermark"
+    ],
+    "confidence": 0.98,
+    "summary": "Sales invoice from San Roque Trading to Aling Nena's Sari-Sari Store dated August 3, 2026."
+   },
+   {
+    "doc_id": "D04",
+    "doc_type": "receipt",
+    "language": "en",
+    "currency": "PHP",
+    "quality_flags": [
+     "synthetic_watermark"
+    ],
+    "confidence": 0.98,
+    "summary": "Sales invoice from Coca-Cola Beverages PH to Aling Nena's Sari-Sari Store dated September 29, 2026."
+   },
+   {
+    "doc_id": "D05",
+    "doc_type": "premises_photo",
+    "language": "en",
+    "currency": null,
+    "quality_flags": [
+     "synthetic_watermark"
+    ],
+    "confidence": 0.95,
+    "summary": "Exterior storefront illustration of Aling Nena's Sari-Sari Store."
+   },
+   {
+    "doc_id": "D06",
+    "doc_type": "premises_photo",
+    "language": "en",
+    "currency": null,
+    "quality_flags": [
+     "synthetic_watermark"
+    ],
+    "confidence": 0.95,
+    "summary": "Interior store counter and shelving view of Aling Nena's Sari-Sari Store with GCash QR code."
+   }
+  ],
+  "business_name_candidates": [
+   "Aling Nena's Sari-Sari Store",
+   "Pasig River Savings Bank",
+   "Puregold Price Club",
+   "San Roque Trading",
+   "Coca-Cola Beverages PH"
+  ],
+  "location_candidates": [
+   "Kamuning Branch, Quezon City",
+   "Mabini St, Kamuning, QC",
+   "Edsa Diliman Sales Office"
+  ],
+  "notes": "All documents bear synthetic demo watermarks."
+ },
+ "state": {
+  "output": {
+   "documents": [
+    {
+     "doc_id": "D01",
+     "doc_type": "bank_statement",
+     "language": "en",
+     "currency": "PHP",
+     "quality_flags": [
+      "synthetic_watermark"
+     ],
+     "confidence": 0.99,
+     "summary": "Bank statement from Pasig River Savings Bank for account holder Elena Bautista covering May to October 2026."
+    },
+    {
+     "doc_id": "D02",
+     "doc_type": "receipt",
+     "language": "en",
+     "currency": "PHP",
+     "quality_flags": [
+      "synthetic_watermark"
+     ],
+     "confidence": 0.98,
+     "summary": "Sales invoice from Puregold Price Club to Aling Nena's Sari-Sari Store dated June 22, 2026."
+    },
+    {
+     "doc_id": "D03",
+     "doc_type": "receipt",
+     "language": "en",
+     "currency": "PHP",
+     "quality_flags": [
+      "synthetic_watermark"
+     ],
+     "confidence": 0.98,
+     "summary": "Sales invoice from San Roque Trading to Aling Nena's Sari-Sari Store dated August 3, 2026."
+    },
+    {
+     "doc_id": "D04",
+     "doc_type": "receipt",
+     "language": "en",
+     "currency": "PHP",
+     "quality_flags": [
+      "synthetic_watermark"
+     ],
+     "confidence": 0.98,
+     "summary": "Sales invoice from Coca-Cola Beverages PH to Aling Nena's Sari-Sari Store dated September 29, 2026."
+    },
+    {
+     "doc_id": "D05",
+     "doc_type": "premises_photo",
+     "language": "en",
+     "quality_flags": [
+      "synthetic_watermark"
+     ],
+     "confidence": 0.95,
+     "summary": "Exterior storefront illustration of Aling Nena's Sari-Sari Store."
+    },
+    {
+     "doc_id": "D06",
+     "doc_type": "premises_photo",
+     "language": "en",
+     "quality_flags": [
+      "synthetic_watermark"
+     ],
+     "confidence": 0.95,
+     "summary": "Interior store counter and shelving view of Aling Nena's Sari-Sari Store with GCash QR code."
+    }
+   ],
+   "business_name_candidates": [
+    "Aling Nena's Sari-Sari Store",
+    "Pasig River Savings Bank",
+    "Puregold Price Club",
+    "San Roque Trading",
+    "Coca-Cola Beverages PH"
+   ],
+   "location_candidates": [
+    "Kamuning Branch, Quezon City",
+    "Mabini St, Kamuning, QC",
+    "Edsa Diliman Sales Office"
+   ],
+   "notes": "All documents bear synthetic demo watermarks."
+  }
+ },
+ "input_tokens": 4308,
+ "output_tokens": 734,
+ "thinking_tokens": 0,
+ "model": "gemini-3.8-flash",
+ "prompt_version": "intake-v1.0",
+ "agent": "intake",
+ "cached_at": "2026-12-01T13:23:26+00:00"
+}

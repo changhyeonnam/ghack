@@ -1,0 +1,139 @@
+{
+ "text": "{\n  \"signage_text\": \"GIÓ BIỂN COFFEE\",\n  \"business_type_guess\": \"coffee shop / book cafe\",\n  \"apparent_size\": \"small\",\n  \"inventory_level\": \"moderate\",\n  \"observations\": [\n    {\n      \"text\": \"Signage clearly visible above the shelves reading 'GIÓ BIỂN COFFEE'\",\n      \"source\": {\n        \"doc_id\": \"D06\",\n        \"page\": 1,\n        \"bbox\": {\n          \"ymin\": 42,\n          \"xmin\": 332,\n          \"ymax\": 113,\n          \"xmax\": 668\n        },\n        \"snippet\": \"GIÓ BIỂN COFFEE\"\n      }\n    },\n    {\n      \"text\": \"A VietQR code stand is present on the front counter\",\n      \"source\": {\n        \"doc_id\": \"D06\",\n        \"page\": 1,\n        \"bbox\": {\n          \"ymin\": 559,\n          \"xmin\": 640,\n          \"ymax\": 669,\n          \"xmax\": 745\n        },\n        \"snippet\": \"VietQR\"\n      }\n    },\n    {\n      \"text\": \"Extensive multi-shelf wooden unit behind counter filled with colorful items/books\",\n      \"source\": {\n        \"doc_id\": \"D06\",\n        \"page\": 1,\n        \"bbox\": {\n          \"ymin\": 149,\n          \"xmin\": 42,\n          \"ymax\": 601,\n          \"xmax\": 958\n        },\n        \"snippet\": null\n      }\n    },\n    {\n      \"text\": \"Illustration or synthetic graphic rendering style rather than a real photograph, marked SYNTHETIC · FOR DEMO\",\n      \"source\": {\n        \"doc_id\": \"D06\",\n        \"page\": 1,\n        \"bbox\": {\n          \"ymin\": 954,\n          \"xmin\": 792,\n          \"ymax\": 995,\n          \"xmax\": 997\n        },\n        \"snippet\": \"SYNTHETIC · FOR DEMO\"\n      }\n    }\n  ]\n}",
+ "parsed": {
+  "signage_text": "GIÓ BIỂN COFFEE",
+  "business_type_guess": "coffee shop / book cafe",
+  "apparent_size": "small",
+  "inventory_level": "moderate",
+  "observations": [
+   {
+    "text": "Signage clearly visible above the shelves reading 'GIÓ BIỂN COFFEE'",
+    "source": {
+     "doc_id": "D06",
+     "page": 1,
+     "bbox": {
+      "ymin": 42,
+      "xmin": 332,
+      "ymax": 113,
+      "xmax": 668
+     },
+     "snippet": "GIÓ BIỂN COFFEE"
+    }
+   },
+   {
+    "text": "A VietQR code stand is present on the front counter",
+    "source": {
+     "doc_id": "D06",
+     "page": 1,
+     "bbox": {
+      "ymin": 559,
+      "xmin": 640,
+      "ymax": 669,
+      "xmax": 745
+     },
+     "snippet": "VietQR"
+    }
+   },
+   {
+    "text": "Extensive multi-shelf wooden unit behind counter filled with colorful items/books",
+    "source": {
+     "doc_id": "D06",
+     "page": 1,
+     "bbox": {
+      "ymin": 149,
+      "xmin": 42,
+      "ymax": 601,
+      "xmax": 958
+     },
+     "snippet": null
+    }
+   },
+   {
+    "text": "Illustration or synthetic graphic rendering style rather than a real photograph, marked SYNTHETIC · FOR DEMO",
+    "source": {
+     "doc_id": "D06",
+     "page": 1,
+     "bbox": {
+      "ymin": 954,
+      "xmin": 792,
+      "ymax": 995,
+      "xmax": 997
+     },
+     "snippet": "SYNTHETIC · FOR DEMO"
+    }
+   }
+  ]
+ },
+ "state": {
+  "output": {
+   "signage_text": "GIÓ BIỂN COFFEE",
+   "business_type_guess": "coffee shop / book cafe",
+   "apparent_size": "small",
+   "inventory_level": "moderate",
+   "observations": [
+    {
+     "text": "Signage clearly visible above the shelves reading 'GIÓ BIỂN COFFEE'",
+     "source": {
+      "doc_id": "D06",
+      "page": 1,
+      "bbox": {
+       "ymin": 42,
+       "xmin": 332,
+       "ymax": 113,
+       "xmax": 668
+      },
+      "snippet": "GIÓ BIỂN COFFEE"
+     }
+    },
+    {
+     "text": "A VietQR code stand is present on the front counter",
+     "source": {
+      "doc_id": "D06",
+      "page": 1,
+      "bbox": {
+       "ymin": 559,
+       "xmin": 640,
+       "ymax": 669,
+       "xmax": 745
+      },
+      "snippet": "VietQR"
+     }
+    },
+    {
+     "text": "Extensive multi-shelf wooden unit behind counter filled with colorful items/books",
+     "source": {
+      "doc_id": "D06",
+      "page": 1,
+      "bbox": {
+       "ymin": 149,
+       "xmin": 42,
+       "ymax": 601,
+       "xmax": 958
+      }
+     }
+    },
+    {
+     "text": "Illustration or synthetic graphic rendering style rather than a real photograph, marked SYNTHETIC · FOR DEMO",
+     "source": {
+      "doc_id": "D06",
+      "page": 1,
+      "bbox": {
+       "ymin": 954,
+       "xmin": 792,
+       "ymax": 995,
+       "xmax": 997
+      },
+      "snippet": "SYNTHETIC · FOR DEMO"
+     }
+    }
+   ]
+  }
+ },
+ "input_tokens": 1491,
+ "output_tokens": 528,
+ "thinking_tokens": 0,
+ "model": "gemini-3.8-flash",
+ "prompt_version": "extractor-v1.1",
+ "agent": "extractor:premises_photo",
+ "cached_at": "2026-12-01T13:21:45+00:00"
+}

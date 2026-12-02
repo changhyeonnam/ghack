@@ -1,0 +1,138 @@
+{
+ "text": "{\n  \"signage_text\": \"GIÓ BIỂN COFFEE\\nCà phê • Sinh tố • Bánh ngọt\",\n  \"business_type_guess\": \"coffee shop / cafe\",\n  \"apparent_size\": \"small\",\n  \"inventory_level\": \"moderate\",\n  \"observations\": [\n    {\n      \"text\": \"Signage clearly displays 'GIÓ BIỂN COFFEE' and subtext 'Cà phê • Sinh tố • Bánh ngọt' indicating coffee, smoothies, and pastries.\",\n      \"source\": {\n        \"doc_id\": \"D05\",\n        \"page\": 1,\n        \"bbox\": {\n          \"ymin\": 185,\n          \"xmin\": 160,\n          \"ymax\": 346,\n          \"xmax\": 879\n        },\n        \"snippet\": \"GIÓ BIỂN COFFEE\\nCà phê • Sinh tố • Bánh ngọt\"\n      }\n    },\n    {\n      \"text\": \"Counter area visible through window with multi-tier shelving holding colorful containers or packaging.\",\n      \"source\": {\n        \"doc_id\": \"D05\",\n        \"page\": 1,\n        \"bbox\": {\n          \"ymin\": 389,\n          \"xmin\": 184,\n          \"ymax\": 630,\n          \"xmax\": 544\n        },\n        \"snippet\": null\n      }\n    },\n    {\n      \"text\": \"Seating area visible with four tall bar stools along the storefront window.\",\n      \"source\": {\n        \"doc_id\": \"D05\",\n        \"page\": 1,\n        \"bbox\": {\n          \"ymin\": 498,\n          \"xmin\": 586,\n          \"ymax\": 614,\n          \"xmax\": 812\n        },\n        \"snippet\": null\n      }\n    },\n    {\n      \"text\": \"Image is an illustration/graphic rendering rather than a real photograph, marked with 'SYNTHETIC · FOR DEMO'.\",\n      \"source\": {\n        \"doc_id\": \"D05\",\n        \"page\": 1,\n        \"bbox\": {\n          \"ymin\": 956,\n          \"xmin\": 792,\n          \"ymax\": 994,\n          \"xmax\": 995\n        },\n        \"snippet\": \"SYNTHETIC · FOR DEMO\"\n      }\n    }\n  ]\n}",
+ "parsed": {
+  "signage_text": "GIÓ BIỂN COFFEE\nCà phê • Sinh tố • Bánh ngọt",
+  "business_type_guess": "coffee shop / cafe",
+  "apparent_size": "small",
+  "inventory_level": "moderate",
+  "observations": [
+   {
+    "text": "Signage clearly displays 'GIÓ BIỂN COFFEE' and subtext 'Cà phê • Sinh tố • Bánh ngọt' indicating coffee, smoothies, and pastries.",
+    "source": {
+     "doc_id": "D05",
+     "page": 1,
+     "bbox": {
+      "ymin": 185,
+      "xmin": 160,
+      "ymax": 346,
+      "xmax": 879
+     },
+     "snippet": "GIÓ BIỂN COFFEE\nCà phê • Sinh tố • Bánh ngọt"
+    }
+   },
+   {
+    "text": "Counter area visible through window with multi-tier shelving holding colorful containers or packaging.",
+    "source": {
+     "doc_id": "D05",
+     "page": 1,
+     "bbox": {
+      "ymin": 389,
+      "xmin": 184,
+      "ymax": 630,
+      "xmax": 544
+     },
+     "snippet": null
+    }
+   },
+   {
+    "text": "Seating area visible with four tall bar stools along the storefront window.",
+    "source": {
+     "doc_id": "D05",
+     "page": 1,
+     "bbox": {
+      "ymin": 498,
+      "xmin": 586,
+      "ymax": 614,
+      "xmax": 812
+     },
+     "snippet": null
+    }
+   },
+   {
+    "text": "Image is an illustration/graphic rendering rather than a real photograph, marked with 'SYNTHETIC · FOR DEMO'.",
+    "source": {
+     "doc_id": "D05",
+     "page": 1,
+     "bbox": {
+      "ymin": 956,
+      "xmin": 792,
+      "ymax": 994,
+      "xmax": 995
+     },
+     "snippet": "SYNTHETIC · FOR DEMO"
+    }
+   }
+  ]
+ },
+ "state": {
+  "output": {
+   "signage_text": "GIÓ BIỂN COFFEE\nCà phê • Sinh tố • Bánh ngọt",
+   "business_type_guess": "coffee shop / cafe",
+   "apparent_size": "small",
+   "inventory_level": "moderate",
+   "observations": [
+    {
+     "text": "Signage clearly displays 'GIÓ BIỂN COFFEE' and subtext 'Cà phê • Sinh tố • Bánh ngọt' indicating coffee, smoothies, and pastries.",
+     "source": {
+      "doc_id": "D05",
+      "page": 1,
+      "bbox": {
+       "ymin": 185,
+       "xmin": 160,
+       "ymax": 346,
+       "xmax": 879
+      },
+      "snippet": "GIÓ BIỂN COFFEE\nCà phê • Sinh tố • Bánh ngọt"
+     }
+    },
+    {
+     "text": "Counter area visible through window with multi-tier shelving holding colorful containers or packaging.",
+     "source": {
+      "doc_id": "D05",
+      "page": 1,
+      "bbox": {
+       "ymin": 389,
+       "xmin": 184,
+       "ymax": 630,
+       "xmax": 544
+      }
+     }
+    },
+    {
+     "text": "Seating area visible with four tall bar stools along the storefront window.",
+     "source": {
+      "doc_id": "D05",
+      "page": 1,
+      "bbox": {
+       "ymin": 498,
+       "xmin": 586,
+       "ymax": 614,
+       "xmax": 812
+      }
+     }
+    },
+    {
+     "text": "Image is an illustration/graphic rendering rather than a real photograph, marked with 'SYNTHETIC · FOR DEMO'.",
+     "source": {
+      "doc_id": "D05",
+      "page": 1,
+      "bbox": {
+       "ymin": 956,
+       "xmin": 792,
+       "ymax": 994,
+       "xmax": 995
+      },
+      "snippet": "SYNTHETIC · FOR DEMO"
+     }
+    }
+   ]
+  }
+ },
+ "input_tokens": 1491,
+ "output_tokens": 575,
+ "thinking_tokens": 0,
+ "model": "gemini-3.8-flash",
+ "prompt_version": "extractor-v1.1",
+ "agent": "extractor:premises_photo",
+ "cached_at": "2026-12-01T13:21:45+00:00"
+}

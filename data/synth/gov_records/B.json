@@ -1,0 +1,14 @@
+{
+  "market": "VN",
+  "record_type": "Household-business revenue declaration (self-declared from 2026)",
+  "business_name": "Hộ kinh doanh Nguyễn Thị Linh",
+  "registration_id": "MST 8574 6120 93",
+  "registered_since": "2022-06-01",
+  "currency": "VND",
+  "periods": [
+    {"period_start": "2026-01-01", "period_end": "2026-03-31", "declared_revenue": 118000000, "filed_on": "2026-04-28", "reference": "01/CNKD-Q1-2026-0458"},
+    {"period_start": "2026-04-01", "period_end": "2026-06-30", "declared_revenue": 126000000, "filed_on": "2026-07-29", "reference": "01/CNKD-Q2-2026-0461"}
+  ],
+  "declared_staff": 0,
+  "note": "SYNTHETIC demo record. Declares roughly the marketplace payouts only; cash deposits and transfers are not declared."
+}

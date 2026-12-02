@@ -1,0 +1,1706 @@
+{
+ "text": "{\n  \"bank_name\": \"Bank Samudra Digital (synthetic)\",\n  \"account_holder\": \"RUDI HARTONO\",\n  \"account_number_masked\": \"0274 **** **** 5190\",\n  \"address\": null,\n  \"currency\": \"IDR\",\n  \"period_start\": null,\n  \"period_end\": null,\n  \"opening_balance\": null,\n  \"closing_balance\": null,\n  \"transactions\": [\n    {\n      \"row_id\": \"T0001\",\n      \"date\": \"2026-07-09\",\n      \"description\": \"SD26070964724 BELANJA LPG - AGEN GAS PERTAMINA\",\n      \"counterparty\": \"AGEN GAS PERTAMINA\",\n      \"debit\": 2081300,\n      \"credit\": 0,\n      \"balance_after\": 29776500,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 3,\n        \"bbox\": {\n          \"ymin\": 138,\n          \"xmin\": 63,\n          \"ymax\": 150,\n          \"xmax\": 935\n        },\n        \"snippet\": \"09/07/2026 SD26070964724 BELANJA LPG - AGEN GAS PERTAMINA 2.081.300 29.776.500\"\n      }\n    },\n    {\n      \"row_id\": \"T0002\",\n      \"date\": \"2026-07-10\",\n      \"description\": \"SD26071040064 BELANJA PLASTIK - GROSIR PLASTIK SURYA\",\n      \"counterparty\": \"GROSIR PLASTIK SURYA\",\n      \"debit\": 4720000,\n      \"credit\": 0,\n      \"balance_after\": 25056500,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 3,\n        \"bbox\": {\n          \"ymin\": 157,\n          \"xmin\": 63,\n          \"ymax\": 169,\n          \"xmax\": 935\n        },\n        \"snippet\": \"10/07/2026 SD26071040064 BELANJA PLASTIK - GROSIR PLASTIK SURYA 4.720.000 25.056.500\"\n      }\n    },\n    {\n      \"row_id\": \"T0003\",\n      \"date\": \"2026-07-12\",\n      \"description\": \"SD26071294581 SETOR TUNAI CDM KETINTANG\",\n      \"counterparty\": null,\n      \"debit\": 0,\n      \"credit\": 6015000,\n      \"balance_after\": 31071500,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 3,\n        \"bbox\": {\n          \"ymin\": 176,\n          \"xmin\": 63,\n          \"ymax\": 187,\n          \"xmax\": 935\n        },\n        \"snippet\": \"12/07/2026 SD26071294581 SETOR TUNAI CDM KETINTANG 6.015.000 31.071.500\"\n      }\n    },\n    {\n      \"row_id\": \"T0004\",\n      \"date\": \"2026-07-14\",\n      \"description\": \"SD26071436546 QRIS SETTLEMENT MERCHANT 9360\",\n      \"counterparty\": \"MERCHANT 9360\",\n      \"debit\": 0,\n      \"credit\": 3244000,\n      \"balance_after\": 34315500,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 3,\n        \"bbox\": {\n          \"ymin\": 194,\n          \"xmin\": 63,\n          \"ymax\": 206,\n          \"xmax\": 935\n        },\n        \"snippet\": \"14/07/2026 SD26071436546 QRIS SETTLEMENT MERCHANT 9360 3.244.000 34.315.500\"\n      }\n    },\n    {\n      \"row_id\": \"T0005\",\n      \"date\": \"2026-07-14\",\n      \"description\": \"SD26071473149 TELKOM INDIHOME\",\n      \"counterparty\": \"TELKOM INDIHOME\",\n      \"debit\": 380000,\n      \"credit\": 0,\n      \"balance_after\": 33935500,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 3,\n        \"bbox\": {\n          \"ymin\": 213,\n          \"xmin\": 63,\n          \"ymax\": 224,\n          \"xmax\": 935\n        },\n        \"snippet\": \"14/07/2026 SD26071473149 TELKOM INDIHOME 380.000 33.935.500\"\n      }\n    },\n    {\n      \"row_id\": \"T0006\",\n      \"date\": \"2026-07-15\",\n      \"description\": \"SD26071592008 PAJAK PPH FINAL 0,5% DJP\",\n      \"counterparty\": \"DJP\",\n      \"debit\": 320800,\n      \"credit\": 0,\n      \"balance_after\": 33614700,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 3,\n        \"bbox\": {\n          \"ymin\": 231,\n          \"xmin\": 63,\n          \"ymax\": 243,\n          \"xmax\": 935\n        },\n        \"snippet\": \"15/07/2026 SD26071592008 PAJAK PPH FINAL 0,5% DJP 320.800 33.614.700\"\n      }\n    },\n    {\n      \"row_id\": \"T0007\",\n      \"date\": \"2026-07-16\",\n      \"description\": \"SD26071624975 QRIS SETTLEMENT MERCHANT 9360\",\n      \"counterparty\": \"MERCHANT 9360\",\n      \"debit\": 0,\n      \"credit\": 4115000,\n      \"balance_after\": 37729700,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 3,\n        \"bbox\": {\n          \"ymin\": 250,\n          \"xmin\": 63,\n          \"ymax\": 261,\n          \"xmax\": 935\n        },\n        \"snippet\": \"16/07/2026 SD26071624975 QRIS SETTLEMENT MERCHANT 9360 4.115.000 37.729.700\"\n      }\n    },\n    {\n      \"row_id\": \"T0008\",\n      \"date\": \"2026-07-17\",\n      \"description\": \"SD26071745313 QRIS SETTLEMENT MERCHANT 9360\",\n      \"counterparty\": \"MERCHANT 9360\",\n      \"debit\": 0,\n      \"credit\": 4162000,\n      \"balance_after\": 41891700,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 3,\n        \"bbox\": {\n          \"ymin\": 268,\n          \"xmin\": 63,\n          \"ymax\": 280,\n          \"xmax\": 935\n        },\n        \"snippet\": \"17/07/2026 SD26071745313 QRIS SETTLEMENT MERCHANT 9360 4.162.000 41.891.700\"\n      }\n    },\n    {\n      \"row_id\": \"T0009\",\n      \"date\": \"2026-07-19\",\n      \"description\": \"SD26071940622 SETOR TUNAI CDM KETINTANG\",\n      \"counterparty\": null,\n      \"debit\": 0,\n      \"credit\": 4521000,\n      \"balance_after\": 46412700,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 3,\n        \"bbox\": {\n          \"ymin\": 287,\n          \"xmin\": 63,\n          \"ymax\": 298,\n          \"xmax\": 935\n        },\n        \"snippet\": \"19/07/2026 SD26071940622 SETOR TUNAI CDM KETINTANG 4.521.000 46.412.700\"\n      }\n    },\n    {\n      \"row_id\": \"T0010\",\n      \"date\": \"2026-07-20\",\n      \"description\": \"SD26072087157 TRF DARI PT KLINIK SEHAT ABADI INV LAUNDRY\",\n      \"counterparty\": \"PT KLINIK SEHAT ABADI\",\n      \"debit\": 0,\n      \"credit\": 3934000,\n      \"balance_after\": 50346700,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 3,\n        \"bbox\": {\n          \"ymin\": 305,\n          \"xmin\": 63,\n          \"ymax\": 317,\n          \"xmax\": 935\n        },\n        \"snippet\": \"20/07/2026 SD26072087157 TRF DARI PT KLINIK SEHAT ABADI INV LAUNDRY 3.934.000 50.346.700\"\n      }\n    },\n    {\n      \"row_id\": \"T0011\",\n      \"date\": \"2026-07-20\",\n      \"description\": \"SD26072019768 PDAM SURYA SEMBADA\",\n      \"counterparty\": \"PDAM SURYA SEMBADA\",\n      \"debit\": 1091700,\n      \"credit\": 0,\n      \"balance_after\": 49255000,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 3,\n        \"bbox\": {\n          \"ymin\": 323,\n          \"xmin\": 63,\n          \"ymax\": 336,\n          \"xmax\": 935\n        },\n        \"snippet\": \"20/07/2026 SD26072019768 PDAM SURYA SEMBADA 1.091.700 49.255.000\"\n      }\n    },\n    {\n      \"row_id\": \"T0012\",\n      \"date\": \"2026-07-20\",\n      \"description\": \"SD26072043384 PLN TAGIHAN LISTRIK\",\n      \"counterparty\": \"PLN\",\n      \"debit\": 4072800,\n      \"credit\": 0,\n      \"balance_after\": 45182200,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 3,\n        \"bbox\": {\n          \"ymin\": 342,\n          \"xmin\": 63,\n          \"ymax\": 354,\n          \"xmax\": 935\n        },\n        \"snippet\": \"20/07/2026 SD26072043384 PLN TAGIHAN LISTRIK 4.072.800 45.182.200\"\n      }\n    },\n    {\n      \"row_id\": \"T0013\",\n      \"date\": \"2026-07-21\",\n      \"description\": \"SD26072170237 BELANJA DETERJEN - TOKO KIMIA JAYA\",\n      \"counterparty\": \"TOKO KIMIA JAYA\",\n      \"debit\": 3531000,\n      \"credit\": 0,\n      \"balance_after\": 41651200,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 3,\n        \"bbox\": {\n          \"ymin\": 361,\n          \"xmin\": 63,\n          \"ymax\": 372,\n          \"xmax\": 935\n        },\n        \"snippet\": \"21/07/2026 SD26072170237 BELANJA DETERJEN - TOKO KIMIA JAYA 3.531.000 41.651.200\"\n      }\n    },\n    {\n      \"row_id\": \"T0014\",\n      \"date\": \"2026-07-22\",\n      \"description\": \"SD26072231740 QRIS SETTLEMENT MERCHANT 9360\",\n      \"counterparty\": \"MERCHANT 9360\",\n      \"debit\": 0,\n      \"credit\": 4463000,\n      \"balance_after\": 46114200,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 3,\n        \"bbox\": {\n          \"ymin\": 379,\n          \"xmin\": 63,\n          \"ymax\": 391,\n          \"xmax\": 935\n        },\n        \"snippet\": \"22/07/2026 SD26072231740 QRIS SETTLEMENT MERCHANT 9360 4.463.000 46.114.200\"\n      }\n    },\n    {\n      \"row_id\": \"T0015\",\n      \"date\": \"2026-07-23\",\n      \"description\": \"SD26072361688 SERVIS MESIN CUCI - CV TEKNIK LAUNDRY\",\n      \"counterparty\": \"CV TEKNIK LAUNDRY\",\n      \"debit\": 1410400,\n      \"credit\": 0,\n      \"balance_after\": 44703800,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 3,\n        \"bbox\": {\n          \"ymin\": 397,\n          \"xmin\": 63,\n          \"ymax\": 409,\n          \"xmax\": 935\n        },\n        \"snippet\": \"23/07/2026 SD26072361688 SERVIS MESIN CUCI - CV TEKNIK LAUNDRY 1.410.400 44.703.800\"\n      }\n    },\n    {\n      \"row_id\": \"T0016\",\n      \"date\": \"2026-07-24\",\n      \"description\": \"SD26072460322 QRIS SETTLEMENT MERCHANT 9360\",\n      \"counterparty\": \"MERCHANT 9360\",\n      \"debit\": 0,\n      \"credit\": 2500000,\n      \"balance_after\": 47203800,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 3,\n        \"bbox\": {\n          \"ymin\": 416,\n          \"xmin\": 63,\n          \"ymax\": 427,\n          \"xmax\": 935\n        },\n        \"snippet\": \"24/07/2026 SD26072460322 QRIS SETTLEMENT MERCHANT 9360 2.500.000 47.203.800\"\n      }\n    },\n    {\n      \"row_id\": \"T0017\",\n      \"date\": \"2026-07-26\",\n      \"description\": \"SD26072605835 SETOR TUNAI CDM KETINTANG\",\n      \"counterparty\": null,\n      \"debit\": 0,\n      \"credit\": 4316000,\n      \"balance_after\": 51519800,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 3,\n        \"bbox\": {\n          \"ymin\": 434,\n          \"xmin\": 63,\n          \"ymax\": 446,\n          \"xmax\": 935\n        },\n        \"snippet\": \"26/07/2026 SD26072605835 SETOR TUNAI CDM KETINTANG 4.316.000 51.519.800\"\n      }\n    },\n    {\n      \"row_id\": \"T0018\",\n      \"date\": \"2026-07-27\",\n      \"description\": \"SD26072790545 TRF DARI HOTEL MERAPI INDAH INV LAUNDRY\",\n      \"counterparty\": \"HOTEL MERAPI INDAH\",\n      \"debit\": 0,\n      \"credit\": 3530000,\n      \"balance_after\": 55049800,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 3,\n        \"bbox\": {\n          \"ymin\": 453,\n          \"xmin\": 63,\n          \"ymax\": 464,\n          \"xmax\": 935\n        },\n        \"snippet\": \"27/07/2026 SD26072790545 TRF DARI HOTEL MERAPI INDAH INV LAUNDRY 3.530.000 55.049.800\"\n      }\n    },\n    {\n      \"row_id\": \"T0019\",\n      \"date\": \"2026-07-28\",\n      \"description\": \"SD26072845202 GAJI KARYAWAN - AHMAD FAUZI\",\n      \"counterparty\": \"AHMAD FAUZI\",\n      \"debit\": 3800000,\n      \"credit\": 0,\n      \"balance_after\": 51249800,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 3,\n        \"bbox\": {\n          \"ymin\": 471,\n          \"xmin\": 63,\n          \"ymax\": 483,\n          \"xmax\": 935\n        },\n        \"snippet\": \"28/07/2026 SD26072845202 GAJI KARYAWAN - AHMAD FAUZI 3.800.000 51.249.800\"\n      }\n    },\n    {\n      \"row_id\": \"T0020\",\n      \"date\": \"2026-07-28\",\n      \"description\": \"SD26072818274 GAJI KARYAWAN - BAYU PRATAMA\",\n      \"counterparty\": \"BAYU PRATAMA\",\n      \"debit\": 3600000,\n      \"credit\": 0,\n      \"balance_after\": 47649800,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 3,\n        \"bbox\": {\n          \"ymin\": 489,\n          \"xmin\": 63,\n          \"ymax\": 501,\n          \"xmax\": 935\n        },\n        \"snippet\": \"28/07/2026 SD26072818274 GAJI KARYAWAN - BAYU PRATAMA 3.600.000 47.649.800\"\n      }\n    },\n    {\n      \"row_id\": \"T0021\",\n      \"date\": \"2026-07-28\",\n      \"description\": \"SD26072844471 GAJI KARYAWAN - DWI ASTUTI\",\n      \"counterparty\": \"DWI ASTUTI\",\n      \"debit\": 3700000,\n      \"credit\": 0,\n      \"balance_after\": 43949800,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 3,\n        \"bbox\": {\n          \"ymin\": 508,\n          \"xmin\": 63,\n          \"ymax\": 519,\n          \"xmax\": 935\n        },\n        \"snippet\": \"28/07/2026 SD26072844471 GAJI KARYAWAN - DWI ASTUTI 3.700.000 43.949.800\"\n      }\n    },\n    {\n      \"row_id\": \"T0022\",\n      \"date\": \"2026-07-28\",\n      \"description\": \"SD26072895963 GAJI KARYAWAN - SITI NURHALIZA\",\n      \"counterparty\": \"SITI NURHALIZA\",\n      \"debit\": 3900000,\n      \"credit\": 0,\n      \"balance_after\": 40049800,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 3,\n        \"bbox\": {\n          \"ymin\": 526,\n          \"xmin\": 63,\n          \"ymax\": 538,\n          \"xmax\": 935\n        },\n        \"snippet\": \"28/07/2026 SD26072895963 GAJI KARYAWAN - SITI NURHALIZA 3.900.000 40.049.800\"\n      }\n    },\n    {\n      \"row_id\": \"T0023\",\n      \"date\": \"2026-07-29\",\n      \"description\": \"SD26072950018 BELANJA PLASTIK - GROSIR PLASTIK SURYA\",\n      \"counterparty\": \"GROSIR PLASTIK SURYA\",\n      \"debit\": 2958000,\n      \"credit\": 0,\n      \"balance_after\": 37091800,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 3,\n        \"bbox\": {\n          \"ymin\": 544,\n          \"xmin\": 63,\n          \"ymax\": 556,\n          \"xmax\": 935\n        },\n        \"snippet\": \"29/07/2026 SD26072950018 BELANJA PLASTIK - GROSIR PLASTIK SURYA 2.958.000 37.091.800\"\n      }\n    },\n    {\n      \"row_id\": \"T0024\",\n      \"date\": \"2026-07-31\",\n      \"description\": \"SD26073196332 QRIS SETTLEMENT MERCHANT 9360\",\n      \"counterparty\": \"MERCHANT 9360\",\n      \"debit\": 0,\n      \"credit\": 2728000,\n      \"balance_after\": 39819800,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 3,\n        \"bbox\": {\n          \"ymin\": 563,\n          \"xmin\": 63,\n          \"ymax\": 574,\n          \"xmax\": 935\n        },\n        \"snippet\": \"31/07/2026 SD26073196332 QRIS SETTLEMENT MERCHANT 9360 2.728.000 39.819.800\"\n      }\n    },\n    {\n      \"row_id\": \"T0025\",\n      \"date\": \"2026-08-02\",\n      \"description\": \"SD26080298124 SETOR TUNAI CDM KETINTANG\",\n      \"counterparty\": null,\n      \"debit\": 0,\n      \"credit\": 3686000,\n      \"balance_after\": 43505800,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 3,\n        \"bbox\": {\n          \"ymin\": 581,\n          \"xmin\": 63,\n          \"ymax\": 593,\n          \"xmax\": 935\n        },\n        \"snippet\": \"02/08/2026 SD26080298124 SETOR TUNAI CDM KETINTANG 3.686.000 43.505.800\"\n      }\n    },\n    {\n      \"row_id\": \"T0026\",\n      \"date\": \"2026-08-03\",\n      \"description\": \"SD26080325907 QRIS SETTLEMENT MERCHANT 9360\",\n      \"counterparty\": \"MERCHANT 9360\",\n      \"debit\": 0,\n      \"credit\": 4095000,\n      \"balance_after\": 47600800,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 3,\n        \"bbox\": {\n          \"ymin\": 600,\n          \"xmin\": 63,\n          \"ymax\": 612,\n          \"xmax\": 935\n        },\n        \"snippet\": \"03/08/2026 SD26080325907 QRIS SETTLEMENT MERCHANT 9360 4.095.000 47.600.800\"\n      }\n    },\n    {\n      \"row_id\": \"T0027\",\n      \"date\": \"2026-08-03\",\n      \"description\": \"SD26080367831 TRF DARI HOTEL MERAPI INDAH INV LAUNDRY\",\n      \"counterparty\": \"HOTEL MERAPI INDAH\",\n      \"debit\": 0,\n      \"credit\": 4643000,\n      \"balance_after\": 52243800,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 3,\n        \"bbox\": {\n          \"ymin\": 618,\n          \"xmin\": 63,\n          \"ymax\": 630,\n          \"xmax\": 935\n        },\n        \"snippet\": \"03/08/2026 SD26080367831 TRF DARI HOTEL MERAPI INDAH INV LAUNDRY 4.643.000 52.243.800\"\n      }\n    },\n    {\n      \"row_id\": \"T0028\",\n      \"date\": \"2026-08-03\",\n      \"description\": \"SD26080348438 TRF KE SEWA RUKO KETINTANG\",\n      \"counterparty\": null,\n      \"debit\": 6500000,\n      \"credit\": 0,\n      \"balance_after\": 45743800,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 3,\n        \"bbox\": {\n          \"ymin\": 636,\n          \"xmin\": 63,\n          \"ymax\": 648,\n          \"xmax\": 935\n        },\n        \"snippet\": \"03/08/2026 SD26080348438 TRF KE SEWA RUKO KETINTANG 6.500.000 45.743.800\"\n      }\n    },\n    {\n      \"row_id\": \"T0029\",\n      \"date\": \"2026-08-05\",\n      \"description\": \"SD26080510821 QRIS SETTLEMENT MERCHANT 9360\",\n      \"counterparty\": \"MERCHANT 9360\",\n      \"debit\": 0,\n      \"credit\": 4359000,\n      \"balance_after\": 50102800,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 3,\n        \"bbox\": {\n          \"ymin\": 655,\n          \"xmin\": 63,\n          \"ymax\": 667,\n          \"xmax\": 935\n        },\n        \"snippet\": \"05/08/2026 SD26080510821 QRIS SETTLEMENT MERCHANT 9360 4.359.000 50.102.800\"\n      }\n    },\n    {\n      \"row_id\": \"T0030\",\n      \"date\": \"2026-08-05\",\n      \"description\": \"SD26080598570 ANGSURAN KREDIT KUR - BANK SAMUDRA\",\n      \"counterparty\": \"BANK SAMUDRA\",\n      \"debit\": 10200000,\n      \"credit\": 0,\n      \"balance_after\": 39902800,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 3,\n        \"bbox\": {\n          \"ymin\": 673,\n          \"xmin\": 63,\n          \"ymax\": 685,\n          \"xmax\": 935\n        },\n        \"snippet\": \"05/08/2026 SD26080598570 ANGSURAN KREDIT KUR - BANK SAMUDRA 10.200.000 39.902.800\"\n      }\n    },\n    {\n      \"row_id\": \"T0031\",\n      \"date\": \"2026-08-07\",\n      \"description\": \"SD26080771742 BELANJA DETERJEN - TOKO KIMIA JAYA\",\n      \"counterparty\": \"TOKO KIMIA JAYA\",\n      \"debit\": 2639000,\n      \"credit\": 0,\n      \"balance_after\": 37263800,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 3,\n        \"bbox\": {\n          \"ymin\": 692,\n          \"xmin\": 63,\n          \"ymax\": 703,\n          \"xmax\": 935\n        },\n        \"snippet\": \"07/08/2026 SD26080771742 BELANJA DETERJEN - TOKO KIMIA JAYA 2.639.000 37.263.800\"\n      }\n    },\n    {\n      \"row_id\": \"T0032\",\n      \"date\": \"2026-08-09\",\n      \"description\": \"SD26080996853 SETOR TUNAI CDM KETINTANG\",\n      \"counterparty\": null,\n      \"debit\": 0,\n      \"credit\": 5594000,\n      \"balance_after\": 42857800,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 3,\n        \"bbox\": {\n          \"ymin\": 710,\n          \"xmin\": 63,\n          \"ymax\": 722,\n          \"xmax\": 935\n        },\n        \"snippet\": \"09/08/2026 SD26080996853 SETOR TUNAI CDM KETINTANG 5.594.000 42.857.800\"\n      }\n    },\n    {\n      \"row_id\": \"T0033\",\n      \"date\": \"2026-08-10\",\n      \"description\": \"SD26081048498 QRIS SETTLEMENT MERCHANT 9360\",\n      \"counterparty\": \"MERCHANT 9360\",\n      \"debit\": 0,\n      \"credit\": 4503000,\n      \"balance_after\": 47360800,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 3,\n        \"bbox\": {\n          \"ymin\": 728,\n          \"xmin\": 63,\n          \"ymax\": 740,\n          \"xmax\": 935\n        },\n        \"snippet\": \"10/08/2026 SD26081048498 QRIS SETTLEMENT MERCHANT 9360 4.503.000 47.360.800\"\n      }\n    },\n    {\n      \"row_id\": \"T0034\",\n      \"date\": \"2026-08-10\",\n      \"description\": \"SD26081012805 BELANJA LPG - AGEN GAS PERTAMINA\",\n      \"counterparty\": \"AGEN GAS PERTAMINA\",\n      \"debit\": 2443600,\n      \"credit\": 0,\n      \"balance_after\": 44917200,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 3,\n        \"bbox\": {\n          \"ymin\": 747,\n          \"xmin\": 63,\n          \"ymax\": 759,\n          \"xmax\": 935\n        },\n        \"snippet\": \"10/08/2026 SD26081012805 BELANJA LPG - AGEN GAS PERTAMINA 2.443.600 44.917.200\"\n      }\n    },\n    {\n      \"row_id\": \"T0035\",\n      \"date\": \"2026-08-13\",\n      \"description\": \"SD26081369475 QRIS SETTLEMENT MERCHANT 9360\",\n      \"counterparty\": \"MERCHANT 9360\",\n      \"debit\": 0,\n      \"credit\": 3028000,\n      \"balance_after\": 47945200,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 3,\n        \"bbox\": {\n          \"ymin\": 766,\n          \"xmin\": 63,\n          \"ymax\": 777,\n          \"xmax\": 935\n        },\n        \"snippet\": \"13/08/2026 SD26081369475 QRIS SETTLEMENT MERCHANT 9360 3.028.000 47.945.200\"\n      }\n    },\n    {\n      \"row_id\": \"T0036\",\n      \"date\": \"2026-08-14\",\n      \"description\": \"SD26081463332 QRIS SETTLEMENT MERCHANT 9360\",\n      \"counterparty\": \"MERCHANT 9360\",\n      \"debit\": 0,\n      \"credit\": 3530000,\n      \"balance_after\": 51475200,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 3,\n        \"bbox\": {\n          \"ymin\": 784,\n          \"xmin\": 63,\n          \"ymax\": 796,\n          \"xmax\": 935\n        },\n        \"snippet\": \"14/08/2026 SD26081463332 QRIS SETTLEMENT MERCHANT 9360 3.530.000 51.475.200\"\n      }\n    },\n    {\n      \"row_id\": \"T0037\",\n      \"date\": \"2026-08-14\",\n      \"description\": \"SD26081487802 TELKOM INDIHOME\",\n      \"counterparty\": \"TELKOM INDIHOME\",\n      \"debit\": 380000,\n      \"credit\": 0,\n      \"balance_after\": 51095200,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 3,\n        \"bbox\": {\n          \"ymin\": 802,\n          \"xmin\": 63,\n          \"ymax\": 814,\n          \"xmax\": 935\n        },\n        \"snippet\": \"14/08/2026 SD26081487802 TELKOM INDIHOME 380.000 51.095.200\"\n      }\n    },\n    {\n      \"row_id\": \"T0038\",\n      \"date\": \"2026-08-14\",\n      \"description\": \"SD26081454802 BELANJA PLASTIK - GROSIR PLASTIK SURYA\",\n      \"counterparty\": \"GROSIR PLASTIK SURYA\",\n      \"debit\": 4166000,\n      \"credit\": 0,\n      \"balance_after\": 46929200,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 3,\n        \"bbox\": {\n          \"ymin\": 821,\n          \"xmin\": 63,\n          \"ymax\": 833,\n          \"xmax\": 935\n        },\n        \"snippet\": \"14/08/2026 SD26081454802 BELANJA PLASTIK - GROSIR PLASTIK SURYA 4.166.000 46.929.200\"\n      }\n    },\n    {\n      \"row_id\": \"T0039\",\n      \"date\": \"2026-08-17\",\n      \"description\": \"SD26081776098 PAJAK PPH FINAL 0,5% DJP\",\n      \"counterparty\": \"DJP\",\n      \"debit\": 321700,\n      \"credit\": 0,\n      \"balance_after\": 46607500,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 3,\n        \"bbox\": {\n          \"ymin\": 839,\n          \"xmin\": 63,\n          \"ymax\": 851,\n          \"xmax\": 935\n        },\n        \"snippet\": \"17/08/2026 SD26081776098 PAJAK PPH FINAL 0,5% DJP 321.700 46.607.500\"\n      }\n    },\n    {\n      \"row_id\": \"T0040\",\n      \"date\": \"2026-08-18\",\n      \"description\": \"SD26081805802 QRIS SETTLEMENT MERCHANT 9360\",\n      \"counterparty\": \"MERCHANT 9360\",\n      \"debit\": 0,\n      \"credit\": 3170000,\n      \"balance_after\": 49777500,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 3,\n        \"bbox\": {\n          \"ymin\": 858,\n          \"xmin\": 63,\n          \"ymax\": 870,\n          \"xmax\": 935\n        },\n        \"snippet\": \"18/08/2026 SD26081805802 QRIS SETTLEMENT MERCHANT 9360 3.170.000 49.777.500\"\n      }\n    },\n    {\n      \"row_id\": \"T0041\",\n      \"date\": \"2026-08-18\",\n      \"description\": \"SD26081850460 SETOR TUNAI CDM KETINTANG\",\n      \"counterparty\": null,\n      \"debit\": 0,\n      \"credit\": 4124000,\n      \"balance_after\": 53901500,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 3,\n        \"bbox\": {\n          \"ymin\": 876,\n          \"xmin\": 63,\n          \"ymax\": 888,\n          \"xmax\": 935\n        },\n        \"snippet\": \"18/08/2026 SD26081850460 SETOR TUNAI CDM KETINTANG 4.124.000 53.901.500\"\n      }\n    },\n    {\n      \"row_id\": \"T0042\",\n      \"date\": \"2026-08-19\",\n      \"description\": \"SD26081949532 BELANJA DETERJEN - TOKO KIMIA JAYA\",\n      \"counterparty\": \"TOKO KIMIA JAYA\",\n      \"debit\": 3227000,\n      \"credit\": 0,\n      \"balance_after\": 50674500,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 3,\n        \"bbox\": {\n          \"ymin\": 894,\n          \"xmin\": 63,\n          \"ymax\": 907,\n          \"xmax\": 935\n        },\n        \"snippet\": \"19/08/2026 SD26081949532 BELANJA DETERJEN - TOKO KIMIA JAYA 3.227.000 50.674.500\"\n      }\n    }\n  ]\n}",
+ "parsed": {
+  "bank_name": "Bank Samudra Digital (synthetic)",
+  "account_holder": "RUDI HARTONO",
+  "account_number_masked": "0274 **** **** 5190",
+  "address": null,
+  "currency": "IDR",
+  "period_start": null,
+  "period_end": null,
+  "opening_balance": null,
+  "closing_balance": null,
+  "transactions": [
+   {
+    "row_id": "T0001",
+    "date": "2026-07-09",
+    "description": "SD26070964724 BELANJA LPG - AGEN GAS PERTAMINA",
+    "counterparty": "AGEN GAS PERTAMINA",
+    "debit": 2081300.0,
+    "credit": 0.0,
+    "balance_after": 29776500.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 3,
+     "bbox": {
+      "ymin": 138,
+      "xmin": 63,
+      "ymax": 150,
+      "xmax": 935
+     },
+     "snippet": "09/07/2026 SD26070964724 BELANJA LPG - AGEN GAS PERTAMINA 2.081.300 29.776.500"
+    }
+   },
+   {
+    "row_id": "T0002",
+    "date": "2026-07-10",
+    "description": "SD26071040064 BELANJA PLASTIK - GROSIR PLASTIK SURYA",
+    "counterparty": "GROSIR PLASTIK SURYA",
+    "debit": 4720000.0,
+    "credit": 0.0,
+    "balance_after": 25056500.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 3,
+     "bbox": {
+      "ymin": 157,
+      "xmin": 63,
+      "ymax": 169,
+      "xmax": 935
+     },
+     "snippet": "10/07/2026 SD26071040064 BELANJA PLASTIK - GROSIR PLASTIK SURYA 4.720.000 25.056.500"
+    }
+   },
+   {
+    "row_id": "T0003",
+    "date": "2026-07-12",
+    "description": "SD26071294581 SETOR TUNAI CDM KETINTANG",
+    "counterparty": null,
+    "debit": 0.0,
+    "credit": 6015000.0,
+    "balance_after": 31071500.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 3,
+     "bbox": {
+      "ymin": 176,
+      "xmin": 63,
+      "ymax": 187,
+      "xmax": 935
+     },
+     "snippet": "12/07/2026 SD26071294581 SETOR TUNAI CDM KETINTANG 6.015.000 31.071.500"
+    }
+   },
+   {
+    "row_id": "T0004",
+    "date": "2026-07-14",
+    "description": "SD26071436546 QRIS SETTLEMENT MERCHANT 9360",
+    "counterparty": "MERCHANT 9360",
+    "debit": 0.0,
+    "credit": 3244000.0,
+    "balance_after": 34315500.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 3,
+     "bbox": {
+      "ymin": 194,
+      "xmin": 63,
+      "ymax": 206,
+      "xmax": 935
+     },
+     "snippet": "14/07/2026 SD26071436546 QRIS SETTLEMENT MERCHANT 9360 3.244.000 34.315.500"
+    }
+   },
+   {
+    "row_id": "T0005",
+    "date": "2026-07-14",
+    "description": "SD26071473149 TELKOM INDIHOME",
+    "counterparty": "TELKOM INDIHOME",
+    "debit": 380000.0,
+    "credit": 0.0,
+    "balance_after": 33935500.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 3,
+     "bbox": {
+      "ymin": 213,
+      "xmin": 63,
+      "ymax": 224,
+      "xmax": 935
+     },
+     "snippet": "14/07/2026 SD26071473149 TELKOM INDIHOME 380.000 33.935.500"
+    }
+   },
+   {
+    "row_id": "T0006",
+    "date": "2026-07-15",
+    "description": "SD26071592008 PAJAK PPH FINAL 0,5% DJP",
+    "counterparty": "DJP",
+    "debit": 320800.0,
+    "credit": 0.0,
+    "balance_after": 33614700.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 3,
+     "bbox": {
+      "ymin": 231,
+      "xmin": 63,
+      "ymax": 243,
+      "xmax": 935
+     },
+     "snippet": "15/07/2026 SD26071592008 PAJAK PPH FINAL 0,5% DJP 320.800 33.614.700"
+    }
+   },
+   {
+    "row_id": "T0007",
+    "date": "2026-07-16",
+    "description": "SD26071624975 QRIS SETTLEMENT MERCHANT 9360",
+    "counterparty": "MERCHANT 9360",
+    "debit": 0.0,
+    "credit": 4115000.0,
+    "balance_after": 37729700.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 3,
+     "bbox": {
+      "ymin": 250,
+      "xmin": 63,
+      "ymax": 261,
+      "xmax": 935
+     },
+     "snippet": "16/07/2026 SD26071624975 QRIS SETTLEMENT MERCHANT 9360 4.115.000 37.729.700"
+    }
+   },
+   {
+    "row_id": "T0008",
+    "date": "2026-07-17",
+    "description": "SD26071745313 QRIS SETTLEMENT MERCHANT 9360",
+    "counterparty": "MERCHANT 9360",
+    "debit": 0.0,
+    "credit": 4162000.0,
+    "balance_after": 41891700.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 3,
+     "bbox": {
+      "ymin": 268,
+      "xmin": 63,
+      "ymax": 280,
+      "xmax": 935
+     },
+     "snippet": "17/07/2026 SD26071745313 QRIS SETTLEMENT MERCHANT 9360 4.162.000 41.891.700"
+    }
+   },
+   {
+    "row_id": "T0009",
+    "date": "2026-07-19",
+    "description": "SD26071940622 SETOR TUNAI CDM KETINTANG",
+    "counterparty": null,
+    "debit": 0.0,
+    "credit": 4521000.0,
+    "balance_after": 46412700.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 3,
+     "bbox": {
+      "ymin": 287,
+      "xmin": 63,
+      "ymax": 298,
+      "xmax": 935
+     },
+     "snippet": "19/07/2026 SD26071940622 SETOR TUNAI CDM KETINTANG 4.521.000 46.412.700"
+    }
+   },
+   {
+    "row_id": "T0010",
+    "date": "2026-07-20",
+    "description": "SD26072087157 TRF DARI PT KLINIK SEHAT ABADI INV LAUNDRY",
+    "counterparty": "PT KLINIK SEHAT ABADI",
+    "debit": 0.0,
+    "credit": 3934000.0,
+    "balance_after": 50346700.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 3,
+     "bbox": {
+      "ymin": 305,
+      "xmin": 63,
+      "ymax": 317,
+      "xmax": 935
+     },
+     "snippet": "20/07/2026 SD26072087157 TRF DARI PT KLINIK SEHAT ABADI INV LAUNDRY 3.934.000 50.346.700"
+    }
+   },
+   {
+    "row_id": "T0011",
+    "date": "2026-07-20",
+    "description": "SD26072019768 PDAM SURYA SEMBADA",
+    "counterparty": "PDAM SURYA SEMBADA",
+    "debit": 1091700.0,
+    "credit": 0.0,
+    "balance_after": 49255000.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 3,
+     "bbox": {
+      "ymin": 323,
+      "xmin": 63,
+      "ymax": 336,
+      "xmax": 935
+     },
+     "snippet": "20/07/2026 SD26072019768 PDAM SURYA SEMBADA 1.091.700 49.255.000"
+    }
+   },
+   {
+    "row_id": "T0012",
+    "date": "2026-07-20",
+    "description": "SD26072043384 PLN TAGIHAN LISTRIK",
+    "counterparty": "PLN",
+    "debit": 4072800.0,
+    "credit": 0.0,
+    "balance_after": 45182200.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 3,
+     "bbox": {
+      "ymin": 342,
+      "xmin": 63,
+      "ymax": 354,
+      "xmax": 935
+     },
+     "snippet": "20/07/2026 SD26072043384 PLN TAGIHAN LISTRIK 4.072.800 45.182.200"
+    }
+   },
+   {
+    "row_id": "T0013",
+    "date": "2026-07-21",
+    "description": "SD26072170237 BELANJA DETERJEN - TOKO KIMIA JAYA",
+    "counterparty": "TOKO KIMIA JAYA",
+    "debit": 3531000.0,
+    "credit": 0.0,
+    "balance_after": 41651200.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 3,
+     "bbox": {
+      "ymin": 361,
+      "xmin": 63,
+      "ymax": 372,
+      "xmax": 935
+     },
+     "snippet": "21/07/2026 SD26072170237 BELANJA DETERJEN - TOKO KIMIA JAYA 3.531.000 41.651.200"
+    }
+   },
+   {
+    "row_id": "T0014",
+    "date": "2026-07-22",
+    "description": "SD26072231740 QRIS SETTLEMENT MERCHANT 9360",
+    "counterparty": "MERCHANT 9360",
+    "debit": 0.0,
+    "credit": 4463000.0,
+    "balance_after": 46114200.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 3,
+     "bbox": {
+      "ymin": 379,
+      "xmin": 63,
+      "ymax": 391,
+      "xmax": 935
+     },
+     "snippet": "22/07/2026 SD26072231740 QRIS SETTLEMENT MERCHANT 9360 4.463.000 46.114.200"
+    }
+   },
+   {
+    "row_id": "T0015",
+    "date": "2026-07-23",
+    "description": "SD26072361688 SERVIS MESIN CUCI - CV TEKNIK LAUNDRY",
+    "counterparty": "CV TEKNIK LAUNDRY",
+    "debit": 1410400.0,
+    "credit": 0.0,
+    "balance_after": 44703800.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 3,
+     "bbox": {
+      "ymin": 397,
+      "xmin": 63,
+      "ymax": 409,
+      "xmax": 935
+     },
+     "snippet": "23/07/2026 SD26072361688 SERVIS MESIN CUCI - CV TEKNIK LAUNDRY 1.410.400 44.703.800"
+    }
+   },
+   {
+    "row_id": "T0016",
+    "date": "2026-07-24",
+    "description": "SD26072460322 QRIS SETTLEMENT MERCHANT 9360",
+    "counterparty": "MERCHANT 9360",
+    "debit": 0.0,
+    "credit": 2500000.0,
+    "balance_after": 47203800.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 3,
+     "bbox": {
+      "ymin": 416,
+      "xmin": 63,
+      "ymax": 427,
+      "xmax": 935
+     },
+     "snippet": "24/07/2026 SD26072460322 QRIS SETTLEMENT MERCHANT 9360 2.500.000 47.203.800"
+    }
+   },
+   {
+    "row_id": "T0017",
+    "date": "2026-07-26",
+    "description": "SD26072605835 SETOR TUNAI CDM KETINTANG",
+    "counterparty": null,
+    "debit": 0.0,
+    "credit": 4316000.0,
+    "balance_after": 51519800.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 3,
+     "bbox": {
+      "ymin": 434,
+      "xmin": 63,
+      "ymax": 446,
+      "xmax": 935
+     },
+     "snippet": "26/07/2026 SD26072605835 SETOR TUNAI CDM KETINTANG 4.316.000 51.519.800"
+    }
+   },
+   {
+    "row_id": "T0018",
+    "date": "2026-07-27",
+    "description": "SD26072790545 TRF DARI HOTEL MERAPI INDAH INV LAUNDRY",
+    "counterparty": "HOTEL MERAPI INDAH",
+    "debit": 0.0,
+    "credit": 3530000.0,
+    "balance_after": 55049800.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 3,
+     "bbox": {
+      "ymin": 453,
+      "xmin": 63,
+      "ymax": 464,
+      "xmax": 935
+     },
+     "snippet": "27/07/2026 SD26072790545 TRF DARI HOTEL MERAPI INDAH INV LAUNDRY 3.530.000 55.049.800"
+    }
+   },
+   {
+    "row_id": "T0019",
+    "date": "2026-07-28",
+    "description": "SD26072845202 GAJI KARYAWAN - AHMAD FAUZI",
+    "counterparty": "AHMAD FAUZI",
+    "debit": 3800000.0,
+    "credit": 0.0,
+    "balance_after": 51249800.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 3,
+     "bbox": {
+      "ymin": 471,
+      "xmin": 63,
+      "ymax": 483,
+      "xmax": 935
+     },
+     "snippet": "28/07/2026 SD26072845202 GAJI KARYAWAN - AHMAD FAUZI 3.800.000 51.249.800"
+    }
+   },
+   {
+    "row_id": "T0020",
+    "date": "2026-07-28",
+    "description": "SD26072818274 GAJI KARYAWAN - BAYU PRATAMA",
+    "counterparty": "BAYU PRATAMA",
+    "debit": 3600000.0,
+    "credit": 0.0,
+    "balance_after": 47649800.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 3,
+     "bbox": {
+      "ymin": 489,
+      "xmin": 63,
+      "ymax": 501,
+      "xmax": 935
+     },
+     "snippet": "28/07/2026 SD26072818274 GAJI KARYAWAN - BAYU PRATAMA 3.600.000 47.649.800"
+    }
+   },
+   {
+    "row_id": "T0021",
+    "date": "2026-07-28",
+    "description": "SD26072844471 GAJI KARYAWAN - DWI ASTUTI",
+    "counterparty": "DWI ASTUTI",
+    "debit": 3700000.0,
+    "credit": 0.0,
+    "balance_after": 43949800.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 3,
+     "bbox": {
+      "ymin": 508,
+      "xmin": 63,
+      "ymax": 519,
+      "xmax": 935
+     },
+     "snippet": "28/07/2026 SD26072844471 GAJI KARYAWAN - DWI ASTUTI 3.700.000 43.949.800"
+    }
+   },
+   {
+    "row_id": "T0022",
+    "date": "2026-07-28",
+    "description": "SD26072895963 GAJI KARYAWAN - SITI NURHALIZA",
+    "counterparty": "SITI NURHALIZA",
+    "debit": 3900000.0,
+    "credit": 0.0,
+    "balance_after": 40049800.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 3,
+     "bbox": {
+      "ymin": 526,
+      "xmin": 63,
+      "ymax": 538,
+      "xmax": 935
+     },
+     "snippet": "28/07/2026 SD26072895963 GAJI KARYAWAN - SITI NURHALIZA 3.900.000 40.049.800"
+    }
+   },
+   {
+    "row_id": "T0023",
+    "date": "2026-07-29",
+    "description": "SD26072950018 BELANJA PLASTIK - GROSIR PLASTIK SURYA",
+    "counterparty": "GROSIR PLASTIK SURYA",
+    "debit": 2958000.0,
+    "credit": 0.0,
+    "balance_after": 37091800.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 3,
+     "bbox": {
+      "ymin": 544,
+      "xmin": 63,
+      "ymax": 556,
+      "xmax": 935
+     },
+     "snippet": "29/07/2026 SD26072950018 BELANJA PLASTIK - GROSIR PLASTIK SURYA 2.958.000 37.091.800"
+    }
+   },
+   {
+    "row_id": "T0024",
+    "date": "2026-07-31",
+    "description": "SD26073196332 QRIS SETTLEMENT MERCHANT 9360",
+    "counterparty": "MERCHANT 9360",
+    "debit": 0.0,
+    "credit": 2728000.0,
+    "balance_after": 39819800.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 3,
+     "bbox": {
+      "ymin": 563,
+      "xmin": 63,
+      "ymax": 574,
+      "xmax": 935
+     },
+     "snippet": "31/07/2026 SD26073196332 QRIS SETTLEMENT MERCHANT 9360 2.728.000 39.819.800"
+    }
+   },
+   {
+    "row_id": "T0025",
+    "date": "2026-08-02",
+    "description": "SD26080298124 SETOR TUNAI CDM KETINTANG",
+    "counterparty": null,
+    "debit": 0.0,
+    "credit": 3686000.0,
+    "balance_after": 43505800.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 3,
+     "bbox": {
+      "ymin": 581,
+      "xmin": 63,
+      "ymax": 593,
+      "xmax": 935
+     },
+     "snippet": "02/08/2026 SD26080298124 SETOR TUNAI CDM KETINTANG 3.686.000 43.505.800"
+    }
+   },
+   {
+    "row_id": "T0026",
+    "date": "2026-08-03",
+    "description": "SD26080325907 QRIS SETTLEMENT MERCHANT 9360",
+    "counterparty": "MERCHANT 9360",
+    "debit": 0.0,
+    "credit": 4095000.0,
+    "balance_after": 47600800.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 3,
+     "bbox": {
+      "ymin": 600,
+      "xmin": 63,
+      "ymax": 612,
+      "xmax": 935
+     },
+     "snippet": "03/08/2026 SD26080325907 QRIS SETTLEMENT MERCHANT 9360 4.095.000 47.600.800"
+    }
+   },
+   {
+    "row_id": "T0027",
+    "date": "2026-08-03",
+    "description": "SD26080367831 TRF DARI HOTEL MERAPI INDAH INV LAUNDRY",
+    "counterparty": "HOTEL MERAPI INDAH",
+    "debit": 0.0,
+    "credit": 4643000.0,
+    "balance_after": 52243800.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 3,
+     "bbox": {
+      "ymin": 618,
+      "xmin": 63,
+      "ymax": 630,
+      "xmax": 935
+     },
+     "snippet": "03/08/2026 SD26080367831 TRF DARI HOTEL MERAPI INDAH INV LAUNDRY 4.643.000 52.243.800"
+    }
+   },
+   {
+    "row_id": "T0028",
+    "date": "2026-08-03",
+    "description": "SD26080348438 TRF KE SEWA RUKO KETINTANG",
+    "counterparty": null,
+    "debit": 6500000.0,
+    "credit": 0.0,
+    "balance_after": 45743800.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 3,
+     "bbox": {
+      "ymin": 636,
+      "xmin": 63,
+      "ymax": 648,
+      "xmax": 935
+     },
+     "snippet": "03/08/2026 SD26080348438 TRF KE SEWA RUKO KETINTANG 6.500.000 45.743.800"
+    }
+   },
+   {
+    "row_id": "T0029",
+    "date": "2026-08-05",
+    "description": "SD26080510821 QRIS SETTLEMENT MERCHANT 9360",
+    "counterparty": "MERCHANT 9360",
+    "debit": 0.0,
+    "credit": 4359000.0,
+    "balance_after": 50102800.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 3,
+     "bbox": {
+      "ymin": 655,
+      "xmin": 63,
+      "ymax": 667,
+      "xmax": 935
+     },
+     "snippet": "05/08/2026 SD26080510821 QRIS SETTLEMENT MERCHANT 9360 4.359.000 50.102.800"
+    }
+   },
+   {
+    "row_id": "T0030",
+    "date": "2026-08-05",
+    "description": "SD26080598570 ANGSURAN KREDIT KUR - BANK SAMUDRA",
+    "counterparty": "BANK SAMUDRA",
+    "debit": 10200000.0,
+    "credit": 0.0,
+    "balance_after": 39902800.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 3,
+     "bbox": {
+      "ymin": 673,
+      "xmin": 63,
+      "ymax": 685,
+      "xmax": 935
+     },
+     "snippet": "05/08/2026 SD26080598570 ANGSURAN KREDIT KUR - BANK SAMUDRA 10.200.000 39.902.800"
+    }
+   },
+   {
+    "row_id": "T0031",
+    "date": "2026-08-07",
+    "description": "SD26080771742 BELANJA DETERJEN - TOKO KIMIA JAYA",
+    "counterparty": "TOKO KIMIA JAYA",
+    "debit": 2639000.0,
+    "credit": 0.0,
+    "balance_after": 37263800.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 3,
+     "bbox": {
+      "ymin": 692,
+      "xmin": 63,
+      "ymax": 703,
+      "xmax": 935
+     },
+     "snippet": "07/08/2026 SD26080771742 BELANJA DETERJEN - TOKO KIMIA JAYA 2.639.000 37.263.800"
+    }
+   },
+   {
+    "row_id": "T0032",
+    "date": "2026-08-09",
+    "description": "SD26080996853 SETOR TUNAI CDM KETINTANG",
+    "counterparty": null,
+    "debit": 0.0,
+    "credit": 5594000.0,
+    "balance_after": 42857800.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 3,
+     "bbox": {
+      "ymin": 710,
+      "xmin": 63,
+      "ymax": 722,
+      "xmax": 935
+     },
+     "snippet": "09/08/2026 SD26080996853 SETOR TUNAI CDM KETINTANG 5.594.000 42.857.800"
+    }
+   },
+   {
+    "row_id": "T0033",
+    "date": "2026-08-10",
+    "description": "SD26081048498 QRIS SETTLEMENT MERCHANT 9360",
+    "counterparty": "MERCHANT 9360",
+    "debit": 0.0,
+    "credit": 4503000.0,
+    "balance_after": 47360800.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 3,
+     "bbox": {
+      "ymin": 728,
+      "xmin": 63,
+      "ymax": 740,
+      "xmax": 935
+     },
+     "snippet": "10/08/2026 SD26081048498 QRIS SETTLEMENT MERCHANT 9360 4.503.000 47.360.800"
+    }
+   },
+   {
+    "row_id": "T0034",
+    "date": "2026-08-10",
+    "description": "SD26081012805 BELANJA LPG - AGEN GAS PERTAMINA",
+    "counterparty": "AGEN GAS PERTAMINA",
+    "debit": 2443600.0,
+    "credit": 0.0,
+    "balance_after": 44917200.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 3,
+     "bbox": {
+      "ymin": 747,
+      "xmin": 63,
+      "ymax": 759,
+      "xmax": 935
+     },
+     "snippet": "10/08/2026 SD26081012805 BELANJA LPG - AGEN GAS PERTAMINA 2.443.600 44.917.200"
+    }
+   },
+   {
+    "row_id": "T0035",
+    "date": "2026-08-13",
+    "description": "SD26081369475 QRIS SETTLEMENT MERCHANT 9360",
+    "counterparty": "MERCHANT 9360",
+    "debit": 0.0,
+    "credit": 3028000.0,
+    "balance_after": 47945200.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 3,
+     "bbox": {
+      "ymin": 766,
+      "xmin": 63,
+      "ymax": 777,
+      "xmax": 935
+     },
+     "snippet": "13/08/2026 SD26081369475 QRIS SETTLEMENT MERCHANT 9360 3.028.000 47.945.200"
+    }
+   },
+   {
+    "row_id": "T0036",
+    "date": "2026-08-14",
+    "description": "SD26081463332 QRIS SETTLEMENT MERCHANT 9360",
+    "counterparty": "MERCHANT 9360",
+    "debit": 0.0,
+    "credit": 3530000.0,
+    "balance_after": 51475200.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 3,
+     "bbox": {
+      "ymin": 784,
+      "xmin": 63,
+      "ymax": 796,
+      "xmax": 935
+     },
+     "snippet": "14/08/2026 SD26081463332 QRIS SETTLEMENT MERCHANT 9360 3.530.000 51.475.200"
+    }
+   },
+   {
+    "row_id": "T0037",
+    "date": "2026-08-14",
+    "description": "SD26081487802 TELKOM INDIHOME",
+    "counterparty": "TELKOM INDIHOME",
+    "debit": 380000.0,
+    "credit": 0.0,
+    "balance_after": 51095200.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 3,
+     "bbox": {
+      "ymin": 802,
+      "xmin": 63,
+      "ymax": 814,
+      "xmax": 935
+     },
+     "snippet": "14/08/2026 SD26081487802 TELKOM INDIHOME 380.000 51.095.200"
+    }
+   },
+   {
+    "row_id": "T0038",
+    "date": "2026-08-14",
+    "description": "SD26081454802 BELANJA PLASTIK - GROSIR PLASTIK SURYA",
+    "counterparty": "GROSIR PLASTIK SURYA",
+    "debit": 4166000.0,
+    "credit": 0.0,
+    "balance_after": 46929200.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 3,
+     "bbox": {
+      "ymin": 821,
+      "xmin": 63,
+      "ymax": 833,
+      "xmax": 935
+     },
+     "snippet": "14/08/2026 SD26081454802 BELANJA PLASTIK - GROSIR PLASTIK SURYA 4.166.000 46.929.200"
+    }
+   },
+   {
+    "row_id": "T0039",
+    "date": "2026-08-17",
+    "description": "SD26081776098 PAJAK PPH FINAL 0,5% DJP",
+    "counterparty": "DJP",
+    "debit": 321700.0,
+    "credit": 0.0,
+    "balance_after": 46607500.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 3,
+     "bbox": {
+      "ymin": 839,
+      "xmin": 63,
+      "ymax": 851,
+      "xmax": 935
+     },
+     "snippet": "17/08/2026 SD26081776098 PAJAK PPH FINAL 0,5% DJP 321.700 46.607.500"
+    }
+   },
+   {
+    "row_id": "T0040",
+    "date": "2026-08-18",
+    "description": "SD26081805802 QRIS SETTLEMENT MERCHANT 9360",
+    "counterparty": "MERCHANT 9360",
+    "debit": 0.0,
+    "credit": 3170000.0,
+    "balance_after": 49777500.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 3,
+     "bbox": {
+      "ymin": 858,
+      "xmin": 63,
+      "ymax": 870,
+      "xmax": 935
+     },
+     "snippet": "18/08/2026 SD26081805802 QRIS SETTLEMENT MERCHANT 9360 3.170.000 49.777.500"
+    }
+   },
+   {
+    "row_id": "T0041",
+    "date": "2026-08-18",
+    "description": "SD26081850460 SETOR TUNAI CDM KETINTANG",
+    "counterparty": null,
+    "debit": 0.0,
+    "credit": 4124000.0,
+    "balance_after": 53901500.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 3,
+     "bbox": {
+      "ymin": 876,
+      "xmin": 63,
+      "ymax": 888,
+      "xmax": 935
+     },
+     "snippet": "18/08/2026 SD26081850460 SETOR TUNAI CDM KETINTANG 4.124.000 53.901.500"
+    }
+   },
+   {
+    "row_id": "T0042",
+    "date": "2026-08-19",
+    "description": "SD26081949532 BELANJA DETERJEN - TOKO KIMIA JAYA",
+    "counterparty": "TOKO KIMIA JAYA",
+    "debit": 3227000.0,
+    "credit": 0.0,
+    "balance_after": 50674500.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 3,
+     "bbox": {
+      "ymin": 894,
+      "xmin": 63,
+      "ymax": 907,
+      "xmax": 935
+     },
+     "snippet": "19/08/2026 SD26081949532 BELANJA DETERJEN - TOKO KIMIA JAYA 3.227.000 50.674.500"
+    }
+   }
+  ]
+ },
+ "state": {
+  "output": {
+   "bank_name": "Bank Samudra Digital (synthetic)",
+   "account_holder": "RUDI HARTONO",
+   "account_number_masked": "0274 **** **** 5190",
+   "currency": "IDR",
+   "transactions": [
+    {
+     "row_id": "T0001",
+     "date": "2026-07-09",
+     "description": "SD26070964724 BELANJA LPG - AGEN GAS PERTAMINA",
+     "counterparty": "AGEN GAS PERTAMINA",
+     "debit": 2081300.0,
+     "credit": 0.0,
+     "balance_after": 29776500.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 3,
+      "bbox": {
+       "ymin": 138,
+       "xmin": 63,
+       "ymax": 150,
+       "xmax": 935
+      },
+      "snippet": "09/07/2026 SD26070964724 BELANJA LPG - AGEN GAS PERTAMINA 2.081.300 29.776.500"
+     }
+    },
+    {
+     "row_id": "T0002",
+     "date": "2026-07-10",
+     "description": "SD26071040064 BELANJA PLASTIK - GROSIR PLASTIK SURYA",
+     "counterparty": "GROSIR PLASTIK SURYA",
+     "debit": 4720000.0,
+     "credit": 0.0,
+     "balance_after": 25056500.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 3,
+      "bbox": {
+       "ymin": 157,
+       "xmin": 63,
+       "ymax": 169,
+       "xmax": 935
+      },
+      "snippet": "10/07/2026 SD26071040064 BELANJA PLASTIK - GROSIR PLASTIK SURYA 4.720.000 25.056.500"
+     }
+    },
+    {
+     "row_id": "T0003",
+     "date": "2026-07-12",
+     "description": "SD26071294581 SETOR TUNAI CDM KETINTANG",
+     "debit": 0.0,
+     "credit": 6015000.0,
+     "balance_after": 31071500.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 3,
+      "bbox": {
+       "ymin": 176,
+       "xmin": 63,
+       "ymax": 187,
+       "xmax": 935
+      },
+      "snippet": "12/07/2026 SD26071294581 SETOR TUNAI CDM KETINTANG 6.015.000 31.071.500"
+     }
+    },
+    {
+     "row_id": "T0004",
+     "date": "2026-07-14",
+     "description": "SD26071436546 QRIS SETTLEMENT MERCHANT 9360",
+     "counterparty": "MERCHANT 9360",
+     "debit": 0.0,
+     "credit": 3244000.0,
+     "balance_after": 34315500.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 3,
+      "bbox": {
+       "ymin": 194,
+       "xmin": 63,
+       "ymax": 206,
+       "xmax": 935
+      },
+      "snippet": "14/07/2026 SD26071436546 QRIS SETTLEMENT MERCHANT 9360 3.244.000 34.315.500"
+     }
+    },
+    {
+     "row_id": "T0005",
+     "date": "2026-07-14",
+     "description": "SD26071473149 TELKOM INDIHOME",
+     "counterparty": "TELKOM INDIHOME",
+     "debit": 380000.0,
+     "credit": 0.0,
+     "balance_after": 33935500.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 3,
+      "bbox": {
+       "ymin": 213,
+       "xmin": 63,
+       "ymax": 224,
+       "xmax": 935
+      },
+      "snippet": "14/07/2026 SD26071473149 TELKOM INDIHOME 380.000 33.935.500"
+     }
+    },
+    {
+     "row_id": "T0006",
+     "date": "2026-07-15",
+     "description": "SD26071592008 PAJAK PPH FINAL 0,5% DJP",
+     "counterparty": "DJP",
+     "debit": 320800.0,
+     "credit": 0.0,
+     "balance_after": 33614700.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 3,
+      "bbox": {
+       "ymin": 231,
+       "xmin": 63,
+       "ymax": 243,
+       "xmax": 935
+      },
+      "snippet": "15/07/2026 SD26071592008 PAJAK PPH FINAL 0,5% DJP 320.800 33.614.700"
+     }
+    },
+    {
+     "row_id": "T0007",
+     "date": "2026-07-16",
+     "description": "SD26071624975 QRIS SETTLEMENT MERCHANT 9360",
+     "counterparty": "MERCHANT 9360",
+     "debit": 0.0,
+     "credit": 4115000.0,
+     "balance_after": 37729700.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 3,
+      "bbox": {
+       "ymin": 250,
+       "xmin": 63,
+       "ymax": 261,
+       "xmax": 935
+      },
+      "snippet": "16/07/2026 SD26071624975 QRIS SETTLEMENT MERCHANT 9360 4.115.000 37.729.700"
+     }
+    },
+    {
+     "row_id": "T0008",
+     "date": "2026-07-17",
+     "description": "SD26071745313 QRIS SETTLEMENT MERCHANT 9360",
+     "counterparty": "MERCHANT 9360",
+     "debit": 0.0,
+     "credit": 4162000.0,
+     "balance_after": 41891700.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 3,
+      "bbox": {
+       "ymin": 268,
+       "xmin": 63,
+       "ymax": 280,
+       "xmax": 935
+      },
+      "snippet": "17/07/2026 SD26071745313 QRIS SETTLEMENT MERCHANT 9360 4.162.000 41.891.700"
+     }
+    },
+    {
+     "row_id": "T0009",
+     "date": "2026-07-19",
+     "description": "SD26071940622 SETOR TUNAI CDM KETINTANG",
+     "debit": 0.0,
+     "credit": 4521000.0,
+     "balance_after": 46412700.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 3,
+      "bbox": {
+       "ymin": 287,
+       "xmin": 63,
+       "ymax": 298,
+       "xmax": 935
+      },
+      "snippet": "19/07/2026 SD26071940622 SETOR TUNAI CDM KETINTANG 4.521.000 46.412.700"
+     }
+    },
+    {
+     "row_id": "T0010",
+     "date": "2026-07-20",
+     "description": "SD26072087157 TRF DARI PT KLINIK SEHAT ABADI INV LAUNDRY",
+     "counterparty": "PT KLINIK SEHAT ABADI",
+     "debit": 0.0,
+     "credit": 3934000.0,
+     "balance_after": 50346700.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 3,
+      "bbox": {
+       "ymin": 305,
+       "xmin": 63,
+       "ymax": 317,
+       "xmax": 935
+      },
+      "snippet": "20/07/2026 SD26072087157 TRF DARI PT KLINIK SEHAT ABADI INV LAUNDRY 3.934.000 50.346.700"
+     }
+    },
+    {
+     "row_id": "T0011",
+     "date": "2026-07-20",
+     "description": "SD26072019768 PDAM SURYA SEMBADA",
+     "counterparty": "PDAM SURYA SEMBADA",
+     "debit": 1091700.0,
+     "credit": 0.0,
+     "balance_after": 49255000.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 3,
+      "bbox": {
+       "ymin": 323,
+       "xmin": 63,
+       "ymax": 336,
+       "xmax": 935
+      },
+      "snippet": "20/07/2026 SD26072019768 PDAM SURYA SEMBADA 1.091.700 49.255.000"
+     }
+    },
+    {
+     "row_id": "T0012",
+     "date": "2026-07-20",
+     "description": "SD26072043384 PLN TAGIHAN LISTRIK",
+     "counterparty": "PLN",
+     "debit": 4072800.0,
+     "credit": 0.0,
+     "balance_after": 45182200.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 3,
+      "bbox": {
+       "ymin": 342,
+       "xmin": 63,
+       "ymax": 354,
+       "xmax": 935
+      },
+      "snippet": "20/07/2026 SD26072043384 PLN TAGIHAN LISTRIK 4.072.800 45.182.200"
+     }
+    },
+    {
+     "row_id": "T0013",
+     "date": "2026-07-21",
+     "description": "SD26072170237 BELANJA DETERJEN - TOKO KIMIA JAYA",
+     "counterparty": "TOKO KIMIA JAYA",
+     "debit": 3531000.0,
+     "credit": 0.0,
+     "balance_after": 41651200.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 3,
+      "bbox": {
+       "ymin": 361,
+       "xmin": 63,
+       "ymax": 372,
+       "xmax": 935
+      },
+      "snippet": "21/07/2026 SD26072170237 BELANJA DETERJEN - TOKO KIMIA JAYA 3.531.000 41.651.200"
+     }
+    },
+    {
+     "row_id": "T0014",
+     "date": "2026-07-22",
+     "description": "SD26072231740 QRIS SETTLEMENT MERCHANT 9360",
+     "counterparty": "MERCHANT 9360",
+     "debit": 0.0,
+     "credit": 4463000.0,
+     "balance_after": 46114200.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 3,
+      "bbox": {
+       "ymin": 379,
+       "xmin": 63,
+       "ymax": 391,
+       "xmax": 935
+      },
+      "snippet": "22/07/2026 SD26072231740 QRIS SETTLEMENT MERCHANT 9360 4.463.000 46.114.200"
+     }
+    },
+    {
+     "row_id": "T0015",
+     "date": "2026-07-23",
+     "description": "SD26072361688 SERVIS MESIN CUCI - CV TEKNIK LAUNDRY",
+     "counterparty": "CV TEKNIK LAUNDRY",
+     "debit": 1410400.0,
+     "credit": 0.0,
+     "balance_after": 44703800.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 3,
+      "bbox": {
+       "ymin": 397,
+       "xmin": 63,
+       "ymax": 409,
+       "xmax": 935
+      },
+      "snippet": "23/07/2026 SD26072361688 SERVIS MESIN CUCI - CV TEKNIK LAUNDRY 1.410.400 44.703.800"
+     }
+    },
+    {
+     "row_id": "T0016",
+     "date": "2026-07-24",
+     "description": "SD26072460322 QRIS SETTLEMENT MERCHANT 9360",
+     "counterparty": "MERCHANT 9360",
+     "debit": 0.0,
+     "credit": 2500000.0,
+     "balance_after": 47203800.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 3,
+      "bbox": {
+       "ymin": 416,
+       "xmin": 63,
+       "ymax": 427,
+       "xmax": 935
+      },
+      "snippet": "24/07/2026 SD26072460322 QRIS SETTLEMENT MERCHANT 9360 2.500.000 47.203.800"
+     }
+    },
+    {
+     "row_id": "T0017",
+     "date": "2026-07-26",
+     "description": "SD26072605835 SETOR TUNAI CDM KETINTANG",
+     "debit": 0.0,
+     "credit": 4316000.0,
+     "balance_after": 51519800.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 3,
+      "bbox": {
+       "ymin": 434,
+       "xmin": 63,
+       "ymax": 446,
+       "xmax": 935
+      },
+      "snippet": "26/07/2026 SD26072605835 SETOR TUNAI CDM KETINTANG 4.316.000 51.519.800"
+     }
+    },
+    {
+     "row_id": "T0018",
+     "date": "2026-07-27",
+     "description": "SD26072790545 TRF DARI HOTEL MERAPI INDAH INV LAUNDRY",
+     "counterparty": "HOTEL MERAPI INDAH",
+     "debit": 0.0,
+     "credit": 3530000.0,
+     "balance_after": 55049800.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 3,
+      "bbox": {
+       "ymin": 453,
+       "xmin": 63,
+       "ymax": 464,
+       "xmax": 935
+      },
+      "snippet": "27/07/2026 SD26072790545 TRF DARI HOTEL MERAPI INDAH INV LAUNDRY 3.530.000 55.049.800"
+     }
+    },
+    {
+     "row_id": "T0019",
+     "date": "2026-07-28",
+     "description": "SD26072845202 GAJI KARYAWAN - AHMAD FAUZI",
+     "counterparty": "AHMAD FAUZI",
+     "debit": 3800000.0,
+     "credit": 0.0,
+     "balance_after": 51249800.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 3,
+      "bbox": {
+       "ymin": 471,
+       "xmin": 63,
+       "ymax": 483,
+       "xmax": 935
+      },
+      "snippet": "28/07/2026 SD26072845202 GAJI KARYAWAN - AHMAD FAUZI 3.800.000 51.249.800"
+     }
+    },
+    {
+     "row_id": "T0020",
+     "date": "2026-07-28",
+     "description": "SD26072818274 GAJI KARYAWAN - BAYU PRATAMA",
+     "counterparty": "BAYU PRATAMA",
+     "debit": 3600000.0,
+     "credit": 0.0,
+     "balance_after": 47649800.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 3,
+      "bbox": {
+       "ymin": 489,
+       "xmin": 63,
+       "ymax": 501,
+       "xmax": 935
+      },
+      "snippet": "28/07/2026 SD26072818274 GAJI KARYAWAN - BAYU PRATAMA 3.600.000 47.649.800"
+     }
+    },
+    {
+     "row_id": "T0021",
+     "date": "2026-07-28",
+     "description": "SD26072844471 GAJI KARYAWAN - DWI ASTUTI",
+     "counterparty": "DWI ASTUTI",
+     "debit": 3700000.0,
+     "credit": 0.0,
+     "balance_after": 43949800.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 3,
+      "bbox": {
+       "ymin": 508,
+       "xmin": 63,
+       "ymax": 519,
+       "xmax": 935
+      },
+      "snippet": "28/07/2026 SD26072844471 GAJI KARYAWAN - DWI ASTUTI 3.700.000 43.949.800"
+     }
+    },
+    {
+     "row_id": "T0022",
+     "date": "2026-07-28",
+     "description": "SD26072895963 GAJI KARYAWAN - SITI NURHALIZA",
+     "counterparty": "SITI NURHALIZA",
+     "debit": 3900000.0,
+     "credit": 0.0,
+     "balance_after": 40049800.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 3,
+      "bbox": {
+       "ymin": 526,
+       "xmin": 63,
+       "ymax": 538,
+       "xmax": 935
+      },
+      "snippet": "28/07/2026 SD26072895963 GAJI KARYAWAN - SITI NURHALIZA 3.900.000 40.049.800"
+     }
+    },
+    {
+     "row_id": "T0023",
+     "date": "2026-07-29",
+     "description": "SD26072950018 BELANJA PLASTIK - GROSIR PLASTIK SURYA",
+     "counterparty": "GROSIR PLASTIK SURYA",
+     "debit": 2958000.0,
+     "credit": 0.0,
+     "balance_after": 37091800.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 3,
+      "bbox": {
+       "ymin": 544,
+       "xmin": 63,
+       "ymax": 556,
+       "xmax": 935
+      },
+      "snippet": "29/07/2026 SD26072950018 BELANJA PLASTIK - GROSIR PLASTIK SURYA 2.958.000 37.091.800"
+     }
+    },
+    {
+     "row_id": "T0024",
+     "date": "2026-07-31",
+     "description": "SD26073196332 QRIS SETTLEMENT MERCHANT 9360",
+     "counterparty": "MERCHANT 9360",
+     "debit": 0.0,
+     "credit": 2728000.0,
+     "balance_after": 39819800.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 3,
+      "bbox": {
+       "ymin": 563,
+       "xmin": 63,
+       "ymax": 574,
+       "xmax": 935
+      },
+      "snippet": "31/07/2026 SD26073196332 QRIS SETTLEMENT MERCHANT 9360 2.728.000 39.819.800"
+     }
+    },
+    {
+     "row_id": "T0025",
+     "date": "2026-08-02",
+     "description": "SD26080298124 SETOR TUNAI CDM KETINTANG",
+     "debit": 0.0,
+     "credit": 3686000.0,
+     "balance_after": 43505800.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 3,
+      "bbox": {
+       "ymin": 581,
+       "xmin": 63,
+       "ymax": 593,
+       "xmax": 935
+      },
+      "snippet": "02/08/2026 SD26080298124 SETOR TUNAI CDM KETINTANG 3.686.000 43.505.800"
+     }
+    },
+    {
+     "row_id": "T0026",
+     "date": "2026-08-03",
+     "description": "SD26080325907 QRIS SETTLEMENT MERCHANT 9360",
+     "counterparty": "MERCHANT 9360",
+     "debit": 0.0,
+     "credit": 4095000.0,
+     "balance_after": 47600800.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 3,
+      "bbox": {
+       "ymin": 600,
+       "xmin": 63,
+       "ymax": 612,
+       "xmax": 935
+      },
+      "snippet": "03/08/2026 SD26080325907 QRIS SETTLEMENT MERCHANT 9360 4.095.000 47.600.800"
+     }
+    },
+    {
+     "row_id": "T0027",
+     "date": "2026-08-03",
+     "description": "SD26080367831 TRF DARI HOTEL MERAPI INDAH INV LAUNDRY",
+     "counterparty": "HOTEL MERAPI INDAH",
+     "debit": 0.0,
+     "credit": 4643000.0,
+     "balance_after": 52243800.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 3,
+      "bbox": {
+       "ymin": 618,
+       "xmin": 63,
+       "ymax": 630,
+       "xmax": 935
+      },
+      "snippet": "03/08/2026 SD26080367831 TRF DARI HOTEL MERAPI INDAH INV LAUNDRY 4.643.000 52.243.800"
+     }
+    },
+    {
+     "row_id": "T0028",
+     "date": "2026-08-03",
+     "description": "SD26080348438 TRF KE SEWA RUKO KETINTANG",
+     "debit": 6500000.0,
+     "credit": 0.0,
+     "balance_after": 45743800.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 3,
+      "bbox": {
+       "ymin": 636,
+       "xmin": 63,
+       "ymax": 648,
+       "xmax": 935
+      },
+      "snippet": "03/08/2026 SD26080348438 TRF KE SEWA RUKO KETINTANG 6.500.000 45.743.800"
+     }
+    },
+    {
+     "row_id": "T0029",
+     "date": "2026-08-05",
+     "description": "SD26080510821 QRIS SETTLEMENT MERCHANT 9360",
+     "counterparty": "MERCHANT 9360",
+     "debit": 0.0,
+     "credit": 4359000.0,
+     "balance_after": 50102800.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 3,
+      "bbox": {
+       "ymin": 655,
+       "xmin": 63,
+       "ymax": 667,
+       "xmax": 935
+      },
+      "snippet": "05/08/2026 SD26080510821 QRIS SETTLEMENT MERCHANT 9360 4.359.000 50.102.800"
+     }
+    },
+    {
+     "row_id": "T0030",
+     "date": "2026-08-05",
+     "description": "SD26080598570 ANGSURAN KREDIT KUR - BANK SAMUDRA",
+     "counterparty": "BANK SAMUDRA",
+     "debit": 10200000.0,
+     "credit": 0.0,
+     "balance_after": 39902800.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 3,
+      "bbox": {
+       "ymin": 673,
+       "xmin": 63,
+       "ymax": 685,
+       "xmax": 935
+      },
+      "snippet": "05/08/2026 SD26080598570 ANGSURAN KREDIT KUR - BANK SAMUDRA 10.200.000 39.902.800"
+     }
+    },
+    {
+     "row_id": "T0031",
+     "date": "2026-08-07",
+     "description": "SD26080771742 BELANJA DETERJEN - TOKO KIMIA JAYA",
+     "counterparty": "TOKO KIMIA JAYA",
+     "debit": 2639000.0,
+     "credit": 0.0,
+     "balance_after": 37263800.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 3,
+      "bbox": {
+       "ymin": 692,
+       "xmin": 63,
+       "ymax": 703,
+       "xmax": 935
+      },
+      "snippet": "07/08/2026 SD26080771742 BELANJA DETERJEN - TOKO KIMIA JAYA 2.639.000 37.263.800"
+     }
+    },
+    {
+     "row_id": "T0032",
+     "date": "2026-08-09",
+     "description": "SD26080996853 SETOR TUNAI CDM KETINTANG",
+     "debit": 0.0,
+     "credit": 5594000.0,
+     "balance_after": 42857800.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 3,
+      "bbox": {
+       "ymin": 710,
+       "xmin": 63,
+       "ymax": 722,
+       "xmax": 935
+      },
+      "snippet": "09/08/2026 SD26080996853 SETOR TUNAI CDM KETINTANG 5.594.000 42.857.800"
+     }
+    },
+    {
+     "row_id": "T0033",
+     "date": "2026-08-10",
+     "description": "SD26081048498 QRIS SETTLEMENT MERCHANT 9360",
+     "counterparty": "MERCHANT 9360",
+     "debit": 0.0,
+     "credit": 4503000.0,
+     "balance_after": 47360800.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 3,
+      "bbox": {
+       "ymin": 728,
+       "xmin": 63,
+       "ymax": 740,
+       "xmax": 935
+      },
+      "snippet": "10/08/2026 SD26081048498 QRIS SETTLEMENT MERCHANT 9360 4.503.000 47.360.800"
+     }
+    },
+    {
+     "row_id": "T0034",
+     "date": "2026-08-10",
+     "description": "SD26081012805 BELANJA LPG - AGEN GAS PERTAMINA",
+     "counterparty": "AGEN GAS PERTAMINA",
+     "debit": 2443600.0,
+     "credit": 0.0,
+     "balance_after": 44917200.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 3,
+      "bbox": {
+       "ymin": 747,
+       "xmin": 63,
+       "ymax": 759,
+       "xmax": 935
+      },
+      "snippet": "10/08/2026 SD26081012805 BELANJA LPG - AGEN GAS PERTAMINA 2.443.600 44.917.200"
+     }
+    },
+    {
+     "row_id": "T0035",
+     "date": "2026-08-13",
+     "description": "SD26081369475 QRIS SETTLEMENT MERCHANT 9360",
+     "counterparty": "MERCHANT 9360",
+     "debit": 0.0,
+     "credit": 3028000.0,
+     "balance_after": 47945200.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 3,
+      "bbox": {
+       "ymin": 766,
+       "xmin": 63,
+       "ymax": 777,
+       "xmax": 935
+      },
+      "snippet": "13/08/2026 SD26081369475 QRIS SETTLEMENT MERCHANT 9360 3.028.000 47.945.200"
+     }
+    },
+    {
+     "row_id": "T0036",
+     "date": "2026-08-14",
+     "description": "SD26081463332 QRIS SETTLEMENT MERCHANT 9360",
+     "counterparty": "MERCHANT 9360",
+     "debit": 0.0,
+     "credit": 3530000.0,
+     "balance_after": 51475200.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 3,
+      "bbox": {
+       "ymin": 784,
+       "xmin": 63,
+       "ymax": 796,
+       "xmax": 935
+      },
+      "snippet": "14/08/2026 SD26081463332 QRIS SETTLEMENT MERCHANT 9360 3.530.000 51.475.200"
+     }
+    },
+    {
+     "row_id": "T0037",
+     "date": "2026-08-14",
+     "description": "SD26081487802 TELKOM INDIHOME",
+     "counterparty": "TELKOM INDIHOME",
+     "debit": 380000.0,
+     "credit": 0.0,
+     "balance_after": 51095200.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 3,
+      "bbox": {
+       "ymin": 802,
+       "xmin": 63,
+       "ymax": 814,
+       "xmax": 935
+      },
+      "snippet": "14/08/2026 SD26081487802 TELKOM INDIHOME 380.000 51.095.200"
+     }
+    },
+    {
+     "row_id": "T0038",
+     "date": "2026-08-14",
+     "description": "SD26081454802 BELANJA PLASTIK - GROSIR PLASTIK SURYA",
+     "counterparty": "GROSIR PLASTIK SURYA",
+     "debit": 4166000.0,
+     "credit": 0.0,
+     "balance_after": 46929200.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 3,
+      "bbox": {
+       "ymin": 821,
+       "xmin": 63,
+       "ymax": 833,
+       "xmax": 935
+      },
+      "snippet": "14/08/2026 SD26081454802 BELANJA PLASTIK - GROSIR PLASTIK SURYA 4.166.000 46.929.200"
+     }
+    },
+    {
+     "row_id": "T0039",
+     "date": "2026-08-17",
+     "description": "SD26081776098 PAJAK PPH FINAL 0,5% DJP",
+     "counterparty": "DJP",
+     "debit": 321700.0,
+     "credit": 0.0,
+     "balance_after": 46607500.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 3,
+      "bbox": {
+       "ymin": 839,
+       "xmin": 63,
+       "ymax": 851,
+       "xmax": 935
+      },
+      "snippet": "17/08/2026 SD26081776098 PAJAK PPH FINAL 0,5% DJP 321.700 46.607.500"
+     }
+    },
+    {
+     "row_id": "T0040",
+     "date": "2026-08-18",
+     "description": "SD26081805802 QRIS SETTLEMENT MERCHANT 9360",
+     "counterparty": "MERCHANT 9360",
+     "debit": 0.0,
+     "credit": 3170000.0,
+     "balance_after": 49777500.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 3,
+      "bbox": {
+       "ymin": 858,
+       "xmin": 63,
+       "ymax": 870,
+       "xmax": 935
+      },
+      "snippet": "18/08/2026 SD26081805802 QRIS SETTLEMENT MERCHANT 9360 3.170.000 49.777.500"
+     }
+    },
+    {
+     "row_id": "T0041",
+     "date": "2026-08-18",
+     "description": "SD26081850460 SETOR TUNAI CDM KETINTANG",
+     "debit": 0.0,
+     "credit": 4124000.0,
+     "balance_after": 53901500.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 3,
+      "bbox": {
+       "ymin": 876,
+       "xmin": 63,
+       "ymax": 888,
+       "xmax": 935
+      },
+      "snippet": "18/08/2026 SD26081850460 SETOR TUNAI CDM KETINTANG 4.124.000 53.901.500"
+     }
+    },
+    {
+     "row_id": "T0042",
+     "date": "2026-08-19",
+     "description": "SD26081949532 BELANJA DETERJEN - TOKO KIMIA JAYA",
+     "counterparty": "TOKO KIMIA JAYA",
+     "debit": 3227000.0,
+     "credit": 0.0,
+     "balance_after": 50674500.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 3,
+      "bbox": {
+       "ymin": 894,
+       "xmin": 63,
+       "ymax": 907,
+       "xmax": 935
+      },
+      "snippet": "19/08/2026 SD26081949532 BELANJA DETERJEN - TOKO KIMIA JAYA 3.227.000 50.674.500"
+     }
+    }
+   ]
+  }
+ },
+ "input_tokens": 2859,
+ "output_tokens": 10887,
+ "thinking_tokens": 0,
+ "model": "gemini-3.8-flash",
+ "prompt_version": "extractor-page-v1.0",
+ "agent": "extractor:bank_statement:page",
+ "cached_at": "2026-12-01T13:19:14+00:00"
+}

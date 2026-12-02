@@ -80,7 +80,13 @@ class MarketPatterns:
         return bool(rx and rx.search(_norm(text)))
 
 
+# Tax paid in instalments (IRAS, BIR, DJP, the Vietnamese tax office, NTS) is not borrowing.
+TAX_RE = re.compile(r"\b(IRAS|INCOME TAX|GST|PAJAK|DJP|THUE|BIR|VAT|국세|세무서|부가세)\b", re.I)
+
+
 def _is(kind: str, base: Optional[re.Pattern], text: str, mp: Optional[MarketPatterns]) -> bool:
+    if kind == "lender" and TAX_RE.search(text):
+        return False
     return bool(base and base.search(text)) or bool(mp and mp.hit(kind, text))
 
 

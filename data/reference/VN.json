@@ -1,0 +1,345 @@
+{
+  "market": "VN",
+  "compiled": "2026-12-01",
+  "purpose": "Calibration magnitudes and formats for a synthetic demo case (Linh Fashion Online, women's apparel seller on Shopee, Ho Chi Minh City; statement Dec 2025-May 2026). No real people, businesses or account data.",
+  "items": [
+    {
+      "key": "shopee.fixed_fee.nonmall.womens_fashion.before_2025-12-29",
+      "value": {"min": 0.0982, "max": 0.108},
+      "unit": "fraction of product value (VAT incl.)",
+      "as_of": "2025-12-28",
+      "source_title": "Nguoi ban khong thuoc Shopee Mall chiu bieu phi moi tu 29/12 (CafeBiz)",
+      "source_url": "https://cafebiz.vn/nguoi-ban-khong-thuoc-shopee-mall-chiu-bieu-phi-moi-tu-29-12-nganh-hang-mo-to-o-to-giam-phi-thoi-trang-fmcg-tang-176251216151931142.chn",
+      "note": "Reputable news reporting Shopee notice of 15/12/2025. Prior rate range for 'Thoi trang nu' (women's fashion)."
+    },
+    {
+      "key": "shopee.fixed_fee.nonmall.womens_fashion.from_2025-12-29",
+      "value": 0.125,
+      "unit": "fraction of product value (VAT incl.)",
+      "as_of": "2025-12-29",
+      "source_title": "Nguoi ban khong thuoc Shopee Mall chiu bieu phi moi tu 29/12 (CafeBiz, 16/12/2025)",
+      "source_url": "https://cafebiz.vn/nguoi-ban-khong-thuoc-shopee-mall-chiu-bieu-phi-moi-tu-29-12-nganh-hang-mo-to-o-to-giam-phi-thoi-trang-fmcg-tang-176251216151931142.chn",
+      "note": "Applies to most of the Dec 2025-May 2026 statement window. Charged on product value excluding shipping; deducted per order before proceeds reach the Shopee balance. Other fashion sub-categories 12.5-13.5%."
+    },
+    {
+      "key": "shopee.fixed_fee.nonmall.fashion.from_2026-05-23",
+      "value": {"before": {"min": 0.125, "max": 0.135}, "after": {"min": 0.135, "max": 0.165}},
+      "unit": "fraction of product value (VAT incl.)",
+      "as_of": "2026-05-23",
+      "source_title": "[QUAN TRONG] Cap nhat ve phi danh cho nguoi ban khong thuoc Shopee Mall tu ngay 23/05/2026 (TukiGroup, reposting Shopee Uni)",
+      "source_url": "https://tukigroup.vn/quan-trong-cap-nhat-ve-phi-danh-cho-nguoi-ban-khong-thuoc-shopee-mall/",
+      "note": "Agency repost of Shopee Uni notice; fashion not split into women's. GHN seller blog (updated 21/10/2026) gives women's fashion non-Mall 14.5-16.5% from 23/05/2026: https://ghn.vn/blogs/tip-ban-hang/tong-hop-cac-loai-phi-ban-hang-tren-shopee-moi-nhat . New-seller discount 01/06-31/08/2026: -3 pts for categories >=6%."
+    },
+    {
+      "key": "shopee.fixed_fee.mall.fashion",
+      "value": {"before_2026-05-29": {"min": 0.15, "max": 0.161}, "from_2026-05-29": {"min": 0.16, "max": 0.191}},
+      "unit": "fraction of product value (VAT incl.)",
+      "as_of": "2026-05-29",
+      "source_title": "Shopee tang phi hang loat tu 23/05 (Sapo blog)",
+      "source_url": "https://www.sapo.vn/blog/shopee-tang-phi-hang-loat-tu-23-05",
+      "note": "Sapo is a seller-software vendor (secondary). GHN blog lists women's fashion Mall 17.0-19.1% from 04/10/2026. Viettimes (28/05/2026) says Mall fixed fee can be waived for shops in Freeship Xtra / Hoan Xu Xtra."
+    },
+    {
+      "key": "shopee.transaction_fee",
+      "value": {"until_2026-04-30": 0.0491, "from_2026-05-01": 0.06},
+      "unit": "fraction of order value paid by buyer (VAT incl.)",
+      "as_of": "2026-05-01",
+      "source_title": "Thue GTGT Shopee giam con 8% tu thang 5/2026 (BigSeller blog, 09/05/2026)",
+      "source_url": "https://www.bigseller.com/blog/articleDetails/4536/thue-gtgt-shopee.htm",
+      "note": "Formerly 'phi thanh toan', renamed 'phi xu ly giao dich' per Shopee notice of 24/04/2026. Applies to Mall and non-Mall (Mall from 08/05/2026 per Sapo). Confirmed 4.9%->6% from 01/05/2026 by Viettimes: https://viettimes.vn/uy-ban-canh-tranh-quoc-gia-yeu-cau-shopee-khong-ap-dung-cac-loai-phi-moi-post200946.html . Use 4.91% for Dec 2025-Apr 2026 and 6% for May 2026."
+    },
+    {
+      "key": "shopee.infrastructure_fee",
+      "value": 3000,
+      "unit": "VND per order (VAT incl.)",
+      "as_of": "2026-05-09",
+      "source_title": "Thue GTGT Shopee giam con 8% tu thang 5/2026 (BigSeller blog)",
+      "source_url": "https://www.bigseller.com/blog/articleDetails/4536/thue-gtgt-shopee.htm",
+      "note": "Listed as unchanged before/after 01/05/2026. Start date of this fee not established; GHN blog (Oct 2026) also lists 3,000 VND/order."
+    },
+    {
+      "key": "shopee.service_fee.voucher_xtra",
+      "value": {"before_2025-12-29": 0.03, "from_2025-12-29": 0.04, "from_2026-05-23": 0.055, "cap_vnd_per_item": 50000},
+      "unit": "fraction of product value (VAT incl.), capped per item",
+      "as_of": "2026-05-23",
+      "source_title": "CafeBiz 16/12/2025 (4% from 29/12) and TukiGroup (5.5% from 23/05/2026)",
+      "source_url": "https://cafebiz.vn/nguoi-ban-khong-thuoc-shopee-mall-chiu-bieu-phi-moi-tu-29-12-nganh-hang-mo-to-o-to-giam-phi-thoi-trang-fmcg-tang-176251216151931142.chn",
+      "note": "Optional programme. 5.5% figure from https://tukigroup.vn/quan-trong-cap-nhat-ve-phi-danh-cho-nguoi-ban-khong-thuoc-shopee-mall/ ; BigSeller (09/05/2026) and GHN blog still show 4% - sources conflict after May 2026."
+    },
+    {
+      "key": "shopee.service_fee.freeship_xtra_plus",
+      "value": 0.0785,
+      "unit": "fraction of product value (VAT incl.)",
+      "as_of": "2026-05-09",
+      "source_title": "Thue GTGT Shopee giam con 8% tu thang 5/2026 (BigSeller blog)",
+      "source_url": "https://www.bigseller.com/blog/articleDetails/4536/thue-gtgt-shopee.htm",
+      "note": "Unchanged across the 01/05/2026 VAT change. Standard Freeship Xtra rate for 2026 not found (see gaps)."
+    },
+    {
+      "key": "shopee.service_fee.piship",
+      "value": {"before": 1620, "from_2026-05-23": 2700},
+      "unit": "VND per order",
+      "as_of": "2026-05-23",
+      "source_title": "TukiGroup repost of Shopee Uni notice",
+      "source_url": "https://tukigroup.vn/quan-trong-cap-nhat-ve-phi-danh-cho-nguoi-ban-khong-thuoc-shopee-mall/",
+      "note": "Optional shipping-protection package."
+    },
+    {
+      "key": "shopee.total_selling_cost_share",
+      "value": {"min": 0.23, "max": 0.24},
+      "unit": "fraction of revenue, excluding ads/promotions/operations",
+      "as_of": "2026-05-28",
+      "source_title": "Uy ban Canh tranh Quoc gia yeu cau Shopee khong ap dung cac loai phi moi (Viettimes)",
+      "source_url": "https://viettimes.vn/uy-ban-canh-tranh-quoc-gia-yeu-cau-shopee-khong-ap-dung-cac-loai-phi-moi-post200946.html",
+      "note": "Shopee's own statement as reported. National Competition Commission (MOIT) asked Shopee to postpone the proposed 'Duy tri hien thi' fee (1% default) planned for 29/05/2026."
+    },
+    {
+      "key": "shopee.payout.release_to_balance",
+      "value": {"trigger": "buyer confirms receipt, or day 4 after successful delivery if no return/refund request", "fraud_review_max_days": 15},
+      "unit": "rule",
+      "as_of": "2026-10-08",
+      "source_title": "Shopee tra tien cho nguoi ban khi nao? (BigSeller blog)",
+      "source_url": "https://www.bigseller.com/blog/articleDetails/shopee-tra-tien-cho-nguoi-ban-khi-nao.4996.htm",
+      "note": "Rule stated as applying since 29/03/2024. If a return/refund request exists, credited after it is resolved. Secondary source; Shopee help centre page not reached."
+    },
+    {
+      "key": "shopee.payout.withdrawal_to_bank",
+      "value": {"manual_same_day_if_before": "17:00", "typical_arrival_hours": 24, "auto_schedule_options": "twice a month or once a month", "free_withdrawals_per_month": 1, "fee_from_2nd_withdrawal_vnd": 10800, "daily_limit_vnd_from_2026-10-01": 500000000, "daily_limit_vnd_before": 300000000},
+      "unit": "mixed",
+      "as_of": "2026-10-12",
+      "source_title": "Cach rut tien Shopee ve tai khoan ngan hang: Phi, han muc va thoi gian nhan tien (BigSeller blog)",
+      "source_url": "https://www.bigseller.com/blog/articleDetails/how-to-withdraw-money-from-shopee.5001.htm",
+      "note": "Some cases take 3-4 working days. For synthetic bank statements: payouts arrive as lumpy transfers (weekly-ish manual or bi-monthly auto), not per order."
+    },
+    {
+      "key": "ecom.price_per_item_sold.all_categories",
+      "value": {"2025Q2": 103760, "2026Q1": 130510},
+      "unit": "VND per product sold (4 platforms)",
+      "as_of": "2026-07-10",
+      "source_title": "Hang hoa online dat dan len (VnExpress, citing Metric)",
+      "source_url": "https://vnexpress.net/hang-hoa-online-dat-dan-len-5094208.html",
+      "note": "All categories, Shopee+TikTok Shop+Lazada+Tiki. 24hmoney (28/07/2026, Metric) reports the same series as 'AOV': Q1-Q3 2025 ~103-106k, Q4 2025 120,200, Q1 2026 130,500, Q2 2026 136,400 VND: https://24hmoney.vn/news/hang-online-khong-con-re-c2a2812732.html"
+    },
+    {
+      "key": "apparel.womens_dress.price_bands",
+      "value": {"featured_bands_vnd": [[100000, 200000], [200000, 500000], [500000, 1000000]], "sample_listing_prices_vnd": [119119, 139000, 145000, 150000, 161012, 175000, 179000, 185000, 196999, 205000, 209000, 215000, 228000, 259998, 309000, 379000, 388799]},
+      "unit": "VND per item",
+      "as_of": "2025-12-31",
+      "source_title": "Metric e-report: Phan tich gia Dam nu (Jan-Dec 2025, TikTok/Shopee/Lazada/Tiki)",
+      "source_url": "https://metric.vn/ereport/phan-tich-gia-dam-nu",
+      "note": "Band shares are paywalled; samples are the visible top products (mostly TikTok Shop, one Shopee dress at 379,000). Category mixes dresses and skirts."
+    },
+    {
+      "key": "apparel.womens_blouse.price_bands",
+      "value": {"featured_bands_vnd": [[50000, 100000], [100000, 200000], [200000, 500000]], "products_with_sales": 64093, "shops": 12355},
+      "unit": "VND per item",
+      "as_of": "2025-12-31",
+      "source_title": "Metric e-report: Phan tich gia Ao kieu nu (Jan-Dec 2025)",
+      "source_url": "https://metric.vn/ereport/phan-tich-gia-ao-kieu-nu",
+      "note": "Band shares paywalled; most-popular band not visible."
+    },
+    {
+      "key": "apparel.womens_set.price_bands",
+      "value": {"featured_bands_vnd": [[50000, 100000], [100000, 200000], [200000, 500000]], "sample_listing_prices_vnd": [89000, 200113, 249999, 259998, 280000, 309000, 409000]},
+      "unit": "VND per item",
+      "as_of": "2025-12-31",
+      "source_title": "Metric e-report: Phan tich gia Set do nu (Jan-Dec 2025)",
+      "source_url": "https://metric.vn/ereport/phan-tich-gia-set-do-nu",
+      "note": "200-500k band listed first with top shops; visible samples only. Suggested synthetic mix: blouse 120-250k, dress 150-390k, set 200-410k; AOV ~1.2-1.5 items."
+    },
+    {
+      "key": "shipping.ghn.intra_province.hcmc",
+      "value": {"inner_0_3kg": 21000, "outer_0_3kg": 29000, "per_extra_0_5kg": 2500, "other_provinces_inner_0_3kg": 15500},
+      "unit": "VND per parcel",
+      "as_of": "2026-03-20",
+      "source_title": "GHN - Dich vu giao hang (official tariff page)",
+      "source_url": "https://ghn.vn/pages/dich-vu-giao-hang",
+      "note": "Official page, no explicit effective date or VAT note. GHN tariff page states fuel surcharge 10% of shipping fee from 20/03/2026: https://ghn.vn/pages/bang-gia-moi-sieu-tiet-kiem . GHN blog example: 0.8 kg inner-city HCMC ~21,000 VND. So a 0.5-1 kg parcel = 21,000 VND (+10% fuel)."
+    },
+    {
+      "key": "shipping.ghn.cod_fee",
+      "value": {"collection_fee": 0, "cod_transfer_fee_per_transfer": 5500, "marketplace_orders_exempt": true},
+      "unit": "VND",
+      "as_of": "2026-05-19",
+      "source_title": "Cap nhat phi va gia ship COD Giao Hang Nhanh moi nhat (GHN blog, updated 19/05/2026)",
+      "source_url": "https://ghn.vn/blogs/thong-tin-giao-hang/cap-nhat-phi-va-gia-ship-cod-giao-hang-nhanh-moi-nhat",
+      "note": "Transfer fee not charged for Shopee/Lazada/Tiki/Sendo orders. Also on GHN tariff page (insurance free under 1m VND declared value, 0.5% above). Return fee intra-province 5,000 VND."
+    },
+    {
+      "key": "shipping.jt.intra_province.hcmc_0_5kg",
+      "value": 20940,
+      "unit": "VND per parcel, excl. 15% fuel surcharge and VAT",
+      "as_of": "2026-03-27",
+      "source_title": "12 don vi giao hang gia re, uy tin cho shop ban hang online (GHN blog)",
+      "source_url": "https://ghn.vn/blogs/thong-tin-giao-hang/don-vi-giao-hang-gia-re-uy-tin-cho-shop-kinh-doanh-online",
+      "note": "Competitor's blog quoting J&T; jtexpress.vn refused connection. With 15% fuel + 8% VAT ~ 26,000 VND. J&T COD fee not found."
+    },
+    {
+      "key": "ecom.cod_share",
+      "value": {"2024_share_of_transactions": 0.67, "2022_share": "over 0.80"},
+      "unit": "fraction of online purchase transactions",
+      "as_of": "2025-12-17",
+      "source_title": "Thanh toan trong thuong mai dien tu tai Viet Nam: xu huong chuyen dich... (Tap chi Kinh te - Tai chinh)",
+      "source_url": "https://nghiencuu.tapchikinhtetaichinh.vn/thanh-toan-trong-thuong-mai-dien-tu-tai-viet-nam-xu-huong-chuyen-dich-thuan-loi-rui-ro-va-ham-y-chinh-sach-huong-toi-giai-doan-2026-2030-131998.html",
+      "note": "Peer-reviewed journal citing PCMI 'Vietnam E-Commerce Market Data 2024-2027' (67%, 2024) and Allied Market Research via MOIT (>80%, 2022, return rate 15-20%). Different methods; not a trend line. For synthetic case use ~55-70% COD orders."
+    },
+    {
+      "key": "calendar.tet_2026",
+      "value": {"lunar_new_year_day": "2026-02-17", "public_holiday": ["2026-02-14", "2026-02-22"]},
+      "unit": "date",
+      "as_of": "2025-10-13",
+      "source_title": "Thu tuong dong y nghi 9 ngay Tet Nguyen dan Binh Ngo (Tien Phong)",
+      "source_url": "https://tienphong.vn/thu-tuong-dong-y-nghi-9-ngay-tet-nguyen-dan-binh-ngo-post1786865.html",
+      "note": "9-day break 14/2 (27 Chap) to 22/2 (mung 6). Mung 1 = 17/2/2026 derived from the article's mung 6 = 22/2. Carriers and sellers slow down roughly 10-22 Feb."
+    },
+    {
+      "key": "seasonality.pre_tet_2026",
+      "value": {"window": ["2025-12-15", "2026-01-25"], "gmv_vnd_bn": 67700, "shops": 411900, "units_m": 542, "growth_vs_prior_6_weeks_reported": [0.09, 0.02, 0.05], "share_tiktok_shop": 0.51, "share_shopee": 0.49},
+      "unit": "Shopee + TikTok Shop, 6 weeks pre-Tet",
+      "as_of": "2026-02-23",
+      "source_title": "Doanh so cua TikTok Shop nhinh hon Shopee trong mua Tet 2026 (Doanh nhan - Bao Phap luat, citing Metric)",
+      "source_url": "https://doanhnhan.baophapluat.vn/doanh-so-cua-tiktok-shop-nhinh-hon-shopee-trong-mua-tet-2026.html",
+      "note": "Growth figures 9%/2%/5% are listed without clear metric mapping. Article cites 11/11, 12/12, 15/12 double-day sales as drivers. Full-year 2025: 429,700 bn VND on 4 platforms (+34.75%), Shopee 56.04%, TikTok Shop 41.31%. Implication: pre-Tet uplift is modest (~5-10% over the preceding 6 weeks), then a sharp trough during the Tet holiday week."
+    },
+    {
+      "key": "utility.evn.residential_tariff.6_tier",
+      "value": {"0_50": 1984, "51_100": 2050, "101_200": 2380, "201_300": 2998, "301_400": 3350, "401_plus": 3460},
+      "unit": "VND/kWh excl. VAT",
+      "as_of": "2025-05-10",
+      "source_title": "Tu 10-5, gia dien sinh hoat cao nhat la 3.460 dong/kWh (PLO / Tuoi Tre)",
+      "source_url": "https://tuoitre.vn/plo/tu-10-5-gia-dien-sinh-hoat-cao-nhat-la-3460-dongkwh-post848901.html",
+      "note": "MOIT Decision 1279/QD-BCT (9/5/2025); average 2,204.0655 VND/kWh. This is the tariff in force for the whole Dec 2025-May 2026 window (5-tier structure of QD 14/2025 was only applied from 1/11/2026). VAT 8% (reduced rate through 31/12/2026). A home stock room with fans/lights: ~100-250 kWh/month -> ~250k-600k VND."
+    },
+    {
+      "key": "utility.evn.residential_tariff.5_tier.from_2026-11-01",
+      "value": {"0_100": 1901, "101_200": 2289, "201_400": 2894, "401_700": 3456, "701_plus": 3844, "business_lv_normal": 3089, "business_lv_offpeak": 1880, "business_lv_peak": 5313},
+      "unit": "VND/kWh excl. VAT",
+      "as_of": "2026-11-01",
+      "source_title": "Thong tin moi nhat ve gia ban le dien sinh hoat theo 5 bac (CafeF, 04/11/2026)",
+      "source_url": "https://cafef.vn/thong-tin-moi-nhat-ve-gia-ban-le-dien-sinh-hoat-theo-5-bac-188261104132000865.chn",
+      "note": "MOIT Decision 2892/QD-BCT (31/10/2026); average 2,159.9 VND/kWh (-2%, confirmed by VnExpress 31/10/2026). After the case window - only for reference."
+    },
+    {
+      "key": "wage.minimum.region1.2026",
+      "value": {"monthly": 5310000, "hourly": 25500, "previous_monthly": 4960000},
+      "unit": "VND",
+      "as_of": "2026-01-01",
+      "source_title": "Tang luong toi thieu vung tu 1-1-2026 (SGGP)",
+      "source_url": "https://www.sggp.org.vn/tang-luong-toi-thieu-vung-tu-1-1-2026-post822802.html",
+      "note": "Decree 293/2025/ND-CP of 10/11/2025, replaces Decree 74/2024. Region I in Dec 2025 = 4,960,000. Former-HCMC wards incl. Go Vap, Tan Phu, Binh Tan, Tan Binh are Region I per the decree appendix list: https://lsvn.vn/danh-muc-dia-ban-ap-dung-muc-luong-toi-thieu-tu-ngay-01-01-2026-a165752.html"
+    },
+    {
+      "key": "rent.hcmc.room_by_district",
+      "value": {"phu_nhuan_basic_15_20m2": [3000000, 4000000], "phu_nhuan_mezzanine_20_30m2": [4000000, 6000000], "binh_thanh_basic": [2500000, 3500000], "binh_thanh_mezzanine": [3500000, 5000000], "thu_duc_small": [1800000, 3000000], "thu_duc_mezzanine": [3000000, 4500000]},
+      "unit": "VND per month (asking)",
+      "as_of": "2026-02-27",
+      "source_title": "O gan trung tam hay ra thanh pho Thu Duc: Thue phong tro dau toi uu chi phi hon? (Bao Phap luat)",
+      "source_url": "https://baophapluat.vn/o-gan-trung-tam-hay-ra-thanh-pho-thu-duc-thue-phong-tro-dau-toi-uu-chi-phi-hon.html",
+      "note": "Listing survey; Phu Nhuan/Binh Thanh up ~3-5% since late 2025, Thu Duc flat. No Go Vap / Binh Tan figures in this source."
+    },
+    {
+      "key": "rent.hcmc.whole_house_50_70m2_listings",
+      "value": {"min": 7700000, "median": 18000000, "max": 100000000, "go_vap_example": 11000000, "tan_binh_example": 10000000, "q6_example": 9000000},
+      "unit": "VND per month (asking)",
+      "as_of": "2026-12-01",
+      "source_title": "Cho thue nha Ho Chi Minh, 50-70 m2 (muaban.net listings)",
+      "source_url": "https://muaban.net/bat-dong-san/cho-thue-nha-ho-chi-minh?area=50-70",
+      "note": "15 current listings viewed on compile date; central Q1/Q3 skew the max. A small stock room in a home is better modelled as a room (3-5m VND) or part-house; batdongsan.com.vn returned 403."
+    },
+    {
+      "key": "rates.sbv.avg_lending_vnd",
+      "value": {"2025-12": [0.067, 0.09], "2026-01": [0.07, 0.093], "2026-08": [0.084, 0.107], "short_term_priority_sector": 0.039, "short_term_priority_cap": 0.04},
+      "unit": "annual rate, new + outstanding loans, SOCBs and JSCBs",
+      "as_of": "2026-03-03",
+      "source_title": "Lai suat cho vay tang manh nhat trong 5 thang (VnEconomy, citing SBV)",
+      "source_url": "https://vneconomy.vn/lai-suat-cho-vay-tang-manh-nhat-trong-5-thang.htm",
+      "note": "Aug 2026 figures from VietnamFinance (21/09/2026, SBV data): https://vietnamfinance.vn/lai-suat-cho-vay-trung-binh-len-107-nam-thuc-te-khach-vay-cham-dinh-18-d150849.html ; actual rates paid: Big4 9-10.5%, private banks mostly >10%, Techcombank business 9.64%. Priority short-term rate reached the 4% cap by Aug 2026."
+    },
+    {
+      "key": "rates.sme_preferential_programme_2026",
+      "value": {"discount_vs_bank_avg_pp": 1.0, "banks_registered": 19, "programme_size_usd_bn": 16.28},
+      "unit": "mixed",
+      "as_of": "2026-09-18",
+      "source_title": "New credit push aims to widen SME access to capital (VIR)",
+      "source_url": "https://vir.com.vn/new-credit-push-aims-to-widen-sme-access-to-capital-161443.html",
+      "note": "SBV-led programme: loans at least 1 pp/yr below each bank's rate for the same tenor."
+    },
+    {
+      "key": "rates.fe_credit.cash_loan",
+      "value": {"apr_min": 0.15, "apr_max": 0.35, "amount_vnd": [10000000, 70000000], "tenor_months": [12, 36], "example": {"principal": 10000000, "months": 12, "rate": 0.28, "monthly_payment": 1066667, "total_repayable": 12800000}},
+      "unit": "annual rate on outstanding principal (as disclosed)",
+      "as_of": "2026-12-01",
+      "source_title": "FE ONLINE 2.0 (App Store listing, FE Credit)",
+      "source_url": "https://apps.apple.com/vn/app/id6470750798",
+      "note": "Provider's own disclosure in app listing. Note the example's total (12.8m) equals a flat 28% on original principal, i.e. effective APR ~ 48%. Website fecredit.com.vn lists cash products up to 100m / 400m VND without rates. Model the case instalment as a fixed monthly debit (~1.07m per 10m borrowed over 12 months)."
+    },
+    {
+      "key": "rates.spaylater",
+      "value": {"pay_later_1_period_fee": 0.0, "installment_conversion_fee_per_month_from": 0.0295, "late_fee_vnd_per_period": 30000, "statement_days": [14, 24], "due_day_for_statement_14": 1, "due_day_for_statement_24": 10},
+      "unit": "mixed",
+      "as_of": "2026-05-19",
+      "source_title": "Cach thanh toan SPayLater (Shopee Blog)",
+      "source_url": "https://shopee.vn/blog/cach-thanh-toan-spaylater/",
+      "note": "Platform's own blog. Fee applied on total order value. Example: 300,000 VND order -> 2 periods 158,850 / 3 periods 108,850 per period. Payment due before 15:00 on due date. Lender named only as 'partner bank'."
+    },
+    {
+      "key": "bank_statement.vietcombank.columns",
+      "value": ["Ngay GD (transaction date)", "So CT (system-generated document no.)", "So tien ghi no (debit)", "So tien ghi co (credit)", "So du (balance; VCB shows end-of-day balance)", "Noi dung chi tiet (description)"],
+      "unit": "column layout",
+      "as_of": "2024-09-13",
+      "source_title": "Cach doc sao ke tai khoan VCB chinh xac nhat (DNSE)",
+      "source_url": "https://www.dnse.com.vn/hoc/cach-doc-sao-ke-tai-khoan-vcb-chinh-xac-nhat",
+      "note": "Broker education page. Header block per LuatVietnam: account holder, account no., period, opening balance, total credits/debits, closing balance (https://luatvietnam.vn/linh-vuc-khac/sao-ke-la-gi-883-91138-article.html). Description is the payer-entered memo."
+    },
+    {
+      "key": "bank_statement.transaction_record.fields",
+      "value": {"transactionDate": "YYYY-MM-DD HH:mm:ss", "transferType": "in|out", "transferAmount": "positive integer VND", "accumulated": "balance after txn", "referenceCode": "e.g. FT24012345678", "content": "e.g. 'SEVN63DC8E5C chuyen tien'", "description": "e.g. 'NGUYEN VAN A chuyen tien'"},
+      "unit": "format example (dummy values from vendor docs)",
+      "as_of": "2026-12-01",
+      "source_title": "SePay developer docs - Webhook integration (sample payload)",
+      "source_url": "https://developer.sepay.vn/en/sepay-webhooks/tich-hop-webhook",
+      "note": "Bank-feed aggregator's normalised record; shows typical uppercase, unaccented memo style ('NGUYEN VAN A chuyen tien') and FT-prefixed reference codes. Not a bank's own statement layout."
+    },
+    {
+      "key": "bank_statement.mb.statement_fees",
+      "value": {"per_page_within_12m": 5000, "min_per_copy_within_12m": 50000, "per_page_older": 10000, "min_per_copy_older": 100000, "monthly_statement_subscription": 5000, "balance_confirmation": 150000},
+      "unit": "VND",
+      "as_of": "2026-11-02",
+      "source_title": "Phi sao ke tai khoan va xac nhan so du tai MB la bao nhieu (CafeF)",
+      "source_url": "https://cafef.vn/phi-sao-ke-tai-khoan-va-xac-nhan-so-du-tai-mb-la-bao-nhieu-188261101225957209.chn",
+      "note": "Useful as plausible small 'fee' debit lines on a synthetic statement."
+    },
+    {
+      "key": "sme.credit_access.fiingroup_2026",
+      "value": {"headline_share_with_loans": 0.088, "smes_with_outstanding_loans": 80000, "total_smes": 914000, "large_enterprises_access": 0.471},
+      "unit": "fraction of enterprises",
+      "as_of": "2026-08-27",
+      "source_title": "Only 8.8 per cent of SMEs have access to loans: FiinGroup (Viet Nam News)",
+      "source_url": "https://vietnamnews.vn/economy/1798421/only-8-8-per-cent-of-smes-have-access-to-loans-fiingroup.html",
+      "note": "CONFIRMED as reported, but scope is disputed: VIR (23/09/2026) quoting a FiinGroup representative says 20.5% of SMEs have outstanding bank loans and 8.8% is for MICRO enterprises (vs 61.4% large): https://vir.com.vn/new-credit-push-aims-to-widen-sme-access-to-capital-161443.html . Safest deck wording: 'FiinGroup (2026): fewer than 1 in 10 smaller Vietnamese firms have a bank loan' with source, or cite both figures. Registered enterprises only - household businesses like the case are outside this count."
+    },
+    {
+      "key": "sme.credit_access.wbes_2023_unweighted",
+      "value": {"loan_only": 0.234, "line_only": 0.069, "both": 0.158, "no": 0.502, "dont_know": 0.037, "n": 1028},
+      "unit": "fraction of sampled establishments (unweighted)",
+      "as_of": "2023",
+      "source_title": "World Bank Enterprise Survey 2023, Viet Nam - variable k82 (Microdata Library)",
+      "source_url": "https://microdata.worldbank.org/catalog/6477/variable/F1/V197?name=k82",
+      "note": "Unweighted counts; the page warns they are not population statistics. ~46% of sampled formal firms report a loan or credit line. Weighted country indicator page did not render."
+    }
+  ],
+  "gaps": [
+    {"topic": "Shopee official seller fee pages", "detail": "Shopee Seller Centre / Shopee Uni / help.shopee.vn fee tables not reachable as text; all fee values come from news (CafeBiz, Viettimes) or seller-tool blogs (BigSeller, Sapo, TukiGroup, GHN), several of which conflict after May 2026."},
+    {"topic": "Shopee standard Freeship Xtra rate 2025-2026", "detail": "Only Freeship Xtra Plus (7.85%) confirmed. Standard Freeship Xtra rate/cap for Dec 2025-May 2026 not found on an opened page."},
+    {"topic": "Shopee women's fashion fixed fee for Mall in Dec 2025-May 2026 specifically", "detail": "Only the fashion range 15.0-16.1% (before 29/05/2026) found; no women's-fashion-only Mall figure for that window."},
+    {"topic": "Women's apparel price distribution on Shopee", "detail": "Metric category reports (dress/blouse/set) show featured price bands and sample listings only; revenue shares per band are paywalled. No Shopee-only women's apparel ASP or AOV found. BrandsVietnam articles with Metric women's fashion totals returned 403 and are not cited."},
+    {"topic": "J&T Express official tariff and COD fee", "detail": "jtexpress.vn refused connection; Sapo Express J&T price page returned 502. Only a GHN-blog quote of 20,940 VND/0.5 kg (excl. fuel and VAT) was verified; no J&T COD fee."},
+    {"topic": "Recent (2025-2026) COD share", "detail": "No VECOM EBI 2025 or MOIT e-commerce white book COD percentage found on an opened page; latest verified is ~67% of transactions in 2024 (PCMI via Tap chi Kinh te-Tai chinh)."},
+    {"topic": "11.11 / 12.12 uplift on Shopee", "detail": "No opened source gives Shopee double-day GMV uplift vs normal days. Ecomobi x Kalodata (TikTok Shop only, D+1 ~1.67x normal days) seen only via search; source page returned 403, so not cited."},
+    {"topic": "Go Vap / Binh Tan room rent averages", "detail": "No district-level average report found for these districts; batdongsan.com.vn pages returned 403. Only Phu Nhuan, Binh Thanh, Thu Duc ranges (Bao Phap luat) and current muaban.net listings."},
+    {"topic": "EVN business tariff in force Dec 2025-May 2026", "detail": "Business (kinh doanh) low-voltage rates under Decision 1279/QD-BCT not captured; only the post-1/11/2026 business rates are recorded. Case should use residential tariff (home stock room)."},
+    {"topic": "FE Credit official rate sheet", "detail": "fecredit.com.vn cash-loan pages and T&C PDFs returned 404/DNS errors; 15-35%/yr comes from FE Credit's App Store listing. Market reports of 2.33-2.83%/month seen only via search or an outdated (2021) VNBA page."},
+    {"topic": "Bank-specific description strings for Shopee payouts, cash deposits, fees (VCB/TCB/MB/TPBank)", "detail": "No credible public source gives the exact memo text banks print for a Shopee withdrawal (e.g. sender name) or for cash deposits/fees. Column layout verified only for Vietcombank (DNSE). Techcombank, MB and TPBank column layouts not found. Strings like 'MBVCB.<ref>...' or 'CT tu ... toi ...' are common but unsourced; any synthetic strings must be marked as illustrative."},
+    {"topic": "Weighted WBES 2023 Viet Nam finance indicators", "detail": "enterprisesurveys.org country page rendered without data; only unweighted microdata tabulation available."}
+  ]
+}

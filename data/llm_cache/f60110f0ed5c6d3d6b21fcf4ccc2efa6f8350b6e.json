@@ -1,0 +1,1695 @@
+{
+ "text": "{\n  \"bank_name\": \"Ngan Hang So Song Han (synthetic)\",\n  \"account_holder\": \"TRAN VAN MINH\",\n  \"account_number_masked\": \"1903 **** **** 2268\",\n  \"address\": null,\n  \"currency\": \"VND\",\n  \"period_start\": null,\n  \"period_end\": null,\n  \"opening_balance\": null,\n  \"closing_balance\": null,\n  \"transactions\": [\n    {\n      \"row_id\": \"T0001\",\n      \"date\": \"2026-08-11\",\n      \"description\": \"GRAB PAYOUT GRABFOOD MERCHANT\",\n      \"counterparty\": \"GRAB\",\n      \"debit\": 0,\n      \"credit\": 14070000,\n      \"balance_after\": 248309400,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 5,\n        \"bbox\": {\n          \"ymin\": 139,\n          \"xmin\": 66,\n          \"ymax\": 152,\n          \"xmax\": 934\n        },\n        \"snippet\": \"11/08/2026 SHN26081194344 GRAB PAYOUT GRABFOOD MERCHANT 14.070.000 248.309.400\"\n      }\n    },\n    {\n      \"row_id\": \"T0002\",\n      \"date\": \"2026-08-11\",\n      \"description\": \"SHOPEE FOOD PAYOUT\",\n      \"counterparty\": \"SHOPEE FOOD\",\n      \"debit\": 0,\n      \"credit\": 9612000,\n      \"balance_after\": 257921400,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 5,\n        \"bbox\": {\n          \"ymin\": 158,\n          \"xmin\": 66,\n          \"ymax\": 170,\n          \"xmax\": 934\n        },\n        \"snippet\": \"11/08/2026 SHN26081119018 SHOPEE FOOD PAYOUT 9.612.000 257.921.400\"\n      }\n    },\n    {\n      \"row_id\": \"T0003\",\n      \"date\": \"2026-08-12\",\n      \"description\": \"MERCHANT SETTLEMENT POS THE\",\n      \"counterparty\": null,\n      \"debit\": 0,\n      \"credit\": 11669000,\n      \"balance_after\": 269590400,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 5,\n        \"bbox\": {\n          \"ymin\": 176,\n          \"xmin\": 66,\n          \"ymax\": 188,\n          \"xmax\": 934\n        },\n        \"snippet\": \"12/08/2026 SHN26081284923 MERCHANT SETTLEMENT POS THE 11.669.000 269.590.400\"\n      }\n    },\n    {\n      \"row_id\": \"T0004\",\n      \"date\": \"2026-08-12\",\n      \"description\": \"VIETQR NHAN TIEN BAN HANG\",\n      \"counterparty\": null,\n      \"debit\": 0,\n      \"credit\": 12671000,\n      \"balance_after\": 282261400,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 5,\n        \"bbox\": {\n          \"ymin\": 194,\n          \"xmin\": 66,\n          \"ymax\": 207,\n          \"xmax\": 934\n        },\n        \"snippet\": \"12/08/2026 SHN26081284572 VIETQR NHAN TIEN BAN HANG 12.671.000 282.261.400\"\n      }\n    },\n    {\n      \"row_id\": \"T0005\",\n      \"date\": \"2026-08-12\",\n      \"description\": \"VIETTEL INTERNET CAP QUANG\",\n      \"counterparty\": \"VIETTEL\",\n      \"debit\": 495000,\n      \"credit\": 0,\n      \"balance_after\": 281766400,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 5,\n        \"bbox\": {\n          \"ymin\": 212,\n          \"xmin\": 66,\n          \"ymax\": 225,\n          \"xmax\": 934\n        },\n        \"snippet\": \"12/08/2026 SHN26081292888 VIETTEL INTERNET CAP QUANG 495.000 281.766.400\"\n      }\n    },\n    {\n      \"row_id\": \"T0006\",\n      \"date\": \"2026-08-12\",\n      \"description\": \"NCC LY NHUA BAO BI - CONG TY TNHH BAO BI SONG\",\n      \"counterparty\": \"CONG TY TNHH BAO BI SONG\",\n      \"debit\": 12563000,\n      \"credit\": 0,\n      \"balance_after\": 269203400,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 5,\n        \"bbox\": {\n          \"ymin\": 231,\n          \"xmin\": 66,\n          \"ymax\": 243,\n          \"xmax\": 934\n        },\n        \"snippet\": \"12/08/2026 SHN26081215442 NCC LY NHUA BAO BI - CONG TY TNHH BAO BI SONG 12.563.000 269.203.400\"\n      }\n    },\n    {\n      \"row_id\": \"T0007\",\n      \"date\": \"2026-08-14\",\n      \"description\": \"MERCHANT SETTLEMENT POS THE\",\n      \"counterparty\": null,\n      \"debit\": 0,\n      \"credit\": 10167000,\n      \"balance_after\": 279370400,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 5,\n        \"bbox\": {\n          \"ymin\": 249,\n          \"xmin\": 66,\n          \"ymax\": 261,\n          \"xmax\": 934\n        },\n        \"snippet\": \"14/08/2026 SHN26081437755 MERCHANT SETTLEMENT POS THE 10.167.000 279.370.400\"\n      }\n    },\n    {\n      \"row_id\": \"T0008\",\n      \"date\": \"2026-08-14\",\n      \"description\": \"VIETQR NHAN TIEN BAN HANG\",\n      \"counterparty\": null,\n      \"debit\": 0,\n      \"credit\": 10157000,\n      \"balance_after\": 289527400,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 5,\n        \"bbox\": {\n          \"ymin\": 268,\n          \"xmin\": 66,\n          \"ymax\": 280,\n          \"xmax\": 934\n        },\n        \"snippet\": \"14/08/2026 SHN26081432933 VIETQR NHAN TIEN BAN HANG 10.157.000 289.527.400\"\n      }\n    },\n    {\n      \"row_id\": \"T0009\",\n      \"date\": \"2026-08-17\",\n      \"description\": \"GRAB PAYOUT GRABFOOD MERCHANT\",\n      \"counterparty\": \"GRAB\",\n      \"debit\": 0,\n      \"credit\": 11053000,\n      \"balance_after\": 300580400,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 5,\n        \"bbox\": {\n          \"ymin\": 286,\n          \"xmin\": 66,\n          \"ymax\": 298,\n          \"xmax\": 934\n        },\n        \"snippet\": \"17/08/2026 SHN26081752841 GRAB PAYOUT GRABFOOD MERCHANT 11.053.000 300.580.400\"\n      }\n    },\n    {\n      \"row_id\": \"T0010\",\n      \"date\": \"2026-08-17\",\n      \"description\": \"VIETQR NHAN TIEN BAN HANG\",\n      \"counterparty\": null,\n      \"debit\": 0,\n      \"credit\": 15347000,\n      \"balance_after\": 315927400,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 5,\n        \"bbox\": {\n          \"ymin\": 304,\n          \"xmin\": 66,\n          \"ymax\": 317,\n          \"xmax\": 934\n        },\n        \"snippet\": \"17/08/2026 SHN26081746747 VIETQR NHAN TIEN BAN HANG 15.347.000 315.927.400\"\n      }\n    },\n    {\n      \"row_id\": \"T0011\",\n      \"date\": \"2026-08-18\",\n      \"description\": \"CAP NUOC DA NANG TIEN NUOC\",\n      \"counterparty\": \"CAP NUOC DA NANG\",\n      \"debit\": 1628400,\n      \"credit\": 0,\n      \"balance_after\": 314299000,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 5,\n        \"bbox\": {\n          \"ymin\": 323,\n          \"xmin\": 66,\n          \"ymax\": 335,\n          \"xmax\": 934\n        },\n        \"snippet\": \"18/08/2026 SHN26081863323 CAP NUOC DA NANG TIEN NUOC 1.628.400 314.299.000\"\n      }\n    },\n    {\n      \"row_id\": \"T0012\",\n      \"date\": \"2026-08-18\",\n      \"description\": \"EVNCPC DA NANG TIEN DIEN\",\n      \"counterparty\": \"EVNCPC DA NANG\",\n      \"debit\": 9286400,\n      \"credit\": 0,\n      \"balance_after\": 305012600,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 5,\n        \"bbox\": {\n          \"ymin\": 341,\n          \"xmin\": 66,\n          \"ymax\": 353,\n          \"xmax\": 934\n        },\n        \"snippet\": \"18/08/2026 SHN26081895888 EVNCPC DA NANG TIEN DIEN 9.286.400 305.012.600\"\n      }\n    },\n    {\n      \"row_id\": \"T0013\",\n      \"date\": \"2026-08-19\",\n      \"description\": \"VIETQR NHAN TIEN BAN HANG\",\n      \"counterparty\": null,\n      \"debit\": 0,\n      \"credit\": 13567000,\n      \"balance_after\": 318579600,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 5,\n        \"bbox\": {\n          \"ymin\": 360,\n          \"xmin\": 66,\n          \"ymax\": 372,\n          \"xmax\": 934\n        },\n        \"snippet\": \"19/08/2026 SHN26081925499 VIETQR NHAN TIEN BAN HANG 13.567.000 318.579.600\"\n      }\n    },\n    {\n      \"row_id\": \"T0014\",\n      \"date\": \"2026-08-19\",\n      \"description\": \"NCC CA PHE HAT - CONG TY TNHH CA PHE TAY NGU\",\n      \"counterparty\": \"CONG TY TNHH CA PHE TAY NGU\",\n      \"debit\": 15370000,\n      \"credit\": 0,\n      \"balance_after\": 303209600,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 5,\n        \"bbox\": {\n          \"ymin\": 378,\n          \"xmin\": 66,\n          \"ymax\": 390,\n          \"xmax\": 934\n        },\n        \"snippet\": \"19/08/2026 SHN26081940178 NCC CA PHE HAT - CONG TY TNHH CA PHE TAY NGU 15.370.000 303.209.600\"\n      }\n    },\n    {\n      \"row_id\": \"T0015\",\n      \"date\": \"2026-08-20\",\n      \"description\": \"MERCHANT SETTLEMENT POS THE\",\n      \"counterparty\": null,\n      \"debit\": 0,\n      \"credit\": 13886000,\n      \"balance_after\": 317095600,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 5,\n        \"bbox\": {\n          \"ymin\": 396,\n          \"xmin\": 66,\n          \"ymax\": 409,\n          \"xmax\": 934\n        },\n        \"snippet\": \"20/08/2026 SHN26082032955 MERCHANT SETTLEMENT POS THE 13.886.000 317.095.600\"\n      }\n    },\n    {\n      \"row_id\": \"T0016\",\n      \"date\": \"2026-08-20\",\n      \"description\": \"NCC SUA DUONG - CONG TY TNHH THUC PHAM MIE\",\n      \"counterparty\": \"CONG TY TNHH THUC PHAM MIE\",\n      \"debit\": 17308000,\n      \"credit\": 0,\n      \"balance_after\": 299787600,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 5,\n        \"bbox\": {\n          \"ymin\": 415,\n          \"xmin\": 66,\n          \"ymax\": 427,\n          \"xmax\": 934\n        },\n        \"snippet\": \"20/08/2026 SHN26082049680 NCC SUA DUONG - CONG TY TNHH THUC PHAM MIE 17.308.000 299.787.600\"\n      }\n    },\n    {\n      \"row_id\": \"T0017\",\n      \"date\": \"2026-08-21\",\n      \"description\": \"NOP TIEN MAT TAI CN HAI CHAU\",\n      \"counterparty\": null,\n      \"debit\": 0,\n      \"credit\": 7401000,\n      \"balance_after\": 307188600,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 5,\n        \"bbox\": {\n          \"ymin\": 433,\n          \"xmin\": 66,\n          \"ymax\": 445,\n          \"xmax\": 934\n        },\n        \"snippet\": \"21/08/2026 SHN26082156815 NOP TIEN MAT TAI CN HAI CHAU 7.401.000 307.188.600\"\n      }\n    },\n    {\n      \"row_id\": \"T0018\",\n      \"date\": \"2026-08-23\",\n      \"description\": \"VIETQR NHAN TIEN BAN HANG\",\n      \"counterparty\": null,\n      \"debit\": 0,\n      \"credit\": 14225000,\n      \"balance_after\": 321413600,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 5,\n        \"bbox\": {\n          \"ymin\": 451,\n          \"xmin\": 66,\n          \"ymax\": 464,\n          \"xmax\": 934\n        },\n        \"snippet\": \"23/08/2026 SHN26082339816 VIETQR NHAN TIEN BAN HANG 14.225.000 321.413.600\"\n      }\n    },\n    {\n      \"row_id\": \"T0019\",\n      \"date\": \"2026-08-26\",\n      \"description\": \"VIETQR NHAN TIEN BAN HANG\",\n      \"counterparty\": null,\n      \"debit\": 0,\n      \"credit\": 12790000,\n      \"balance_after\": 334203600,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 5,\n        \"bbox\": {\n          \"ymin\": 469,\n          \"xmin\": 66,\n          \"ymax\": 482,\n          \"xmax\": 934\n        },\n        \"snippet\": \"26/08/2026 SHN26082607280 VIETQR NHAN TIEN BAN HANG 12.790.000 334.203.600\"\n      }\n    },\n    {\n      \"row_id\": \"T0020\",\n      \"date\": \"2026-08-26\",\n      \"description\": \"NCC BANH TRAI CAY - CHO HAN HANG HOA\",\n      \"counterparty\": \"CHO HAN HANG HOA\",\n      \"debit\": 17388000,\n      \"credit\": 0,\n      \"balance_after\": 316815600,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 5,\n        \"bbox\": {\n          \"ymin\": 489,\n          \"xmin\": 66,\n          \"ymax\": 501,\n          \"xmax\": 934\n        },\n        \"snippet\": \"26/08/2026 SHN26082609782 NCC BANH TRAI CAY - CHO HAN HANG HOA 17.388.000 316.815.600\"\n      }\n    },\n    {\n      \"row_id\": \"T0021\",\n      \"date\": \"2026-08-27\",\n      \"description\": \"GRAB PAYOUT GRABFOOD MERCHANT\",\n      \"counterparty\": \"GRAB\",\n      \"debit\": 0,\n      \"credit\": 9991000,\n      \"balance_after\": 326806600,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 5,\n        \"bbox\": {\n          \"ymin\": 507,\n          \"xmin\": 66,\n          \"ymax\": 519,\n          \"xmax\": 934\n        },\n        \"snippet\": \"27/08/2026 SHN26082735622 GRAB PAYOUT GRABFOOD MERCHANT 9.991.000 326.806.600\"\n      }\n    },\n    {\n      \"row_id\": \"T0022\",\n      \"date\": \"2026-08-27\",\n      \"description\": \"NOP TIEN MAT TAI CN HAI CHAU\",\n      \"counterparty\": null,\n      \"debit\": 0,\n      \"credit\": 10200000,\n      \"balance_after\": 337006600,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 5,\n        \"bbox\": {\n          \"ymin\": 526,\n          \"xmin\": 66,\n          \"ymax\": 538,\n          \"xmax\": 934\n        },\n        \"snippet\": \"27/08/2026 SHN26082722471 NOP TIEN MAT TAI CN HAI CHAU 10.200.000 337.006.600\"\n      }\n    },\n    {\n      \"row_id\": \"T0023\",\n      \"date\": \"2026-08-27\",\n      \"description\": \"SHOPEE FOOD PAYOUT\",\n      \"counterparty\": \"SHOPEE FOOD\",\n      \"debit\": 0,\n      \"credit\": 7815000,\n      \"balance_after\": 344821600,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 5,\n        \"bbox\": {\n          \"ymin\": 544,\n          \"xmin\": 66,\n          \"ymax\": 556,\n          \"xmax\": 934\n        },\n        \"snippet\": \"27/08/2026 SHN26082733375 SHOPEE FOOD PAYOUT 7.815.000 344.821.600\"\n      }\n    },\n    {\n      \"row_id\": \"T0024\",\n      \"date\": \"2026-08-27\",\n      \"description\": \"NCC LY NHUA BAO BI - CONG TY TNHH BAO BI SONG\",\n      \"counterparty\": \"CONG TY TNHH BAO BI SONG\",\n      \"debit\": 14357000,\n      \"credit\": 0,\n      \"balance_after\": 330464600,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 5,\n        \"bbox\": {\n          \"ymin\": 562,\n          \"xmin\": 66,\n          \"ymax\": 575,\n          \"xmax\": 934\n        },\n        \"snippet\": \"27/08/2026 SHN26082750093 NCC LY NHUA BAO BI - CONG TY TNHH BAO BI SONG 14.357.000 330.464.600\"\n      }\n    },\n    {\n      \"row_id\": \"T0025\",\n      \"date\": \"2026-08-30\",\n      \"description\": \"VIETQR NHAN TIEN BAN HANG\",\n      \"counterparty\": null,\n      \"debit\": 0,\n      \"credit\": 16047000,\n      \"balance_after\": 346511600,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 5,\n        \"bbox\": {\n          \"ymin\": 580,\n          \"xmin\": 66,\n          \"ymax\": 593,\n          \"xmax\": 934\n        },\n        \"snippet\": \"30/08/2026 SHN26083071800 VIETQR NHAN TIEN BAN HANG 16.047.000 346.511.600\"\n      }\n    },\n    {\n      \"row_id\": \"T0026\",\n      \"date\": \"2026-08-31\",\n      \"description\": \"MERCHANT SETTLEMENT POS THE\",\n      \"counterparty\": null,\n      \"debit\": 0,\n      \"credit\": 13698000,\n      \"balance_after\": 360209600,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 5,\n        \"bbox\": {\n          \"ymin\": 599,\n          \"xmin\": 66,\n          \"ymax\": 612,\n          \"xmax\": 934\n        },\n        \"snippet\": \"31/08/2026 SHN26083107242 MERCHANT SETTLEMENT POS THE 13.698.000 360.209.600\"\n      }\n    },\n    {\n      \"row_id\": \"T0027\",\n      \"date\": \"2026-09-01\",\n      \"description\": \"MERCHANT SETTLEMENT POS THE\",\n      \"counterparty\": null,\n      \"debit\": 0,\n      \"credit\": 11075000,\n      \"balance_after\": 371284600,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 5,\n        \"bbox\": {\n          \"ymin\": 617,\n          \"xmin\": 66,\n          \"ymax\": 629,\n          \"xmax\": 934\n        },\n        \"snippet\": \"01/09/2026 SHN26090132300 MERCHANT SETTLEMENT POS THE 11.075.000 371.284.600\"\n      }\n    },\n    {\n      \"row_id\": \"T0028\",\n      \"date\": \"2026-09-01\",\n      \"description\": \"TIEN THUE NHA T09/2026 - 112 VO NGUYEN GIAP\",\n      \"counterparty\": null,\n      \"debit\": 35000000,\n      \"credit\": 0,\n      \"balance_after\": 336284600,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 5,\n        \"bbox\": {\n          \"ymin\": 636,\n          \"xmin\": 66,\n          \"ymax\": 648,\n          \"xmax\": 934\n        },\n        \"snippet\": \"01/09/2026 SHN26090175270 TIEN THUE NHA T09/2026 - 112 VO NGUYEN GIAP 35.000.000 336.284.600\"\n      }\n    },\n    {\n      \"row_id\": \"T0029\",\n      \"date\": \"2026-09-02\",\n      \"description\": \"NOP TIEN MAT TAI CN HAI CHAU\",\n      \"counterparty\": null,\n      \"debit\": 0,\n      \"credit\": 8299000,\n      \"balance_after\": 344583600,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 5,\n        \"bbox\": {\n          \"ymin\": 654,\n          \"xmin\": 66,\n          \"ymax\": 667,\n          \"xmax\": 934\n        },\n        \"snippet\": \"02/09/2026 SHN26090254492 NOP TIEN MAT TAI CN HAI CHAU 8.299.000 344.583.600\"\n      }\n    },\n    {\n      \"row_id\": \"T0030\",\n      \"date\": \"2026-09-02\",\n      \"description\": \"SHOPEE FOOD PAYOUT\",\n      \"counterparty\": \"SHOPEE FOOD\",\n      \"debit\": 0,\n      \"credit\": 8257000,\n      \"balance_after\": 352840600,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 5,\n        \"bbox\": {\n          \"ymin\": 673,\n          \"xmin\": 66,\n          \"ymax\": 685,\n          \"xmax\": 934\n        },\n        \"snippet\": \"02/09/2026 SHN26090286844 SHOPEE FOOD PAYOUT 8.257.000 352.840.600\"\n      }\n    },\n    {\n      \"row_id\": \"T0031\",\n      \"date\": \"2026-09-02\",\n      \"description\": \"NCC CA PHE HAT - CONG TY TNHH CA PHE TAY NGU\",\n      \"counterparty\": \"CONG TY TNHH CA PHE TAY NGU\",\n      \"debit\": 17862000,\n      \"credit\": 0,\n      \"balance_after\": 334978600,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 5,\n        \"bbox\": {\n          \"ymin\": 691,\n          \"xmin\": 66,\n          \"ymax\": 703,\n          \"xmax\": 934\n        },\n        \"snippet\": \"02/09/2026 SHN26090202030 NCC CA PHE HAT - CONG TY TNHH CA PHE TAY NGU 17.862.000 334.978.600\"\n      }\n    },\n    {\n      \"row_id\": \"T0032\",\n      \"date\": \"2026-09-03\",\n      \"description\": \"GRAB PAYOUT GRABFOOD MERCHANT\",\n      \"counterparty\": \"GRAB\",\n      \"debit\": 0,\n      \"credit\": 13564000,\n      \"balance_after\": 348542600,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 5,\n        \"bbox\": {\n          \"ymin\": 709,\n          \"xmin\": 66,\n          \"ymax\": 722,\n          \"xmax\": 934\n        },\n        \"snippet\": \"03/09/2026 SHN26090309752 GRAB PAYOUT GRABFOOD MERCHANT 13.564.000 348.542.600\"\n      }\n    },\n    {\n      \"row_id\": \"T0033\",\n      \"date\": \"2026-09-03\",\n      \"description\": \"VIETQR NHAN TIEN BAN HANG\",\n      \"counterparty\": null,\n      \"debit\": 0,\n      \"credit\": 10802000,\n      \"balance_after\": 359344600,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 5,\n        \"bbox\": {\n          \"ymin\": 728,\n          \"xmin\": 66,\n          \"ymax\": 740,\n          \"xmax\": 934\n        },\n        \"snippet\": \"03/09/2026 SHN26090318477 VIETQR NHAN TIEN BAN HANG 10.802.000 359.344.600\"\n      }\n    },\n    {\n      \"row_id\": \"T0034\",\n      \"date\": \"2026-09-04\",\n      \"description\": \"VIETQR NHAN TIEN BAN HANG\",\n      \"counterparty\": null,\n      \"debit\": 0,\n      \"credit\": 10690000,\n      \"balance_after\": 370034600,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 5,\n        \"bbox\": {\n          \"ymin\": 746,\n          \"xmin\": 66,\n          \"ymax\": 759,\n          \"xmax\": 934\n        },\n        \"snippet\": \"04/09/2026 SHN26090496938 VIETQR NHAN TIEN BAN HANG 10.690.000 370.034.600\"\n      }\n    },\n    {\n      \"row_id\": \"T0035\",\n      \"date\": \"2026-09-07\",\n      \"description\": \"LUONG NHAN VIEN T09 - BUI THI THU\",\n      \"counterparty\": \"BUI THI THU\",\n      \"debit\": 4900000,\n      \"credit\": 0,\n      \"balance_after\": 365134600,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 5,\n        \"bbox\": {\n          \"ymin\": 765,\n          \"xmin\": 66,\n          \"ymax\": 777,\n          \"xmax\": 934\n        },\n        \"snippet\": \"07/09/2026 SHN26090746849 LUONG NHAN VIEN T09 - BUI THI THU 4.900.000 365.134.600\"\n      }\n    },\n    {\n      \"row_id\": \"T0036\",\n      \"date\": \"2026-09-07\",\n      \"description\": \"LUONG NHAN VIEN T09 - DANG MINH KHOA\",\n      \"counterparty\": \"DANG MINH KHOA\",\n      \"debit\": 5300000,\n      \"credit\": 0,\n      \"balance_after\": 359834600,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 5,\n        \"bbox\": {\n          \"ymin\": 783,\n          \"xmin\": 66,\n          \"ymax\": 796,\n          \"xmax\": 934\n        },\n        \"snippet\": \"07/09/2026 SHN26090700863 LUONG NHAN VIEN T09 - DANG MINH KHOA 5.300.000 359.834.600\"\n      }\n    },\n    {\n      \"row_id\": \"T0037\",\n      \"date\": \"2026-09-07\",\n      \"description\": \"LUONG NHAN VIEN T09 - HO VAN NAM\",\n      \"counterparty\": \"HO VAN NAM\",\n      \"debit\": 5700000,\n      \"credit\": 0,\n      \"balance_after\": 354134600,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 5,\n        \"bbox\": {\n          \"ymin\": 801,\n          \"xmin\": 66,\n          \"ymax\": 814,\n          \"xmax\": 934\n        },\n        \"snippet\": \"07/09/2026 SHN26090753198 LUONG NHAN VIEN T09 - HO VAN NAM 5.700.000 354.134.600\"\n      }\n    },\n    {\n      \"row_id\": \"T0038\",\n      \"date\": \"2026-09-07\",\n      \"description\": \"LUONG NHAN VIEN T09 - LE VAN TUAN\",\n      \"counterparty\": \"LE VAN TUAN\",\n      \"debit\": 6200000,\n      \"credit\": 0,\n      \"balance_after\": 347934600,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 5,\n        \"bbox\": {\n          \"ymin\": 820,\n          \"xmin\": 66,\n          \"ymax\": 832,\n          \"xmax\": 934\n        },\n        \"snippet\": \"07/09/2026 SHN26090733711 LUONG NHAN VIEN T09 - LE VAN TUAN 6.200.000 347.934.600\"\n      }\n    },\n    {\n      \"row_id\": \"T0039\",\n      \"date\": \"2026-09-07\",\n      \"description\": \"LUONG NHAN VIEN T09 - NGUYEN THI HOA\",\n      \"counterparty\": \"NGUYEN THI HOA\",\n      \"debit\": 6600000,\n      \"credit\": 0,\n      \"balance_after\": 341334600,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 5,\n        \"bbox\": {\n          \"ymin\": 839,\n          \"xmin\": 66,\n          \"ymax\": 851,\n          \"xmax\": 934\n        },\n        \"snippet\": \"07/09/2026 SHN26090704462 LUONG NHAN VIEN T09 - NGUYEN THI HOA 6.600.000 341.334.600\"\n      }\n    },\n    {\n      \"row_id\": \"T0040\",\n      \"date\": \"2026-09-07\",\n      \"description\": \"LUONG NHAN VIEN T09 - PHAM THI MAI\",\n      \"counterparty\": \"PHAM THI MAI\",\n      \"debit\": 5900000,\n      \"credit\": 0,\n      \"balance_after\": 335434600,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 5,\n        \"bbox\": {\n          \"ymin\": 857,\n          \"xmin\": 66,\n          \"ymax\": 869,\n          \"xmax\": 934\n        },\n        \"snippet\": \"07/09/2026 SHN26090729791 LUONG NHAN VIEN T09 - PHAM THI MAI 5.900.000 335.434.600\"\n      }\n    },\n    {\n      \"row_id\": \"T0041\",\n      \"date\": \"2026-09-07\",\n      \"description\": \"LUONG NHAN VIEN T09 - VO THI LAN\",\n      \"counterparty\": \"VO THI LAN\",\n      \"debit\": 5400000,\n      \"credit\": 0,\n      \"balance_after\": 330034600,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 5,\n        \"bbox\": {\n          \"ymin\": 875,\n          \"xmin\": 66,\n          \"ymax\": 888,\n          \"xmax\": 934\n        },\n        \"snippet\": \"07/09/2026 SHN26090751351 LUONG NHAN VIEN T09 - VO THI LAN 5.400.000 330.034.600\"\n      }\n    },\n    {\n      \"row_id\": \"T0042\",\n      \"date\": \"2026-09-07\",\n      \"description\": \"NCC SUA DUONG - CONG TY TNHH THUC PHAM MIE\",\n      \"counterparty\": \"CONG TY TNHH THUC PHAM MIE\",\n      \"debit\": 11334000,\n      \"credit\": 0,\n      \"balance_after\": 318700600,\n      \"source\": {\n        \"doc_id\": \"D01\",\n        \"page\": 5,\n        \"bbox\": {\n          \"ymin\": 894,\n          \"xmin\": 66,\n          \"ymax\": 907,\n          \"xmax\": 934\n        },\n        \"snippet\": \"07/09/2026 SHN26090733899 NCC SUA DUONG - CONG TY TNHH THUC PHAM MIE 11.334.000 318.700.600\"\n      }\n    }\n  ]\n}",
+ "parsed": {
+  "bank_name": "Ngan Hang So Song Han (synthetic)",
+  "account_holder": "TRAN VAN MINH",
+  "account_number_masked": "1903 **** **** 2268",
+  "address": null,
+  "currency": "VND",
+  "period_start": null,
+  "period_end": null,
+  "opening_balance": null,
+  "closing_balance": null,
+  "transactions": [
+   {
+    "row_id": "T0001",
+    "date": "2026-08-11",
+    "description": "GRAB PAYOUT GRABFOOD MERCHANT",
+    "counterparty": "GRAB",
+    "debit": 0.0,
+    "credit": 14070000.0,
+    "balance_after": 248309400.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 5,
+     "bbox": {
+      "ymin": 139,
+      "xmin": 66,
+      "ymax": 152,
+      "xmax": 934
+     },
+     "snippet": "11/08/2026 SHN26081194344 GRAB PAYOUT GRABFOOD MERCHANT 14.070.000 248.309.400"
+    }
+   },
+   {
+    "row_id": "T0002",
+    "date": "2026-08-11",
+    "description": "SHOPEE FOOD PAYOUT",
+    "counterparty": "SHOPEE FOOD",
+    "debit": 0.0,
+    "credit": 9612000.0,
+    "balance_after": 257921400.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 5,
+     "bbox": {
+      "ymin": 158,
+      "xmin": 66,
+      "ymax": 170,
+      "xmax": 934
+     },
+     "snippet": "11/08/2026 SHN26081119018 SHOPEE FOOD PAYOUT 9.612.000 257.921.400"
+    }
+   },
+   {
+    "row_id": "T0003",
+    "date": "2026-08-12",
+    "description": "MERCHANT SETTLEMENT POS THE",
+    "counterparty": null,
+    "debit": 0.0,
+    "credit": 11669000.0,
+    "balance_after": 269590400.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 5,
+     "bbox": {
+      "ymin": 176,
+      "xmin": 66,
+      "ymax": 188,
+      "xmax": 934
+     },
+     "snippet": "12/08/2026 SHN26081284923 MERCHANT SETTLEMENT POS THE 11.669.000 269.590.400"
+    }
+   },
+   {
+    "row_id": "T0004",
+    "date": "2026-08-12",
+    "description": "VIETQR NHAN TIEN BAN HANG",
+    "counterparty": null,
+    "debit": 0.0,
+    "credit": 12671000.0,
+    "balance_after": 282261400.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 5,
+     "bbox": {
+      "ymin": 194,
+      "xmin": 66,
+      "ymax": 207,
+      "xmax": 934
+     },
+     "snippet": "12/08/2026 SHN26081284572 VIETQR NHAN TIEN BAN HANG 12.671.000 282.261.400"
+    }
+   },
+   {
+    "row_id": "T0005",
+    "date": "2026-08-12",
+    "description": "VIETTEL INTERNET CAP QUANG",
+    "counterparty": "VIETTEL",
+    "debit": 495000.0,
+    "credit": 0.0,
+    "balance_after": 281766400.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 5,
+     "bbox": {
+      "ymin": 212,
+      "xmin": 66,
+      "ymax": 225,
+      "xmax": 934
+     },
+     "snippet": "12/08/2026 SHN26081292888 VIETTEL INTERNET CAP QUANG 495.000 281.766.400"
+    }
+   },
+   {
+    "row_id": "T0006",
+    "date": "2026-08-12",
+    "description": "NCC LY NHUA BAO BI - CONG TY TNHH BAO BI SONG",
+    "counterparty": "CONG TY TNHH BAO BI SONG",
+    "debit": 12563000.0,
+    "credit": 0.0,
+    "balance_after": 269203400.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 5,
+     "bbox": {
+      "ymin": 231,
+      "xmin": 66,
+      "ymax": 243,
+      "xmax": 934
+     },
+     "snippet": "12/08/2026 SHN26081215442 NCC LY NHUA BAO BI - CONG TY TNHH BAO BI SONG 12.563.000 269.203.400"
+    }
+   },
+   {
+    "row_id": "T0007",
+    "date": "2026-08-14",
+    "description": "MERCHANT SETTLEMENT POS THE",
+    "counterparty": null,
+    "debit": 0.0,
+    "credit": 10167000.0,
+    "balance_after": 279370400.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 5,
+     "bbox": {
+      "ymin": 249,
+      "xmin": 66,
+      "ymax": 261,
+      "xmax": 934
+     },
+     "snippet": "14/08/2026 SHN26081437755 MERCHANT SETTLEMENT POS THE 10.167.000 279.370.400"
+    }
+   },
+   {
+    "row_id": "T0008",
+    "date": "2026-08-14",
+    "description": "VIETQR NHAN TIEN BAN HANG",
+    "counterparty": null,
+    "debit": 0.0,
+    "credit": 10157000.0,
+    "balance_after": 289527400.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 5,
+     "bbox": {
+      "ymin": 268,
+      "xmin": 66,
+      "ymax": 280,
+      "xmax": 934
+     },
+     "snippet": "14/08/2026 SHN26081432933 VIETQR NHAN TIEN BAN HANG 10.157.000 289.527.400"
+    }
+   },
+   {
+    "row_id": "T0009",
+    "date": "2026-08-17",
+    "description": "GRAB PAYOUT GRABFOOD MERCHANT",
+    "counterparty": "GRAB",
+    "debit": 0.0,
+    "credit": 11053000.0,
+    "balance_after": 300580400.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 5,
+     "bbox": {
+      "ymin": 286,
+      "xmin": 66,
+      "ymax": 298,
+      "xmax": 934
+     },
+     "snippet": "17/08/2026 SHN26081752841 GRAB PAYOUT GRABFOOD MERCHANT 11.053.000 300.580.400"
+    }
+   },
+   {
+    "row_id": "T0010",
+    "date": "2026-08-17",
+    "description": "VIETQR NHAN TIEN BAN HANG",
+    "counterparty": null,
+    "debit": 0.0,
+    "credit": 15347000.0,
+    "balance_after": 315927400.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 5,
+     "bbox": {
+      "ymin": 304,
+      "xmin": 66,
+      "ymax": 317,
+      "xmax": 934
+     },
+     "snippet": "17/08/2026 SHN26081746747 VIETQR NHAN TIEN BAN HANG 15.347.000 315.927.400"
+    }
+   },
+   {
+    "row_id": "T0011",
+    "date": "2026-08-18",
+    "description": "CAP NUOC DA NANG TIEN NUOC",
+    "counterparty": "CAP NUOC DA NANG",
+    "debit": 1628400.0,
+    "credit": 0.0,
+    "balance_after": 314299000.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 5,
+     "bbox": {
+      "ymin": 323,
+      "xmin": 66,
+      "ymax": 335,
+      "xmax": 934
+     },
+     "snippet": "18/08/2026 SHN26081863323 CAP NUOC DA NANG TIEN NUOC 1.628.400 314.299.000"
+    }
+   },
+   {
+    "row_id": "T0012",
+    "date": "2026-08-18",
+    "description": "EVNCPC DA NANG TIEN DIEN",
+    "counterparty": "EVNCPC DA NANG",
+    "debit": 9286400.0,
+    "credit": 0.0,
+    "balance_after": 305012600.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 5,
+     "bbox": {
+      "ymin": 341,
+      "xmin": 66,
+      "ymax": 353,
+      "xmax": 934
+     },
+     "snippet": "18/08/2026 SHN26081895888 EVNCPC DA NANG TIEN DIEN 9.286.400 305.012.600"
+    }
+   },
+   {
+    "row_id": "T0013",
+    "date": "2026-08-19",
+    "description": "VIETQR NHAN TIEN BAN HANG",
+    "counterparty": null,
+    "debit": 0.0,
+    "credit": 13567000.0,
+    "balance_after": 318579600.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 5,
+     "bbox": {
+      "ymin": 360,
+      "xmin": 66,
+      "ymax": 372,
+      "xmax": 934
+     },
+     "snippet": "19/08/2026 SHN26081925499 VIETQR NHAN TIEN BAN HANG 13.567.000 318.579.600"
+    }
+   },
+   {
+    "row_id": "T0014",
+    "date": "2026-08-19",
+    "description": "NCC CA PHE HAT - CONG TY TNHH CA PHE TAY NGU",
+    "counterparty": "CONG TY TNHH CA PHE TAY NGU",
+    "debit": 15370000.0,
+    "credit": 0.0,
+    "balance_after": 303209600.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 5,
+     "bbox": {
+      "ymin": 378,
+      "xmin": 66,
+      "ymax": 390,
+      "xmax": 934
+     },
+     "snippet": "19/08/2026 SHN26081940178 NCC CA PHE HAT - CONG TY TNHH CA PHE TAY NGU 15.370.000 303.209.600"
+    }
+   },
+   {
+    "row_id": "T0015",
+    "date": "2026-08-20",
+    "description": "MERCHANT SETTLEMENT POS THE",
+    "counterparty": null,
+    "debit": 0.0,
+    "credit": 13886000.0,
+    "balance_after": 317095600.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 5,
+     "bbox": {
+      "ymin": 396,
+      "xmin": 66,
+      "ymax": 409,
+      "xmax": 934
+     },
+     "snippet": "20/08/2026 SHN26082032955 MERCHANT SETTLEMENT POS THE 13.886.000 317.095.600"
+    }
+   },
+   {
+    "row_id": "T0016",
+    "date": "2026-08-20",
+    "description": "NCC SUA DUONG - CONG TY TNHH THUC PHAM MIE",
+    "counterparty": "CONG TY TNHH THUC PHAM MIE",
+    "debit": 17308000.0,
+    "credit": 0.0,
+    "balance_after": 299787600.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 5,
+     "bbox": {
+      "ymin": 415,
+      "xmin": 66,
+      "ymax": 427,
+      "xmax": 934
+     },
+     "snippet": "20/08/2026 SHN26082049680 NCC SUA DUONG - CONG TY TNHH THUC PHAM MIE 17.308.000 299.787.600"
+    }
+   },
+   {
+    "row_id": "T0017",
+    "date": "2026-08-21",
+    "description": "NOP TIEN MAT TAI CN HAI CHAU",
+    "counterparty": null,
+    "debit": 0.0,
+    "credit": 7401000.0,
+    "balance_after": 307188600.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 5,
+     "bbox": {
+      "ymin": 433,
+      "xmin": 66,
+      "ymax": 445,
+      "xmax": 934
+     },
+     "snippet": "21/08/2026 SHN26082156815 NOP TIEN MAT TAI CN HAI CHAU 7.401.000 307.188.600"
+    }
+   },
+   {
+    "row_id": "T0018",
+    "date": "2026-08-23",
+    "description": "VIETQR NHAN TIEN BAN HANG",
+    "counterparty": null,
+    "debit": 0.0,
+    "credit": 14225000.0,
+    "balance_after": 321413600.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 5,
+     "bbox": {
+      "ymin": 451,
+      "xmin": 66,
+      "ymax": 464,
+      "xmax": 934
+     },
+     "snippet": "23/08/2026 SHN26082339816 VIETQR NHAN TIEN BAN HANG 14.225.000 321.413.600"
+    }
+   },
+   {
+    "row_id": "T0019",
+    "date": "2026-08-26",
+    "description": "VIETQR NHAN TIEN BAN HANG",
+    "counterparty": null,
+    "debit": 0.0,
+    "credit": 12790000.0,
+    "balance_after": 334203600.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 5,
+     "bbox": {
+      "ymin": 469,
+      "xmin": 66,
+      "ymax": 482,
+      "xmax": 934
+     },
+     "snippet": "26/08/2026 SHN26082607280 VIETQR NHAN TIEN BAN HANG 12.790.000 334.203.600"
+    }
+   },
+   {
+    "row_id": "T0020",
+    "date": "2026-08-26",
+    "description": "NCC BANH TRAI CAY - CHO HAN HANG HOA",
+    "counterparty": "CHO HAN HANG HOA",
+    "debit": 17388000.0,
+    "credit": 0.0,
+    "balance_after": 316815600.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 5,
+     "bbox": {
+      "ymin": 489,
+      "xmin": 66,
+      "ymax": 501,
+      "xmax": 934
+     },
+     "snippet": "26/08/2026 SHN26082609782 NCC BANH TRAI CAY - CHO HAN HANG HOA 17.388.000 316.815.600"
+    }
+   },
+   {
+    "row_id": "T0021",
+    "date": "2026-08-27",
+    "description": "GRAB PAYOUT GRABFOOD MERCHANT",
+    "counterparty": "GRAB",
+    "debit": 0.0,
+    "credit": 9991000.0,
+    "balance_after": 326806600.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 5,
+     "bbox": {
+      "ymin": 507,
+      "xmin": 66,
+      "ymax": 519,
+      "xmax": 934
+     },
+     "snippet": "27/08/2026 SHN26082735622 GRAB PAYOUT GRABFOOD MERCHANT 9.991.000 326.806.600"
+    }
+   },
+   {
+    "row_id": "T0022",
+    "date": "2026-08-27",
+    "description": "NOP TIEN MAT TAI CN HAI CHAU",
+    "counterparty": null,
+    "debit": 0.0,
+    "credit": 10200000.0,
+    "balance_after": 337006600.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 5,
+     "bbox": {
+      "ymin": 526,
+      "xmin": 66,
+      "ymax": 538,
+      "xmax": 934
+     },
+     "snippet": "27/08/2026 SHN26082722471 NOP TIEN MAT TAI CN HAI CHAU 10.200.000 337.006.600"
+    }
+   },
+   {
+    "row_id": "T0023",
+    "date": "2026-08-27",
+    "description": "SHOPEE FOOD PAYOUT",
+    "counterparty": "SHOPEE FOOD",
+    "debit": 0.0,
+    "credit": 7815000.0,
+    "balance_after": 344821600.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 5,
+     "bbox": {
+      "ymin": 544,
+      "xmin": 66,
+      "ymax": 556,
+      "xmax": 934
+     },
+     "snippet": "27/08/2026 SHN26082733375 SHOPEE FOOD PAYOUT 7.815.000 344.821.600"
+    }
+   },
+   {
+    "row_id": "T0024",
+    "date": "2026-08-27",
+    "description": "NCC LY NHUA BAO BI - CONG TY TNHH BAO BI SONG",
+    "counterparty": "CONG TY TNHH BAO BI SONG",
+    "debit": 14357000.0,
+    "credit": 0.0,
+    "balance_after": 330464600.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 5,
+     "bbox": {
+      "ymin": 562,
+      "xmin": 66,
+      "ymax": 575,
+      "xmax": 934
+     },
+     "snippet": "27/08/2026 SHN26082750093 NCC LY NHUA BAO BI - CONG TY TNHH BAO BI SONG 14.357.000 330.464.600"
+    }
+   },
+   {
+    "row_id": "T0025",
+    "date": "2026-08-30",
+    "description": "VIETQR NHAN TIEN BAN HANG",
+    "counterparty": null,
+    "debit": 0.0,
+    "credit": 16047000.0,
+    "balance_after": 346511600.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 5,
+     "bbox": {
+      "ymin": 580,
+      "xmin": 66,
+      "ymax": 593,
+      "xmax": 934
+     },
+     "snippet": "30/08/2026 SHN26083071800 VIETQR NHAN TIEN BAN HANG 16.047.000 346.511.600"
+    }
+   },
+   {
+    "row_id": "T0026",
+    "date": "2026-08-31",
+    "description": "MERCHANT SETTLEMENT POS THE",
+    "counterparty": null,
+    "debit": 0.0,
+    "credit": 13698000.0,
+    "balance_after": 360209600.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 5,
+     "bbox": {
+      "ymin": 599,
+      "xmin": 66,
+      "ymax": 612,
+      "xmax": 934
+     },
+     "snippet": "31/08/2026 SHN26083107242 MERCHANT SETTLEMENT POS THE 13.698.000 360.209.600"
+    }
+   },
+   {
+    "row_id": "T0027",
+    "date": "2026-09-01",
+    "description": "MERCHANT SETTLEMENT POS THE",
+    "counterparty": null,
+    "debit": 0.0,
+    "credit": 11075000.0,
+    "balance_after": 371284600.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 5,
+     "bbox": {
+      "ymin": 617,
+      "xmin": 66,
+      "ymax": 629,
+      "xmax": 934
+     },
+     "snippet": "01/09/2026 SHN26090132300 MERCHANT SETTLEMENT POS THE 11.075.000 371.284.600"
+    }
+   },
+   {
+    "row_id": "T0028",
+    "date": "2026-09-01",
+    "description": "TIEN THUE NHA T09/2026 - 112 VO NGUYEN GIAP",
+    "counterparty": null,
+    "debit": 35000000.0,
+    "credit": 0.0,
+    "balance_after": 336284600.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 5,
+     "bbox": {
+      "ymin": 636,
+      "xmin": 66,
+      "ymax": 648,
+      "xmax": 934
+     },
+     "snippet": "01/09/2026 SHN26090175270 TIEN THUE NHA T09/2026 - 112 VO NGUYEN GIAP 35.000.000 336.284.600"
+    }
+   },
+   {
+    "row_id": "T0029",
+    "date": "2026-09-02",
+    "description": "NOP TIEN MAT TAI CN HAI CHAU",
+    "counterparty": null,
+    "debit": 0.0,
+    "credit": 8299000.0,
+    "balance_after": 344583600.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 5,
+     "bbox": {
+      "ymin": 654,
+      "xmin": 66,
+      "ymax": 667,
+      "xmax": 934
+     },
+     "snippet": "02/09/2026 SHN26090254492 NOP TIEN MAT TAI CN HAI CHAU 8.299.000 344.583.600"
+    }
+   },
+   {
+    "row_id": "T0030",
+    "date": "2026-09-02",
+    "description": "SHOPEE FOOD PAYOUT",
+    "counterparty": "SHOPEE FOOD",
+    "debit": 0.0,
+    "credit": 8257000.0,
+    "balance_after": 352840600.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 5,
+     "bbox": {
+      "ymin": 673,
+      "xmin": 66,
+      "ymax": 685,
+      "xmax": 934
+     },
+     "snippet": "02/09/2026 SHN26090286844 SHOPEE FOOD PAYOUT 8.257.000 352.840.600"
+    }
+   },
+   {
+    "row_id": "T0031",
+    "date": "2026-09-02",
+    "description": "NCC CA PHE HAT - CONG TY TNHH CA PHE TAY NGU",
+    "counterparty": "CONG TY TNHH CA PHE TAY NGU",
+    "debit": 17862000.0,
+    "credit": 0.0,
+    "balance_after": 334978600.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 5,
+     "bbox": {
+      "ymin": 691,
+      "xmin": 66,
+      "ymax": 703,
+      "xmax": 934
+     },
+     "snippet": "02/09/2026 SHN26090202030 NCC CA PHE HAT - CONG TY TNHH CA PHE TAY NGU 17.862.000 334.978.600"
+    }
+   },
+   {
+    "row_id": "T0032",
+    "date": "2026-09-03",
+    "description": "GRAB PAYOUT GRABFOOD MERCHANT",
+    "counterparty": "GRAB",
+    "debit": 0.0,
+    "credit": 13564000.0,
+    "balance_after": 348542600.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 5,
+     "bbox": {
+      "ymin": 709,
+      "xmin": 66,
+      "ymax": 722,
+      "xmax": 934
+     },
+     "snippet": "03/09/2026 SHN26090309752 GRAB PAYOUT GRABFOOD MERCHANT 13.564.000 348.542.600"
+    }
+   },
+   {
+    "row_id": "T0033",
+    "date": "2026-09-03",
+    "description": "VIETQR NHAN TIEN BAN HANG",
+    "counterparty": null,
+    "debit": 0.0,
+    "credit": 10802000.0,
+    "balance_after": 359344600.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 5,
+     "bbox": {
+      "ymin": 728,
+      "xmin": 66,
+      "ymax": 740,
+      "xmax": 934
+     },
+     "snippet": "03/09/2026 SHN26090318477 VIETQR NHAN TIEN BAN HANG 10.802.000 359.344.600"
+    }
+   },
+   {
+    "row_id": "T0034",
+    "date": "2026-09-04",
+    "description": "VIETQR NHAN TIEN BAN HANG",
+    "counterparty": null,
+    "debit": 0.0,
+    "credit": 10690000.0,
+    "balance_after": 370034600.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 5,
+     "bbox": {
+      "ymin": 746,
+      "xmin": 66,
+      "ymax": 759,
+      "xmax": 934
+     },
+     "snippet": "04/09/2026 SHN26090496938 VIETQR NHAN TIEN BAN HANG 10.690.000 370.034.600"
+    }
+   },
+   {
+    "row_id": "T0035",
+    "date": "2026-09-07",
+    "description": "LUONG NHAN VIEN T09 - BUI THI THU",
+    "counterparty": "BUI THI THU",
+    "debit": 4900000.0,
+    "credit": 0.0,
+    "balance_after": 365134600.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 5,
+     "bbox": {
+      "ymin": 765,
+      "xmin": 66,
+      "ymax": 777,
+      "xmax": 934
+     },
+     "snippet": "07/09/2026 SHN26090746849 LUONG NHAN VIEN T09 - BUI THI THU 4.900.000 365.134.600"
+    }
+   },
+   {
+    "row_id": "T0036",
+    "date": "2026-09-07",
+    "description": "LUONG NHAN VIEN T09 - DANG MINH KHOA",
+    "counterparty": "DANG MINH KHOA",
+    "debit": 5300000.0,
+    "credit": 0.0,
+    "balance_after": 359834600.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 5,
+     "bbox": {
+      "ymin": 783,
+      "xmin": 66,
+      "ymax": 796,
+      "xmax": 934
+     },
+     "snippet": "07/09/2026 SHN26090700863 LUONG NHAN VIEN T09 - DANG MINH KHOA 5.300.000 359.834.600"
+    }
+   },
+   {
+    "row_id": "T0037",
+    "date": "2026-09-07",
+    "description": "LUONG NHAN VIEN T09 - HO VAN NAM",
+    "counterparty": "HO VAN NAM",
+    "debit": 5700000.0,
+    "credit": 0.0,
+    "balance_after": 354134600.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 5,
+     "bbox": {
+      "ymin": 801,
+      "xmin": 66,
+      "ymax": 814,
+      "xmax": 934
+     },
+     "snippet": "07/09/2026 SHN26090753198 LUONG NHAN VIEN T09 - HO VAN NAM 5.700.000 354.134.600"
+    }
+   },
+   {
+    "row_id": "T0038",
+    "date": "2026-09-07",
+    "description": "LUONG NHAN VIEN T09 - LE VAN TUAN",
+    "counterparty": "LE VAN TUAN",
+    "debit": 6200000.0,
+    "credit": 0.0,
+    "balance_after": 347934600.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 5,
+     "bbox": {
+      "ymin": 820,
+      "xmin": 66,
+      "ymax": 832,
+      "xmax": 934
+     },
+     "snippet": "07/09/2026 SHN26090733711 LUONG NHAN VIEN T09 - LE VAN TUAN 6.200.000 347.934.600"
+    }
+   },
+   {
+    "row_id": "T0039",
+    "date": "2026-09-07",
+    "description": "LUONG NHAN VIEN T09 - NGUYEN THI HOA",
+    "counterparty": "NGUYEN THI HOA",
+    "debit": 6600000.0,
+    "credit": 0.0,
+    "balance_after": 341334600.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 5,
+     "bbox": {
+      "ymin": 839,
+      "xmin": 66,
+      "ymax": 851,
+      "xmax": 934
+     },
+     "snippet": "07/09/2026 SHN26090704462 LUONG NHAN VIEN T09 - NGUYEN THI HOA 6.600.000 341.334.600"
+    }
+   },
+   {
+    "row_id": "T0040",
+    "date": "2026-09-07",
+    "description": "LUONG NHAN VIEN T09 - PHAM THI MAI",
+    "counterparty": "PHAM THI MAI",
+    "debit": 5900000.0,
+    "credit": 0.0,
+    "balance_after": 335434600.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 5,
+     "bbox": {
+      "ymin": 857,
+      "xmin": 66,
+      "ymax": 869,
+      "xmax": 934
+     },
+     "snippet": "07/09/2026 SHN26090729791 LUONG NHAN VIEN T09 - PHAM THI MAI 5.900.000 335.434.600"
+    }
+   },
+   {
+    "row_id": "T0041",
+    "date": "2026-09-07",
+    "description": "LUONG NHAN VIEN T09 - VO THI LAN",
+    "counterparty": "VO THI LAN",
+    "debit": 5400000.0,
+    "credit": 0.0,
+    "balance_after": 330034600.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 5,
+     "bbox": {
+      "ymin": 875,
+      "xmin": 66,
+      "ymax": 888,
+      "xmax": 934
+     },
+     "snippet": "07/09/2026 SHN26090751351 LUONG NHAN VIEN T09 - VO THI LAN 5.400.000 330.034.600"
+    }
+   },
+   {
+    "row_id": "T0042",
+    "date": "2026-09-07",
+    "description": "NCC SUA DUONG - CONG TY TNHH THUC PHAM MIE",
+    "counterparty": "CONG TY TNHH THUC PHAM MIE",
+    "debit": 11334000.0,
+    "credit": 0.0,
+    "balance_after": 318700600.0,
+    "source": {
+     "doc_id": "D01",
+     "page": 5,
+     "bbox": {
+      "ymin": 894,
+      "xmin": 66,
+      "ymax": 907,
+      "xmax": 934
+     },
+     "snippet": "07/09/2026 SHN26090733899 NCC SUA DUONG - CONG TY TNHH THUC PHAM MIE 11.334.000 318.700.600"
+    }
+   }
+  ]
+ },
+ "state": {
+  "output": {
+   "bank_name": "Ngan Hang So Song Han (synthetic)",
+   "account_holder": "TRAN VAN MINH",
+   "account_number_masked": "1903 **** **** 2268",
+   "currency": "VND",
+   "transactions": [
+    {
+     "row_id": "T0001",
+     "date": "2026-08-11",
+     "description": "GRAB PAYOUT GRABFOOD MERCHANT",
+     "counterparty": "GRAB",
+     "debit": 0.0,
+     "credit": 14070000.0,
+     "balance_after": 248309400.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 5,
+      "bbox": {
+       "ymin": 139,
+       "xmin": 66,
+       "ymax": 152,
+       "xmax": 934
+      },
+      "snippet": "11/08/2026 SHN26081194344 GRAB PAYOUT GRABFOOD MERCHANT 14.070.000 248.309.400"
+     }
+    },
+    {
+     "row_id": "T0002",
+     "date": "2026-08-11",
+     "description": "SHOPEE FOOD PAYOUT",
+     "counterparty": "SHOPEE FOOD",
+     "debit": 0.0,
+     "credit": 9612000.0,
+     "balance_after": 257921400.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 5,
+      "bbox": {
+       "ymin": 158,
+       "xmin": 66,
+       "ymax": 170,
+       "xmax": 934
+      },
+      "snippet": "11/08/2026 SHN26081119018 SHOPEE FOOD PAYOUT 9.612.000 257.921.400"
+     }
+    },
+    {
+     "row_id": "T0003",
+     "date": "2026-08-12",
+     "description": "MERCHANT SETTLEMENT POS THE",
+     "debit": 0.0,
+     "credit": 11669000.0,
+     "balance_after": 269590400.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 5,
+      "bbox": {
+       "ymin": 176,
+       "xmin": 66,
+       "ymax": 188,
+       "xmax": 934
+      },
+      "snippet": "12/08/2026 SHN26081284923 MERCHANT SETTLEMENT POS THE 11.669.000 269.590.400"
+     }
+    },
+    {
+     "row_id": "T0004",
+     "date": "2026-08-12",
+     "description": "VIETQR NHAN TIEN BAN HANG",
+     "debit": 0.0,
+     "credit": 12671000.0,
+     "balance_after": 282261400.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 5,
+      "bbox": {
+       "ymin": 194,
+       "xmin": 66,
+       "ymax": 207,
+       "xmax": 934
+      },
+      "snippet": "12/08/2026 SHN26081284572 VIETQR NHAN TIEN BAN HANG 12.671.000 282.261.400"
+     }
+    },
+    {
+     "row_id": "T0005",
+     "date": "2026-08-12",
+     "description": "VIETTEL INTERNET CAP QUANG",
+     "counterparty": "VIETTEL",
+     "debit": 495000.0,
+     "credit": 0.0,
+     "balance_after": 281766400.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 5,
+      "bbox": {
+       "ymin": 212,
+       "xmin": 66,
+       "ymax": 225,
+       "xmax": 934
+      },
+      "snippet": "12/08/2026 SHN26081292888 VIETTEL INTERNET CAP QUANG 495.000 281.766.400"
+     }
+    },
+    {
+     "row_id": "T0006",
+     "date": "2026-08-12",
+     "description": "NCC LY NHUA BAO BI - CONG TY TNHH BAO BI SONG",
+     "counterparty": "CONG TY TNHH BAO BI SONG",
+     "debit": 12563000.0,
+     "credit": 0.0,
+     "balance_after": 269203400.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 5,
+      "bbox": {
+       "ymin": 231,
+       "xmin": 66,
+       "ymax": 243,
+       "xmax": 934
+      },
+      "snippet": "12/08/2026 SHN26081215442 NCC LY NHUA BAO BI - CONG TY TNHH BAO BI SONG 12.563.000 269.203.400"
+     }
+    },
+    {
+     "row_id": "T0007",
+     "date": "2026-08-14",
+     "description": "MERCHANT SETTLEMENT POS THE",
+     "debit": 0.0,
+     "credit": 10167000.0,
+     "balance_after": 279370400.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 5,
+      "bbox": {
+       "ymin": 249,
+       "xmin": 66,
+       "ymax": 261,
+       "xmax": 934
+      },
+      "snippet": "14/08/2026 SHN26081437755 MERCHANT SETTLEMENT POS THE 10.167.000 279.370.400"
+     }
+    },
+    {
+     "row_id": "T0008",
+     "date": "2026-08-14",
+     "description": "VIETQR NHAN TIEN BAN HANG",
+     "debit": 0.0,
+     "credit": 10157000.0,
+     "balance_after": 289527400.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 5,
+      "bbox": {
+       "ymin": 268,
+       "xmin": 66,
+       "ymax": 280,
+       "xmax": 934
+      },
+      "snippet": "14/08/2026 SHN26081432933 VIETQR NHAN TIEN BAN HANG 10.157.000 289.527.400"
+     }
+    },
+    {
+     "row_id": "T0009",
+     "date": "2026-08-17",
+     "description": "GRAB PAYOUT GRABFOOD MERCHANT",
+     "counterparty": "GRAB",
+     "debit": 0.0,
+     "credit": 11053000.0,
+     "balance_after": 300580400.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 5,
+      "bbox": {
+       "ymin": 286,
+       "xmin": 66,
+       "ymax": 298,
+       "xmax": 934
+      },
+      "snippet": "17/08/2026 SHN26081752841 GRAB PAYOUT GRABFOOD MERCHANT 11.053.000 300.580.400"
+     }
+    },
+    {
+     "row_id": "T0010",
+     "date": "2026-08-17",
+     "description": "VIETQR NHAN TIEN BAN HANG",
+     "debit": 0.0,
+     "credit": 15347000.0,
+     "balance_after": 315927400.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 5,
+      "bbox": {
+       "ymin": 304,
+       "xmin": 66,
+       "ymax": 317,
+       "xmax": 934
+      },
+      "snippet": "17/08/2026 SHN26081746747 VIETQR NHAN TIEN BAN HANG 15.347.000 315.927.400"
+     }
+    },
+    {
+     "row_id": "T0011",
+     "date": "2026-08-18",
+     "description": "CAP NUOC DA NANG TIEN NUOC",
+     "counterparty": "CAP NUOC DA NANG",
+     "debit": 1628400.0,
+     "credit": 0.0,
+     "balance_after": 314299000.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 5,
+      "bbox": {
+       "ymin": 323,
+       "xmin": 66,
+       "ymax": 335,
+       "xmax": 934
+      },
+      "snippet": "18/08/2026 SHN26081863323 CAP NUOC DA NANG TIEN NUOC 1.628.400 314.299.000"
+     }
+    },
+    {
+     "row_id": "T0012",
+     "date": "2026-08-18",
+     "description": "EVNCPC DA NANG TIEN DIEN",
+     "counterparty": "EVNCPC DA NANG",
+     "debit": 9286400.0,
+     "credit": 0.0,
+     "balance_after": 305012600.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 5,
+      "bbox": {
+       "ymin": 341,
+       "xmin": 66,
+       "ymax": 353,
+       "xmax": 934
+      },
+      "snippet": "18/08/2026 SHN26081895888 EVNCPC DA NANG TIEN DIEN 9.286.400 305.012.600"
+     }
+    },
+    {
+     "row_id": "T0013",
+     "date": "2026-08-19",
+     "description": "VIETQR NHAN TIEN BAN HANG",
+     "debit": 0.0,
+     "credit": 13567000.0,
+     "balance_after": 318579600.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 5,
+      "bbox": {
+       "ymin": 360,
+       "xmin": 66,
+       "ymax": 372,
+       "xmax": 934
+      },
+      "snippet": "19/08/2026 SHN26081925499 VIETQR NHAN TIEN BAN HANG 13.567.000 318.579.600"
+     }
+    },
+    {
+     "row_id": "T0014",
+     "date": "2026-08-19",
+     "description": "NCC CA PHE HAT - CONG TY TNHH CA PHE TAY NGU",
+     "counterparty": "CONG TY TNHH CA PHE TAY NGU",
+     "debit": 15370000.0,
+     "credit": 0.0,
+     "balance_after": 303209600.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 5,
+      "bbox": {
+       "ymin": 378,
+       "xmin": 66,
+       "ymax": 390,
+       "xmax": 934
+      },
+      "snippet": "19/08/2026 SHN26081940178 NCC CA PHE HAT - CONG TY TNHH CA PHE TAY NGU 15.370.000 303.209.600"
+     }
+    },
+    {
+     "row_id": "T0015",
+     "date": "2026-08-20",
+     "description": "MERCHANT SETTLEMENT POS THE",
+     "debit": 0.0,
+     "credit": 13886000.0,
+     "balance_after": 317095600.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 5,
+      "bbox": {
+       "ymin": 396,
+       "xmin": 66,
+       "ymax": 409,
+       "xmax": 934
+      },
+      "snippet": "20/08/2026 SHN26082032955 MERCHANT SETTLEMENT POS THE 13.886.000 317.095.600"
+     }
+    },
+    {
+     "row_id": "T0016",
+     "date": "2026-08-20",
+     "description": "NCC SUA DUONG - CONG TY TNHH THUC PHAM MIE",
+     "counterparty": "CONG TY TNHH THUC PHAM MIE",
+     "debit": 17308000.0,
+     "credit": 0.0,
+     "balance_after": 299787600.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 5,
+      "bbox": {
+       "ymin": 415,
+       "xmin": 66,
+       "ymax": 427,
+       "xmax": 934
+      },
+      "snippet": "20/08/2026 SHN26082049680 NCC SUA DUONG - CONG TY TNHH THUC PHAM MIE 17.308.000 299.787.600"
+     }
+    },
+    {
+     "row_id": "T0017",
+     "date": "2026-08-21",
+     "description": "NOP TIEN MAT TAI CN HAI CHAU",
+     "debit": 0.0,
+     "credit": 7401000.0,
+     "balance_after": 307188600.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 5,
+      "bbox": {
+       "ymin": 433,
+       "xmin": 66,
+       "ymax": 445,
+       "xmax": 934
+      },
+      "snippet": "21/08/2026 SHN26082156815 NOP TIEN MAT TAI CN HAI CHAU 7.401.000 307.188.600"
+     }
+    },
+    {
+     "row_id": "T0018",
+     "date": "2026-08-23",
+     "description": "VIETQR NHAN TIEN BAN HANG",
+     "debit": 0.0,
+     "credit": 14225000.0,
+     "balance_after": 321413600.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 5,
+      "bbox": {
+       "ymin": 451,
+       "xmin": 66,
+       "ymax": 464,
+       "xmax": 934
+      },
+      "snippet": "23/08/2026 SHN26082339816 VIETQR NHAN TIEN BAN HANG 14.225.000 321.413.600"
+     }
+    },
+    {
+     "row_id": "T0019",
+     "date": "2026-08-26",
+     "description": "VIETQR NHAN TIEN BAN HANG",
+     "debit": 0.0,
+     "credit": 12790000.0,
+     "balance_after": 334203600.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 5,
+      "bbox": {
+       "ymin": 469,
+       "xmin": 66,
+       "ymax": 482,
+       "xmax": 934
+      },
+      "snippet": "26/08/2026 SHN26082607280 VIETQR NHAN TIEN BAN HANG 12.790.000 334.203.600"
+     }
+    },
+    {
+     "row_id": "T0020",
+     "date": "2026-08-26",
+     "description": "NCC BANH TRAI CAY - CHO HAN HANG HOA",
+     "counterparty": "CHO HAN HANG HOA",
+     "debit": 17388000.0,
+     "credit": 0.0,
+     "balance_after": 316815600.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 5,
+      "bbox": {
+       "ymin": 489,
+       "xmin": 66,
+       "ymax": 501,
+       "xmax": 934
+      },
+      "snippet": "26/08/2026 SHN26082609782 NCC BANH TRAI CAY - CHO HAN HANG HOA 17.388.000 316.815.600"
+     }
+    },
+    {
+     "row_id": "T0021",
+     "date": "2026-08-27",
+     "description": "GRAB PAYOUT GRABFOOD MERCHANT",
+     "counterparty": "GRAB",
+     "debit": 0.0,
+     "credit": 9991000.0,
+     "balance_after": 326806600.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 5,
+      "bbox": {
+       "ymin": 507,
+       "xmin": 66,
+       "ymax": 519,
+       "xmax": 934
+      },
+      "snippet": "27/08/2026 SHN26082735622 GRAB PAYOUT GRABFOOD MERCHANT 9.991.000 326.806.600"
+     }
+    },
+    {
+     "row_id": "T0022",
+     "date": "2026-08-27",
+     "description": "NOP TIEN MAT TAI CN HAI CHAU",
+     "debit": 0.0,
+     "credit": 10200000.0,
+     "balance_after": 337006600.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 5,
+      "bbox": {
+       "ymin": 526,
+       "xmin": 66,
+       "ymax": 538,
+       "xmax": 934
+      },
+      "snippet": "27/08/2026 SHN26082722471 NOP TIEN MAT TAI CN HAI CHAU 10.200.000 337.006.600"
+     }
+    },
+    {
+     "row_id": "T0023",
+     "date": "2026-08-27",
+     "description": "SHOPEE FOOD PAYOUT",
+     "counterparty": "SHOPEE FOOD",
+     "debit": 0.0,
+     "credit": 7815000.0,
+     "balance_after": 344821600.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 5,
+      "bbox": {
+       "ymin": 544,
+       "xmin": 66,
+       "ymax": 556,
+       "xmax": 934
+      },
+      "snippet": "27/08/2026 SHN26082733375 SHOPEE FOOD PAYOUT 7.815.000 344.821.600"
+     }
+    },
+    {
+     "row_id": "T0024",
+     "date": "2026-08-27",
+     "description": "NCC LY NHUA BAO BI - CONG TY TNHH BAO BI SONG",
+     "counterparty": "CONG TY TNHH BAO BI SONG",
+     "debit": 14357000.0,
+     "credit": 0.0,
+     "balance_after": 330464600.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 5,
+      "bbox": {
+       "ymin": 562,
+       "xmin": 66,
+       "ymax": 575,
+       "xmax": 934
+      },
+      "snippet": "27/08/2026 SHN26082750093 NCC LY NHUA BAO BI - CONG TY TNHH BAO BI SONG 14.357.000 330.464.600"
+     }
+    },
+    {
+     "row_id": "T0025",
+     "date": "2026-08-30",
+     "description": "VIETQR NHAN TIEN BAN HANG",
+     "debit": 0.0,
+     "credit": 16047000.0,
+     "balance_after": 346511600.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 5,
+      "bbox": {
+       "ymin": 580,
+       "xmin": 66,
+       "ymax": 593,
+       "xmax": 934
+      },
+      "snippet": "30/08/2026 SHN26083071800 VIETQR NHAN TIEN BAN HANG 16.047.000 346.511.600"
+     }
+    },
+    {
+     "row_id": "T0026",
+     "date": "2026-08-31",
+     "description": "MERCHANT SETTLEMENT POS THE",
+     "debit": 0.0,
+     "credit": 13698000.0,
+     "balance_after": 360209600.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 5,
+      "bbox": {
+       "ymin": 599,
+       "xmin": 66,
+       "ymax": 612,
+       "xmax": 934
+      },
+      "snippet": "31/08/2026 SHN26083107242 MERCHANT SETTLEMENT POS THE 13.698.000 360.209.600"
+     }
+    },
+    {
+     "row_id": "T0027",
+     "date": "2026-09-01",
+     "description": "MERCHANT SETTLEMENT POS THE",
+     "debit": 0.0,
+     "credit": 11075000.0,
+     "balance_after": 371284600.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 5,
+      "bbox": {
+       "ymin": 617,
+       "xmin": 66,
+       "ymax": 629,
+       "xmax": 934
+      },
+      "snippet": "01/09/2026 SHN26090132300 MERCHANT SETTLEMENT POS THE 11.075.000 371.284.600"
+     }
+    },
+    {
+     "row_id": "T0028",
+     "date": "2026-09-01",
+     "description": "TIEN THUE NHA T09/2026 - 112 VO NGUYEN GIAP",
+     "debit": 35000000.0,
+     "credit": 0.0,
+     "balance_after": 336284600.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 5,
+      "bbox": {
+       "ymin": 636,
+       "xmin": 66,
+       "ymax": 648,
+       "xmax": 934
+      },
+      "snippet": "01/09/2026 SHN26090175270 TIEN THUE NHA T09/2026 - 112 VO NGUYEN GIAP 35.000.000 336.284.600"
+     }
+    },
+    {
+     "row_id": "T0029",
+     "date": "2026-09-02",
+     "description": "NOP TIEN MAT TAI CN HAI CHAU",
+     "debit": 0.0,
+     "credit": 8299000.0,
+     "balance_after": 344583600.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 5,
+      "bbox": {
+       "ymin": 654,
+       "xmin": 66,
+       "ymax": 667,
+       "xmax": 934
+      },
+      "snippet": "02/09/2026 SHN26090254492 NOP TIEN MAT TAI CN HAI CHAU 8.299.000 344.583.600"
+     }
+    },
+    {
+     "row_id": "T0030",
+     "date": "2026-09-02",
+     "description": "SHOPEE FOOD PAYOUT",
+     "counterparty": "SHOPEE FOOD",
+     "debit": 0.0,
+     "credit": 8257000.0,
+     "balance_after": 352840600.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 5,
+      "bbox": {
+       "ymin": 673,
+       "xmin": 66,
+       "ymax": 685,
+       "xmax": 934
+      },
+      "snippet": "02/09/2026 SHN26090286844 SHOPEE FOOD PAYOUT 8.257.000 352.840.600"
+     }
+    },
+    {
+     "row_id": "T0031",
+     "date": "2026-09-02",
+     "description": "NCC CA PHE HAT - CONG TY TNHH CA PHE TAY NGU",
+     "counterparty": "CONG TY TNHH CA PHE TAY NGU",
+     "debit": 17862000.0,
+     "credit": 0.0,
+     "balance_after": 334978600.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 5,
+      "bbox": {
+       "ymin": 691,
+       "xmin": 66,
+       "ymax": 703,
+       "xmax": 934
+      },
+      "snippet": "02/09/2026 SHN26090202030 NCC CA PHE HAT - CONG TY TNHH CA PHE TAY NGU 17.862.000 334.978.600"
+     }
+    },
+    {
+     "row_id": "T0032",
+     "date": "2026-09-03",
+     "description": "GRAB PAYOUT GRABFOOD MERCHANT",
+     "counterparty": "GRAB",
+     "debit": 0.0,
+     "credit": 13564000.0,
+     "balance_after": 348542600.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 5,
+      "bbox": {
+       "ymin": 709,
+       "xmin": 66,
+       "ymax": 722,
+       "xmax": 934
+      },
+      "snippet": "03/09/2026 SHN26090309752 GRAB PAYOUT GRABFOOD MERCHANT 13.564.000 348.542.600"
+     }
+    },
+    {
+     "row_id": "T0033",
+     "date": "2026-09-03",
+     "description": "VIETQR NHAN TIEN BAN HANG",
+     "debit": 0.0,
+     "credit": 10802000.0,
+     "balance_after": 359344600.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 5,
+      "bbox": {
+       "ymin": 728,
+       "xmin": 66,
+       "ymax": 740,
+       "xmax": 934
+      },
+      "snippet": "03/09/2026 SHN26090318477 VIETQR NHAN TIEN BAN HANG 10.802.000 359.344.600"
+     }
+    },
+    {
+     "row_id": "T0034",
+     "date": "2026-09-04",
+     "description": "VIETQR NHAN TIEN BAN HANG",
+     "debit": 0.0,
+     "credit": 10690000.0,
+     "balance_after": 370034600.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 5,
+      "bbox": {
+       "ymin": 746,
+       "xmin": 66,
+       "ymax": 759,
+       "xmax": 934
+      },
+      "snippet": "04/09/2026 SHN26090496938 VIETQR NHAN TIEN BAN HANG 10.690.000 370.034.600"
+     }
+    },
+    {
+     "row_id": "T0035",
+     "date": "2026-09-07",
+     "description": "LUONG NHAN VIEN T09 - BUI THI THU",
+     "counterparty": "BUI THI THU",
+     "debit": 4900000.0,
+     "credit": 0.0,
+     "balance_after": 365134600.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 5,
+      "bbox": {
+       "ymin": 765,
+       "xmin": 66,
+       "ymax": 777,
+       "xmax": 934
+      },
+      "snippet": "07/09/2026 SHN26090746849 LUONG NHAN VIEN T09 - BUI THI THU 4.900.000 365.134.600"
+     }
+    },
+    {
+     "row_id": "T0036",
+     "date": "2026-09-07",
+     "description": "LUONG NHAN VIEN T09 - DANG MINH KHOA",
+     "counterparty": "DANG MINH KHOA",
+     "debit": 5300000.0,
+     "credit": 0.0,
+     "balance_after": 359834600.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 5,
+      "bbox": {
+       "ymin": 783,
+       "xmin": 66,
+       "ymax": 796,
+       "xmax": 934
+      },
+      "snippet": "07/09/2026 SHN26090700863 LUONG NHAN VIEN T09 - DANG MINH KHOA 5.300.000 359.834.600"
+     }
+    },
+    {
+     "row_id": "T0037",
+     "date": "2026-09-07",
+     "description": "LUONG NHAN VIEN T09 - HO VAN NAM",
+     "counterparty": "HO VAN NAM",
+     "debit": 5700000.0,
+     "credit": 0.0,
+     "balance_after": 354134600.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 5,
+      "bbox": {
+       "ymin": 801,
+       "xmin": 66,
+       "ymax": 814,
+       "xmax": 934
+      },
+      "snippet": "07/09/2026 SHN26090753198 LUONG NHAN VIEN T09 - HO VAN NAM 5.700.000 354.134.600"
+     }
+    },
+    {
+     "row_id": "T0038",
+     "date": "2026-09-07",
+     "description": "LUONG NHAN VIEN T09 - LE VAN TUAN",
+     "counterparty": "LE VAN TUAN",
+     "debit": 6200000.0,
+     "credit": 0.0,
+     "balance_after": 347934600.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 5,
+      "bbox": {
+       "ymin": 820,
+       "xmin": 66,
+       "ymax": 832,
+       "xmax": 934
+      },
+      "snippet": "07/09/2026 SHN26090733711 LUONG NHAN VIEN T09 - LE VAN TUAN 6.200.000 347.934.600"
+     }
+    },
+    {
+     "row_id": "T0039",
+     "date": "2026-09-07",
+     "description": "LUONG NHAN VIEN T09 - NGUYEN THI HOA",
+     "counterparty": "NGUYEN THI HOA",
+     "debit": 6600000.0,
+     "credit": 0.0,
+     "balance_after": 341334600.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 5,
+      "bbox": {
+       "ymin": 839,
+       "xmin": 66,
+       "ymax": 851,
+       "xmax": 934
+      },
+      "snippet": "07/09/2026 SHN26090704462 LUONG NHAN VIEN T09 - NGUYEN THI HOA 6.600.000 341.334.600"
+     }
+    },
+    {
+     "row_id": "T0040",
+     "date": "2026-09-07",
+     "description": "LUONG NHAN VIEN T09 - PHAM THI MAI",
+     "counterparty": "PHAM THI MAI",
+     "debit": 5900000.0,
+     "credit": 0.0,
+     "balance_after": 335434600.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 5,
+      "bbox": {
+       "ymin": 857,
+       "xmin": 66,
+       "ymax": 869,
+       "xmax": 934
+      },
+      "snippet": "07/09/2026 SHN26090729791 LUONG NHAN VIEN T09 - PHAM THI MAI 5.900.000 335.434.600"
+     }
+    },
+    {
+     "row_id": "T0041",
+     "date": "2026-09-07",
+     "description": "LUONG NHAN VIEN T09 - VO THI LAN",
+     "counterparty": "VO THI LAN",
+     "debit": 5400000.0,
+     "credit": 0.0,
+     "balance_after": 330034600.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 5,
+      "bbox": {
+       "ymin": 875,
+       "xmin": 66,
+       "ymax": 888,
+       "xmax": 934
+      },
+      "snippet": "07/09/2026 SHN26090751351 LUONG NHAN VIEN T09 - VO THI LAN 5.400.000 330.034.600"
+     }
+    },
+    {
+     "row_id": "T0042",
+     "date": "2026-09-07",
+     "description": "NCC SUA DUONG - CONG TY TNHH THUC PHAM MIE",
+     "counterparty": "CONG TY TNHH THUC PHAM MIE",
+     "debit": 11334000.0,
+     "credit": 0.0,
+     "balance_after": 318700600.0,
+     "source": {
+      "doc_id": "D01",
+      "page": 5,
+      "bbox": {
+       "ymin": 894,
+       "xmin": 66,
+       "ymax": 907,
+       "xmax": 934
+      },
+      "snippet": "07/09/2026 SHN26090733899 NCC SUA DUONG - CONG TY TNHH THUC PHAM MIE 11.334.000 318.700.600"
+     }
+    }
+   ]
+  }
+ },
+ "input_tokens": 2858,
+ "output_tokens": 10554,
+ "thinking_tokens": 0,
+ "model": "gemini-3.8-flash",
+ "prompt_version": "extractor-page-v1.0",
+ "agent": "extractor:bank_statement:page",
+ "cached_at": "2026-12-01T13:22:31+00:00"
+}

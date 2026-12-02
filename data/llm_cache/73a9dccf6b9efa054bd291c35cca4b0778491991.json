@@ -1,0 +1,182 @@
+{
+ "text": "{\n  \"merchant\": \"TOKO KIMIA JAYA\",\n  \"date\": \"2026-06-18\",\n  \"receipt_number\": \"TO-5029\",\n  \"currency\": \"IDR\",\n  \"total\": {\n    \"value\": 4510000,\n    \"source\": {\n      \"doc_id\": \"D02\",\n      \"page\": 1,\n      \"bbox\": {\n        \"ymin\": 688,\n        \"xmin\": 694,\n        \"ymax\": 712,\n        \"xmax\": 894\n      },\n      \"snippet\": \"IDR 4.510.000\"\n    }\n  },\n  \"items\": [\n    {\n      \"description\": \"Deterjen cair 20L (4 x 285.000)\",\n      \"amount\": 1140000,\n      \"source\": {\n        \"doc_id\": \"D02\",\n        \"page\": 1,\n        \"bbox\": {\n          \"ymin\": 372,\n          \"xmin\": 105,\n          \"ymax\": 427,\n          \"xmax\": 888\n        },\n        \"snippet\": \"Deterjen cair 20L\\n4 x 285.000 1.140.000\"\n      }\n    },\n    {\n      \"description\": \"Pewangi laundry 20L (8 x 310.000)\",\n      \"amount\": 2480000,\n      \"source\": {\n        \"doc_id\": \"D02\",\n        \"page\": 1,\n        \"bbox\": {\n          \"ymin\": 441,\n          \"xmin\": 108,\n          \"ymax\": 498,\n          \"xmax\": 890\n        },\n        \"snippet\": \"Pewangi laundry 20L\\n8 x 310.000 2.480.000\"\n      }\n    },\n    {\n      \"description\": \"Pemutih 5L (5 x 72.000)\",\n      \"amount\": 360000,\n      \"source\": {\n        \"doc_id\": \"D02\",\n        \"page\": 1,\n        \"bbox\": {\n          \"ymin\": 516,\n          \"xmin\": 110,\n          \"ymax\": 571,\n          \"xmax\": 892\n        },\n        \"snippet\": \"Pemutih 5L\\n5 x 72.000 360.000\"\n      }\n    },\n    {\n      \"description\": \"Softener 20L (2 x 265.000)\",\n      \"amount\": 530000,\n      \"source\": {\n        \"doc_id\": \"D02\",\n        \"page\": 1,\n        \"bbox\": {\n          \"ymin\": 589,\n          \"xmin\": 111,\n          \"ymax\": 646,\n          \"xmax\": 893\n        },\n        \"snippet\": \"Softener 20L\\n2 x 265.000 530.000\"\n      }\n    }\n  ],\n  \"payment_method\": \"TRANSFER BANK\",\n  \"direction\": \"purchase\",\n  \"handwritten\": false\n}",
+ "parsed": {
+  "merchant": "TOKO KIMIA JAYA",
+  "date": "2026-06-18",
+  "receipt_number": "TO-5029",
+  "currency": "IDR",
+  "total": {
+   "value": 4510000.0,
+   "source": {
+    "doc_id": "D02",
+    "page": 1,
+    "bbox": {
+     "ymin": 688,
+     "xmin": 694,
+     "ymax": 712,
+     "xmax": 894
+    },
+    "snippet": "IDR 4.510.000"
+   }
+  },
+  "items": [
+   {
+    "description": "Deterjen cair 20L (4 x 285.000)",
+    "amount": 1140000.0,
+    "source": {
+     "doc_id": "D02",
+     "page": 1,
+     "bbox": {
+      "ymin": 372,
+      "xmin": 105,
+      "ymax": 427,
+      "xmax": 888
+     },
+     "snippet": "Deterjen cair 20L\n4 x 285.000 1.140.000"
+    }
+   },
+   {
+    "description": "Pewangi laundry 20L (8 x 310.000)",
+    "amount": 2480000.0,
+    "source": {
+     "doc_id": "D02",
+     "page": 1,
+     "bbox": {
+      "ymin": 441,
+      "xmin": 108,
+      "ymax": 498,
+      "xmax": 890
+     },
+     "snippet": "Pewangi laundry 20L\n8 x 310.000 2.480.000"
+    }
+   },
+   {
+    "description": "Pemutih 5L (5 x 72.000)",
+    "amount": 360000.0,
+    "source": {
+     "doc_id": "D02",
+     "page": 1,
+     "bbox": {
+      "ymin": 516,
+      "xmin": 110,
+      "ymax": 571,
+      "xmax": 892
+     },
+     "snippet": "Pemutih 5L\n5 x 72.000 360.000"
+    }
+   },
+   {
+    "description": "Softener 20L (2 x 265.000)",
+    "amount": 530000.0,
+    "source": {
+     "doc_id": "D02",
+     "page": 1,
+     "bbox": {
+      "ymin": 589,
+      "xmin": 111,
+      "ymax": 646,
+      "xmax": 893
+     },
+     "snippet": "Softener 20L\n2 x 265.000 530.000"
+    }
+   }
+  ],
+  "payment_method": "TRANSFER BANK",
+  "direction": "purchase",
+  "handwritten": false
+ },
+ "state": {
+  "output": {
+   "merchant": "TOKO KIMIA JAYA",
+   "date": "2026-06-18",
+   "receipt_number": "TO-5029",
+   "currency": "IDR",
+   "total": {
+    "value": 4510000.0,
+    "source": {
+     "doc_id": "D02",
+     "page": 1,
+     "bbox": {
+      "ymin": 688,
+      "xmin": 694,
+      "ymax": 712,
+      "xmax": 894
+     },
+     "snippet": "IDR 4.510.000"
+    }
+   },
+   "items": [
+    {
+     "description": "Deterjen cair 20L (4 x 285.000)",
+     "amount": 1140000.0,
+     "source": {
+      "doc_id": "D02",
+      "page": 1,
+      "bbox": {
+       "ymin": 372,
+       "xmin": 105,
+       "ymax": 427,
+       "xmax": 888
+      },
+      "snippet": "Deterjen cair 20L\n4 x 285.000 1.140.000"
+     }
+    },
+    {
+     "description": "Pewangi laundry 20L (8 x 310.000)",
+     "amount": 2480000.0,
+     "source": {
+      "doc_id": "D02",
+      "page": 1,
+      "bbox": {
+       "ymin": 441,
+       "xmin": 108,
+       "ymax": 498,
+       "xmax": 890
+      },
+      "snippet": "Pewangi laundry 20L\n8 x 310.000 2.480.000"
+     }
+    },
+    {
+     "description": "Pemutih 5L (5 x 72.000)",
+     "amount": 360000.0,
+     "source": {
+      "doc_id": "D02",
+      "page": 1,
+      "bbox": {
+       "ymin": 516,
+       "xmin": 110,
+       "ymax": 571,
+       "xmax": 892
+      },
+      "snippet": "Pemutih 5L\n5 x 72.000 360.000"
+     }
+    },
+    {
+     "description": "Softener 20L (2 x 265.000)",
+     "amount": 530000.0,
+     "source": {
+      "doc_id": "D02",
+      "page": 1,
+      "bbox": {
+       "ymin": 589,
+       "xmin": 111,
+       "ymax": 646,
+       "xmax": 893
+      },
+      "snippet": "Softener 20L\n2 x 265.000 530.000"
+     }
+    }
+   ],
+   "payment_method": "TRANSFER BANK",
+   "direction": "purchase",
+   "handwritten": false
+  }
+ },
+ "input_tokens": 1929,
+ "output_tokens": 836,
+ "thinking_tokens": 0,
+ "model": "gemini-3.8-flash",
+ "prompt_version": "extractor-v1.1",
+ "agent": "extractor:receipt",
+ "cached_at": "2026-12-01T13:18:33+00:00"
+}

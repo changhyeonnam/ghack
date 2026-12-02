@@ -1,0 +1,14 @@
+{
+  "market": "PH",
+  "record_type": "Quarterly percentage tax return (BIR Form 2551Q)",
+  "business_name": "Reyes Auto Repair",
+  "registration_id": "TIN 248-615-903-00000",
+  "registered_since": "2019-09-16",
+  "currency": "PHP",
+  "periods": [
+    {"period_start": "2026-01-01", "period_end": "2026-03-31", "declared_revenue": 92000, "filed_on": "2026-04-23", "reference": "2551Q-2026Q1-77310"},
+    {"period_start": "2026-04-01", "period_end": "2026-06-30", "declared_revenue": 95500, "filed_on": "2026-07-24", "reference": "2551Q-2026Q2-80144"}
+  ],
+  "declared_staff": 2,
+  "note": "SYNTHETIC demo record. Declares well under the cash the ledger records."
+}

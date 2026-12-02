@@ -48,6 +48,8 @@ class ReadinessItem(BaseModel):
     evidence_doc_ids: list[str] = Field(default_factory=list)
     owner_action: Optional[str] = None
     added_by: Optional[str] = None
+    upload_kind: Optional[str] = Field(default=None, description="Evidence kind an upload for this item should be declared as; "
+                                                                 "bank_statement means the file is read by the models.")
 
 
 class ReadinessReport(BaseModel):
@@ -134,7 +136,10 @@ def evaluate(case: Case, pack: RulePack, *, extractions: list[DocumentExtraction
 
 def _evaluate_one(r: Requirement, progs: set[str], docs_of: Any, consents: set[str], attest: dict[str, Any],
                   extractions: list[DocumentExtraction], cashflow: Optional[CashflowSummary], case: Case, today: date) -> ReadinessItem:
-    base = dict(requirement_id=r.id, party=r.party, title=r.title, detail=r.detail, severity=r.severity, added_by=r.added_by)
+    upload_kind = (list(r.params.get("kinds") or [None])[0] if r.check in ("document", "document_count")
+                   else "bank_statement" if r.check == "statement_months" else None)
+    base = dict(requirement_id=r.id, party=r.party, title=r.title, detail=r.detail, severity=r.severity, added_by=r.added_by,
+                upload_kind=upload_kind)
     if r.applies_to and not (set(r.applies_to) & progs):
         return ReadinessItem(**base, status="not_applicable", message=f"Applies only to: {', '.join(r.applies_to)}.")
     p = r.params
@@ -170,7 +175,7 @@ def _evaluate_one(r: Requirement, progs: set[str], docs_of: Any, consents: set[s
             problems.append(f"{covered} of {need} months covered")
         if missing_m:
             problems.append(f"gaps: {', '.join(missing_m)}")
-        age_ref = _d(case.created_at[:10]) or today
+        age_ref = _d((case.application_date or case.created_at)[:10]) or today
         if end and (age_ref - end).days > max_age:
             problems.append(f"latest statement ends {end.isoformat()}, more than {max_age} days before the application")
         if problems:
@@ -194,12 +199,16 @@ def _evaluate_one(r: Requirement, progs: set[str], docs_of: Any, consents: set[s
             months = int(a.value)
             st = "met" if months >= need else "problem"
             return ReadinessItem(**base, status=st, message=f"{months} months confirmed by {a.by}.")
+        reg = _d(case.registered_since) if case.registered_since and docs_of(["business_registration"]) else None
+        if reg:
+            dates.append(reg)
         if not dates:
             return ReadinessItem(**base, status="needs_review", message=f"No dated evidence yet; {need} months required.", owner_action=r.owner_hint)
         start = min(dates)
-        months = _months_between(start, _d(case.created_at[:10]) or today)
+        months = _months_between(start, _d((case.application_date or case.created_at)[:10]) or today)
         if months >= need:
-            return ReadinessItem(**base, status="met", message=f"Trading evidenced since {start.isoformat()} ({months} months).")
+            src = "registered" if reg and start == reg else "trading evidenced"
+            return ReadinessItem(**base, status="met", message=f"{src.capitalize()} since {start.isoformat()} ({months} months).")
         reg_docs = docs_of(["business_registration"])
         return ReadinessItem(**base, status="needs_review" if reg_docs else "problem",
                              message=f"Documents only evidence {months} months (since {start.isoformat()}); {need} required."

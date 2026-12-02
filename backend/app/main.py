@@ -297,7 +297,7 @@ def health(s: Settings = Depends(settings_dep), p: Pipeline = Depends(pipe)):
 def auth_config(s: Settings = Depends(settings_dep)):
     return {"mode": s.auth_mode, "project": s.gcp_project if s.auth_mode == "identity_platform" else None,
             "api_key": s.identity_api_key if s.auth_mode == "identity_platform" else None,
-            "demo_login": s.demo_login_enabled, "lenders": auth.DEMO_LENDERS, "roles": ["owner", "underwriter", "lender_admin"]}
+            "demo_login": s.demo_login_enabled, "email_login": s.email_login_enabled, "lenders": auth.DEMO_LENDERS, "roles": ["owner", "underwriter", "lender_admin"]}
 
 
 @app.post("/api/auth/demo-login")
@@ -376,6 +376,11 @@ def list_cases(p: Pipeline = Depends(pipe), who: Principal = Depends(principal_d
         cases = p.list_cases(who.workspace)
     else:
         cases = [c for c in p.repo.list_cases() if can_read(c, who)]
+    for c in cases:  # one-time backfill for cases analysed before the credit pre-assessment existed
+        if c.stats.owner_grade is None and c.stage(StageName.cashflow).status == "done":
+            p.refresh_credit(c)
+            if c.stats.owner_grade is not None:
+                p.repo.save_case(c)
     return [_out(c, who, s) for c in cases]
 
 
@@ -446,11 +451,16 @@ async def upload_documents(case_id: str, request: Request, files: list[UploadFil
             declared = [k if isinstance(k, str) and _KIND_RE.match(k) else None for k in json.loads(kinds)]
         except (ValueError, TypeError):
             raise HTTPException(400, "kinds must be a JSON list of evidence kinds")
+    added = []
     for i, f in enumerate(files):
         data = await f.read()
-        p.add_document(case, f.filename or "upload", data, declared_kind=declared[i] if i < len(declared) else None)
-    for st in case.stages:  # new evidence invalidates the pipeline
-        st.status = "pending"
+        added.append(p.add_document(case, f.filename or "upload", data, declared_kind=declared[i] if i < len(declared) else None))
+    if all(d.supporting for d in added):
+        # Registration and tax certificates only feed the checklist: the analysis stands, the grade and limit update now.
+        p.refresh_credit(case)
+    else:
+        for st in case.stages:  # new evidence for the models invalidates the pipeline
+            st.status = "pending"
     p.repo.save_case(case)
     p.audit(case.id, who.actor if who.mode != "workspace" else "system", "documents_uploaded", files=[f.filename for f in files])
     return _out(case, who, s)
@@ -607,6 +617,30 @@ def get_readiness(case_id: str, p: Pipeline = Depends(pipe), who: Principal = De
             if it.status in ("met", "problem") and it.message.startswith(("Confirmed by", "Not satisfied by")):
                 it.message = "Reviewed by the lender."
     return rep.model_dump(mode="json")
+
+
+@app.get("/api/cases/{case_id}/assessment")
+def get_assessment(case_id: str, p: Pipeline = Depends(pipe), who: Principal = Depends(principal_dep)):
+    """Indicative credit grade (A-D) and loan size from the cash-flow model and the market's credit policy.
+    Owners get the pre-assessment without the Challenger's objections; lender staff get the full view."""
+    case = readable_case(p, case_id, who)
+    return p.assessment(case, "owner" if who.role == "owner" else "lender").model_dump(mode="json")
+
+
+@app.get("/api/cases/{case_id}/redteam")
+def get_redteam(case_id: str, p: Pipeline = Depends(pipe), who: Principal = Depends(principal_dep)):
+    """Moral-hazard checks: declared vs observed sales, circular flows, undisclosed private loans, off-book cash."""
+    case = readable_case(p, case_id, who)
+    if who.role == "owner":
+        raise HTTPException(403, "available to lender staff")
+    return p.redteam(case).model_dump(mode="json")
+
+
+@app.get("/api/cases/{case_id}/outlook")
+def get_outlook(case_id: str, p: Pipeline = Depends(pipe), who: Principal = Depends(principal_dep)):
+    """Owner dashboard data: inflow and outflow mix, a 6-month revenue projection and what similar businesses borrowed."""
+    case = readable_case(p, case_id, who)
+    return p.outlook(case).model_dump(mode="json")
 
 
 @app.get("/api/cases/{case_id}/market-context")

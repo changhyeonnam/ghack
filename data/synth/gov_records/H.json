@@ -1,0 +1,26 @@
+{
+ "market": "PH",
+ "record_type": "Quarterly percentage tax return (BIR Form 2551Q)",
+ "business_name": "Aling Nena's Sari-Sari Store",
+ "registration_id": "TIN 311-472-685-00000",
+ "registered_since": "2020-06-29",
+ "currency": "PHP",
+ "periods": [
+  {
+   "period_start": "2026-04-01",
+   "period_end": "2026-06-30",
+   "declared_revenue": 514802.87,
+   "filed_on": "2026-07-20",
+   "reference": "2551Q-Q2-2026-H0412"
+  },
+  {
+   "period_start": "2026-07-01",
+   "period_end": "2026-09-30",
+   "declared_revenue": 507607.17,
+   "filed_on": "2026-10-20",
+   "reference": "2551Q-Q3-2026-H0587"
+  }
+ ],
+ "declared_staff": 1,
+ "note": "SYNTHETIC demo record. Consistent with the bank statement."
+}

@@ -1,0 +1,182 @@
+{
+ "text": "{\n  \"merchant\": \"망원청과\",\n  \"date\": \"2026-08-06\",\n  \"receipt_number\": \"INV-8872\",\n  \"currency\": \"KRW\",\n  \"total\": {\n    \"value\": 331000.0,\n    \"source\": {\n      \"doc_id\": \"D03\",\n      \"page\": 1,\n      \"bbox\": {\n        \"ymin\": 691,\n        \"xmin\": 709,\n        \"ymax\": 718,\n        \"xmax\": 894\n      },\n      \"snippet\": \"KRW 331,000\"\n    }\n  },\n  \"items\": [\n    {\n      \"description\": \"대파 1단 6 x 4,500\",\n      \"amount\": 27000.0,\n      \"source\": {\n        \"doc_id\": \"D03\",\n        \"page\": 1,\n        \"bbox\": {\n          \"ymin\": 371,\n          \"xmin\": 103,\n          \"ymax\": 431,\n          \"xmax\": 889\n        },\n        \"snippet\": \"대파 1단\\n 6 x 4,500 27,000\"\n      }\n    },\n    {\n      \"description\": \"애호박 10개 6 x 18,000\",\n      \"amount\": 108000.0,\n      \"source\": {\n        \"doc_id\": \"D03\",\n        \"page\": 1,\n        \"bbox\": {\n          \"ymin\": 442,\n          \"xmin\": 108,\n          \"ymax\": 504,\n          \"xmax\": 889\n        },\n        \"snippet\": \"애호박 10개\\n 6 x 18,000 108,000\"\n      }\n    },\n    {\n      \"description\": \"깻잎 1kg 3 x 22,000\",\n      \"amount\": 66000.0,\n      \"source\": {\n        \"doc_id\": \"D03\",\n        \"page\": 1,\n        \"bbox\": {\n          \"ymin\": 517,\n          \"xmin\": 111,\n          \"ymax\": 579,\n          \"xmax\": 891\n        },\n        \"snippet\": \"깻잎 1kg\\n 3 x 22,000 66,000\"\n      }\n    },\n    {\n      \"description\": \"청양고추 2kg 5 x 26,000\",\n      \"amount\": 130000.0,\n      \"source\": {\n        \"doc_id\": \"D03\",\n        \"page\": 1,\n        \"bbox\": {\n          \"ymin\": 589,\n          \"xmin\": 110,\n          \"ymax\": 652,\n          \"xmax\": 891\n        },\n        \"snippet\": \"청양고추 2kg\\n 5 x 26,000 130,000\"\n      }\n    }\n  ],\n  \"payment_method\": \"계좌이체\",\n  \"direction\": \"purchase\",\n  \"handwritten\": false\n}",
+ "parsed": {
+  "merchant": "망원청과",
+  "date": "2026-08-06",
+  "receipt_number": "INV-8872",
+  "currency": "KRW",
+  "total": {
+   "value": 331000.0,
+   "source": {
+    "doc_id": "D03",
+    "page": 1,
+    "bbox": {
+     "ymin": 691,
+     "xmin": 709,
+     "ymax": 718,
+     "xmax": 894
+    },
+    "snippet": "KRW 331,000"
+   }
+  },
+  "items": [
+   {
+    "description": "대파 1단 6 x 4,500",
+    "amount": 27000.0,
+    "source": {
+     "doc_id": "D03",
+     "page": 1,
+     "bbox": {
+      "ymin": 371,
+      "xmin": 103,
+      "ymax": 431,
+      "xmax": 889
+     },
+     "snippet": "대파 1단\n 6 x 4,500 27,000"
+    }
+   },
+   {
+    "description": "애호박 10개 6 x 18,000",
+    "amount": 108000.0,
+    "source": {
+     "doc_id": "D03",
+     "page": 1,
+     "bbox": {
+      "ymin": 442,
+      "xmin": 108,
+      "ymax": 504,
+      "xmax": 889
+     },
+     "snippet": "애호박 10개\n 6 x 18,000 108,000"
+    }
+   },
+   {
+    "description": "깻잎 1kg 3 x 22,000",
+    "amount": 66000.0,
+    "source": {
+     "doc_id": "D03",
+     "page": 1,
+     "bbox": {
+      "ymin": 517,
+      "xmin": 111,
+      "ymax": 579,
+      "xmax": 891
+     },
+     "snippet": "깻잎 1kg\n 3 x 22,000 66,000"
+    }
+   },
+   {
+    "description": "청양고추 2kg 5 x 26,000",
+    "amount": 130000.0,
+    "source": {
+     "doc_id": "D03",
+     "page": 1,
+     "bbox": {
+      "ymin": 589,
+      "xmin": 110,
+      "ymax": 652,
+      "xmax": 891
+     },
+     "snippet": "청양고추 2kg\n 5 x 26,000 130,000"
+    }
+   }
+  ],
+  "payment_method": "계좌이체",
+  "direction": "purchase",
+  "handwritten": false
+ },
+ "state": {
+  "output": {
+   "merchant": "망원청과",
+   "date": "2026-08-06",
+   "receipt_number": "INV-8872",
+   "currency": "KRW",
+   "total": {
+    "value": 331000.0,
+    "source": {
+     "doc_id": "D03",
+     "page": 1,
+     "bbox": {
+      "ymin": 691,
+      "xmin": 709,
+      "ymax": 718,
+      "xmax": 894
+     },
+     "snippet": "KRW 331,000"
+    }
+   },
+   "items": [
+    {
+     "description": "대파 1단 6 x 4,500",
+     "amount": 27000.0,
+     "source": {
+      "doc_id": "D03",
+      "page": 1,
+      "bbox": {
+       "ymin": 371,
+       "xmin": 103,
+       "ymax": 431,
+       "xmax": 889
+      },
+      "snippet": "대파 1단\n 6 x 4,500 27,000"
+     }
+    },
+    {
+     "description": "애호박 10개 6 x 18,000",
+     "amount": 108000.0,
+     "source": {
+      "doc_id": "D03",
+      "page": 1,
+      "bbox": {
+       "ymin": 442,
+       "xmin": 108,
+       "ymax": 504,
+       "xmax": 889
+      },
+      "snippet": "애호박 10개\n 6 x 18,000 108,000"
+     }
+    },
+    {
+     "description": "깻잎 1kg 3 x 22,000",
+     "amount": 66000.0,
+     "source": {
+      "doc_id": "D03",
+      "page": 1,
+      "bbox": {
+       "ymin": 517,
+       "xmin": 111,
+       "ymax": 579,
+       "xmax": 891
+      },
+      "snippet": "깻잎 1kg\n 3 x 22,000 66,000"
+     }
+    },
+    {
+     "description": "청양고추 2kg 5 x 26,000",
+     "amount": 130000.0,
+     "source": {
+      "doc_id": "D03",
+      "page": 1,
+      "bbox": {
+       "ymin": 589,
+       "xmin": 110,
+       "ymax": 652,
+       "xmax": 891
+      },
+      "snippet": "청양고추 2kg\n 5 x 26,000 130,000"
+     }
+    }
+   ],
+   "payment_method": "계좌이체",
+   "direction": "purchase",
+   "handwritten": false
+  }
+ },
+ "input_tokens": 1927,
+ "output_tokens": 820,
+ "thinking_tokens": 0,
+ "model": "gemini-3.8-flash",
+ "prompt_version": "extractor-v1.1",
+ "agent": "extractor:receipt",
+ "cached_at": "2026-12-01T13:15:46+00:00"
+}

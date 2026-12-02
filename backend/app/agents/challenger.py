@@ -18,7 +18,7 @@ from ..tools import checks
 from ..tools.cashflow import recompute_balances
 from ..tools.documents import phash_distance
 from . import prompts
-from .common import DEMO_DATASET_NOTE, case_facts, catalog_text, extraction_digest, inventory_text, ref_dict, render_memo_text
+from .common import DEMO_DATASET_NOTE, case_facts, catalog_text, extraction_digest, inventory_text, llm_documents, ref_dict, render_memo_text
 from .runner import AgentSpec, CacheMiss, run_sequence
 
 SEV_ORDER = {Severity.critical: 0, Severity.high: 1, Severity.medium: 2, Severity.low: 3}
@@ -187,10 +187,10 @@ def priorities_text(fp: Optional[FeedbackPriorities]) -> str:
 async def run_challenger(case: Case, *, memo: Memo, cashflow: CashflowSummary, extractions: list[DocumentExtraction], intake: Optional[IntakeResult],
                          repo: Repository, settings: Settings, mock_context: dict[str, Any], past_index: Optional[list[dict]] = None,
                          priorities: Optional[FeedbackPriorities] = None) -> ChallengeResult:
-    docs = {d.doc_id: d for d in case.documents}
-    tf = checks.run_battery(documents=case.documents, extractions=extractions, intake=intake, cashflow=cashflow, memo=memo,
+    docs = {d.doc_id: d for d in llm_documents(case)}
+    tf = checks.run_battery(documents=llm_documents(case), extractions=extractions, intake=intake, cashflow=cashflow, memo=memo,
                             business_name=case.business_name, country=case.country, currency=case.currency, past_index=past_index)
-    digest = checks.findings_digest(tf, {d.doc_id: d.filename for d in case.documents})
+    digest = checks.findings_digest(tf, {d.doc_id: d.filename for d in llm_documents(case)})
     rules = rule_based_objections(tf, cashflow, docs, case.currency)
 
     # ---- tools (closures over this case) ----
@@ -266,7 +266,7 @@ async def run_challenger(case: Case, *, memo: Memo, cashflow: CashflowSummary, e
     for r in tf.recurring_transfers:
         for rid, ref in zip(r.row_ids, r.source_refs):
             ref_block[rid] = ref_dict(ref)
-    for d in case.documents:
+    for d in llm_documents(case):
         ref_block[d.doc_id] = {"doc_id": d.doc_id, "page": 1, "bbox": None, "snippet": d.filename}
     used_fig = [f for f in memo.figures]
     parts: list[types.Part] = [

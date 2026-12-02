@@ -173,5 +173,5 @@ async def run_extraction(case: Case, *, repo: Repository, settings: Settings, mo
                 log.exception("extraction failed for %s", d.doc_id)
                 return DocumentExtraction(doc_id=d.doc_id, doc_type=d.doc_type or DocType.other, extraction_notes=f"EXTRACTION FAILED: {type(e).__name__}: {str(e)[:300]}")
 
-    docs = [d for d in case.documents if not only_doc_ids or d.doc_id in only_doc_ids]
+    docs = [d for d in case.documents if not d.supporting and (not only_doc_ids or d.doc_id in only_doc_ids)]
     return list(await asyncio.gather(*(one(d) for d in docs)))

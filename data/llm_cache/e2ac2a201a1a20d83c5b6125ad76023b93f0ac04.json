@@ -1,0 +1,248 @@
+{
+ "text": "{\n  \"headline\": \"Kopi and Crumb Bakehouse demonstrates steady cash accumulation and positive operating cash flow across six complete months, though the requested facility exceeds standard short term capacity multiples.\",\n  \"sections\": [\n    {\n      \"heading\": \"Business overview\",\n      \"paragraphs\": [\n        \"Kopi and Crumb Bakehouse operates as a micro and small bakery and cafe in Singapore. Operating physical premises photos show a functioning storefront, counter seating, retail display shelving, and electronic payment signage including PayNow and SGQR displays. The business applied for a credit facility of {fig:APP.requested_amount}.\",\n        \"Primary banking activity is documented via a six-month account statement spanning May 2026 through October 2026. Supporting purchase receipts confirm regular procurement transactions with flour, dairy, and packaging vendors during the operational period.\"\n      ],\n      \"figure_ids\": [\n        \"APP.requested_amount\"\n      ]\n    },\n    {\n      \"heading\": \"Cash flow\",\n      \"paragraphs\": [\n        \"Bank records from May 2026 through October 2026 show total inflows of {fig:CF.total_inflow} against total disbursements of {fig:CF.total_outflow}, yielding net operational cash accumulation of {fig:CF.avg_monthly_net} per month on average. The bank balance grew steadily from an opening figure of {fig:DOC.D01.opening_balance} to a closing position of {fig:DOC.D01.closing_balance}.\",\n        \"Average monthly business inflow stood at {fig:CF.avg_monthly_business_inflow}, with low monthly volatility evidenced by a coefficient of variation of {fig:CF.inflow_volatility_cv} and a monthly revenue trend of {fig:CF.revenue_trend_pct}. Outflows remained controlled, averaging {fig:CF.avg_monthly_outflow} monthly.\"\n      ],\n      \"figure_ids\": [\n        \"CF.total_inflow\",\n        \"CF.total_outflow\",\n        \"CF.avg_monthly_net\",\n        \"DOC.D01.opening_balance\",\n        \"DOC.D01.closing_balance\",\n        \"CF.avg_monthly_business_inflow\",\n        \"CF.inflow_volatility_cv\",\n        \"CF.revenue_trend_pct\",\n        \"CF.avg_monthly_outflow\"\n      ]\n    },\n    {\n      \"heading\": \"Revenue quality and concentration\",\n      \"paragraphs\": [\n        \"Inflows consist of point-of-sale settlements, food delivery platform payouts, and recurring cash deposits. Total platform disbursements reached {fig:CF.platform_payout_total}, while bank cash deposits totaled {fig:CF.cash_deposit_total} across the covered window. Representative collections include food delivery disbursements such as {fig:TX.T0225} and card settlements such as {fig:TX.T0230}.\",\n        \"Inflow timing shows limited vulnerability to end-of-month artificial inflating, with late-month settlements representing an end-of-month concentration share of {fig:CF.end_of_month_concentration}. No self-transfers, round-trip transactions, or irregular single lump sums were observed.\"\n      ],\n      \"figure_ids\": [\n        \"CF.platform_payout_total\",\n        \"CF.cash_deposit_total\",\n        \"TX.T0225\",\n        \"TX.T0230\",\n        \"CF.end_of_month_concentration\"\n      ]\n    },\n    {\n      \"heading\": \"Obligations and leverage\",\n      \"paragraphs\": [\n        \"Operational overhead is characterized by structured recurring monthly transfers without indicators of unrecorded private debt servicing. Shop premise rental at Tampines Street requires regular GIRO disbursements of {fig:CF.recurring.1.amount}, as evidenced by recurring debits such as {fig:TX.T0003} and {fig:TX.T0205}.\",\n        \"Payroll obligations are settled near month-end to identified staff members, including {fig:CF.recurring.2.amount} to Nur Aisyah Bte Rahim, {fig:CF.recurring.3.amount} to Tan Jun Hao, and {fig:CF.recurring.4.amount} to Maria Santos, supported by mandatory statutory payments to IRAS of {fig:CF.recurring.5.amount} and monthly telecommunications expenses of {fig:CF.recurring.6.amount} to Singtel. Central Provident Fund payments are also cleared regularly.\"\n      ],\n      \"figure_ids\": [\n        \"CF.recurring.1.amount\",\n        \"TX.T0003\",\n        \"TX.T0205\",\n        \"CF.recurring.2.amount\",\n        \"CF.recurring.3.amount\",\n        \"CF.recurring.4.amount\",\n        \"CF.recurring.5.amount\",\n        \"CF.recurring.6.amount\"\n      ]\n    },\n    {\n      \"heading\": \"Document quality and coverage\",\n      \"paragraphs\": [\n        \"The file presents complete documentation without missing cycles across {fig:CF.months_covered}, with missing months cataloged at {fig:CF.months_missing_count}. Account continuity from opening to closing shows zero balance discrepancies.\",\n        \"Supplier receipts corroborate active trade relationships, including packaging supplies from Seng Huat Packaging totaling {fig:DOC.D04.total}, dairy supplies totaling {fig:DOC.D03.total}, and flour procurement from Prima Flour Trading totaling {fig:DOC.D02.total}, yielding verified supplier purchase evidence of {fig:CF.receipts_purchases_total} across {fig:CF.receipts_count} receipts.\"\n      ],\n      \"figure_ids\": [\n        \"CF.months_covered\",\n        \"CF.months_missing_count\",\n        \"DOC.D04.total\",\n        \"DOC.D03.total\",\n        \"DOC.D02.total\",\n        \"CF.receipts_purchases_total\",\n        \"CF.receipts_count\"\n      ]\n    },\n    {\n      \"heading\": \"Recommendation\",\n      \"paragraphs\": [\n        \"Approval with conditions is advised. While operating liquidity is sound and liquid reserves of {fig:CF.m.2026-10.closing_balance} demonstrate genuine retention, the requested facility of {fig:APP.requested_amount} represents an elevated leverage ratio of {fig:CF.request_to_capacity} times the baseline illustrative repayment capacity of {fig:CF.suggested_capacity}.\",\n        \"Structuring should either right-size the principal toward the demonstrated short-term capacity or require an extended amortization schedule alongside an automated debit mandate linked to the applicant's primary operating account.\"\n      ],\n      \"figure_ids\": [\n        \"CF.m.2026-10.closing_balance\",\n        \"APP.requested_amount\",\n        \"CF.request_to_capacity\",\n        \"CF.suggested_capacity\"\n      ]\n    }\n  ],\n  \"key_figure_ids\": [\n    \"APP.requested_amount\",\n    \"CF.avg_monthly_business_inflow\",\n    \"CF.avg_monthly_net\",\n    \"DOC.D01.closing_balance\",\n    \"CF.suggested_capacity\",\n    \"CF.request_to_capacity\"\n  ],\n  \"strengths\": [\n    \"Unbroken six-month bank statement run with perfectly reconcilable balances and positive monthly net cash flows across all periods\",\n    \"Healthy closing cash reserve providing substantial liquidity buffer relative to monthly operating overheads\",\n    \"Consistent revenue composition derived from authentic omnichannel trade including card acquirers, delivery aggregators, and counter cash collections\",\n    \"Punctual clearance of fixed commercial overheads including premise rental, staff payroll, utilities, and tax commitments\"\n  ],\n  \"concerns\": [\n    \"Requested credit quantum materially exceeds standard short-term capacity benchmarks, creating debt burden risk if unadjusted\",\n    \"Substantial reliance on cash deposits which, while typical for retail food and beverage operations, requires continuous manual banking\"\n  ],\n  \"recommendation\": \"approve_with_conditions\",\n  \"conditions\": [\n    \"Underwriter review to consider aligning disbursed loan principal closer to demonstrated repayment capacity or extending repayment duration\",\n    \"Execution of a direct debit authorization on Straits Harbour Bank operating account for debt service installments\",\n    \"Provision of an updated bank statement extract prior to first drawdown confirming continuation of minimum balance levels\"\n  ],\n  \"rationale\": \"Kopi & Crumb Bakehouse reflects genuine, profitable, and growing food and beverage retail operations. Cash flows demonstrate zero balance breaks or round-trip transfers, and steady liquidity accumulation validates operational viability. Because the requested facility exceeds the formulaic three-month net cash capacity indicator, approval should be conditioned on appropriate exposure sizing and automated collection mechanics.\"\n}",
+ "parsed": {
+  "headline": "Kopi and Crumb Bakehouse demonstrates steady cash accumulation and positive operating cash flow across six complete months, though the requested facility exceeds standard short term capacity multiples.",
+  "sections": [
+   {
+    "heading": "Business overview",
+    "paragraphs": [
+     "Kopi and Crumb Bakehouse operates as a micro and small bakery and cafe in Singapore. Operating physical premises photos show a functioning storefront, counter seating, retail display shelving, and electronic payment signage including PayNow and SGQR displays. The business applied for a credit facility of {fig:APP.requested_amount}.",
+     "Primary banking activity is documented via a six-month account statement spanning May 2026 through October 2026. Supporting purchase receipts confirm regular procurement transactions with flour, dairy, and packaging vendors during the operational period."
+    ],
+    "figure_ids": [
+     "APP.requested_amount"
+    ]
+   },
+   {
+    "heading": "Cash flow",
+    "paragraphs": [
+     "Bank records from May 2026 through October 2026 show total inflows of {fig:CF.total_inflow} against total disbursements of {fig:CF.total_outflow}, yielding net operational cash accumulation of {fig:CF.avg_monthly_net} per month on average. The bank balance grew steadily from an opening figure of {fig:DOC.D01.opening_balance} to a closing position of {fig:DOC.D01.closing_balance}.",
+     "Average monthly business inflow stood at {fig:CF.avg_monthly_business_inflow}, with low monthly volatility evidenced by a coefficient of variation of {fig:CF.inflow_volatility_cv} and a monthly revenue trend of {fig:CF.revenue_trend_pct}. Outflows remained controlled, averaging {fig:CF.avg_monthly_outflow} monthly."
+    ],
+    "figure_ids": [
+     "CF.total_inflow",
+     "CF.total_outflow",
+     "CF.avg_monthly_net",
+     "DOC.D01.opening_balance",
+     "DOC.D01.closing_balance",
+     "CF.avg_monthly_business_inflow",
+     "CF.inflow_volatility_cv",
+     "CF.revenue_trend_pct",
+     "CF.avg_monthly_outflow"
+    ]
+   },
+   {
+    "heading": "Revenue quality and concentration",
+    "paragraphs": [
+     "Inflows consist of point-of-sale settlements, food delivery platform payouts, and recurring cash deposits. Total platform disbursements reached {fig:CF.platform_payout_total}, while bank cash deposits totaled {fig:CF.cash_deposit_total} across the covered window. Representative collections include food delivery disbursements such as {fig:TX.T0225} and card settlements such as {fig:TX.T0230}.",
+     "Inflow timing shows limited vulnerability to end-of-month artificial inflating, with late-month settlements representing an end-of-month concentration share of {fig:CF.end_of_month_concentration}. No self-transfers, round-trip transactions, or irregular single lump sums were observed."
+    ],
+    "figure_ids": [
+     "CF.platform_payout_total",
+     "CF.cash_deposit_total",
+     "TX.T0225",
+     "TX.T0230",
+     "CF.end_of_month_concentration"
+    ]
+   },
+   {
+    "heading": "Obligations and leverage",
+    "paragraphs": [
+     "Operational overhead is characterized by structured recurring monthly transfers without indicators of unrecorded private debt servicing. Shop premise rental at Tampines Street requires regular GIRO disbursements of {fig:CF.recurring.1.amount}, as evidenced by recurring debits such as {fig:TX.T0003} and {fig:TX.T0205}.",
+     "Payroll obligations are settled near month-end to identified staff members, including {fig:CF.recurring.2.amount} to Nur Aisyah Bte Rahim, {fig:CF.recurring.3.amount} to Tan Jun Hao, and {fig:CF.recurring.4.amount} to Maria Santos, supported by mandatory statutory payments to IRAS of {fig:CF.recurring.5.amount} and monthly telecommunications expenses of {fig:CF.recurring.6.amount} to Singtel. Central Provident Fund payments are also cleared regularly."
+    ],
+    "figure_ids": [
+     "CF.recurring.1.amount",
+     "TX.T0003",
+     "TX.T0205",
+     "CF.recurring.2.amount",
+     "CF.recurring.3.amount",
+     "CF.recurring.4.amount",
+     "CF.recurring.5.amount",
+     "CF.recurring.6.amount"
+    ]
+   },
+   {
+    "heading": "Document quality and coverage",
+    "paragraphs": [
+     "The file presents complete documentation without missing cycles across {fig:CF.months_covered}, with missing months cataloged at {fig:CF.months_missing_count}. Account continuity from opening to closing shows zero balance discrepancies.",
+     "Supplier receipts corroborate active trade relationships, including packaging supplies from Seng Huat Packaging totaling {fig:DOC.D04.total}, dairy supplies totaling {fig:DOC.D03.total}, and flour procurement from Prima Flour Trading totaling {fig:DOC.D02.total}, yielding verified supplier purchase evidence of {fig:CF.receipts_purchases_total} across {fig:CF.receipts_count} receipts."
+    ],
+    "figure_ids": [
+     "CF.months_covered",
+     "CF.months_missing_count",
+     "DOC.D04.total",
+     "DOC.D03.total",
+     "DOC.D02.total",
+     "CF.receipts_purchases_total",
+     "CF.receipts_count"
+    ]
+   },
+   {
+    "heading": "Recommendation",
+    "paragraphs": [
+     "Approval with conditions is advised. While operating liquidity is sound and liquid reserves of {fig:CF.m.2026-10.closing_balance} demonstrate genuine retention, the requested facility of {fig:APP.requested_amount} represents an elevated leverage ratio of {fig:CF.request_to_capacity} times the baseline illustrative repayment capacity of {fig:CF.suggested_capacity}.",
+     "Structuring should either right-size the principal toward the demonstrated short-term capacity or require an extended amortization schedule alongside an automated debit mandate linked to the applicant's primary operating account."
+    ],
+    "figure_ids": [
+     "CF.m.2026-10.closing_balance",
+     "APP.requested_amount",
+     "CF.request_to_capacity",
+     "CF.suggested_capacity"
+    ]
+   }
+  ],
+  "key_figure_ids": [
+   "APP.requested_amount",
+   "CF.avg_monthly_business_inflow",
+   "CF.avg_monthly_net",
+   "DOC.D01.closing_balance",
+   "CF.suggested_capacity",
+   "CF.request_to_capacity"
+  ],
+  "strengths": [
+   "Unbroken six-month bank statement run with perfectly reconcilable balances and positive monthly net cash flows across all periods",
+   "Healthy closing cash reserve providing substantial liquidity buffer relative to monthly operating overheads",
+   "Consistent revenue composition derived from authentic omnichannel trade including card acquirers, delivery aggregators, and counter cash collections",
+   "Punctual clearance of fixed commercial overheads including premise rental, staff payroll, utilities, and tax commitments"
+  ],
+  "concerns": [
+   "Requested credit quantum materially exceeds standard short-term capacity benchmarks, creating debt burden risk if unadjusted",
+   "Substantial reliance on cash deposits which, while typical for retail food and beverage operations, requires continuous manual banking"
+  ],
+  "recommendation": "approve_with_conditions",
+  "conditions": [
+   "Underwriter review to consider aligning disbursed loan principal closer to demonstrated repayment capacity or extending repayment duration",
+   "Execution of a direct debit authorization on Straits Harbour Bank operating account for debt service installments",
+   "Provision of an updated bank statement extract prior to first drawdown confirming continuation of minimum balance levels"
+  ],
+  "rationale": "Kopi & Crumb Bakehouse reflects genuine, profitable, and growing food and beverage retail operations. Cash flows demonstrate zero balance breaks or round-trip transfers, and steady liquidity accumulation validates operational viability. Because the requested facility exceeds the formulaic three-month net cash capacity indicator, approval should be conditioned on appropriate exposure sizing and automated collection mechanics."
+ },
+ "state": {
+  "output": {
+   "headline": "Kopi and Crumb Bakehouse demonstrates steady cash accumulation and positive operating cash flow across six complete months, though the requested facility exceeds standard short term capacity multiples.",
+   "sections": [
+    {
+     "heading": "Business overview",
+     "paragraphs": [
+      "Kopi and Crumb Bakehouse operates as a micro and small bakery and cafe in Singapore. Operating physical premises photos show a functioning storefront, counter seating, retail display shelving, and electronic payment signage including PayNow and SGQR displays. The business applied for a credit facility of {fig:APP.requested_amount}.",
+      "Primary banking activity is documented via a six-month account statement spanning May 2026 through October 2026. Supporting purchase receipts confirm regular procurement transactions with flour, dairy, and packaging vendors during the operational period."
+     ],
+     "figure_ids": [
+      "APP.requested_amount"
+     ]
+    },
+    {
+     "heading": "Cash flow",
+     "paragraphs": [
+      "Bank records from May 2026 through October 2026 show total inflows of {fig:CF.total_inflow} against total disbursements of {fig:CF.total_outflow}, yielding net operational cash accumulation of {fig:CF.avg_monthly_net} per month on average. The bank balance grew steadily from an opening figure of {fig:DOC.D01.opening_balance} to a closing position of {fig:DOC.D01.closing_balance}.",
+      "Average monthly business inflow stood at {fig:CF.avg_monthly_business_inflow}, with low monthly volatility evidenced by a coefficient of variation of {fig:CF.inflow_volatility_cv} and a monthly revenue trend of {fig:CF.revenue_trend_pct}. Outflows remained controlled, averaging {fig:CF.avg_monthly_outflow} monthly."
+     ],
+     "figure_ids": [
+      "CF.total_inflow",
+      "CF.total_outflow",
+      "CF.avg_monthly_net",
+      "DOC.D01.opening_balance",
+      "DOC.D01.closing_balance",
+      "CF.avg_monthly_business_inflow",
+      "CF.inflow_volatility_cv",
+      "CF.revenue_trend_pct",
+      "CF.avg_monthly_outflow"
+     ]
+    },
+    {
+     "heading": "Revenue quality and concentration",
+     "paragraphs": [
+      "Inflows consist of point-of-sale settlements, food delivery platform payouts, and recurring cash deposits. Total platform disbursements reached {fig:CF.platform_payout_total}, while bank cash deposits totaled {fig:CF.cash_deposit_total} across the covered window. Representative collections include food delivery disbursements such as {fig:TX.T0225} and card settlements such as {fig:TX.T0230}.",
+      "Inflow timing shows limited vulnerability to end-of-month artificial inflating, with late-month settlements representing an end-of-month concentration share of {fig:CF.end_of_month_concentration}. No self-transfers, round-trip transactions, or irregular single lump sums were observed."
+     ],
+     "figure_ids": [
+      "CF.platform_payout_total",
+      "CF.cash_deposit_total",
+      "TX.T0225",
+      "TX.T0230",
+      "CF.end_of_month_concentration"
+     ]
+    },
+    {
+     "heading": "Obligations and leverage",
+     "paragraphs": [
+      "Operational overhead is characterized by structured recurring monthly transfers without indicators of unrecorded private debt servicing. Shop premise rental at Tampines Street requires regular GIRO disbursements of {fig:CF.recurring.1.amount}, as evidenced by recurring debits such as {fig:TX.T0003} and {fig:TX.T0205}.",
+      "Payroll obligations are settled near month-end to identified staff members, including {fig:CF.recurring.2.amount} to Nur Aisyah Bte Rahim, {fig:CF.recurring.3.amount} to Tan Jun Hao, and {fig:CF.recurring.4.amount} to Maria Santos, supported by mandatory statutory payments to IRAS of {fig:CF.recurring.5.amount} and monthly telecommunications expenses of {fig:CF.recurring.6.amount} to Singtel. Central Provident Fund payments are also cleared regularly."
+     ],
+     "figure_ids": [
+      "CF.recurring.1.amount",
+      "TX.T0003",
+      "TX.T0205",
+      "CF.recurring.2.amount",
+      "CF.recurring.3.amount",
+      "CF.recurring.4.amount",
+      "CF.recurring.5.amount",
+      "CF.recurring.6.amount"
+     ]
+    },
+    {
+     "heading": "Document quality and coverage",
+     "paragraphs": [
+      "The file presents complete documentation without missing cycles across {fig:CF.months_covered}, with missing months cataloged at {fig:CF.months_missing_count}. Account continuity from opening to closing shows zero balance discrepancies.",
+      "Supplier receipts corroborate active trade relationships, including packaging supplies from Seng Huat Packaging totaling {fig:DOC.D04.total}, dairy supplies totaling {fig:DOC.D03.total}, and flour procurement from Prima Flour Trading totaling {fig:DOC.D02.total}, yielding verified supplier purchase evidence of {fig:CF.receipts_purchases_total} across {fig:CF.receipts_count} receipts."
+     ],
+     "figure_ids": [
+      "CF.months_covered",
+      "CF.months_missing_count",
+      "DOC.D04.total",
+      "DOC.D03.total",
+      "DOC.D02.total",
+      "CF.receipts_purchases_total",
+      "CF.receipts_count"
+     ]
+    },
+    {
+     "heading": "Recommendation",
+     "paragraphs": [
+      "Approval with conditions is advised. While operating liquidity is sound and liquid reserves of {fig:CF.m.2026-10.closing_balance} demonstrate genuine retention, the requested facility of {fig:APP.requested_amount} represents an elevated leverage ratio of {fig:CF.request_to_capacity} times the baseline illustrative repayment capacity of {fig:CF.suggested_capacity}.",
+      "Structuring should either right-size the principal toward the demonstrated short-term capacity or require an extended amortization schedule alongside an automated debit mandate linked to the applicant's primary operating account."
+     ],
+     "figure_ids": [
+      "CF.m.2026-10.closing_balance",
+      "APP.requested_amount",
+      "CF.request_to_capacity",
+      "CF.suggested_capacity"
+     ]
+    }
+   ],
+   "key_figure_ids": [
+    "APP.requested_amount",
+    "CF.avg_monthly_business_inflow",
+    "CF.avg_monthly_net",
+    "DOC.D01.closing_balance",
+    "CF.suggested_capacity",
+    "CF.request_to_capacity"
+   ],
+   "strengths": [
+    "Unbroken six-month bank statement run with perfectly reconcilable balances and positive monthly net cash flows across all periods",
+    "Healthy closing cash reserve providing substantial liquidity buffer relative to monthly operating overheads",
+    "Consistent revenue composition derived from authentic omnichannel trade including card acquirers, delivery aggregators, and counter cash collections",
+    "Punctual clearance of fixed commercial overheads including premise rental, staff payroll, utilities, and tax commitments"
+   ],
+   "concerns": [
+    "Requested credit quantum materially exceeds standard short-term capacity benchmarks, creating debt burden risk if unadjusted",
+    "Substantial reliance on cash deposits which, while typical for retail food and beverage operations, requires continuous manual banking"
+   ],
+   "recommendation": "approve_with_conditions",
+   "conditions": [
+    "Underwriter review to consider aligning disbursed loan principal closer to demonstrated repayment capacity or extending repayment duration",
+    "Execution of a direct debit authorization on Straits Harbour Bank operating account for debt service installments",
+    "Provision of an updated bank statement extract prior to first drawdown confirming continuation of minimum balance levels"
+   ],
+   "rationale": "Kopi & Crumb Bakehouse reflects genuine, profitable, and growing food and beverage retail operations. Cash flows demonstrate zero balance breaks or round-trip transfers, and steady liquidity accumulation validates operational viability. Because the requested facility exceeds the formulaic three-month net cash capacity indicator, approval should be conditioned on appropriate exposure sizing and automated collection mechanics."
+  }
+ },
+ "input_tokens": 7706,
+ "output_tokens": 1995,
+ "thinking_tokens": 0,
+ "model": "gemini-3.8-flash",
+ "prompt_version": "analyst-v1.4",
+ "agent": "analyst",
+ "cached_at": "2026-12-01T13:14:47+00:00"
+}

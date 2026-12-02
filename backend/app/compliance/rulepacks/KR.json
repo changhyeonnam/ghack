@@ -372,5 +372,16 @@
       "start": "2027-01-30",
       "end": "2027-02-10"
     }
-  ]
+  ],
+  "credit_policy": {
+    "product": "소상공인 운전자금 신용대출",
+    "annual_rate": 0.065,
+    "tenor_months": 36,
+    "min_dscr": 1.25,
+    "max_revenue_share": 0.25,
+    "product_cap": 70000000,
+    "min_amount": 5000000,
+    "round_to": 1000000,
+    "reference": "Illustrative default on the scale of a small-business working-capital policy loan; each lender sets its own rate, tenor and cap."
+  }
 }

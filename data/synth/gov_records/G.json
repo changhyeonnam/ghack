@@ -1,0 +1,26 @@
+{
+ "market": "VN",
+ "record_type": "Household-business revenue declaration (self-declared from 2026)",
+ "business_name": "Cà phê Gió Biển",
+ "registration_id": "MST 0401 8826 57",
+ "registered_since": "2021-11-05",
+ "currency": "VND",
+ "periods": [
+  {
+   "period_start": "2026-04-01",
+   "period_end": "2026-06-30",
+   "declared_revenue": 774408000.0,
+   "filed_on": "2026-07-20",
+   "reference": "01/CNKD-Q2-2026-G0412"
+  },
+  {
+   "period_start": "2026-07-01",
+   "period_end": "2026-09-30",
+   "declared_revenue": 812173000.0,
+   "filed_on": "2026-10-20",
+   "reference": "01/CNKD-Q3-2026-G0587"
+  }
+ ],
+ "declared_staff": 7,
+ "note": "SYNTHETIC demo record. Consistent with the bank statement."
+}
