@@ -444,7 +444,7 @@ tb(s, 0.3, 3.03, 9.4, 0.28, [{"t": "Why lenders say no", "size": 10.5, "bold": T
 chain = [("The lender can't see inside", "No audited accounts or bureau history. What the owner knows sits in statements, dashboards, receipts and ledgers.", WHITE, INK),
          ("Checking costs the same as a big loan", "Officers read and re-key every page by hand. A small loan cannot carry that cost.", WHITE, INK),
          ("So the bank asks for collateral", "1–3× the loan in some emerging markets. Owners without property to pledge drop out.", WHITE, INK),
-         ("Good businesses hear no", "The gap is information and cost, not a lack of creditworthy firms.", RED_T, RED)]
+         ("Good businesses hear no", "Creditworthy firms are turned away because checking them costs too much.", RED_T, RED)]
 for i, (t, b, f, col) in enumerate(chain):
     x = 0.3 + i * 2.38
     box(s, x, 3.33, 2.05, 1.16, fill=f, line=LINE if f == WHITE else None)
@@ -686,7 +686,7 @@ rows = [
     ["Multimodal reading with evidence", "Gemini reads statement PDFs, seller dashboards, receipts, handwritten ledgers and shop photos; each value keeps document, page and bounding box.",
      "An underwriter has to verify before signing, so a number without a location is treated as unusable. PDF text layer and Document AI re-read values as a second reader."],
     ["Deterministic cash flow", "Python rebuilds monthly inflow, outflow and net; removes self-transfers, tax and loan movements; checks the running balance.",
-     "Credit arithmetic must be reproducible. The model classifies and reads; it never adds up money."],
+     "Credit arithmetic must be reproducible. The model classifies and reads; the arithmetic is done in code."],
     ["Sourced credit memo", "The analyst agent may cite only figure ids from the catalog; 0 unsourced numbers or the memo is regenerated.",
      "A fluent memo with one invented number is worse than no memo. The grounding rule is enforced in code."],
     ["Challenger agent", "A separate ADK agent (investigator, then writer) runs 12 credit checks and tools, then objects with evidence and a suggested action.",
@@ -703,7 +703,7 @@ rows = [
     ["Country rule packs", "5 markets, 43 versioned requirements (registration, tax, statements, consent, history, payouts), local programmes such as Singapore EFS, Indonesia KUR and Korea's small-business policy fund.",
      "Rules change per country and per lender, so they are stored as data. A new market is a rule pack plus statement patterns."],
     ["Grade and limit from policy", "6 scored factors plus caps give A–D. Limit = min(cash coverage at the minimum DSCR, revenue share, product cap) with the market's rate and tenor.",
-     "Lenders must explain every number to a regulator and the applicant. The model never sets the grade or the limit."],
+     "Lenders must explain every number to a regulator and the applicant, so grade and limit are computed from the lender's policy in code."],
     ["Consent and privacy by market", "Consent in the local language under PDPA, Decree 13, UU PDP, RA 10173 or PIPA, per purpose. Account numbers masked; retention purge.",
      "Cross-border processing on Google Cloud needs explicit consent; the lender sees what was consented and when."],
     ["Three roles, one file", "Owner portal, underwriter workbench, lender admin. Each lender is its own tenant on Identity Platform.",
@@ -794,7 +794,7 @@ walk(D_SNAP[2], 4, "Step 4 · Grade and limit", [("z_assessment.jpg", 0.3, 1.2, 
     ("Grade from 6 factors", "Cash surplus 30 · stability 15 · trend 10 · existing debt 15 · statement coverage 15 · country documents 15; caps for critical findings.", 0.95),
     ("Limit = the lowest of three", "Cash coverage at DSCR 1.25 (SGD 309.7K) · 25% revenue share (SGD 127.8K) · product cap (SGD 300K) → SGD 127K at 8% over 36 months.", 0.95),
     ("Same engine, five markets", "Rate, tenor, DSCR and cap per market; each lender can override its own.", 0.62),
-], "The model never writes the grade. A lender has to be able to explain the limit to its credit committee and to the applicant.")
+], "The grade is computed from policy. A lender has to be able to explain the limit to its credit committee and to the applicant.")
 
 walk(D_SNAP[3], 5, "Step 5 · Challenge", [("z_objections.jpg", 0.3, 1.2, 3.1), ("z_moral.jpg", 3.5, 1.2, 3.1)], 6.78, [
     ("16 objections, 4 critical", "Linh Fashion (Vietnam): marketplace sales counted twice, a running balance that breaks, a duplicated logistics invoice.", 0.95),
@@ -1096,7 +1096,7 @@ notes(s, "(0:25) The owner side stands on its own. Before any bank is involved, 
          "It takes three steps and about five minutes of their time.")
 
 s = D_OWN2
-set_heading(s, "For every small business (2/3): the owner journey")
+set_heading(s, "For every small business (2/3): the owner's steps")
 chevrons(s, 1.15, ["Upload documents", "Reading", "Requirements", "Ready to apply"],
          [(GREEN_T, GREEN), (GREEN_T, GREEN), (GREEN_T, GREEN), (GREEN, WHITE)], h=0.36, size=9.5)
 SW = 4.62
